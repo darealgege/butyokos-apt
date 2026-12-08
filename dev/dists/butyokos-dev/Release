@@ -12,8 +12,8 @@ Acquire-By-Hash: yes
 SHA256:
  1c0c841fbc46d8a27f6e0145eaf3368df4a960a4b7213464c2f7f49f26fe0f04     3393 main/binary-amd64/Packages
  fd1a6e2d0597d33c9dcf59db1c9efb681cbb80fac0133c0233a3a18dc7f44bd8     1273 main/binary-amd64/Packages.gz
- 21809962ba4260ddf231a1ea2434370c7d0c8e35937c0fe191063fe4f835070d     2961 main/dep11/Components-amd64.yml
- a5feb7fad6023ea9b9b3359f2f37b905e860b96d5943da8d75af94eacc2ff422      984 main/dep11/Components-amd64.yml.gz
+ 4a73e12120cc053aa5bdf4e0be61d2e018a03a1ad4a6724d9881cd1fe62bcd12     2933 main/dep11/Components-amd64.yml
+ 0d221135917f5611a7631effa67ad2be57154594c4955af132e0ad379c234af5      985 main/dep11/Components-amd64.yml.gz
  16e669b1dd0e6a5e55301cf93a55da9ba3bce02f5694d8f4bde991e4a3ba55a9    40960 main/dep11/icons-128x128.tar
  6e3c840c92c7cf9dfbdd94bd14109b8ca18cddcf8ab990d97530d59f125e9060    35293 main/dep11/icons-128x128.tar.gz
  2107037c9205ebc87474a3ab86999f3b2bfb02b02e73992fd97d46761d2b28aa    51200 main/dep11/icons-64x64.tar
