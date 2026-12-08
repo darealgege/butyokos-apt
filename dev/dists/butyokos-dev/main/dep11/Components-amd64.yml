@@ -67,3 +67,45 @@ Icon:
   - name: hu.butyokai.TV.png
     width: 64
     height: 64
+---
+Type: desktop-application
+ID: hu.butyokai.Calendar
+Package: butyokos-calendar-dev
+Name:
+  C: Bütyök Calendar
+  hu: Bütyök Naptár
+Summary:
+  C: Events, reminders and synced Google calendars
+  hu: Események, emlékeztetők és szinkronizált Google-naptárak
+Categories:
+- Office
+- Calendar
+Launchable:
+  desktop-id:
+  - hu.butyokai.Calendar.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.Calendar.png
+    width: 64
+    height: 64
+---
+Type: desktop-application
+ID: hu.butyokai.Maps
+Package: butyokos-maps-dev
+Name:
+  C: Bütyök Maps
+  hu: Bütyök Maps
+Summary:
+  C: Find places, plan routes and view live transport
+  hu: Helykeresés, útvonaltervezés és élő közlekedés
+Categories:
+- Network
+- Geography
+Launchable:
+  desktop-id:
+  - chrome-dev.butyokai.hu__linux-maps-Default.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.Maps.png
+    width: 64
+    height: 64

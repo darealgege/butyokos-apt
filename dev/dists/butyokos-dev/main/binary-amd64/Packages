@@ -39,3 +39,29 @@ Description: Bütyök TV desktop launcher for the DEV service
 Filename: pool/main/b/butyokos-tv-dev/butyokos-tv-dev_0.1.0-dev4_all.deb
 Size: 1874
 SHA256: 7402ce2119388f9ae6cec2be4431a13c91fefee4e35d2db785b59ac4b01a8784
+
+Package: butyokos-calendar-dev
+Version: 0.1.0~dev1
+Section: office
+Priority: optional
+Architecture: all
+Maintainer: ButyokOS
+Depends: python3 (>= 3.10), python3-pyqt6, python3-dbus
+Description: Native KDE Plasma Bütyök Calendar for the DEV service
+ Events, Google Calendar, reminders and native calendar views using Companion pairing.
+Filename: pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0-dev1_all.deb
+Size: 20020
+SHA256: b39b88bf359f1f3e51c5b79064a8c1846ca0fdabd2246b5a25dfe0a8435af8ab
+
+Package: butyokos-maps-dev
+Version: 0.1.0~dev1
+Section: net
+Priority: optional
+Architecture: all
+Maintainer: ButyokOS
+Depends: xdg-utils
+Description: Bütyök Maps desktop launcher for the DEV service
+ Opens the existing Bütyök Maps application in a dedicated Chromium app window.
+Filename: pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0-dev1_all.deb
+Size: 2388
+SHA256: 9bdbdb23f191413bc98e71d9681cb4e0d2c3760951d000f019b4a1a8d04c2dbe

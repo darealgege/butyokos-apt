@@ -5,24 +5,24 @@ Origin: ButyokOS
 Label: ButyokOS DEV
 Suite: butyokos-dev
 Codename: butyokos-dev
-Date: Tue, 08 Dec 2026 13:56:39 GMT
-Valid-Until: Tue, 15 Dec 2026 13:10:15 GMT
+Date: Tue, 08 Dec 2026 15:55:23 GMT
+Valid-Until: Tue, 15 Dec 2026 15:55:23 GMT
 Architectures: amd64
 Components: main
 NotAutomatic: yes
 ButAutomaticUpgrades: no
 Acquire-By-Hash: yes
 SHA256:
- f6e86699ff9d4d458f446dfcdb71b8e083e164c6dd58b40089f58ea8bb4ac2fb     1609 main/binary-amd64/Packages
- 7a53a6edd097fdef53bd37acf15331ecbb598fd23b79fbd173ce44df8f9644a1      720 main/binary-amd64/Packages.gz
- b497531466cf2396a199a8d2d6b60c2bc1cdfc69bc5c92cf8685603c62d325b1     1320 main/dep11/Components-amd64.yml
- 437314265770f5e27c63b103f84412834016d04ce752811c24d3751af0f787fc      532 main/dep11/Components-amd64.yml.gz
- 33d021e074a9f2bfd32091ef638b271227d20dd360c6ed19b7a405dcf53e1927    20480 main/dep11/icons-64x64.tar
- 9e2913f84f181879496037c90b2deed81401bc78b30aaee6dae87374464700e1     9247 main/dep11/icons-64x64.tar.gz
+ 7fede9d67209d5f181469af9243c515432c001e19cad1c79c9a409312d9fa033     2562 main/binary-amd64/Packages
+ 33255188eeaf2881cd3a3a022192d5dea7b3a6dc1b2310e9a47dc472c64769b6      970 main/binary-amd64/Packages.gz
+ 5e1d21803132b1d473eaa3228c3c068ff54a03d1606c62283d2d6d1933e879d7     2196 main/dep11/Components-amd64.yml
+ 650ac2ddb671e9e5e17bd12ec2b75a25fc9f3db52cf627ac29a135b52cdc4f08      772 main/dep11/Components-amd64.yml.gz
+ f41cdd3fe87979ee285192c1221747d39407b9524047ee1250ff896b93bee3a1    30720 main/dep11/icons-64x64.tar
+ 8864a2359b412ff52dfe02b82daa1ac009f46d6d24b115e5c28a685e872a8e45    15040 main/dep11/icons-64x64.tar.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYIAB0WIQRNPkFoa6KLT0xd1GCOP/jpJvC2IAUCaxgOrQAKCRCOP/jpJvC2
-IH8zAQCYQ+vDhpvuAEc582hhmueVtLWFWKorLHJd73SrETX+RgEA26yjoJNj6s1X
-aOd71GHBbrcdZRR/58OYBfeNqL69ugY=
-=yK3Z
+iHUEARYIAB0WIQRNPkFoa6KLT0xd1GCOP/jpJvC2IAUCaxgoawAKCRCOP/jpJvC2
+IHuBAQCMTxw4GCdOPUhTRoiUtEHdg1g2BXwzvCrZKv6m8SD1JgEAxFcXPT26jLBL
+jKWN/yM49dht3D2wmnYF5Gvy+tGQAAA=
+=T3cY
 -----END PGP SIGNATURE-----
