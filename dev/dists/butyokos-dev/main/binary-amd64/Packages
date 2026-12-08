@@ -65,3 +65,21 @@ Description: Bütyök Maps desktop launcher for the DEV service
 Filename: pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0-dev2_all.deb
 Size: 2790
 SHA256: a53520f9515ec5dd87d42fc4b9983b9b1acf9f502c2d2a870024b1d5c4a79d79
+
+Package: butyokos-chat-dev
+Version: 0.1.0~dev1
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: BütyökOS <opensource@butyokai.hu>
+Depends: python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg
+Recommends: python3-pyqt6.qtmultimedia, kwalletmanager
+Homepage: https://dev.butyokai.hu/#chat
+Description: Native Bütyök Chat for Plasma (DEV)
+ Continue your paired Bütyök DEV conversations, organize folders, share
+ files and use supported message cards in a separate Plasma application.
+ Requires the compatible BütyökOS Linux Companion 25 DEV runtime and
+ its active pairing to your own Bütyök DEV account.
+Filename: pool/main/b/butyokos-chat-dev/butyokos-chat-dev_0.1.0-dev1_amd64.deb
+Size: 45592
+SHA256: b4a9020d6747a11c3064b50d8608ead17c51cd3ae780b01eff92fb84696537f1

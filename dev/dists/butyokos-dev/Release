@@ -2,19 +2,19 @@ Origin: ButyokOS
 Label: ButyokOS DEV
 Suite: butyokos-dev
 Codename: butyokos-dev
-Date: Tue, 08 Dec 2026 16:21:33 GMT
-Valid-Until: Tue, 15 Dec 2026 16:21:33 GMT
+Date: Tue, 08 Dec 2026 17:18:19 GMT
+Valid-Until: Tue, 15 Dec 2026 17:18:19 GMT
 Architectures: amd64
 Components: main
 NotAutomatic: yes
 ButAutomaticUpgrades: yes
 Acquire-By-Hash: yes
 SHA256:
- 87f2d2eaa6649a9e4c52010793370c691e5e6e8d0cf563e97a6ba797f6873545     2574 main/binary-amd64/Packages
- 855a59170197b49d8a88c67fabcbe0ff3ec3fe6c952d273a3a9c7f7fc8f18f2a      981 main/binary-amd64/Packages.gz
- c0e793850c785b183868d9e5cb8be2df310098d215bd6e90da91f8e4165569f1     2334 main/dep11/Components-amd64.yml
- 5235e1d647d9341b7e69c150a3e25fa4343d869c2a379f9b0ddb3437e27944e5      844 main/dep11/Components-amd64.yml.gz
- 7684ac666a535ffef12743421d2714b264abc969f0a38e2639063738efc2e090    10240 main/dep11/icons-128x128.tar
- e497b02a23dbce277ca809058e4ee7712b6fbfad2aeb0270a470921cd1de3aa2     4802 main/dep11/icons-128x128.tar.gz
- 3231a3ff4dde14602d9f38c6a31143b27fdf04dca20302b8ab8e9337f97778aa    30720 main/dep11/icons-64x64.tar
- b1ca577293e1b16f926b4bdd71ed3bd74449aea49fd7f77b62417dae99fd0ea5    17453 main/dep11/icons-64x64.tar.gz
+ 31271239c5aa1b97e9d5fd154420fe897ee61c2e77ab7098ca65eef89418a2af     3381 main/binary-amd64/Packages
+ 3d32bf6cbe5599934dbfe0f0713d575c20e708d79207513036d2be7007c4b6e2     1275 main/binary-amd64/Packages.gz
+ 445ca0333f49f415fbdce30284e9271d2b70583229d254aee9bd8366c1ab85f0     2877 main/dep11/Components-amd64.yml
+ 03fcd6ad8697197dc0362fac8b992c7046bb97458fda9d2920b47be45d48c725      977 main/dep11/Components-amd64.yml.gz
+ dec5ee3c466fdeede52be7ac21e8b97b08d1868640b67b551b4272961ef2fd6f    10240 main/dep11/icons-128x128.tar
+ 9f4b319147d4f931c4deabcaac6a92426de6f2ab52c8acf2c2fe8f94cf96ad1a     7266 main/dep11/icons-128x128.tar.gz
+ 1569ee075dc7d891e6791a509e9cf6aa6ce53e22a8486b5208ce950b62e0dde5    30720 main/dep11/icons-64x64.tar
+ 9601b54c0ae3f02f4451874fa8d7cab3d217f286c7a944305045accc6776d584    18836 main/dep11/icons-64x64.tar.gz

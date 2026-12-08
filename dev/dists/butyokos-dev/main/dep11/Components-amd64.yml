@@ -114,3 +114,29 @@ Icon:
   - name: hu.butyokai.Maps.png
     width: 64
     height: 64
+---
+Type: desktop-application
+ID: hu.butyokai.Chat
+Package: butyokos-chat-dev
+Name:
+  C: Bütyök Chat
+  hu: Bütyök Chat
+Summary:
+  C: Native chat for your paired Bütyök DEV account
+  hu: Natív chat a párosított Bütyök DEV-fiókodhoz
+Categories:
+- Network
+- InstantMessaging
+Launchable:
+  desktop-id:
+  - hu.butyokai.Chat.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.Chat-064cacf9f0ea816f.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.Chat-a5e62aa2497dad8b.png
+    width: 128
+    height: 128
+Releases:
+- version: 0.1.0~dev1
