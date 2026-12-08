@@ -5,16 +5,16 @@ Origin: ButyokOS
 Label: ButyokOS DEV
 Suite: butyokos-dev
 Codename: butyokos-dev
-Date: Tue, 08 Dec 2026 16:17:33 GMT
-Valid-Until: Tue, 15 Dec 2026 16:17:33 GMT
+Date: Tue, 08 Dec 2026 16:21:33 GMT
+Valid-Until: Tue, 15 Dec 2026 16:21:33 GMT
 Architectures: amd64
 Components: main
 NotAutomatic: yes
 ButAutomaticUpgrades: yes
 Acquire-By-Hash: yes
 SHA256:
- 46fb4ce23fdb044bc9e134819d9657aeab827af66807de4409d3bf15da341ab0     2574 main/binary-amd64/Packages
- bfa24f0f7026e503b480859f52a2d58ffa596f0709a39ac9cf821233ec1da377      980 main/binary-amd64/Packages.gz
+ 87f2d2eaa6649a9e4c52010793370c691e5e6e8d0cf563e97a6ba797f6873545     2574 main/binary-amd64/Packages
+ 855a59170197b49d8a88c67fabcbe0ff3ec3fe6c952d273a3a9c7f7fc8f18f2a      981 main/binary-amd64/Packages.gz
  c0e793850c785b183868d9e5cb8be2df310098d215bd6e90da91f8e4165569f1     2334 main/dep11/Components-amd64.yml
  5235e1d647d9341b7e69c150a3e25fa4343d869c2a379f9b0ddb3437e27944e5      844 main/dep11/Components-amd64.yml.gz
  7684ac666a535ffef12743421d2714b264abc969f0a38e2639063738efc2e090    10240 main/dep11/icons-128x128.tar
@@ -23,8 +23,8 @@ SHA256:
  b1ca577293e1b16f926b4bdd71ed3bd74449aea49fd7f77b62417dae99fd0ea5    17453 main/dep11/icons-64x64.tar.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYIAB0WIQRNPkFoa6KLT0xd1GCOP/jpJvC2IAUCaxgtnQAKCRCOP/jpJvC2
-IFH8AQCPTD9/SvBhOiWXge8U/R/d04wEKKM560CKVzR7cGVgFQEAkQnYDOsSYixw
-ULsiwtSCfVkCh7E6iinSP1O6A+FafQY=
-=OOKH
+iHUEARYIAB0WIQRNPkFoa6KLT0xd1GCOP/jpJvC2IAUCaxgujQAKCRCOP/jpJvC2
+INcIAP9kAzP2fvoUMyLMEgZVC3KqZtFWUAHLN2TZJJsFWwAMUQEAlFdBpFyuVM72
+Zp0OWNCf/HtDdqekx8Y7LeluBMxppgA=
+=RAWW
 -----END PGP SIGNATURE-----

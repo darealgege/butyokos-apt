@@ -54,7 +54,7 @@ Size: 20224
 SHA256: f53cd43502c64bbe2e2169b1688df9e25741f6c133fae90e4d43d9e91aa913b0
 
 Package: butyokos-maps-dev
-Version: 0.1.0~dev1
+Version: 0.1.0~dev2
 Section: net
 Priority: optional
 Architecture: all
@@ -62,6 +62,6 @@ Maintainer: ButyokOS
 Depends: xdg-utils
 Description: Bütyök Maps desktop launcher for the DEV service
  Opens the existing Bütyök Maps application in a dedicated Chromium app window.
-Filename: pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0-dev1_all.deb
-Size: 2388
-SHA256: 9bdbdb23f191413bc98e71d9681cb4e0d2c3760951d000f019b4a1a8d04c2dbe
+Filename: pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0-dev2_all.deb
+Size: 2790
+SHA256: a53520f9515ec5dd87d42fc4b9983b9b1acf9f502c2d2a870024b1d5c4a79d79
