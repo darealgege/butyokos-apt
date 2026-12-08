@@ -39,6 +39,7 @@ Summary:
 Categories:
 - Graphics
 - 2DGraphics
+- RasterGraphics
 Launchable:
   desktop-id:
   - hu.butyokai.Paint.desktop
@@ -148,6 +149,7 @@ Icon:
     width: 128
     height: 128
 Releases:
+- version: 0.1.0~dev4
 - version: 0.1.0~dev3
 - version: 0.1.0~dev2+size1
 - version: 0.1.0~dev2
