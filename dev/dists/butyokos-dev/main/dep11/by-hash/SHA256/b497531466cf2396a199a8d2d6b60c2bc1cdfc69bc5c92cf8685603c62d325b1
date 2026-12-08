@@ -1,0 +1,69 @@
+---
+File: DEP-11
+Version: '0.12'
+Origin: butyokos-dev
+---
+Type: desktop-application
+ID: hu.butyokai.CommanderLocal
+Package: butyokos-commander-local-dev
+Name:
+  C: Bütyök Commander
+  hu: Bütyök Commander
+Summary:
+  C: Two-pane file manager for local files
+  hu: Kétpaneles fájlkezelő helyi fájlokhoz
+Categories:
+- System
+- FileTools
+- FileManager
+Launchable:
+  desktop-id:
+  - hu.butyokai.CommanderLocal.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.CommanderLocal.png
+    width: 64
+    height: 64
+---
+Type: desktop-application
+ID: hu.butyokai.Paint
+Package: butyokos-paint-dev
+Name:
+  C: Bütyök Paint
+  hu: Bütyök Paint
+Summary:
+  C: Create and edit drawings with Bütyök Paint
+  hu: Rajzok készítése és szerkesztése a Bütyök Paintben
+Categories:
+- Graphics
+- 2DGraphics
+Launchable:
+  desktop-id:
+  - hu.butyokai.Paint.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.Paint-7fd848a584eb9f80.png
+    width: 64
+    height: 64
+---
+Type: desktop-application
+ID: hu.butyokai.TV
+Package: butyokos-tv-dev
+Name:
+  C: Bütyök TV
+  hu: Bütyök TV
+Summary:
+  C: Watch channels and browse the programme guide
+  hu: TV-csatornák és műsorújság
+Categories:
+- AudioVideo
+- Video
+- TV
+Launchable:
+  desktop-id:
+  - hu.butyokai.TV.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.TV.png
+    width: 64
+    height: 64

@@ -42,7 +42,7 @@ Launchable:
   - hu.butyokai.Paint.desktop
 Icon:
   cached:
-  - name: hu.butyokai.Paint.png
+  - name: hu.butyokai.Paint-7fd848a584eb9f80.png
     width: 64
     height: 64
 ---
