@@ -24,6 +24,8 @@ Icon:
   - name: hu.butyokai.CommanderLocal.png
     width: 64
     height: 64
+Releases:
+- version: 0.1.0~dev2+icons1+size1
 ---
 Type: desktop-application
 ID: hu.butyokai.Paint
@@ -45,6 +47,8 @@ Icon:
   - name: hu.butyokai.Paint-7fd848a584eb9f80.png
     width: 64
     height: 64
+Releases:
+- version: 0.1.0~dev4+size1
 ---
 Type: desktop-application
 ID: hu.butyokai.TV
@@ -67,6 +71,8 @@ Icon:
   - name: hu.butyokai.TV.png
     width: 64
     height: 64
+Releases:
+- version: 0.1.0~dev4+size1
 ---
 Type: desktop-application
 ID: hu.butyokai.Calendar
@@ -92,6 +98,7 @@ Icon:
     width: 128
     height: 128
 Releases:
+- version: 0.1.0~dev1+icon1+size1
 - version: 0.1.0~dev1+icon1
 ---
 Type: desktop-application
@@ -114,6 +121,8 @@ Icon:
   - name: hu.butyokai.Maps.png
     width: 64
     height: 64
+Releases:
+- version: 0.1.0~dev2+size1
 ---
 Type: desktop-application
 ID: hu.butyokai.Chat
@@ -139,6 +148,7 @@ Icon:
     width: 128
     height: 128
 Releases:
+- version: 0.1.0~dev2+size1
 - version: 0.1.0~dev2
 - version: 0.1.0~dev1+icon2
 - version: 0.1.0~dev1+icon1
