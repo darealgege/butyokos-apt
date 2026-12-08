@@ -72,7 +72,7 @@ Size: 2826
 SHA256: 8c4b92bb6673740363da3bd79b0a2257b5cfbf3d98b79e672de222f3a4bc8a60
 
 Package: butyokos-chat-dev
-Version: 0.1.0~dev6
+Version: 0.1.0~dev6+companion1
 Installed-Size: 312
 Section: net
 Priority: optional
@@ -86,6 +86,22 @@ Description: Native Bütyök Chat for Plasma (DEV)
  files and use supported message cards in a separate Plasma application.
  Requires the compatible BütyökOS Linux Companion 25 DEV runtime and
  its active pairing to your own Bütyök DEV account.
-Filename: pool/main/b/butyokos-chat-dev/butyokos-chat-dev_0.1.0-dev6_amd64.deb
-Size: 49354
-SHA256: 1b6ddce55c95f9712a5cf38a3aa4f6750336c20b57675ba4d03e060f31fdb9bd
+Filename: pool/main/b/butyokos-chat-dev/butyokos-chat-dev_0.1.0-dev6-companion1_amd64.deb
+Size: 49440
+SHA256: 03b3ef04540a336a4e4742730cb861353fbd83cee710449f1370752d2b77eb48
+
+Package: butyokos-companion
+Version: 26~dev1
+Architecture: all
+Section: utils
+Priority: optional
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Depends: python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, dbus-user-session
+Recommends: python3-pyqt6.qtwebengine, python3-cairo
+Installed-Size: 1421
+Description: BütyökOS Companion
+ The graphical Companion provides device pairing, account settings and
+ workspace access for BütyökOS.
+Filename: pool/main/b/butyokos-companion/butyokos-companion_26-dev1_all.deb
+Size: 970202
+SHA256: a2b4981966bbffdd0a75b728616174cc3673ac7cf9104170f733ddcec77ad7e0
