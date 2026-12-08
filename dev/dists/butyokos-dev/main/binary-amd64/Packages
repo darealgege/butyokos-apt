@@ -121,3 +121,19 @@ Description: BütyökOS Companion
 Filename: pool/main/b/butyokos-companion/butyokos-companion_26-dev1_all.deb
 Size: 970202
 SHA256: a2b4981966bbffdd0a75b728616174cc3673ac7cf9104170f733ddcec77ad7e0
+
+Package: butyokos-companion
+Version: 27~dev1
+Architecture: all
+Section: utils
+Priority: optional
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Depends: python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, dbus-user-session
+Recommends: python3-pyqt6.qtwebengine, python3-cairo, fuse3, python3-pyfuse3, python3-trio
+Installed-Size: 1440
+Description: BütyökOS Companion
+ The graphical Companion provides device pairing, account settings and
+ workspace access for BütyökOS.
+Filename: pool/main/b/butyokos-companion/butyokos-companion_27-dev1_all.deb
+Size: 974768
+SHA256: f5c659058309725745a8078e2785a4d1cf5b0137e9842651d2aaff272eed7cf4
