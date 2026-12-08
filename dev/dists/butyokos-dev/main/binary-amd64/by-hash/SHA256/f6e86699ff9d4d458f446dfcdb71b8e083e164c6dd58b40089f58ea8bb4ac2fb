@@ -1,0 +1,41 @@
+Package: butyokos-commander-local-dev
+Version: 0.1.0~dev2+icons1
+Architecture: all
+Depends: python3 (>= 3.10), python3-pyqt6, python3-pyqt6.qtsvg, libglib2.0-bin
+Section: utils
+Priority: optional
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Description: Native two-pane Bütyök Commander
+ Local filesystem preview with no cloud or pairing in its application entry.
+ Distinct launcher and payload paths do not replace the paired Commander package.
+Filename: pool/main/b/butyokos-commander-local-dev/butyokos-commander-local-dev_0.1.0-dev2-icons1_all.deb
+Size: 26604
+SHA256: f6a6903317f4fb1f9a8db05b708f0a9383b44c0986141f8a6d70adf7d5abccaa
+
+Package: butyokos-paint-dev
+Version: 0.1.0~dev4
+Section: graphics
+Priority: optional
+Architecture: all
+Maintainer: ButyokOS
+Depends: xdg-utils
+Description: Bütyök Paint desktop launcher for the DEV service
+ Opens the Bütyök Paint web editor in a dedicated browser app window
+ when a supported Chromium browser is installed.
+Filename: pool/main/b/butyokos-paint-dev/butyokos-paint-dev_0.1.0-dev4_all.deb
+Size: 2230
+SHA256: 9a1801d11d8da1f1980cc1155560cd9cfff9571f72fbb083032ab319c53f28d5
+
+Package: butyokos-tv-dev
+Version: 0.1.0~dev4
+Section: video
+Priority: optional
+Architecture: all
+Maintainer: ButyokOS
+Depends: xdg-utils
+Description: Bütyök TV desktop launcher for the DEV service
+ Opens the Bütyök TV player in a dedicated browser app window
+ when a supported Chromium browser is installed.
+Filename: pool/main/b/butyokos-tv-dev/butyokos-tv-dev_0.1.0-dev4_all.deb
+Size: 1874
+SHA256: 7402ce2119388f9ae6cec2be4431a13c91fefee4e35d2db785b59ac4b01a8784
