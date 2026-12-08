@@ -132,12 +132,14 @@ Launchable:
   - hu.butyokai.Chat.desktop
 Icon:
   cached:
-  - name: hu.butyokai.Chat-b8f0a42b5d33b6a9.png
+  - name: hu.butyokai.Chat-0277c4dbac05a7dc.png
     width: 64
     height: 64
-  - name: hu.butyokai.Chat-3a76775d13870c4c.png
+  - name: hu.butyokai.Chat-1026eb33ad91d85c.png
     width: 128
     height: 128
 Releases:
+- version: 0.1.0~dev1+icon1
+- version: 0.1.0~dev1+icon2
 - version: 0.1.0~dev1+icon1
 - version: 0.1.0~dev1
