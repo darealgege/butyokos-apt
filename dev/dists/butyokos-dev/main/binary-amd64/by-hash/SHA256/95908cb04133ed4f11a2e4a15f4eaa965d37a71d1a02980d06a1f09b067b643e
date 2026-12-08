@@ -1,0 +1,85 @@
+Package: butyokos-commander-local-dev
+Version: 0.1.0~dev2+icons1
+Architecture: all
+Depends: python3 (>= 3.10), python3-pyqt6, python3-pyqt6.qtsvg, libglib2.0-bin
+Section: utils
+Priority: optional
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Description: Native two-pane Bütyök Commander
+ Local filesystem preview with no cloud or pairing in its application entry.
+ Distinct launcher and payload paths do not replace the paired Commander package.
+Filename: pool/main/b/butyokos-commander-local-dev/butyokos-commander-local-dev_0.1.0-dev2-icons1_all.deb
+Size: 26604
+SHA256: f6a6903317f4fb1f9a8db05b708f0a9383b44c0986141f8a6d70adf7d5abccaa
+
+Package: butyokos-paint-dev
+Version: 0.1.0~dev4
+Section: graphics
+Priority: optional
+Architecture: all
+Maintainer: ButyokOS
+Depends: xdg-utils
+Description: Bütyök Paint desktop launcher for the DEV service
+ Opens the Bütyök Paint web editor in a dedicated browser app window
+ when a supported Chromium browser is installed.
+Filename: pool/main/b/butyokos-paint-dev/butyokos-paint-dev_0.1.0-dev4_all.deb
+Size: 2230
+SHA256: 9a1801d11d8da1f1980cc1155560cd9cfff9571f72fbb083032ab319c53f28d5
+
+Package: butyokos-tv-dev
+Version: 0.1.0~dev4
+Section: video
+Priority: optional
+Architecture: all
+Maintainer: ButyokOS
+Depends: xdg-utils
+Description: Bütyök TV desktop launcher for the DEV service
+ Opens the Bütyök TV player in a dedicated browser app window
+ when a supported Chromium browser is installed.
+Filename: pool/main/b/butyokos-tv-dev/butyokos-tv-dev_0.1.0-dev4_all.deb
+Size: 1874
+SHA256: 7402ce2119388f9ae6cec2be4431a13c91fefee4e35d2db785b59ac4b01a8784
+
+Package: butyokos-calendar-dev
+Version: 0.1.0~dev1+icon1
+Section: office
+Priority: optional
+Architecture: all
+Maintainer: ButyokOS
+Depends: python3 (>= 3.10), python3-pyqt6, python3-dbus
+Description: Native KDE Plasma Bütyök Calendar for the DEV service
+ Events, Google Calendar, reminders and native calendar views using Companion pairing.
+Filename: pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0-dev1-icon1_all.deb
+Size: 20224
+SHA256: f53cd43502c64bbe2e2169b1688df9e25741f6c133fae90e4d43d9e91aa913b0
+
+Package: butyokos-maps-dev
+Version: 0.1.0~dev2
+Section: net
+Priority: optional
+Architecture: all
+Maintainer: ButyokOS
+Depends: xdg-utils
+Description: Bütyök Maps desktop launcher for the DEV service
+ Opens the existing Bütyök Maps application in a dedicated Chromium app window.
+Filename: pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0-dev2_all.deb
+Size: 2790
+SHA256: a53520f9515ec5dd87d42fc4b9983b9b1acf9f502c2d2a870024b1d5c4a79d79
+
+Package: butyokos-chat-dev
+Version: 0.1.0~dev2
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: BütyökOS <opensource@butyokai.hu>
+Depends: python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg
+Recommends: python3-pyqt6.qtmultimedia, kwalletmanager
+Homepage: https://dev.butyokai.hu/#chat
+Description: Native Bütyök Chat for Plasma (DEV)
+ Continue your paired Bütyök DEV conversations, organize folders, share
+ files and use supported message cards in a separate Plasma application.
+ Requires the compatible BütyökOS Linux Companion 25 DEV runtime and
+ its active pairing to your own Bütyök DEV account.
+Filename: pool/main/b/butyokos-chat-dev/butyokos-chat-dev_0.1.0-dev2_amd64.deb
+Size: 45782
+SHA256: 9db5d61064a947769435aa181ed290317ea09b97986709a0a64f9feaa5a93aac

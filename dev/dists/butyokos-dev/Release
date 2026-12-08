@@ -2,18 +2,18 @@ Origin: ButyokOS
 Label: ButyokOS DEV
 Suite: butyokos-dev
 Codename: butyokos-dev
-Date: Tue, 08 Dec 2026 17:30:22 GMT
-Valid-Until: Tue, 15 Dec 2026 17:30:22 GMT
+Date: Tue, 08 Dec 2026 17:57:06 GMT
+Valid-Until: Tue, 15 Dec 2026 17:57:06 GMT
 Architectures: amd64
 Components: main
 NotAutomatic: yes
 ButAutomaticUpgrades: yes
 Acquire-By-Hash: yes
 SHA256:
- 1c0c841fbc46d8a27f6e0145eaf3368df4a960a4b7213464c2f7f49f26fe0f04     3393 main/binary-amd64/Packages
- fd1a6e2d0597d33c9dcf59db1c9efb681cbb80fac0133c0233a3a18dc7f44bd8     1273 main/binary-amd64/Packages.gz
- 4a73e12120cc053aa5bdf4e0be61d2e018a03a1ad4a6724d9881cd1fe62bcd12     2933 main/dep11/Components-amd64.yml
- 0d221135917f5611a7631effa67ad2be57154594c4955af132e0ad379c234af5      985 main/dep11/Components-amd64.yml.gz
+ 95908cb04133ed4f11a2e4a15f4eaa965d37a71d1a02980d06a1f09b067b643e     3381 main/binary-amd64/Packages
+ 493be04f2e03872ac6d7d1061ad5e68ef8cd589ee7b7b06d498db36c168619d9     1269 main/binary-amd64/Packages.gz
+ d500e5d35445da497720f89a1e4ccdb672aa0a262c38e55b94060a199b44477f     2955 main/dep11/Components-amd64.yml
+ 3fed1949ad4a322f82096b37e994292c1d830d44c0c5f78d940c868c6413daf3      989 main/dep11/Components-amd64.yml.gz
  16e669b1dd0e6a5e55301cf93a55da9ba3bce02f5694d8f4bde991e4a3ba55a9    40960 main/dep11/icons-128x128.tar
  6e3c840c92c7cf9dfbdd94bd14109b8ca18cddcf8ab990d97530d59f125e9060    35293 main/dep11/icons-128x128.tar.gz
  2107037c9205ebc87474a3ab86999f3b2bfb02b02e73992fd97d46761d2b28aa    51200 main/dep11/icons-64x64.tar
