@@ -85,9 +85,14 @@ Launchable:
   - hu.butyokai.Calendar.desktop
 Icon:
   cached:
-  - name: hu.butyokai.Calendar.png
+  - name: hu.butyokai.Calendar-727bd0f4679f169c.png
     width: 64
     height: 64
+  - name: hu.butyokai.Calendar-6e7f97e031951f16.png
+    width: 128
+    height: 128
+Releases:
+- version: 0.1.0~dev1+icon1
 ---
 Type: desktop-application
 ID: hu.butyokai.Maps

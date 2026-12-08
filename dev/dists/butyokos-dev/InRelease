@@ -5,24 +5,26 @@ Origin: ButyokOS
 Label: ButyokOS DEV
 Suite: butyokos-dev
 Codename: butyokos-dev
-Date: Tue, 08 Dec 2026 15:55:23 GMT
-Valid-Until: Tue, 15 Dec 2026 15:55:23 GMT
+Date: Tue, 08 Dec 2026 16:17:33 GMT
+Valid-Until: Tue, 15 Dec 2026 16:17:33 GMT
 Architectures: amd64
 Components: main
 NotAutomatic: yes
-ButAutomaticUpgrades: no
+ButAutomaticUpgrades: yes
 Acquire-By-Hash: yes
 SHA256:
- 7fede9d67209d5f181469af9243c515432c001e19cad1c79c9a409312d9fa033     2562 main/binary-amd64/Packages
- 33255188eeaf2881cd3a3a022192d5dea7b3a6dc1b2310e9a47dc472c64769b6      970 main/binary-amd64/Packages.gz
- 5e1d21803132b1d473eaa3228c3c068ff54a03d1606c62283d2d6d1933e879d7     2196 main/dep11/Components-amd64.yml
- 650ac2ddb671e9e5e17bd12ec2b75a25fc9f3db52cf627ac29a135b52cdc4f08      772 main/dep11/Components-amd64.yml.gz
- f41cdd3fe87979ee285192c1221747d39407b9524047ee1250ff896b93bee3a1    30720 main/dep11/icons-64x64.tar
- 8864a2359b412ff52dfe02b82daa1ac009f46d6d24b115e5c28a685e872a8e45    15040 main/dep11/icons-64x64.tar.gz
+ 46fb4ce23fdb044bc9e134819d9657aeab827af66807de4409d3bf15da341ab0     2574 main/binary-amd64/Packages
+ bfa24f0f7026e503b480859f52a2d58ffa596f0709a39ac9cf821233ec1da377      980 main/binary-amd64/Packages.gz
+ c0e793850c785b183868d9e5cb8be2df310098d215bd6e90da91f8e4165569f1     2334 main/dep11/Components-amd64.yml
+ 5235e1d647d9341b7e69c150a3e25fa4343d869c2a379f9b0ddb3437e27944e5      844 main/dep11/Components-amd64.yml.gz
+ 7684ac666a535ffef12743421d2714b264abc969f0a38e2639063738efc2e090    10240 main/dep11/icons-128x128.tar
+ e497b02a23dbce277ca809058e4ee7712b6fbfad2aeb0270a470921cd1de3aa2     4802 main/dep11/icons-128x128.tar.gz
+ 3231a3ff4dde14602d9f38c6a31143b27fdf04dca20302b8ab8e9337f97778aa    30720 main/dep11/icons-64x64.tar
+ b1ca577293e1b16f926b4bdd71ed3bd74449aea49fd7f77b62417dae99fd0ea5    17453 main/dep11/icons-64x64.tar.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYIAB0WIQRNPkFoa6KLT0xd1GCOP/jpJvC2IAUCaxgoawAKCRCOP/jpJvC2
-IHuBAQCMTxw4GCdOPUhTRoiUtEHdg1g2BXwzvCrZKv6m8SD1JgEAxFcXPT26jLBL
-jKWN/yM49dht3D2wmnYF5Gvy+tGQAAA=
-=T3cY
+iHUEARYIAB0WIQRNPkFoa6KLT0xd1GCOP/jpJvC2IAUCaxgtnQAKCRCOP/jpJvC2
+IFH8AQCPTD9/SvBhOiWXge8U/R/d04wEKKM560CKVzR7cGVgFQEAkQnYDOsSYixw
+ULsiwtSCfVkCh7E6iinSP1O6A+FafQY=
+=OOKH
 -----END PGP SIGNATURE-----

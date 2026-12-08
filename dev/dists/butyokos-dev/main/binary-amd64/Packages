@@ -41,7 +41,7 @@ Size: 1874
 SHA256: 7402ce2119388f9ae6cec2be4431a13c91fefee4e35d2db785b59ac4b01a8784
 
 Package: butyokos-calendar-dev
-Version: 0.1.0~dev1
+Version: 0.1.0~dev1+icon1
 Section: office
 Priority: optional
 Architecture: all
@@ -49,9 +49,9 @@ Maintainer: ButyokOS
 Depends: python3 (>= 3.10), python3-pyqt6, python3-dbus
 Description: Native KDE Plasma Bütyök Calendar for the DEV service
  Events, Google Calendar, reminders and native calendar views using Companion pairing.
-Filename: pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0-dev1_all.deb
-Size: 20020
-SHA256: b39b88bf359f1f3e51c5b79064a8c1846ca0fdabd2246b5a25dfe0a8435af8ab
+Filename: pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0-dev1-icon1_all.deb
+Size: 20224
+SHA256: f53cd43502c64bbe2e2169b1688df9e25741f6c133fae90e4d43d9e91aa913b0
 
 Package: butyokos-maps-dev
 Version: 0.1.0~dev1
