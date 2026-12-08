@@ -5,26 +5,26 @@ Origin: ButyokOS
 Label: ButyokOS DEV
 Suite: butyokos-dev
 Codename: butyokos-dev
-Date: Tue, 08 Dec 2026 17:59:37 GMT
-Valid-Until: Tue, 15 Dec 2026 17:59:37 GMT
+Date: Tue, 08 Dec 2026 18:16:24 GMT
+Valid-Until: Tue, 15 Dec 2026 18:16:24 GMT
 Architectures: amd64
 Components: main
 NotAutomatic: yes
 ButAutomaticUpgrades: yes
 Acquire-By-Hash: yes
 SHA256:
- f1eee6f17315ceebb7677fd95ee1e17f1752ed45933c5a1c51c32fc8bda70266     3569 main/binary-amd64/Packages
- 1aa93853dac7de6fc7b8d5356c817584c117575a44a0e31bc807c39c5f57044b     1310 main/binary-amd64/Packages.gz
- 8642509f33b91b456b3a0769be4713c73f3c52ee0b5d7ef2beca5472f8df0f52     3176 main/dep11/Components-amd64.yml
- e5fac6838f60f104a4692997ed5b3096299c7ef683f2d39872da633965769101     1013 main/dep11/Components-amd64.yml.gz
+ c764530c4cfeac1932101dade15c5175f9b65d15e3bb0844549759008a89646c     3557 main/binary-amd64/Packages
+ 3b5fa4a79e82a61534b5bde4ca1b0b48bac9d0c8de9494773aba36adb151c5bb     1313 main/binary-amd64/Packages.gz
+ 495e2676c27993ced667d2ae86b8926cdc9e32a75d99fb9705374f04601cd453     3198 main/dep11/Components-amd64.yml
+ b809244813d3cc93afa3e9157383a938cb2675711f57d49d1ee575175bfe0766     1015 main/dep11/Components-amd64.yml.gz
  16e669b1dd0e6a5e55301cf93a55da9ba3bce02f5694d8f4bde991e4a3ba55a9    40960 main/dep11/icons-128x128.tar
  6e3c840c92c7cf9dfbdd94bd14109b8ca18cddcf8ab990d97530d59f125e9060    35293 main/dep11/icons-128x128.tar.gz
  2107037c9205ebc87474a3ab86999f3b2bfb02b02e73992fd97d46761d2b28aa    51200 main/dep11/icons-64x64.tar
  ff15d3b9f9ffa695ff2073a7d1749dbcc317d30bd4c400cea46d63f34eecfe2b    28717 main/dep11/icons-64x64.tar.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYIAB0WIQRNPkFoa6KLT0xd1GCOP/jpJvC2IAUCaxhFigAKCRCOP/jpJvC2
-IKurAQDSntG1is5/NG9e3NkNXclwCrviczZLWGre79qpTO1CRgD+Kax4wuqpsbDi
-m6ngtPZTsjlduZ7rAG1YmPB8yDGItAk=
-=YfQY
+iHUEARYIAB0WIQRNPkFoa6KLT0xd1GCOP/jpJvC2IAUCaxhJeAAKCRCOP/jpJvC2
+IAnGAP4mOead1LnpCdHiDjHvJ1lA5F1KqUolL3+KCLhDBYemBAEA8rwnpblFmpUp
+ZOTflZiP3f4T6woDVTUhvsSHAUNMugo=
+=JO18
 -----END PGP SIGNATURE-----

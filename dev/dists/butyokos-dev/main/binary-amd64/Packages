@@ -72,7 +72,7 @@ Size: 2826
 SHA256: 8c4b92bb6673740363da3bd79b0a2257b5cfbf3d98b79e672de222f3a4bc8a60
 
 Package: butyokos-chat-dev
-Version: 0.1.0~dev2+size1
+Version: 0.1.0~dev3
 Installed-Size: 225
 Section: net
 Priority: optional
@@ -86,6 +86,6 @@ Description: Native Bütyök Chat for Plasma (DEV)
  files and use supported message cards in a separate Plasma application.
  Requires the compatible BütyökOS Linux Companion 25 DEV runtime and
  its active pairing to your own Bütyök DEV account.
-Filename: pool/main/b/butyokos-chat-dev/butyokos-chat-dev_0.1.0-dev2-size1_amd64.deb
-Size: 45804
-SHA256: 479b0d5229f680a6cf9d6520178cb104f0b621451ac23df828364a3d0a85263c
+Filename: pool/main/b/butyokos-chat-dev/butyokos-chat-dev_0.1.0-dev3_amd64.deb
+Size: 45866
+SHA256: d3f77d3907891f418d6524b09858bf72a5b0cd717087b8fc2116795d140894af
