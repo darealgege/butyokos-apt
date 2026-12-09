@@ -240,3 +240,17 @@ Description: BütyökOS system kernel update channel policy
 Filename: pool/main/b/butyokos-kernel-channel/butyokos-kernel-channel_0.1.0-dev3_all.deb
 Size: 5252
 SHA256: e34afe69bbf13992775315122517a968b98a63f193ae081281b8ed572bcef7b9
+
+Package: butyokos-companion-dev-policy
+Version: 0.1.0~dev1
+Section: admin
+Priority: optional
+Architecture: all
+Installed-Size: 4
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Description: BütyökOS DEV Companion update policy
+ Makes the already enabled signed ButyokOS DEV application archive eligible
+ for updates of the installed Companion at APT priority 100.
+Filename: pool/main/b/butyokos-companion-dev-policy/butyokos-companion-dev-policy_0.1.0-dev1_all.deb
+Size: 1044
+SHA256: e3de38b355ad83f117426c08bcf4aa17328521be9549a57e2a0363afd3cf1ff6

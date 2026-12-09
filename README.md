@@ -54,6 +54,22 @@ apt-get --simulate install butyokos-companion
 
 Az előző verziók elérhetőségét az aktuális csomagindexből ellenőrizd. Az aláírás vagy az index érvényességi hibája esetén várd meg a tároló javítását. Az APT hitelesítését hagyd bekapcsolva.
 
+## Companion-frissítés régi DEV-beállítással
+
+Ha a már engedélyezett DEV-forráson egy korábbi, 1-es prioritású szabály miatt
+a Companion új verziója nem jelenik meg a Discoverben, telepítsd egyszer az
+aláírt szabálycsomagot.
+
+```sh
+sudo apt update
+sudo apt install butyokos-companion-dev-policy
+```
+
+A csomag csak a `butyokos-companion` számára ad 100-as prioritást ezen a DEV
+forráson. A további Companion-frissítéseket a Discover vagy az APT a szokásos
+módon ajánlja fel. A csomagforrások, a többi alkalmazás és a külön kernelcsatorna
+prioritása megmarad.
+
 ## English summary
 
 This opt-in DEV archive supplies signed BütyökOS application packages for Kubuntu 26.04 on `amd64`. Use the source and verify the full signing-key fingerprint shown above. The package index and AppStream catalogue describe the currently published applications. Ubuntu/Kubuntu security updates continue to use their existing sources. Stable releases, kernel packages, and the admin-only Kanban follow separate channels.
