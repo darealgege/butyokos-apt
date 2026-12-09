@@ -70,6 +70,14 @@ forráson. A további Companion-frissítéseket a Discover vagy az APT a szokás
 módon ajánlja fel. A csomagforrások, a többi alkalmazás és a külön kernelcsatorna
 prioritása megmarad.
 
+## Bütyök Paint ikon
+
+A Paint csomagban és a Discover ikonarchívumaiban szereplő cicás-ecsetes
+ikon Debreceni Gergely BütyökOS-alkotása,
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) licenc alatt.
+A Discover 64 és 128 pixeles PNG-je az eredeti SVG átméretezett változata.
+A forrás és a licenc a Paint DEB dokumentációjában is megtalálható.
+
 ## English summary
 
 This opt-in DEV archive supplies signed BütyökOS application packages for Kubuntu 26.04 on `amd64`. Use the source and verify the full signing-key fingerprint shown above. The package index and AppStream catalogue describe the currently published applications. Ubuntu/Kubuntu security updates continue to use their existing sources. Stable releases, kernel packages, and the admin-only Kanban follow separate channels.

@@ -254,3 +254,18 @@ Description: BütyökOS system kernel update channel policy
 Filename: pool/main/b/butyokos-kernel-channel/butyokos-kernel-channel_0.1.0-dev4_all.deb
 Size: 5120
 SHA256: a11e9d2ab1b156f8c65c4ae692a383ae3037214141bf076cc8ef357bc430e02a
+
+Package: butyokos-paint-dev
+Version: 0.1.0~dev4+size1+icon1
+Installed-Size: 27
+Section: graphics
+Priority: optional
+Architecture: all
+Maintainer: ButyokOS
+Depends: xdg-utils
+Description: Bütyök Paint desktop launcher for the DEV service
+ Opens the Bütyök Paint web editor in a dedicated browser app window
+ when a supported Chromium browser is installed.
+Filename: pool/main/b/butyokos-paint-dev/butyokos-paint-dev_0.1.0-dev4-size1-icon1_all.deb
+Size: 8844
+SHA256: 9f09bbbf90f9505d7e24f1851ee65fcc22f51f37dc5f5d0fcb93444c3b0060fa
