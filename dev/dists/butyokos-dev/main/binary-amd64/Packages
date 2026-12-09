@@ -328,3 +328,45 @@ Priority: optional
 Description: Ubuntu security sources for automatic updates on ButyokOS
  Add the Ubuntu release and security pockets to the normal unattended
  upgrades policy independently of the branded distributor name.
+
+Package: butyokos-companion
+Version: 27~dev2+kernel3+security1+pin2
+Architecture: amd64
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Installed-Size: 1470
+Depends: python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, dbus-user-session, butyokos-kernel-channel (= 0.1.0~dev5) | butyokos-kernel-channel (= 0.1.0~dev4), butyokos-kernel-channel-dev-policy (= 0.1.0~dev1), butyokos-dev-kernel-source (= 0.1.0~dev1), butyokos-unattended-ubuntu-security (= 0.1.0~dev1)
+Recommends: python3-pyqt6.qtwebengine, python3-cairo, fuse3, python3-pyfuse3, python3-trio
+Filename: pool/main/b/butyokos-companion/butyokos-companion_27-dev2-kernel3-security1-pin2_amd64.deb
+Size: 1021780
+SHA256: 56a79ddddf5b489bc889d8d396cb2002ab6855689a8eba47a19c260b693217dd
+Section: utils
+Priority: optional
+Description: BütyökOS Companion
+ The graphical Companion provides device pairing, account settings and
+ workspace access for BütyökOS.
+
+Package: butyokos-kernel-channel-dev-policy
+Version: 0.1.0~dev1
+Architecture: all
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Installed-Size: 5
+Filename: pool/main/b/butyokos-kernel-channel-dev-policy/butyokos-kernel-channel-dev-policy_0.1.0-dev1_all.deb
+Size: 1000
+SHA256: 27b524d9ab7a0b7ebfd33f44613b8eeb7a1e9c749029e0d057d994424eeaa6a5
+Section: admin
+Priority: optional
+Description: BütyökOS DEV kernel-channel helper update priority
+ Enables updates of the kernel-channel helper from the signed DEV app archive.
+
+Package: butyokos-kernel-channel
+Version: 0.1.0~dev5
+Architecture: all
+Maintainer: BütyökOS
+Depends: python3 (>= 3.10), python3-dbus, python3-gi, polkitd, dbus, systemd
+Filename: pool/main/b/butyokos-kernel-channel/butyokos-kernel-channel_0.1.0-dev5_all.deb
+Size: 6180
+SHA256: 072d9eb570970d59226376185f4a90232273fda68eb77d8b9d3e845e0ac7804e
+Section: admin
+Priority: optional
+Description: BütyökOS system kernel update channel policy
+ Provides the shared APT channel policy and the Companion settings helper.
