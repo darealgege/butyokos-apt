@@ -167,3 +167,19 @@ Description: Butyok Browser launcher and native desktop identity
 Filename: pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0-dev4_all.deb
 Size: 7432
 SHA256: 9350930e2a480576a8e5679a786f9e73d8f615fe89b279671f5c0dfea7ca94e9
+
+Package: butyokos-companion
+Version: 27~dev1+avatar1+browserapt1
+Architecture: all
+Section: utils
+Priority: optional
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Depends: python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, dbus-user-session
+Recommends: python3-pyqt6.qtwebengine, python3-cairo, fuse3, python3-pyfuse3, python3-trio
+Installed-Size: 1470
+Description: BütyökOS Companion
+ The graphical Companion provides device pairing, account settings and
+ workspace access for BütyökOS.
+Filename: pool/main/b/butyokos-companion/butyokos-companion_27-dev1+avatar1+browserapt1_all.deb
+Size: 1021644
+SHA256: 03fcee3ad8077b6a753c8a71fb18f38de8f4c48279fa82084fff313dde992ba3
