@@ -269,3 +269,17 @@ Description: Bütyök Paint desktop launcher for the DEV service
 Filename: pool/main/b/butyokos-paint-dev/butyokos-paint-dev_0.1.0-dev4-size1-icon1_all.deb
 Size: 8844
 SHA256: 9f09bbbf90f9505d7e24f1851ee65fcc22f51f37dc5f5d0fcb93444c3b0060fa
+
+Package: butyokos-browser-launcher-dev
+Version: 0.1.0~dev6+local1
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Installed-Size: 78
+Depends: python3
+Filename: pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0-dev6-local1_all.deb
+Size: 8604
+SHA256: 82deeb43f88db947ac1b4d257f553d27e9f5d414571bda077bd237c3f8104e99
+Section: web
+Priority: optional
+Description: Butyok Browser launcher and native desktop identity
+ Preserves the existing signed Chromium runtime and user profile.
