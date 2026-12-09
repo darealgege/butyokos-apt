@@ -297,3 +297,34 @@ Section: web
 Priority: optional
 Description: Butyok Browser launcher and native desktop identity
  Preserves the existing signed Chromium runtime and user profile.
+
+Package: butyokos-companion
+Version: 27~dev2+kernel3+security1
+Architecture: amd64
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Installed-Size: 1470
+Depends: python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, dbus-user-session, butyokos-kernel-channel (= 0.1.0~dev4), butyokos-dev-kernel-source (= 0.1.0~dev1), butyokos-unattended-ubuntu-security (= 0.1.0~dev1)
+Recommends: python3-pyqt6.qtwebengine, python3-cairo, fuse3, python3-pyfuse3, python3-trio
+Filename: pool/main/b/butyokos-companion/butyokos-companion_27-dev2-kernel3-security1_amd64.deb
+Size: 1021756
+SHA256: ce787fee07b2bed4b0315cdf3a4b74fa351cc8d40f7766c94d8b7f2b35b707cd
+Section: utils
+Priority: optional
+Description: BütyökOS Companion
+ The graphical Companion provides device pairing, account settings and
+ workspace access for BütyökOS.
+
+Package: butyokos-unattended-ubuntu-security
+Version: 0.1.0~dev1
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Installed-Size: 1
+Depends: unattended-upgrades
+Filename: pool/main/b/butyokos-unattended-ubuntu-security/butyokos-unattended-ubuntu-security_0.1.0-dev1_all.deb
+Size: 1184
+SHA256: 7075480a22f549405fc0b6ce31b33e2e9410156a2c9bcc903cd5a89e8a03257f
+Section: admin
+Priority: optional
+Description: Ubuntu security sources for automatic updates on ButyokOS
+ Add the Ubuntu release and security pockets to the normal unattended
+ upgrades policy independently of the branded distributor name.
