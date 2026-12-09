@@ -156,3 +156,29 @@ Releases:
 - version: 0.1.0~dev1+icon2
 - version: 0.1.0~dev1+icon1
 - version: 0.1.0~dev1
+---
+Type: desktop-application
+ID: hu.butyokai.browser.dev
+Package: butyokos-browser-launcher-dev
+Name:
+  C: Bütyök Browser
+  hu: Bütyök Browser
+Summary:
+  C: Web browser for BütyökOS
+  hu: Webböngésző a BütyökOS-hez
+Categories:
+- Network
+- WebBrowser
+Launchable:
+  desktop-id:
+  - hu.butyokai.browser.dev.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.browser.dev-a2c36781ffff3b07.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.browser.dev-a1e868f78594fbcc.png
+    width: 128
+    height: 128
+Releases:
+- version: 0.1.0~dev4

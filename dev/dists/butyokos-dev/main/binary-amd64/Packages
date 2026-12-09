@@ -153,3 +153,17 @@ Description: BütyökOS Companion
 Filename: pool/main/b/butyokos-companion/butyokos-companion_27-dev1+avatar1_all.deb
 Size: 1023116
 SHA256: e9343391a3b8be4464a942525d4bb006b2e3978b6bea7461f0abbbf9e6cd642e
+
+Package: butyokos-browser-launcher-dev
+Version: 0.1.0~dev4
+Architecture: all
+Installed-Size: 72
+Depends: python3
+Section: web
+Priority: optional
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Description: Butyok Browser launcher and native desktop identity
+ Preserves the existing signed Chromium runtime and user profile.
+Filename: pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0-dev4_all.deb
+Size: 7432
+SHA256: 9350930e2a480576a8e5679a786f9e73d8f615fe89b279671f5c0dfea7ca94e9
