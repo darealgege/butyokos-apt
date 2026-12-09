@@ -198,22 +198,6 @@ Filename: pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-de
 Size: 7440
 SHA256: 0cc87c2ca1091f174b014abb500e9d3bc9899bd84965e2a55546f0f54d00ab14
 
-Package: butyokos-companion
-Version: 27~dev2+kernel2
-Architecture: amd64
-Section: utils
-Priority: optional
-Maintainer: BütyökOS development <dev@butyokai.hu>
-Depends: python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, dbus-user-session, butyokos-kernel-channel (= 0.1.0~dev3), butyokos-dev-kernel-source (= 0.1.0~dev1)
-Recommends: python3-pyqt6.qtwebengine, python3-cairo, fuse3, python3-pyfuse3, python3-trio
-Installed-Size: 1470
-Description: BütyökOS Companion
- The graphical Companion provides device pairing, account settings and
- workspace access for BütyökOS.
-Filename: pool/main/b/butyokos-companion/butyokos-companion_27-dev2+kernel2_amd64.deb
-Size: 1024474
-SHA256: 12b9437557e392df8afbe466481e1c6ea6da9629aaae38f566ee7fc90d0da8ba
-
 Package: butyokos-dev-kernel-source
 Version: 0.1.0~dev1
 Architecture: amd64
@@ -228,19 +212,6 @@ Filename: pool/main/b/butyokos-dev-kernel-source/butyokos-dev-kernel-source_0.1.
 Size: 1230
 SHA256: e16bd8fcc92dc5c374428c88d8f026e25ff93399a62ec8c1ee0a6cbea7a2e1af
 
-Package: butyokos-kernel-channel
-Version: 0.1.0~dev3
-Architecture: all
-Section: admin
-Priority: optional
-Maintainer: BütyökOS
-Depends: python3 (>= 3.10), python3-dbus, python3-gi, polkitd, dbus, systemd
-Description: BütyökOS system kernel update channel policy
- Provides the shared APT channel policy and the Companion settings helper.
-Filename: pool/main/b/butyokos-kernel-channel/butyokos-kernel-channel_0.1.0-dev3_all.deb
-Size: 5252
-SHA256: e34afe69bbf13992775315122517a968b98a63f193ae081281b8ed572bcef7b9
-
 Package: butyokos-companion-dev-policy
 Version: 0.1.0~dev1
 Section: admin
@@ -254,3 +225,32 @@ Description: BütyökOS DEV Companion update policy
 Filename: pool/main/b/butyokos-companion-dev-policy/butyokos-companion-dev-policy_0.1.0-dev1_all.deb
 Size: 1044
 SHA256: e3de38b355ad83f117426c08bcf4aa17328521be9549a57e2a0363afd3cf1ff6
+
+Package: butyokos-companion
+Version: 27~dev2+kernel3
+Architecture: amd64
+Section: utils
+Priority: optional
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Depends: python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, dbus-user-session, butyokos-kernel-channel (= 0.1.0~dev4), butyokos-dev-kernel-source (= 0.1.0~dev1)
+Recommends: python3-pyqt6.qtwebengine, python3-cairo, fuse3, python3-pyfuse3, python3-trio
+Installed-Size: 1470
+Description: BütyökOS Companion
+ The graphical Companion provides device pairing, account settings and
+ workspace access for BütyökOS.
+Filename: pool/main/b/butyokos-companion/butyokos-companion_27-dev2+kernel3_amd64.deb
+Size: 1024426
+SHA256: e10c745f14f9150a157ec7bb8def1e258bf9a165e2d6d451bb69ef7571173d22
+
+Package: butyokos-kernel-channel
+Version: 0.1.0~dev4
+Architecture: all
+Section: admin
+Priority: optional
+Maintainer: BütyökOS
+Depends: python3 (>= 3.10), python3-dbus, python3-gi, polkitd, dbus, systemd
+Description: BütyökOS system kernel update channel policy
+ Provides the shared APT channel policy and the Companion settings helper.
+Filename: pool/main/b/butyokos-kernel-channel/butyokos-kernel-channel_0.1.0-dev4_all.deb
+Size: 5120
+SHA256: a11e9d2ab1b156f8c65c4ae692a383ae3037214141bf076cc8ef357bc430e02a
