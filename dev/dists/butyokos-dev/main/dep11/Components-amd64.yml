@@ -181,4 +181,5 @@ Icon:
     width: 128
     height: 128
 Releases:
+- version: 0.1.0~dev5
 - version: 0.1.0~dev4
