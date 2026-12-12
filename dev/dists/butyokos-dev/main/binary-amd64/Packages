@@ -72,6 +72,25 @@ Size: 2826
 SHA256: 8c4b92bb6673740363da3bd79b0a2257b5cfbf3d98b79e672de222f3a4bc8a60
 
 Package: butyokos-chat-dev
+Version: 0.1.0~dev9
+Installed-Size: 332
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: BütyökOS <opensource@butyokai.hu>
+Depends: python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtqml, qml6-module-qtmultimedia, qml6-module-qtquick, qml6-module-qtqml, qml6-module-qtqml-models, qml6-module-qtqml-workerscript
+Recommends: python3-pyqt6.qtmultimedia, kwalletmanager
+Homepage: https://dev.butyokai.hu/#chat
+Description: Native Bütyök Chat for Plasma (DEV)
+ Continue your paired Bütyök DEV conversations, organize folders, share
+ files and use supported message cards in a separate Plasma application.
+ Requires a compatible BütyökOS Linux Companion DEV runtime and
+ its active pairing to your own Bütyök DEV account.
+Filename: pool/main/b/butyokos-chat-dev/butyokos-chat-dev_0.1.0-dev9_amd64.deb
+Size: 54544
+SHA256: 6f6ed49ec42ecc74123b394eb40bf47a6e5182b5f99bf1b9fa73fdfcceb67b82
+
+Package: butyokos-chat-dev
 Version: 0.1.0~dev8
 Installed-Size: 328
 Section: net
