@@ -387,6 +387,22 @@ Description: Ubuntu security sources for automatic updates on ButyokOS
  upgrades policy independently of the branded distributor name.
 
 Package: butyokos-companion
+Version: 27~dev2+kernel3+security1+pin2+accountvoice2+check1
+Architecture: amd64
+Section: utils
+Priority: optional
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Depends: python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, dbus-user-session, butyokos-kernel-channel (= 0.1.0~dev5) | butyokos-kernel-channel (= 0.1.0~dev4), butyokos-kernel-channel-dev-policy (= 0.1.0~dev1), butyokos-dev-kernel-source (= 0.1.0~dev1), butyokos-unattended-ubuntu-security (= 0.1.0~dev1)
+Recommends: python3-pyqt6.qtwebengine, python3-cairo, fuse3, python3-pyfuse3, python3-trio
+Installed-Size: 1531
+Description: BütyökOS Companion
+ The graphical Companion provides device pairing, account settings and
+ workspace access for BütyökOS.
+Filename: pool/main/b/butyokos-companion/butyokos-companion_27-dev2-kernel3-security1-pin2-accountvoice2-check1_amd64.deb
+Size: 1027872
+SHA256: 4f408eb7f16267a8f57c463805b68e127f2b625d69849d5fa242790d210a1c2f
+
+Package: butyokos-companion
 Version: 27~dev2+kernel3+security1+pin2+accountvoice2
 Architecture: amd64
 Section: utils
