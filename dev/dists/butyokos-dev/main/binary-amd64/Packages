@@ -72,6 +72,25 @@ Size: 2826
 SHA256: 8c4b92bb6673740363da3bd79b0a2257b5cfbf3d98b79e672de222f3a4bc8a60
 
 Package: butyokos-chat-dev
+Version: 0.1.0~dev9+voice2+volume1
+Installed-Size: 299
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: BütyökOS <opensource@butyokai.hu>
+Depends: ffmpeg, python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtqml, qml6-module-qtmultimedia, qml6-module-qtquick, qml6-module-qtqml, qml6-module-qtqml-models, qml6-module-qtqml-workerscript
+Recommends: python3-pyqt6.qtmultimedia, kwalletmanager
+Homepage: https://dev.butyokai.hu/#chat
+Description: Native Bütyök Chat for Plasma (DEV)
+ Continue your paired Bütyök DEV conversations, organize folders, share
+ files and use supported message cards in a separate Plasma application.
+ Requires a compatible BütyökOS Linux Companion DEV runtime and
+ its active pairing to your own Bütyök DEV account.
+Filename: pool/main/b/butyokos-chat-dev/butyokos-chat-dev_0.1.0-dev9-voice2-volume1_amd64.deb
+Size: 61374
+SHA256: 074d5fb06b75ac6161da07657709ac4d3d689cc88ef39d432ca52237d216339b
+
+Package: butyokos-chat-dev
 Version: 0.1.0~dev9
 Installed-Size: 332
 Section: net
@@ -366,6 +385,22 @@ Priority: optional
 Description: Ubuntu security sources for automatic updates on ButyokOS
  Add the Ubuntu release and security pockets to the normal unattended
  upgrades policy independently of the branded distributor name.
+
+Package: butyokos-companion
+Version: 27~dev2+kernel3+security1+pin2+accountvoice2
+Architecture: amd64
+Section: utils
+Priority: optional
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Depends: python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, dbus-user-session, butyokos-kernel-channel (= 0.1.0~dev5) | butyokos-kernel-channel (= 0.1.0~dev4), butyokos-kernel-channel-dev-policy (= 0.1.0~dev1), butyokos-dev-kernel-source (= 0.1.0~dev1), butyokos-unattended-ubuntu-security (= 0.1.0~dev1)
+Recommends: python3-pyqt6.qtwebengine, python3-cairo, fuse3, python3-pyfuse3, python3-trio
+Installed-Size: 1530
+Description: BütyökOS Companion
+ The graphical Companion provides device pairing, account settings and
+ workspace access for BütyökOS.
+Filename: pool/main/b/butyokos-companion/butyokos-companion_27-dev2-kernel3-security1-pin2-accountvoice2_amd64.deb
+Size: 1027744
+SHA256: c28c924d8c139106a7ea997abeda01eb8aa6311530f963d9e7efac6d6af6d106
 
 Package: butyokos-companion
 Version: 27~dev2+kernel3+security1+pin2
