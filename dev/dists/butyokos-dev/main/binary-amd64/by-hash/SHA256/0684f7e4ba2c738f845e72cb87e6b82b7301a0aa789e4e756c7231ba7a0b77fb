@@ -1,0 +1,391 @@
+Package: butyokos-commander-local-dev
+Version: 0.1.0~dev2+icons1+size1
+Installed-Size: 125
+Architecture: all
+Depends: python3 (>= 3.10), python3-pyqt6, python3-pyqt6.qtsvg, libglib2.0-bin
+Section: utils
+Priority: optional
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Description: Native two-pane Bütyök Commander
+ Local filesystem preview with no cloud or pairing in its application entry.
+ Distinct launcher and payload paths do not replace the paired Commander package.
+Filename: pool/main/b/butyokos-commander-local-dev/butyokos-commander-local-dev_0.1.0-dev2-icons1-size1_all.deb
+Size: 26646
+SHA256: 35a9c7e3ab6cd68fa69524cca9564295e43e931385fc9de20cbc9d2167be6664
+
+Package: butyokos-paint-dev
+Version: 0.1.0~dev4+size1
+Installed-Size: 15
+Section: graphics
+Priority: optional
+Architecture: all
+Maintainer: ButyokOS
+Depends: xdg-utils
+Description: Bütyök Paint desktop launcher for the DEV service
+ Opens the Bütyök Paint web editor in a dedicated browser app window
+ when a supported Chromium browser is installed.
+Filename: pool/main/b/butyokos-paint-dev/butyokos-paint-dev_0.1.0-dev4-size1_all.deb
+Size: 2266
+SHA256: a23757bfd529018a4c6634429b015725b7eda9ca9fa8dcd7d651dbcd019cfcef
+
+Package: butyokos-tv-dev
+Version: 0.1.0~dev4+size1
+Installed-Size: 10
+Section: video
+Priority: optional
+Architecture: all
+Maintainer: ButyokOS
+Depends: xdg-utils
+Description: Bütyök TV desktop launcher for the DEV service
+ Opens the Bütyök TV player in a dedicated browser app window
+ when a supported Chromium browser is installed.
+Filename: pool/main/b/butyokos-tv-dev/butyokos-tv-dev_0.1.0-dev4-size1_all.deb
+Size: 1908
+SHA256: c6cf388a8de3dcab21951ec65e761afb607522144bae17b619bc6e4f1bf7029b
+
+Package: butyokos-calendar-dev
+Version: 0.1.0~dev1+icon1+size1
+Installed-Size: 97
+Section: office
+Priority: optional
+Architecture: all
+Maintainer: ButyokOS
+Depends: python3 (>= 3.10), python3-pyqt6, python3-dbus
+Description: Native KDE Plasma Bütyök Calendar for the DEV service
+ Events, Google Calendar, reminders and native calendar views using Companion pairing.
+Filename: pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0-dev1-icon1-size1_all.deb
+Size: 20250
+SHA256: e17a7d939d7a77891e110f439fdd722ec3eb79b1c097fcd30622ad95bfc9144c
+
+Package: butyokos-maps-dev
+Version: 0.1.0~dev2+size1
+Installed-Size: 29
+Section: net
+Priority: optional
+Architecture: all
+Maintainer: ButyokOS
+Depends: xdg-utils
+Description: Bütyök Maps desktop launcher for the DEV service
+ Opens the existing Bütyök Maps application in a dedicated Chromium app window.
+Filename: pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0-dev2-size1_all.deb
+Size: 2826
+SHA256: 8c4b92bb6673740363da3bd79b0a2257b5cfbf3d98b79e672de222f3a4bc8a60
+
+Package: butyokos-chat-dev
+Version: 0.1.0~dev8
+Installed-Size: 328
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: BütyökOS <opensource@butyokai.hu>
+Depends: python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtqml, qml6-module-qtmultimedia, qml6-module-qtquick, qml6-module-qtqml, qml6-module-qtqml-models, qml6-module-qtqml-workerscript
+Recommends: python3-pyqt6.qtmultimedia, kwalletmanager
+Homepage: https://dev.butyokai.hu/#chat
+Description: Native Bütyök Chat for Plasma (DEV)
+ Continue your paired Bütyök DEV conversations, organize folders, share
+ files and use supported message cards in a separate Plasma application.
+ Requires a compatible BütyökOS Linux Companion DEV runtime and
+ its active pairing to your own Bütyök DEV account.
+Filename: pool/main/b/butyokos-chat-dev/butyokos-chat-dev_0.1.0-dev8_amd64.deb
+Size: 52720
+SHA256: c40a14d3436ae1e8e289424db382d3370d880790a08fe77687fdcfacd88e3826
+
+Package: butyokos-chat-dev
+Version: 0.1.0~dev7
+Installed-Size: 320
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: BütyökOS <opensource@butyokai.hu>
+Depends: python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtqml, qml6-module-qtmultimedia, qml6-module-qtquick, qml6-module-qtqml, qml6-module-qtqml-models, qml6-module-qtqml-workerscript
+Recommends: python3-pyqt6.qtmultimedia, kwalletmanager
+Homepage: https://dev.butyokai.hu/#chat
+Description: Native Bütyök Chat for Plasma (DEV)
+ Continue your paired Bütyök DEV conversations, organize folders, share
+ files and use supported message cards in a separate Plasma application.
+ Requires a compatible BütyökOS Linux Companion DEV runtime and
+ its active pairing to your own Bütyök DEV account.
+Filename: pool/main/b/butyokos-chat-dev/butyokos-chat-dev_0.1.0-dev7_amd64.deb
+Size: 50936
+SHA256: d50c05fb4bc6e5bc50adfd2ff11ad1b7c23e8457658373050981c9baf70c409f
+
+Package: butyokos-companion
+Version: 26~dev2
+Architecture: all
+Section: utils
+Priority: optional
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Depends: python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, dbus-user-session
+Recommends: python3-pyqt6.qtwebengine, python3-cairo, fuse3, python3-pyfuse3, python3-trio
+Installed-Size: 1422
+Description: BütyökOS Companion
+ The graphical Companion provides device pairing, account settings and
+ workspace access for BütyökOS.
+Filename: pool/main/b/butyokos-companion/butyokos-companion_26-dev2_all.deb
+Size: 970416
+SHA256: d1c47dcfb2361cf4f84cef76ac2986dcae9e355fbe8c68467d2c41c2e171c5d0
+
+Package: butyokos-companion
+Version: 26~dev1
+Architecture: all
+Section: utils
+Priority: optional
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Depends: python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, dbus-user-session
+Recommends: python3-pyqt6.qtwebengine, python3-cairo
+Installed-Size: 1421
+Description: BütyökOS Companion
+ The graphical Companion provides device pairing, account settings and
+ workspace access for BütyökOS.
+Filename: pool/main/b/butyokos-companion/butyokos-companion_26-dev1_all.deb
+Size: 970202
+SHA256: a2b4981966bbffdd0a75b728616174cc3673ac7cf9104170f733ddcec77ad7e0
+
+Package: butyokos-companion
+Version: 27~dev1
+Architecture: all
+Section: utils
+Priority: optional
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Depends: python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, dbus-user-session
+Recommends: python3-pyqt6.qtwebengine, python3-cairo, fuse3, python3-pyfuse3, python3-trio
+Installed-Size: 1440
+Description: BütyökOS Companion
+ The graphical Companion provides device pairing, account settings and
+ workspace access for BütyökOS.
+Filename: pool/main/b/butyokos-companion/butyokos-companion_27-dev1_all.deb
+Size: 974768
+SHA256: f5c659058309725745a8078e2785a4d1cf5b0137e9842651d2aaff272eed7cf4
+
+Package: butyokos-companion
+Version: 27~dev1+avatar1
+Architecture: all
+Section: utils
+Priority: optional
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Depends: python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, dbus-user-session
+Recommends: python3-pyqt6.qtwebengine, python3-cairo, fuse3, python3-pyfuse3, python3-trio
+Installed-Size: 1466
+Description: BütyökOS Companion
+ The graphical Companion provides device pairing, account settings and
+ workspace access for BütyökOS.
+Filename: pool/main/b/butyokos-companion/butyokos-companion_27-dev1+avatar1_all.deb
+Size: 1023116
+SHA256: e9343391a3b8be4464a942525d4bb006b2e3978b6bea7461f0abbbf9e6cd642e
+
+Package: butyokos-browser-launcher-dev
+Version: 0.1.0~dev4
+Architecture: all
+Installed-Size: 72
+Depends: python3
+Section: web
+Priority: optional
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Description: Butyok Browser launcher and native desktop identity
+ Preserves the existing signed Chromium runtime and user profile.
+Filename: pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0-dev4_all.deb
+Size: 7432
+SHA256: 9350930e2a480576a8e5679a786f9e73d8f615fe89b279671f5c0dfea7ca94e9
+
+Package: butyokos-companion
+Version: 27~dev1+avatar1+browserapt1
+Architecture: all
+Section: utils
+Priority: optional
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Depends: python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, dbus-user-session
+Recommends: python3-pyqt6.qtwebengine, python3-cairo, fuse3, python3-pyfuse3, python3-trio
+Installed-Size: 1470
+Description: BütyökOS Companion
+ The graphical Companion provides device pairing, account settings and
+ workspace access for BütyökOS.
+Filename: pool/main/b/butyokos-companion/butyokos-companion_27-dev1+avatar1+browserapt1_all.deb
+Size: 1021644
+SHA256: 03fcee3ad8077b6a753c8a71fb18f38de8f4c48279fa82084fff313dde992ba3
+
+Package: butyokos-browser-launcher-dev
+Version: 0.1.0~dev5
+Architecture: all
+Installed-Size: 72
+Depends: python3
+Section: web
+Priority: optional
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Description: Butyok Browser launcher and native desktop identity
+ Preserves the existing signed Chromium runtime and user profile.
+Filename: pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0-dev5_all.deb
+Size: 7440
+SHA256: 0cc87c2ca1091f174b014abb500e9d3bc9899bd84965e2a55546f0f54d00ab14
+
+Package: butyokos-dev-kernel-source
+Version: 0.1.0~dev1
+Architecture: amd64
+Section: admin
+Priority: optional
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Depends: butyokos-kernel-channel (>= 0.1.0~dev3), ca-certificates
+Description: Scoped BütyökOS DEV kernel update source
+ Enrolls the separately verified DEV kernel archive alongside the system
+ kernel channel control. Provides repository configuration and a public key.
+Filename: pool/main/b/butyokos-dev-kernel-source/butyokos-dev-kernel-source_0.1.0-dev1_amd64.deb
+Size: 1230
+SHA256: e16bd8fcc92dc5c374428c88d8f026e25ff93399a62ec8c1ee0a6cbea7a2e1af
+
+Package: butyokos-companion-dev-policy
+Version: 0.1.0~dev1
+Section: admin
+Priority: optional
+Architecture: all
+Installed-Size: 4
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Description: BütyökOS DEV Companion update policy
+ Makes the already enabled signed ButyokOS DEV application archive eligible
+ for updates of the installed Companion at APT priority 100.
+Filename: pool/main/b/butyokos-companion-dev-policy/butyokos-companion-dev-policy_0.1.0-dev1_all.deb
+Size: 1044
+SHA256: e3de38b355ad83f117426c08bcf4aa17328521be9549a57e2a0363afd3cf1ff6
+
+Package: butyokos-companion
+Version: 27~dev2+kernel3
+Architecture: amd64
+Section: utils
+Priority: optional
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Depends: python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, dbus-user-session, butyokos-kernel-channel (= 0.1.0~dev4), butyokos-dev-kernel-source (= 0.1.0~dev1)
+Recommends: python3-pyqt6.qtwebengine, python3-cairo, fuse3, python3-pyfuse3, python3-trio
+Installed-Size: 1470
+Description: BütyökOS Companion
+ The graphical Companion provides device pairing, account settings and
+ workspace access for BütyökOS.
+Filename: pool/main/b/butyokos-companion/butyokos-companion_27-dev2+kernel3_amd64.deb
+Size: 1024426
+SHA256: e10c745f14f9150a157ec7bb8def1e258bf9a165e2d6d451bb69ef7571173d22
+
+Package: butyokos-kernel-channel
+Version: 0.1.0~dev4
+Architecture: all
+Section: admin
+Priority: optional
+Maintainer: BütyökOS
+Depends: python3 (>= 3.10), python3-dbus, python3-gi, polkitd, dbus, systemd
+Description: BütyökOS system kernel update channel policy
+ Provides the shared APT channel policy and the Companion settings helper.
+Filename: pool/main/b/butyokos-kernel-channel/butyokos-kernel-channel_0.1.0-dev4_all.deb
+Size: 5120
+SHA256: a11e9d2ab1b156f8c65c4ae692a383ae3037214141bf076cc8ef357bc430e02a
+
+Package: butyokos-paint-dev
+Version: 0.1.0~dev4+size1+icon1
+Installed-Size: 27
+Section: graphics
+Priority: optional
+Architecture: all
+Maintainer: ButyokOS
+Depends: xdg-utils
+Description: Bütyök Paint desktop launcher for the DEV service
+ Opens the Bütyök Paint web editor in a dedicated browser app window
+ when a supported Chromium browser is installed.
+Filename: pool/main/b/butyokos-paint-dev/butyokos-paint-dev_0.1.0-dev4-size1-icon1_all.deb
+Size: 8844
+SHA256: 9f09bbbf90f9505d7e24f1851ee65fcc22f51f37dc5f5d0fcb93444c3b0060fa
+
+Package: butyokos-browser-launcher-dev
+Version: 0.1.0~dev6+local1
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Installed-Size: 78
+Depends: python3
+Filename: pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0-dev6-local1_all.deb
+Size: 8604
+SHA256: 82deeb43f88db947ac1b4d257f553d27e9f5d414571bda077bd237c3f8104e99
+Section: web
+Priority: optional
+Description: Butyok Browser launcher and native desktop identity
+ Preserves the existing signed Chromium runtime and user profile.
+
+Package: butyokos-browser-launcher-dev
+Version: 0.1.0~dev5+rollback1
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Installed-Size: 73
+Depends: python3
+Filename: pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0-dev5-rollback1_all.deb
+Size: 7468
+SHA256: a0480722741227702ff86b328eaf3acc1d1271e2ede91c4a7ff9518d53acdc52
+Section: web
+Priority: optional
+Description: Butyok Browser launcher and native desktop identity
+ Preserves the existing signed Chromium runtime and user profile.
+
+Package: butyokos-companion
+Version: 27~dev2+kernel3+security1
+Architecture: amd64
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Installed-Size: 1470
+Depends: python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, dbus-user-session, butyokos-kernel-channel (= 0.1.0~dev4), butyokos-dev-kernel-source (= 0.1.0~dev1), butyokos-unattended-ubuntu-security (= 0.1.0~dev1)
+Recommends: python3-pyqt6.qtwebengine, python3-cairo, fuse3, python3-pyfuse3, python3-trio
+Filename: pool/main/b/butyokos-companion/butyokos-companion_27-dev2-kernel3-security1_amd64.deb
+Size: 1021756
+SHA256: ce787fee07b2bed4b0315cdf3a4b74fa351cc8d40f7766c94d8b7f2b35b707cd
+Section: utils
+Priority: optional
+Description: BütyökOS Companion
+ The graphical Companion provides device pairing, account settings and
+ workspace access for BütyökOS.
+
+Package: butyokos-unattended-ubuntu-security
+Version: 0.1.0~dev1
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Installed-Size: 1
+Depends: unattended-upgrades
+Filename: pool/main/b/butyokos-unattended-ubuntu-security/butyokos-unattended-ubuntu-security_0.1.0-dev1_all.deb
+Size: 1184
+SHA256: 7075480a22f549405fc0b6ce31b33e2e9410156a2c9bcc903cd5a89e8a03257f
+Section: admin
+Priority: optional
+Description: Ubuntu security sources for automatic updates on ButyokOS
+ Add the Ubuntu release and security pockets to the normal unattended
+ upgrades policy independently of the branded distributor name.
+
+Package: butyokos-companion
+Version: 27~dev2+kernel3+security1+pin2
+Architecture: amd64
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Installed-Size: 1470
+Depends: python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, dbus-user-session, butyokos-kernel-channel (= 0.1.0~dev5) | butyokos-kernel-channel (= 0.1.0~dev4), butyokos-kernel-channel-dev-policy (= 0.1.0~dev1), butyokos-dev-kernel-source (= 0.1.0~dev1), butyokos-unattended-ubuntu-security (= 0.1.0~dev1)
+Recommends: python3-pyqt6.qtwebengine, python3-cairo, fuse3, python3-pyfuse3, python3-trio
+Filename: pool/main/b/butyokos-companion/butyokos-companion_27-dev2-kernel3-security1-pin2_amd64.deb
+Size: 1021780
+SHA256: 56a79ddddf5b489bc889d8d396cb2002ab6855689a8eba47a19c260b693217dd
+Section: utils
+Priority: optional
+Description: BütyökOS Companion
+ The graphical Companion provides device pairing, account settings and
+ workspace access for BütyökOS.
+
+Package: butyokos-kernel-channel-dev-policy
+Version: 0.1.0~dev1
+Architecture: all
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Installed-Size: 5
+Filename: pool/main/b/butyokos-kernel-channel-dev-policy/butyokos-kernel-channel-dev-policy_0.1.0-dev1_all.deb
+Size: 1000
+SHA256: 27b524d9ab7a0b7ebfd33f44613b8eeb7a1e9c749029e0d057d994424eeaa6a5
+Section: admin
+Priority: optional
+Description: BütyökOS DEV kernel-channel helper update priority
+ Enables updates of the kernel-channel helper from the signed DEV app archive.
+
+Package: butyokos-kernel-channel
+Version: 0.1.0~dev5
+Architecture: all
+Maintainer: BütyökOS
+Depends: python3 (>= 3.10), python3-dbus, python3-gi, polkitd, dbus, systemd
+Filename: pool/main/b/butyokos-kernel-channel/butyokos-kernel-channel_0.1.0-dev5_all.deb
+Size: 6180
+SHA256: 072d9eb570970d59226376185f4a90232273fda68eb77d8b9d3e845e0ac7804e
+Section: admin
+Priority: optional
+Description: BütyökOS system kernel update channel policy
+ Provides the shared APT channel policy and the Companion settings helper.

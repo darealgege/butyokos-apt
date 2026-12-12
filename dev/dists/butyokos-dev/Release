@@ -2,16 +2,16 @@ Origin: ButyokOS
 Label: ButyokOS DEV
 Suite: butyokos-dev
 Codename: butyokos-dev
-Date: Wed, 09 Dec 2026 19:10:18 GMT
-Valid-Until: Wed, 16 Dec 2026 19:10:18 GMT
+Date: Sat, 12 Dec 2026 10:19:38 GMT
+Valid-Until: Sat, 19 Dec 2026 10:19:38 GMT
 Architectures: amd64
 Components: main
 NotAutomatic: yes
 ButAutomaticUpgrades: yes
 Acquire-By-Hash: yes
 SHA256:
- d3ff28f9b798f312c798de6cf10f2eec8a4126e346dfa3c54755f5f756d84351    15708 main/binary-amd64/Packages
- d6fd938adfcfed7c1f1fb976a18c6d7981b1be95223e5095aa8b30ae0605036b    3391 main/binary-amd64/Packages.gz
+ 0684f7e4ba2c738f845e72cb87e6b82b7301a0aa789e4e756c7231ba7a0b77fb    16675 main/binary-amd64/Packages
+ d5d0606a16b10b4310e0636f1d0a28458bd909208788b1af99582d5434969057     3465 main/binary-amd64/Packages.gz
  1ec93868bcc015200e0e818b3d6272d76a30c3e90f93494c06ecb19870d34d72    3915 main/dep11/Components-amd64.yml
  12f59954d11f98b0b7633771670d42eed44373aa052e14f98c7ee76fb257b290    1160 main/dep11/Components-amd64.yml.gz
  d4104847b055ecf0c99c544fd6125d7c983d3fc8740039750ab8d4562452e4b2    61440 main/dep11/icons-128x128.tar
