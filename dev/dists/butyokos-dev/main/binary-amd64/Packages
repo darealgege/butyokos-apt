@@ -460,23 +460,22 @@ Priority: optional
 Description: BütyökOS system kernel update channel policy
  Provides the shared APT channel policy and the Companion settings helper.
 Package: butyokos-cli
-Version: 0.1.0~dev26.22+model6
+Version: 0.1.0~dev26.24+model8
 Architecture: all
 Maintainer: ButyokOS DEV <dev@butyokai.hu>
-Installed-Size: 504
+Installed-Size: 508
 Depends: bash, python3, python3-cryptography, findutils, python3-dbus, butyokos-companion, butyokos-fastfetch, apt, sudo, procps, pulseaudio-utils, whisper.cpp
 Recommends: bash-completion
 Suggests: konsole, whisper.cpp, ffmpeg, speech-dispatcher, python3-pil
-Filename: pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.22+model6_all.deb
-Size: 137948
-MD5sum: 1470cc43958a5b2d23892feef8b61afe
-SHA1: 60416781fba149a46bee2cdd3d188a939e89eff6
-SHA256: 062ce981293b2a6a7009e7bdd4bf7ec61eee3c2aa4a0bd757020c5cf5fcf661f
+Filename: pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.24+model8_all.deb
+Size: 138898
+MD5sum: 15d090516933eb32101fc34de24360af
+SHA1: ec696109db0e8b22f240feba2a7c32f137c94771
+SHA256: affb79560c951ac5c1f21f8fa85ec59e4c2f9da86ef861f05e7cdf39111c1b0a
 Section: utils
 Priority: optional
 Description: ButyokOS terminal and interactive Bash companion (DEV)
  Terminal menu, local status and paired DEV chat for ButyokOS.
-
 Package: butyokos-commander-dev
 Version: 0.1.0~dev25
 Architecture: all
