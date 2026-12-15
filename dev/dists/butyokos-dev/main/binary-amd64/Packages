@@ -459,6 +459,7 @@ Section: admin
 Priority: optional
 Description: BütyökOS system kernel update channel policy
  Provides the shared APT channel policy and the Companion settings helper.
+
 Package: butyokos-cli
 Version: 0.1.0~dev26.24+model8
 Architecture: all
@@ -476,6 +477,7 @@ Section: utils
 Priority: optional
 Description: ButyokOS terminal and interactive Bash companion (DEV)
  Terminal menu, local status and paired DEV chat for ButyokOS.
+
 Package: butyokos-commander-dev
 Version: 0.1.0~dev25
 Architecture: all
@@ -560,3 +562,21 @@ Priority: optional
 Description: Bütyök Maps desktop launcher for the DEV service
  Opens the existing Bütyök Maps application in a dedicated Chromium app window.
 
+Package: butyokos-commander-dev
+Version: 0.1.0~dev30
+Architecture: all
+Depends: python3 (>= 3.10), python3-pyside6.qtwidgets, python3-pyside6.qtgui, python3-pyside6.qtcore, python3-pyside6.qtsvg, python3-pyside6.qtdbus, python3-pygments, python3-pyte, libglib2.0-bin
+Recommends: python3-pyside6.qtwebenginewidgets, python3-yaml, python3-dbus, mpv, ffmpegthumbnailer, butyokos-player-dev
+Section: utils
+Priority: optional
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Description: Native two-pane Bütyök Commander DEV preview
+ Two-pane file manager for BütyökOS: local files, archives, paired
+ BütyökFS and Google Drive, embedded bush terminal, file previews,
+ disk-usage visualization, thumbnails, queued file operations with
+ conflict handling and undo, Explorer layout, search and settings.
+Filename: pool/main/b/butyokos-commander-dev/butyokos-commander-dev_0.1.0~dev30_all.deb
+Size: 192330
+MD5sum: 068968036e6e2332d8f713b459e663f5
+SHA1: 94e31fe11b2de497bf3fdbd451152cd1d382018a
+SHA256: f819657297a501ffa7412c8f0fab03a6cb18cf5592ba4418e5e180cf4101840f
