@@ -676,3 +676,24 @@ Description: Bütyök Player — natív Qt/Plasma média lejátszó
  PySide6 + libmpv/mpv alapú natív lejátszó: mini/kompakt/nagy mód,
  skinrendszer (Éjkék alap + Winamp .wsz / XMMS skinek), világrádió,
  YouTube/Videa online tartalmak, MPRIS és agent API.
+
+Package: butyokos-commander-dev
+Architecture: all
+Version: 0.1.0~dev34
+Priority: optional
+Section: utils
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Depends: python3 (>= 3.10), python3-pyside6.qtwidgets, python3-pyside6.qtgui, python3-pyside6.qtcore, python3-pyside6.qtsvg, python3-pyside6.qtdbus, python3-pygments, python3-pyte, libglib2.0-bin
+Recommends: python3-pyside6.qtwebenginewidgets, python3-yaml, python3-dbus, mpv, ffmpegthumbnailer, butyokos-player-dev
+Filename: pool/main/b/butyokos-commander-dev/butyokos-commander-dev_0.1.0~dev34_all.deb
+Size: 187602
+MD5sum: 0f57d9b5e9938aa03593f1fbf6d81140
+SHA1: 61d077b30f3c6b94031f3f4a2aa6609c3bcdcfd7
+SHA256: bd416cdaa65227776d676f4c49c0b069ea28dc3a8c564d8ea71409960c530d9d
+SHA512: 958ffb2a44450811814da8a74f772d78839e3564c2a93359c986875af2e99853575fed4164317994569cec6cc58b84cbddfe8f3a6ed26d9a894b2ec7d1ecf77d
+Description: Native two-pane Bütyök Commander DEV preview
+ Two-pane file manager for BütyökOS: local files, archives, paired
+ BütyökFS and Google Drive, embedded bush terminal, file previews,
+ disk-usage visualization, thumbnails, queued file operations with
+ conflict handling and undo, Explorer layout, search and settings.
+
