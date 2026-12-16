@@ -1217,3 +1217,24 @@ Description: Bütyök Reader — natív olvasó kliens
  Qt6/KF6 natív olvasó az Okular KParts részre épülve: megnyitás,
  lapozás, keresés, könyvjelzők, Éjkék téma sötétben és világosban,
  D-Bus agent-felület (org.butyokai.Reader).
+
+Package: butyokos-commander
+Version: 0.1.0~dev19
+Architecture: amd64
+Maintainer: Muse <dev@butyokai.hu>
+Depends: kio6, kwallet6, libc6 (>= 2.34), libkf6archive6 (>= 6.0.0), libkf6baloo6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6configwidgets6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6iconthemes6 (>= 6.0.0), libkf6kiocore6 (>= 6.0.0), libkf6kiofilewidgets6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.17.0), libkf6parts6 (>= 6.0.0), libkf6texteditor6 (>= 6.0.0), libkf6wallet6 (>= 6.0.0), libkf6widgetsaddons6 (>= 6.0.0), libkf6xmlgui6 (>= 6.0.0), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.3.0), libqt6gui6 (>= 6.9.1), libqt6network6 (>= 6.3.0), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 9), kate, okular, konsole, kio-extras
+Recommends: calligrawords, calligrasheets, calligrastage
+Filename: pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev19_amd64.deb
+Size: 536652
+MD5sum: 28ed32552a7d64790bd57e5e73cf0f92
+SHA1: 1f1a7e6169a47ce72f8574af180d5da5e38dc801
+SHA256: 7a4ae5b9d01a611314562f817f5b214daf881438f8ad0710b25006821bad8fbc
+Section: kde
+Priority: optional
+Homepage: https://butyokai.hu
+Description: Bütyök Commander — kétpaneles fájlkezelő KParts-beágyazással
+ A BütyökOS natív fájlkezelője: kétpaneles Commander és Explorer mód,
+ animált dokumentumpanel KParts partokkal (Kate, Okular, Calligra,
+ Konsole), BütyökFS és Google Drive források, lemezhasználat-nézet,
+ Baloo és QMD keresés.
+
