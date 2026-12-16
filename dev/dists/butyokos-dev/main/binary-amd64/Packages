@@ -827,3 +827,23 @@ Description: Native two-pane Bütyök Commander DEV preview
 Filename: pool/main/b/butyokos-commander-dev/butyokos-commander-dev_0.1.0~dev40_all.deb
 Size: 197320
 SHA256: 371f4c3cb7e68cf0e9852c1c3feebf7103639290b2baecc0c0dc4fe48aec30c4
+
+Package: butyokos-icon-themes
+Version: 1.0~dev5
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Recommends: breeze-icon-theme
+Conflicts: butyokos-discover-icons (<< 1.0~dev2)
+Replaces: butyokos-discover-icons (<< 1.0~dev2)
+Filename: pool/main/b/butyokos-icon-themes/butyokos-icon-themes_1.0~dev5_all.deb
+Size: 73232
+MD5sum: 797fd6271a3716944da00175517b8953
+MD5sum: 797fd6271a3716944da00175517b8953
+SHA1: cd6f9519a2628f33408579003b29df747c89ae1a
+SHA256: 46d0a65ed67711bcd69c6a3cc02fbbc1730069617b85de0de2f2a2e2bd517689
+SHA512: 224c540024ece55b3b3ea6a2714ccbe442e444f56120b7c12959122610703da24e5b15a50a9a6f0c745dda07143c7cb52c289f6cba6ae2231e1ace09d00426bd
+Section: x11
+Priority: optional
+Description: ButyokOS desktop, application menu and status icons
+ Versioned light and dark theme artwork with Breeze fallback.
+ Does not modify home directories or application launchers.
