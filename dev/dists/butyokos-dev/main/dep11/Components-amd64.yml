@@ -187,3 +187,30 @@ Icon:
 Releases:
 - version: 0.1.0~dev5
 - version: 0.1.0~dev4
+---
+Type: desktop-application
+ID: hu.butyokai.CommanderCpp
+Package: butyokos-commander
+Name:
+  C: Bütyök Commander (C++)
+  hu: Bütyök Commander (C++)
+Summary:
+  C: Two-panel file manager with embedded KParts document panel
+  hu: Kétpaneles fájlkezelő beágyazott KParts dokumentumpanellel
+Categories:
+- System
+- FileTools
+- FileManager
+Launchable:
+  desktop-id:
+  - hu.butyokai.CommanderCpp.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.CommanderCpp.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.CommanderCpp.png
+    width: 128
+    height: 128
+Releases:
+- version: 0.1.0~dev15
