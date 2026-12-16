@@ -1238,3 +1238,17 @@ Description: Bütyök Commander — kétpaneles fájlkezelő KParts-beágyazáss
  animált dokumentumpanel KParts partokkal (Kate, Okular, Calligra,
  Konsole), BütyökFS és Google Drive források, lemezhasználat-nézet,
  Baloo és QMD keresés.
+
+Package: butyokos-notes-dev
+Architecture: all
+Version: 0.1.0~dev19
+Maintainer: Muse (BütyökOS dev)
+Depends: python3, python3-pyside6.qtwidgets | python3-pyside6
+Filename: pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev19_all.deb
+Size: 42000
+MD5sum: e73178be6ec03b0c54de0760bae170d6
+SHA1: 678721898f89480439fe9df89489eeefea7afddf
+SHA256: 2eb7f60718e2084160118fbcc76ab698e5ad5463376535d80c1a986c58f978eb
+SHA512: e5f926910b4278677d58ac77dda5e1aaa452a2cb4092bdc6176523de952b0769eb15da42c4443cdf45c826e3a2b6f2a8f06ce8e02d0d3a6666f682e72fc009be
+Description: Natív Bütyök Notes kliens (DEV)
+
