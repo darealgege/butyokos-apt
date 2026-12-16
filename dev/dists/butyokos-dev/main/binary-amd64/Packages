@@ -867,3 +867,21 @@ Description: ButyokOS desktop, application menu and status icons
  Versioned light and dark theme artwork with Breeze fallback.
  Does not modify home directories or application launchers.
 
+Package: butyokos-icon-themes
+Version: 1.0~dev8
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Recommends: breeze-icon-theme
+Conflicts: butyokos-discover-icons (<< 1.0~dev2)
+Replaces: butyokos-discover-icons (<< 1.0~dev2)
+Filename: pool/main/b/butyokos-icon-themes/butyokos-icon-themes_1.0~dev8_all.deb
+Size: 75292
+MD5sum: 7efd6f1f7f575320956b24646a238947
+SHA1: 777a08002b891ac72ae0c753e307d607ea623e7f
+SHA256: 4140022f65c3c2a7319cdb2a81b7f01085cec81027a4894b431b918ca61006c6
+Section: x11
+Priority: optional
+Description: ButyokOS desktop, application menu and status icons
+ Versioned light and dark theme artwork with Breeze fallback.
+ Does not modify home directories or application launchers.
+
