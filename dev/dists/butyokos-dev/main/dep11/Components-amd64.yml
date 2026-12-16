@@ -22,6 +22,9 @@ Launchable:
 Icon:
   cached:
   - name: hu.butyokai.CommanderLocal.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.CommanderLocal.png
     width: 64
     height: 64
 Releases:
@@ -45,6 +48,9 @@ Launchable:
   - hu.butyokai.Paint.desktop
 Icon:
   cached:
+  - name: hu.butyokai.Paint-b016104a5fa98d06.png
+    width: 48
+    height: 48
   - name: hu.butyokai.Paint-b016104a5fa98d06.png
     width: 64
     height: 64
@@ -74,6 +80,9 @@ Launchable:
 Icon:
   cached:
   - name: hu.butyokai.TV.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.TV.png
     width: 64
     height: 64
 Releases:
@@ -96,6 +105,9 @@ Launchable:
   - hu.butyokai.Calendar.desktop
 Icon:
   cached:
+  - name: hu.butyokai.Calendar-727bd0f4679f169c.png
+    width: 48
+    height: 48
   - name: hu.butyokai.Calendar-727bd0f4679f169c.png
     width: 64
     height: 64
@@ -124,6 +136,9 @@ Launchable:
 Icon:
   cached:
   - name: hu.butyokai.Maps.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.Maps.png
     width: 64
     height: 64
 Releases:
@@ -146,6 +161,9 @@ Launchable:
   - hu.butyokai.Chat.desktop
 Icon:
   cached:
+  - name: hu.butyokai.Chat-0277c4dbac05a7dc.png
+    width: 48
+    height: 48
   - name: hu.butyokai.Chat-0277c4dbac05a7dc.png
     width: 64
     height: 64
@@ -179,6 +197,9 @@ Launchable:
 Icon:
   cached:
   - name: hu.butyokai.browser.dev-a2c36781ffff3b07.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.browser.dev-a2c36781ffff3b07.png
     width: 64
     height: 64
   - name: hu.butyokai.browser.dev-a1e868f78594fbcc.png
@@ -206,6 +227,9 @@ Launchable:
   - hu.butyokai.CommanderCpp.desktop
 Icon:
   cached:
+  - name: hu.butyokai.CommanderCpp.png
+    width: 48
+    height: 48
   - name: hu.butyokai.CommanderCpp.png
     width: 64
     height: 64
