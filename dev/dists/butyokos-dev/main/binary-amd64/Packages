@@ -936,3 +936,44 @@ Description: Bütyök Commander — kétpaneles fájlkezelő KParts-beágyazáss
  Konsole), BütyökFS és Google Drive források, lemezhasználat-nézet,
  Baloo keresés.
 
+Package: butyokos-commander
+Architecture: amd64
+Version: 0.1.0~dev16
+Priority: optional
+Section: kde
+Maintainer: BütyökAI <dev@butyokai.hu>
+Installed-Size: 1164
+Depends: kio6, kwallet6, libc6 (>= 2.34), libkf6archive6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6configwidgets6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6iconthemes6 (>= 6.0.0), libkf6kiocore6 (>= 6.0.0), libkf6kiofilewidgets6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.17.0), libkf6parts6 (>= 6.0.0), libkf6wallet6 (>= 6.0.0), libkf6widgetsaddons6 (>= 6.0.0), libkf6xmlgui6 (>= 6.0.0), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.3.0), libqt6gui6 (>= 6.9.1), libqt6network6 (>= 6.1.2), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 9), kate, okular, konsole, kio-extras
+Recommends: calligrawords, calligrasheets, calligrastage
+Filename: pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev16_amd64.deb
+Size: 382570
+MD5sum: 611ea78a9be6f00d2acf678af7253e68
+SHA1: 768c0f622d1c869040e271ce3a8074138c44dec3
+SHA256: c3e0ba5348a10d2c12c7b339e6276321875d8b03670e6161bc0cd57d3ffcdf17
+SHA512: 6a583be41f09bd40016d1709f877e80fbd00952609cd01a71c8def74f7e5dee0afc353e58bdce04d58479c31fbe030c96e124dcfe2ad4194545d2598f3a32455
+Homepage: https://butyokai.hu
+Description: Bütyök Commander — kétpaneles fájlkezelő KParts-beágyazással
+ A BütyökOS natív fájlkezelője: kétpaneles Commander és Explorer mód,
+ animált dokumentumpanel KParts partokkal (Kate, Okular, Calligra,
+ Konsole), BütyökFS és Google Drive források, lemezhasználat-nézet,
+ Baloo keresés.
+
+Package: butyokos-icon-themes
+Architecture: all
+Version: 1.0~dev10
+Priority: optional
+Section: x11
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Recommends: breeze-icon-theme
+Conflicts: butyokos-discover-icons (<< 1.0~dev2)
+Replaces: butyokos-discover-icons (<< 1.0~dev2)
+Filename: pool/main/b/butyokos-icon-themes/butyokos-icon-themes_1.0~dev10_all.deb
+Size: 234572
+MD5sum: 218e7252703fa7abd0068aeebc01cff3
+SHA1: 0e1fe8566a5d503b738fb2db68464cef817b0c66
+SHA256: c5dbea6f13f7a4a8e99d97346cfd4bd2fdb72c6dff7df17d9a6c7b584095450a
+SHA512: 277784fb95585c14cb7a77326a14434a02f9038c9d89c2cb1154d068fdcfe486372fa4309649b1bddb7b4e64af439c2108af1d55953962fa5797cdf36ac0497c
+Description: ButyokOS desktop, application menu and status icons
+ Versioned light and dark theme artwork with Breeze fallback.
+ Refreshes existing per-user ButyokOS theme copies so updates reach
+ sessions whose icon lookup resolves to the home copy.
