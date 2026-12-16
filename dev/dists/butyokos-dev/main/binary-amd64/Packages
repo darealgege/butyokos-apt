@@ -1116,11 +1116,11 @@ Version: 0.1.0~dev18
 Maintainer: Muse (BütyökOS dev)
 Depends: python3, python3-pyside6.qtwidgets | python3-pyside6
 Filename: pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev18_all.deb
-Size: 41628
-MD5sum: 3b97aeb30d6c0567b3af4fc12d533df7
-SHA1: a5cc4a3ed9c9f86e98eb686d2e544fe4f65a1ca1
-SHA256: e43ba516a72fc404262adf5accc27048924cb1021e03c283936f3f2d57d3b5fd
-SHA512: df38b64276f29969a54903edc208e50be3695c829cd91424d9bae1c441318946264300d72cbe588110f174130092408c7118d7dc3d334411bceca4aae9fd4e2f
+Size: 41630
+MD5sum: 96407e9419ae88971064d73cfd66a231
+SHA1: 893be1b7eeb85fa8fe1d1c997a3963a12e31a738
+SHA256: 1ee82527d3f312a70fba2c8ca0d66d23ef7a3d7e8abacf2e426bcc59fcdd9f11
+SHA512: 05509c8036b200ff3d75417814a64c26f4aa011b836b28b61758e32e9337385ce5135144689f1cdc707f4e18f6d693e62574b3210313054d0cd570e7710941a9
 Description: Natív Bütyök Notes kliens (DEV)
 
 Package: butyokos-player-dev
