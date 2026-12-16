@@ -10,6 +10,7 @@ NotAutomatic: yes
 ButAutomaticUpgrades: yes
 Acquire-By-Hash: yes
 MD5Sum:
+ 59491ff43c6fd27584928e4e09d438db            61440 main/dep11/icons-48x48.tar
  ba4bcb9db27a1c8998641ff404c6c0be            40576 main/dep11/icons-48x48.tar.gz
  cfc71d4840fcfddf7f65ca98216371ae             4508 main/dep11/Components-amd64.yml
  d9a7fe2b6c55290f040c17e7037c090a             1276 main/dep11/Components-amd64.yml.gz
@@ -20,6 +21,7 @@ MD5Sum:
  95f349ae33d8dd4f33de9a2955435c14 51704 main/binary-amd64/Packages
  2002761aeac86dbfe8587ea449980480 10505 main/binary-amd64/Packages.gz
 SHA1:
+ f62cb1621c2b92dcd9cfdc46ed805b8132b805f0            61440 main/dep11/icons-48x48.tar
  8a989663015a6b824c492fc7e1a91460e38d5627            40576 main/dep11/icons-48x48.tar.gz
  931c3207317e12d80b14161198b0726c8e61ba1b             4508 main/dep11/Components-amd64.yml
  61296af360be0c8ed7d31d095373f6db5f650593             1276 main/dep11/Components-amd64.yml.gz
@@ -30,6 +32,7 @@ SHA1:
  0947472db148c06c7c3338ef1e658c78d562a28b 51704 main/binary-amd64/Packages
  2a556315877a31fe889493dfac0deda3e822968c 10505 main/binary-amd64/Packages.gz
 SHA256:
+ b0aa36acb57c6d4cd394e32ea98d8f4d60e20c9c8de75731f70eda318eaa5f52            61440 main/dep11/icons-48x48.tar
  f84fbb637c7653d6f172482bc663e05798d51f77e01874220f45168b01482908            40576 main/dep11/icons-48x48.tar.gz
  726318433907a84fa2460ba3578ec5fcc975e9bff33771a32dc606a2d23979d3             4508 main/dep11/Components-amd64.yml
  5656d71719b867c5a74bd5684841f0003f90808b7d8b2f533692b4717873749c             1276 main/dep11/Components-amd64.yml.gz
