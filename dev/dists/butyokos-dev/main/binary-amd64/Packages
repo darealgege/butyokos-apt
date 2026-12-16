@@ -997,3 +997,23 @@ Description: ButyokOS desktop, application menu and status icons
  Versioned light and dark theme artwork with Breeze fallback.
  Installs to the system icon directories only; per-user theme copies
  are refreshed by the session icon-sync mechanism, not by this package.
+
+Package: butyokos-commander-dev
+Version: 0.1.0~dev41
+Architecture: all
+Depends: python3 (>= 3.10), python3-pyside6.qtwidgets, python3-pyside6.qtgui, python3-pyside6.qtcore, python3-pyside6.qtsvg, python3-pyside6.qtdbus, python3-pygments, python3-pyte, libglib2.0-bin
+Recommends: python3-pyside6.qtwebenginewidgets, python3-yaml, python3-dbus, mpv, ffmpegthumbnailer, butyokos-player-dev
+Section: utils
+Priority: optional
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Description: Native two-pane Bütyök Commander DEV preview
+ Two-pane file manager for BütyökOS: local files, archives, paired
+ BütyökFS and Google Drive, embedded bush terminal, file previews,
+ disk-usage visualization, thumbnails, queued file operations with
+ conflict handling and undo, Explorer layout, search and settings.
+Filename: pool/main/b/butyokos-commander-dev/butyokos-commander-dev_0.1.0~dev41_all.deb
+Size: 197412
+MD5sum: 589069c769b69cf15810ffffa6547811
+SHA1: 6f5e5c0140f1c30cae2a9738e81dc6fd84af458b
+SHA256: 5370da04047f0c3433ef7aa05f94e3c60c49ebaedd54da286a4c49889dfb1cdf
+SHA512: 3a96e89038a9bb3f52eb5f3974ec7097fb8c0e40fb975c06ebe9c41d60bc154da433e61582db5ac01d4cbd6def68a1343a31180938fe80fc0fe9e8e479413ec5
