@@ -1030,3 +1030,15 @@ SHA1: da4311b7206196d603fdf5b0e0d6aa04e2a9cf78
 SHA256: db25e8f5037cf20d4ee397cdcca95fe5222bf5901bd190e97cb7c98c60e6c4f9
 Description: Natív Bütyök Notes kliens (DEV)
 
+Package: butyokos-notes-dev
+Version: 0.1.0~dev13
+Architecture: all
+Maintainer: Muse (BütyökOS dev)
+Depends: python3, python3-pyside6.qtwidgets | python3-pyside6
+Filename: pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev13_all.deb
+Size: 34476
+MD5sum: 11c3df2bb191be827e12c2349b9b0608
+SHA1: a4609de92ee72ec2dd9a2d2b82165e8f76646e07
+SHA256: e0757c47e682d0f507d549badcedb7cec1be45ab402398239965f6fb505f4c49
+Description: Natív Bütyök Notes kliens (DEV)
+
