@@ -715,3 +715,19 @@ Description: ButyokOS terminal system overview using Fastfetch
  Displays local system information and the verified system portrait when
  available. Run fastfetch in Konsole. Includes a Linux VT login default.
 
+Package: butyokos-maps-dev
+Version: 0.1.0~dev5+size1+readability3+accuracy2
+Architecture: all
+Maintainer: ButyokOS
+Installed-Size: 44
+Depends: xdg-utils
+Filename: pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev5+size1+readability3+accuracy2_all.deb
+Size: 10796
+MD5sum: f01c7b3be683a4f31f323d236fa363f8
+SHA1: 0137bf87feded60fb707a06990535009457e493d
+SHA256: 318fb463c6a2d7e116c3d99a0127b1aac2cb6a6a55f76c51f2b14fa05604bc85
+Section: net
+Priority: optional
+Description: Bütyök Maps desktop launcher for the DEV service
+ Opens the existing Bütyök Maps application in a dedicated Chromium app window.
+
