@@ -731,3 +731,31 @@ Priority: optional
 Description: Bütyök Maps desktop launcher for the DEV service
  Opens the existing Bütyök Maps application in a dedicated Chromium app window.
 
+Package: butyokos-window-placement-dev
+Version: 0.1.0~dev4+size1
+Section: kde
+Priority: optional
+Architecture: all
+Installed-Size: 28
+Maintainer: ButyokOS
+Depends: kwin-wayland (>= 4:6.6~), qml6-module-qtcore, qml6-module-qtquick
+Description: BütyökOS desktop app window placement DEV pilot
+ Plasma extension to remember normal size and position of BütyökOS app windows.
+Filename: pool/main/b/butyokos-window-placement-dev/butyokos-window-placement-dev_0.1.0~dev4+size1_all.deb
+Size: 5078
+SHA256: 08fd37477a60e01eb3d59750b4f9eb5e25bb1b99d215128a812a3c80009e1f29
+
+Package: butyokos-browser-launcher-dev
+Version: 0.1.0~dev7+windows19
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Depends: python3, butyokos-window-placement-dev (>= 0.1.0~dev4+size1)
+Recommends: butyokos-plasma-appearance-dev (>= 0.1.0~dev1)
+Section: web
+Priority: optional
+Description: Butyok Browser launcher and native desktop identity
+ Preserves the existing signed Chromium runtime and user profile.
+Installed-Size: 71
+Filename: pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows19_all.deb
+Size: 25534
+SHA256: c29b00cffb9d4b4b49be57ec05ba6f49430997c43133c3fcdf5060ece04e1f02
