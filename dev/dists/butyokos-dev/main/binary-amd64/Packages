@@ -1062,3 +1062,15 @@ Description: ButyokOS desktop, application menu and status icons
  Installs to the system icon directories only; per-user theme copies
  are refreshed by the session icon-sync mechanism, not by this package.
 
+Package: butyokos-notes-dev
+Version: 0.1.0~dev15
+Architecture: all
+Maintainer: Muse (BütyökOS dev)
+Depends: python3, python3-pyside6.qtwidgets | python3-pyside6
+Filename: pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev15_all.deb
+Size: 36928
+MD5sum: 7da33f8f0d3d44f6484991b411142f9f
+SHA1: fa06960734866619768782b24a44897c196f9445
+SHA256: 1786f55240e8ad19054f2c1f13acb2f2a2b5f7baa6a299ef550017c734a254dd
+Description: Natív Bütyök Notes kliens (DEV)
+
