@@ -697,3 +697,21 @@ Description: Native two-pane Bütyök Commander DEV preview
  disk-usage visualization, thumbnails, queued file operations with
  conflict handling and undo, Explorer layout, search and settings.
 
+Package: butyokos-fastfetch
+Architecture: all
+Version: 0.1.0~dev9+gold6.3
+Priority: optional
+Section: utils
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Installed-Size: 487
+Depends: fastfetch (>= 2.57), chafa (>= 1.14), libmagickwand-7.q16-10, python3
+Filename: pool/main/b/butyokos-fastfetch/butyokos-fastfetch_0.1.0~dev9+gold6.3_all.deb
+Size: 340270
+MD5sum: 95bc07e156f375a490cf9f8998675c2c
+SHA1: d0fbe498d26c5be258528f8cdf14c023d860632d
+SHA256: c8af2019e43168f0b4cc2f63f1111647589775172af887160b24bc8c84fd81ca
+SHA512: 93bcb43c393a22b55dd09e5358a28b113ca89b31b3be5a8aee50567e527abd42ac296d42c6c550a16a59814db09273a3ffbbd854ebe751bb418416c3aa5b94d2
+Description: ButyokOS terminal system overview using Fastfetch
+ Displays local system information and the verified system portrait when
+ available. Run fastfetch in Konsole. Includes a Linux VT login default.
+
