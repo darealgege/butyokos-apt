@@ -1074,23 +1074,6 @@ SHA1: fa06960734866619768782b24a44897c196f9445
 SHA256: 1786f55240e8ad19054f2c1f13acb2f2a2b5f7baa6a299ef550017c734a254dd
 Description: Natív Bütyök Notes kliens (DEV)
 
-Package: butyokos-companion
-Architecture: amd64
-Version: 27~dev3.5+plasma+scrollbar3
-Priority: optional
-Section: utils
-Maintainer: BütyökOS development <dev@butyokai.hu>
-Depends: python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, dbus-user-session, butyokos-kernel-channel (= 0.1.0~dev6) | butyokos-kernel-channel (= 0.1.0~dev5) | butyokos-kernel-channel (= 0.1.0~dev4), butyokos-kernel-channel-dev-policy (= 0.1.0~dev1), butyokos-dev-kernel-source (= 0.1.0~dev1), butyokos-unattended-ubuntu-security (= 0.1.0~dev1), butyokos-plasma-dark-theme (= 0.1.0~dev1+pager1+size1+splash1+d01qa1), butyokos-icon-themes-appmarks-review (>= 1.0~dev3+laptop1), butyokos-plymouth-payload-dev (= 0.1.0~dev1), butyokos-ksplash-payload-dev (= 0.1.0~dev1), butyokos-plasma-splash-defaults (= 0.1.0~dev2), plasma-session-wayland (>= 4:6.6.7-0ubuntu0.1+butyokos3~tray1), kdialog, libglib2.0-bin, python3-cryptography, findutils
-Filename: pool/main/b/butyokos-companion/butyokos-companion_27-dev3.5+plasma+scrollbar3_amd64.deb
-Size: 1118122
-MD5sum: f17dd0208c8f23d965847e86448ce9a3
-SHA1: 908a66e069b3c1b8801fdd85606589f09bad5e40
-SHA256: 8f9305bbe883fcc6efef35b50447ba8c7d04a9a544480756e9b8bbce7cd1973b
-SHA512: 5f9c787ba6d8d0e32c58e17be96ea7a1b460081544d2908cd848edc087316b34fa0b7b587c5fa7f894ae1505f73d531fe76b28f90ab78bbd2ba7ed462296598a
-Description: BütyökOS Companion
- The graphical Companion provides device pairing, account settings and
- workspace access for BütyökOS.
-
 
 Package: butyokos-calendar-dev
 Architecture: all
@@ -1252,26 +1235,6 @@ SHA256: 2eb7f60718e2084160118fbcc76ab698e5ad5463376535d80c1a986c58f978eb
 SHA512: e5f926910b4278677d58ac77dda5e1aaa452a2cb4092bdc6176523de952b0769eb15da42c4443cdf45c826e3a2b6f2a8f06ce8e02d0d3a6666f682e72fc009be
 Description: Natív Bütyök Notes kliens (DEV)
 
-Package: butyokos-icon-themes
-Architecture: all
-Version: 1.0~dev13
-Priority: optional
-Section: x11
-Maintainer: ButyokOS DEV <dev@butyokai.hu>
-Recommends: breeze-icon-theme
-Conflicts: butyokos-discover-icons (<< 1.0~dev2)
-Replaces: butyokos-discover-icons (<< 1.0~dev2)
-Filename: pool/main/b/butyokos-icon-themes/butyokos-icon-themes_1.0~dev13_all.deb
-Size: 380750
-MD5sum: c97bc94877c34c242d418fc2a3382564
-SHA1: 326c000045863d74d84ee5ab538f8329f25e0a0e
-SHA256: 6a6dd1b1ff00e809eda5e302ca07458f106561dbffb2e6178425fd001fc9a55d
-SHA512: 8884ed62997a5e4d5f2a2567d66773393e54f542164c1fb9ae4fdd1e6fec8ac2f7c0a61d7388d4203071ba94e72e8e3160a202498be53cb4d998b21adf3e7f97
-Description: ButyokOS desktop, application menu and status icons
- Versioned light and dark theme artwork with Breeze fallback.
- Installs to the system icon directories only; per-user theme copies
- are refreshed by the session icon-sync mechanism, not by this package.
-
 Package: butyokos-browser-launcher-dev
 Version: 0.1.0~dev7+windows21
 Architecture: all
@@ -1285,4 +1248,43 @@ Size: 389574
 MD5sum: 3d859d551171e7f1ef4f8dc24b8cc944
 SHA1: 91d195a7e3b4b0409c53d0b991c46831f329066e
 SHA256: 0138dcaeb9b361cbef04fc06eb4c66d40c78bc74291401bf966aa3e3add917a2
+
+Package: butyokos-companion
+Version: 27~dev3.5+plasma+scrollbar2+admin7+trayicon1
+Architecture: amd64
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Depends: python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, dbus-user-session, butyokos-kernel-channel (= 0.1.0~dev6) | butyokos-kernel-channel (= 0.1.0~dev5) | butyokos-kernel-channel (= 0.1.0~dev4), butyokos-kernel-channel-dev-policy (= 0.1.0~dev1), butyokos-dev-kernel-source (= 0.1.0~dev1), butyokos-unattended-ubuntu-security (= 0.1.0~dev1), butyokos-plasma-dark-theme (= 0.1.0~dev1+pager1+size1+splash1+d01qa1), butyokos-icon-themes-appmarks-review (>= 1.0~dev3+laptop1), butyokos-plymouth-payload-dev (= 0.1.0~dev1), butyokos-ksplash-payload-dev (= 0.1.0~dev1), butyokos-plasma-splash-defaults (= 0.1.0~dev2), plasma-session-wayland (>= 4:6.6.7-0ubuntu0.1+butyokos3~tray1), kdialog, libglib2.0-bin, python3-cryptography, findutils
+Filename: pool/main/b/butyokos-companion/butyokos-companion_27~dev3.5+plasma+scrollbar2+admin7+trayicon1_amd64.deb
+Size: 1151070
+MD5sum: 8461ba5b4a16e694ed3100436fd307d6
+SHA1: 25544c331aa0ea3a68a26be342701d711ff555e1
+SHA256: dc7ecc3cb4e4be2fe9a67cb0fc16bab214e09b6f33abb5f5870e627883e23162
+Section: utils
+Priority: optional
+Description: BütyökOS Companion
+ The graphical Companion provides device pairing, account settings and
+ workspace access for BütyökOS.
+ .
+ (Repackaged on Wed, 16 Dec 2026 17:10:41 +0100 by dpkg-repack.)
+ .
+ (Repackaged on Wed, 16 Dec 2026 17:53:22 +0100 by dpkg-repack.)
+
+Package: butyokos-icon-themes
+Version: 1.0~dev14
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Recommends: breeze-icon-theme
+Conflicts: butyokos-discover-icons (<< 1.0~dev2)
+Replaces: butyokos-discover-icons (<< 1.0~dev2)
+Filename: pool/main/b/butyokos-icon-themes/butyokos-icon-themes_1.0~dev14_all.deb
+Size: 389272
+MD5sum: 7b3151c2df67a7a1151cc640d99cc25b
+SHA1: 297b38fb4951460766a1f4584d00878d0707b19f
+SHA256: 7516576b1b70642fee8ab7972b83229979d8c2122c7b88d743ad4fb9718450e5
+Section: x11
+Priority: optional
+Description: ButyokOS desktop, application menu and status icons
+ Versioned light and dark theme artwork with Breeze fallback.
+ Installs to the system icon directories only; per-user theme copies
+ are refreshed by the session icon-sync mechanism, not by this package.
 
