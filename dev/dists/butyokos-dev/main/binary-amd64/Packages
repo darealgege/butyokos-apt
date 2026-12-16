@@ -885,3 +885,33 @@ Description: ButyokOS desktop, application menu and status icons
  Versioned light and dark theme artwork with Breeze fallback.
  Does not modify home directories or application launchers.
 
+Package: butyokos-icon-themes
+Version: 1.0~dev9
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Recommends: breeze-icon-theme
+Conflicts: butyokos-discover-icons (<< 1.0~dev2)
+Replaces: butyokos-discover-icons (<< 1.0~dev2)
+Filename: pool/main/b/butyokos-icon-themes/butyokos-icon-themes_1.0~dev9_all.deb
+Size: 76084
+MD5sum: 0ef01a12091b90899db79ebc5d9a34af
+SHA1: 20e9a59935e0917513698d97a227f82dabb3575d
+SHA256: 19edc7704e3c4418d2efa28ffceaf2107dcc8ace4aec660a4253f684e47ccf58
+Section: x11
+Priority: optional
+Description: ButyokOS desktop, application menu and status icons
+ Versioned light and dark theme artwork with Breeze fallback.
+ Does not modify home directories or application launchers.
+
+Package: butyokos-notes-dev
+Version: 0.1.0~dev10
+Architecture: all
+Maintainer: Muse (BütyökOS dev)
+Depends: python3, python3-pyside6.qtwidgets | python3-pyside6
+Filename: pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev10_all.deb
+Size: 19516
+MD5sum: d5f66f21b33644f7ce5d9edc140f29e4
+SHA1: 7d632a4a53c730bb9ec3fc0b9c362dccb4480af3
+SHA256: e09addc968071ae709f43e589e7350b1f6450ef35a7dea3809221e3414fd8d2c
+Description: Natív Bütyök Notes kliens (DEV)
+
