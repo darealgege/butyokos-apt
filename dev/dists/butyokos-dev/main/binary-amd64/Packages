@@ -1111,16 +1111,15 @@ Description: Bütyök Naptár — natív Qt/Plasma naptárkliens
  Éjkék felület sötét és világos témában, agent API jóváhagyási kapuval.
 
 Package: butyokos-notes-dev
+Version: 0.1.0~dev17
 Architecture: all
-Version: 0.1.0~dev16
 Maintainer: Muse (BütyökOS dev)
 Depends: python3, python3-pyside6.qtwidgets | python3-pyside6
-Filename: pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev16_all.deb
-Size: 40144
-MD5sum: e444e08b7115189300291a856f917d5b
-SHA1: 413c3cce111f7e5db1fc069b57551b95d35bae4f
-SHA256: 76f52039ae9093f20c5dd32b3451957f71865f82f0d310bf706c94044cab7e89
-SHA512: 51ec8d5b6ee836cf1d7f3eec55ac38644dbb5a175d035929fbfb092fd5e012b78645dbce3cce4dd2e6afd9dc22a662714dbf36d246d309685781e4330dc62adf
+Filename: pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev17_all.deb
+Size: 40748
+MD5sum: 328de088822bda86161c0b86dc4a8cf2
+SHA1: 1256573367844e8164fd991ace8cf004b20e84d6
+SHA256: c49794d41c77f90e3422371424db46aaa4c43f2619ddc5d3d1bd6423fd4916f7
 Description: Natív Bütyök Notes kliens (DEV)
 
 Package: butyokos-player-dev
