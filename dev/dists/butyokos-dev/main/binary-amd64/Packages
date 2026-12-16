@@ -810,3 +810,20 @@ Description: Native two-pane Bütyök Commander DEV preview
 Filename: pool/main/b/butyokos-commander-dev/butyokos-commander-dev_0.1.0~dev38_all.deb
 Size: 189838
 SHA256: b9b795e29b66cad6ca7a17a78f96a441905e554e30824d1f8b6e3519eaee31df
+
+Package: butyokos-commander-dev
+Version: 0.1.0~dev40
+Architecture: all
+Depends: python3 (>= 3.10), python3-pyside6.qtwidgets, python3-pyside6.qtgui, python3-pyside6.qtcore, python3-pyside6.qtsvg, python3-pyside6.qtdbus, python3-pygments, python3-pyte, libglib2.0-bin
+Recommends: python3-pyside6.qtwebenginewidgets, python3-yaml, python3-dbus, mpv, ffmpegthumbnailer, butyokos-player-dev
+Section: utils
+Priority: optional
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Description: Native two-pane Bütyök Commander DEV preview
+ Two-pane file manager for BütyökOS: local files, archives, paired
+ BütyökFS and Google Drive, embedded bush terminal, file previews,
+ disk-usage visualization, thumbnails, queued file operations with
+ conflict handling and undo, Explorer layout, search and settings.
+Filename: pool/main/b/butyokos-commander-dev/butyokos-commander-dev_0.1.0~dev40_all.deb
+Size: 197320
+SHA256: 371f4c3cb7e68cf0e9852c1c3feebf7103639290b2baecc0c0dc4fe48aec30c4
