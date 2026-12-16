@@ -1091,3 +1091,130 @@ Description: BütyökOS Companion
  The graphical Companion provides device pairing, account settings and
  workspace access for BütyökOS.
 
+
+Package: butyokos-calendar-dev
+Architecture: all
+Version: 0.1.0~dev4
+Priority: optional
+Section: office
+Maintainer: BütyökOS <dev@butyokai.hu>
+Depends: python3, python3-pyside6.qtwidgets, python3-pyside6.qtdbus
+Filename: pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0~dev4_all.deb
+Size: 52570
+MD5sum: 30e4f8648a8318a3af1c6d92fbc24004
+SHA1: e760cce0a4c6d4802b8d697b330d9c0d47954426
+SHA256: 0efe6705955ee521421666fde0726ae631958a7dd640cfb984dc9c85256953d2
+SHA512: 2ff6cc1be61ada350481de685f10b0cb950f3be2c0f19c69cf21cca8d54bb5a8839717f5de9a1476c847b84dc2ab46634e9bb853bfa4cc4103c2c6c34b790040
+Description: Bütyök Naptár — natív Qt/Plasma naptárkliens
+ PySide6 alapú natív naptár: hónap/hét/nap nézet, eseményszerkesztés,
+ emlékeztetők, iCalendar tároló BütyökFS szinkronnal, CalDAV olvasás,
+ Éjkék felület sötét és világos témában, agent API jóváhagyási kapuval.
+
+Package: butyokos-notes-dev
+Architecture: all
+Version: 0.1.0~dev16
+Maintainer: Muse (BütyökOS dev)
+Depends: python3, python3-pyside6.qtwidgets | python3-pyside6
+Filename: pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev16_all.deb
+Size: 40144
+MD5sum: e444e08b7115189300291a856f917d5b
+SHA1: 413c3cce111f7e5db1fc069b57551b95d35bae4f
+SHA256: 76f52039ae9093f20c5dd32b3451957f71865f82f0d310bf706c94044cab7e89
+SHA512: 51ec8d5b6ee836cf1d7f3eec55ac38644dbb5a175d035929fbfb092fd5e012b78645dbce3cce4dd2e6afd9dc22a662714dbf36d246d309685781e4330dc62adf
+Description: Natív Bütyök Notes kliens (DEV)
+
+Package: butyokos-player-dev
+Architecture: all
+Version: 0.1.0~dev5
+Priority: optional
+Section: sound
+Maintainer: BütyökOS <dev@butyokai.hu>
+Depends: python3, python3-pyside6.qtwidgets, python3-pyside6.qtdbus, mpv, yt-dlp, ffmpeg
+Recommends: python3-mutagen
+Filename: pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev5_all.deb
+Size: 189520
+MD5sum: ae9af291b5aba6df18f7f340c7a33f30
+SHA1: f837a4a255c3b0033dc7a14d82d06781b488a068
+SHA256: 652197a1b5e045c5fb51a8acbb275b2d0bb287f2cb4b450e81e8e3bed72da15b
+SHA512: 53142a74b7b4df6ee0b3a0126bc7760fd76e440db14dd01f2265548cb7f8ae507362ea07bb96d9b7398943caf3ab77bb37014f59e509e892a7eb78752d1ecded
+Description: Bütyök Player — natív Qt/Plasma média lejátszó
+ PySide6 + libmpv/mpv alapú natív lejátszó: mini/kompakt/nagy mód,
+ skinrendszer (Éjkék alap + Winamp .wsz / XMMS skinek), világrádió,
+ YouTube/Videa online tartalmak, MPRIS és agent API.
+
+Package: butyokos-commander-dev
+Architecture: all
+Version: 0.1.0~dev42
+Priority: optional
+Section: utils
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Depends: python3 (>= 3.10), python3-pyside6.qtwidgets, python3-pyside6.qtgui, python3-pyside6.qtcore, python3-pyside6.qtsvg, python3-pyside6.qtdbus, python3-pygments, python3-pyte, libglib2.0-bin
+Recommends: python3-pyside6.qtwebenginewidgets, python3-yaml, python3-dbus, mpv, ffmpegthumbnailer, butyokos-player-dev
+Filename: pool/main/b/butyokos-commander-dev/butyokos-commander-dev_0.1.0~dev42_all.deb
+Size: 201332
+MD5sum: 4e66b3872b016d6f1b4e8b661ce933d0
+SHA1: e613a21a8b356c9eea936d637c4d84e9d39b5cf1
+SHA256: 9bce29ecbd48fd977563d8b53cffca71ba887e766dab263dc6ac611a6d4f98a0
+SHA512: 95e0f846aed1a91927bcaa6e292e102059108eafeab821afa4d1a4d0983e8dff797905b82f1053d93aa20de3ad264af7758489fb59db6cde1622be8912c48e62
+Description: Native two-pane Bütyök Commander DEV preview
+ Two-pane file manager for BütyökOS: local files, archives, paired
+ BütyökFS and Google Drive, embedded bush terminal, file previews,
+ disk-usage visualization, thumbnails, queued file operations with
+ conflict handling and undo, Explorer layout, search and settings.
+
+Package: butyokos-maps-dev
+Architecture: all
+Version: 0.1.0~dev5+size1+readability4+accuracy2
+Priority: optional
+Section: net
+Maintainer: ButyokOS
+Installed-Size: 48
+Depends: xdg-utils
+Filename: pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev5+size1+readability4+accuracy2_all.deb
+Size: 11524
+MD5sum: e08b3ca1c341d70d58cec5f76f8dc0d7
+SHA1: 65308e935bb185159aecfddfe28c782f143e5eee
+SHA256: 34b2e68cbb7fa2ee15f81b5673dd276369688005e94822f09041ceb6a361fa64
+SHA512: bc144d86d987c02cd0a19f0b4cab21bc6d9fbe241c6423e77e1dce01c082f480965b86bdb6c30a9894986b2e65d3e4fe84c667a27d635f4b4154d81c5c49011f
+Description: Bütyök Maps desktop launcher for the DEV service
+ Opens the existing Bütyök Maps application in a dedicated Chromium app window.
+
+Package: butyokos-chat-dev
+Architecture: amd64
+Version: 0.1.0~dev10+voice2+volume1
+Priority: optional
+Section: net
+Maintainer: BütyökOS <opensource@butyokai.hu>
+Installed-Size: 299
+Depends: ffmpeg, python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtqml, qml6-module-qtmultimedia, qml6-module-qtquick, qml6-module-qtqml, qml6-module-qtqml-models, qml6-module-qtqml-workerscript
+Recommends: python3-pyqt6.qtmultimedia, kwalletmanager
+Filename: pool/main/b/butyokos-chat-dev/butyokos-chat-dev_0.1.0~dev10+voice2+volume1_amd64.deb
+Size: 64664
+MD5sum: 260e87dd1aecccad9724ce0d63edf281
+SHA1: 5c95905109e5dab3cdd67a7d4074b42b7f6477d8
+SHA256: 4c85cc995da1613d253a600cfba0f95d2f2cd8e7a68a73aa41e139eff06b8ea8
+SHA512: 2538e70c30bc432749c686c5485340231298330b966e7bf7cb72d51054092f5da3ee37858bdf373d179e71c108389b2cc72c3e28b3ed6931e3e72a6eaf0272f6
+Homepage: https://dev.butyokai.hu/#chat
+Description: Native Bütyök Chat for Plasma (DEV)
+ Continue your paired Bütyök DEV conversations, organize folders, share
+ files and use supported message cards in a separate Plasma application.
+ Requires a compatible BütyökOS Linux Companion DEV runtime and
+ its active pairing to your own Bütyök DEV account.
+
+Package: butyokos-reader-dev
+Architecture: amd64
+Version: 0.1.0~dev3
+Priority: optional
+Section: office
+Maintainer: BütyökOS <dev@butyokai.hu>
+Depends: libqt6core6t64, libqt6gui6, libqt6widgets6, libqt6dbus6, libkf6parts6, libkf6xmlgui6, libokular6core4, okular
+Filename: pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev3_amd64.deb
+Size: 58900
+MD5sum: 7fde0e38706a4036fa32582e518c79fc
+SHA1: 367224e8bd34c2727388cc4ad1e9ab969b0b9393
+SHA256: e3d9213ac1423225dcfd23022fd7e07f8af0b84b859946a43253a48d5dcfa815
+SHA512: a02a5d1f5c796ac5f66f68c4fde0cae3fcde9b73beb571e0043e0e8aaaa10d0a8d9c666cc48e200dc94f24ece3ce1689e49bd2e8adf8cda706478806613434cc
+Description: Bütyök Reader — natív olvasó kliens
+ Qt6/KF6 natív olvasó az Okular KParts részre épülve: megnyitás,
+ lapozás, keresés, könyvjelzők, Éjkék téma sötétben és világosban,
+ D-Bus agent-felület (org.butyokai.Reader).
