@@ -1272,3 +1272,16 @@ Description: ButyokOS desktop, application menu and status icons
  Installs to the system icon directories only; per-user theme copies
  are refreshed by the session icon-sync mechanism, not by this package.
 
+Package: butyokos-browser-launcher-dev
+Version: 0.1.0~dev7+windows21
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Depends: python3, butyokos-window-placement-dev (>= 0.1.0~dev4+size1)
+Recommends: butyokos-plasma-appearance-dev (>= 0.1.0~dev1)
+Description: Butyok Browser launcher and native desktop identity
+ Preserves the existing signed Chromium runtime and user profile.
+Filename: pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows21_all.deb
+Size: 389574
+MD5sum: 3d859d551171e7f1ef4f8dc24b8cc944
+SHA1: 91d195a7e3b4b0409c53d0b991c46831f329066e
+SHA256: 0138dcaeb9b361cbef04fc06eb4c66d40c78bc74291401bf966aa3e3add917a2
