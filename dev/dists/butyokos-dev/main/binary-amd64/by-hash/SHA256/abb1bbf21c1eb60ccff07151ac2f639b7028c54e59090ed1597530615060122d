@@ -1250,24 +1250,20 @@ SHA1: 91d195a7e3b4b0409c53d0b991c46831f329066e
 SHA256: 0138dcaeb9b361cbef04fc06eb4c66d40c78bc74291401bf966aa3e3add917a2
 
 Package: butyokos-companion
-Version: 27~dev3.5+plasma+scrollbar2+admin7+trayicon1
+Version: 27~dev3.5+plasma+scrollbar4+admin8+trayicon1
 Architecture: amd64
 Maintainer: BütyökOS development <dev@butyokai.hu>
 Depends: python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, dbus-user-session, butyokos-kernel-channel (= 0.1.0~dev6) | butyokos-kernel-channel (= 0.1.0~dev5) | butyokos-kernel-channel (= 0.1.0~dev4), butyokos-kernel-channel-dev-policy (= 0.1.0~dev1), butyokos-dev-kernel-source (= 0.1.0~dev1), butyokos-unattended-ubuntu-security (= 0.1.0~dev1), butyokos-plasma-dark-theme (= 0.1.0~dev1+pager1+size1+splash1+d01qa1), butyokos-icon-themes-appmarks-review (>= 1.0~dev3+laptop1), butyokos-plymouth-payload-dev (= 0.1.0~dev1), butyokos-ksplash-payload-dev (= 0.1.0~dev1), butyokos-plasma-splash-defaults (= 0.1.0~dev2), plasma-session-wayland (>= 4:6.6.7-0ubuntu0.1+butyokos3~tray1), kdialog, libglib2.0-bin, python3-cryptography, findutils
-Filename: pool/main/b/butyokos-companion/butyokos-companion_27~dev3.5+plasma+scrollbar2+admin7+trayicon1_amd64.deb
-Size: 1151070
-MD5sum: 8461ba5b4a16e694ed3100436fd307d6
-SHA1: 25544c331aa0ea3a68a26be342701d711ff555e1
-SHA256: dc7ecc3cb4e4be2fe9a67cb0fc16bab214e09b6f33abb5f5870e627883e23162
+Filename: pool/main/b/butyokos-companion/butyokos-companion_27~dev3.5+plasma+scrollbar4+admin8+trayicon1_amd64.deb
+Size: 1151784
+MD5sum: a80b6c66fada5cf74588c2531f6eac9c
+SHA1: 8c51c3462929f3b9a3a370854be15f32093d081d
+SHA256: cb1c5e25e722d6841d6b055d6ed896687989825809640c9b488794d59fa4f835
 Section: utils
 Priority: optional
 Description: BütyökOS Companion
  The graphical Companion provides device pairing, account settings and
  workspace access for BütyökOS.
- .
- (Repackaged on Wed, 16 Dec 2026 17:10:41 +0100 by dpkg-repack.)
- .
- (Repackaged on Wed, 16 Dec 2026 17:53:22 +0100 by dpkg-repack.)
 
 Package: butyokos-icon-themes
 Version: 1.0~dev14
