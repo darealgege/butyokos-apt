@@ -1042,3 +1042,23 @@ SHA1: a4609de92ee72ec2dd9a2d2b82165e8f76646e07
 SHA256: e0757c47e682d0f507d549badcedb7cec1be45ab402398239965f6fb505f4c49
 Description: Natív Bütyök Notes kliens (DEV)
 
+Package: butyokos-icon-themes
+Architecture: all
+Version: 1.0~dev12
+Priority: optional
+Section: x11
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Recommends: breeze-icon-theme
+Conflicts: butyokos-discover-icons (<< 1.0~dev2)
+Replaces: butyokos-discover-icons (<< 1.0~dev2)
+Filename: pool/main/b/butyokos-icon-themes/butyokos-icon-themes_1.0~dev12_all.deb
+Size: 366408
+MD5sum: c6ad0d5d6142215b6a28b7902a3e8f92
+SHA1: ff537917ad779a28d0ea685c13a1b0f03c2bb1c5
+SHA256: 47db35b2503f90ad7504be5275e8aeef958a3a75594f525520377f166ebdc17f
+SHA512: b19b07f2d94ed79cf0c7312d072ada8432bc96bbfe932b7457005c6b69255283264a4d32c32dc21338c2330df1c34a3c29cb0fd141369531ad3bcf8b7227699a
+Description: ButyokOS desktop, application menu and status icons
+ Versioned light and dark theme artwork with Breeze fallback.
+ Installs to the system icon directories only; per-user theme copies
+ are refreshed by the session icon-sync mechanism, not by this package.
+
