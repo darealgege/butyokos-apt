@@ -1,8 +1,4 @@
 ---
-File: DEP-11
-Version: '0.12'
-Origin: butyokos-dev
----
 Type: desktop-application
 ID: hu.butyokai.CommanderLocal
 Package: butyokos-commander-local-dev
@@ -95,28 +91,24 @@ Name:
   C: Bütyök Calendar
   hu: Bütyök Naptár
 Summary:
-  C: Events, reminders and synced Google calendars
-  hu: Események, emlékeztetők és szinkronizált Google-naptárak
-Categories:
-- Office
-- Calendar
+  C: BütyökAI calendar, native Linux client
+  hu: BütyökAI naptár natív Linux kliens
 Launchable:
   desktop-id:
   - hu.butyokai.Calendar.desktop
 Icon:
   cached:
-  - name: hu.butyokai.Calendar-727bd0f4679f169c.png
+  - name: hu.butyokai.Calendar-f821bf3686aa3323.png
     width: 48
     height: 48
-  - name: hu.butyokai.Calendar-727bd0f4679f169c.png
+  - name: hu.butyokai.Calendar-34cd48e1caa47ecc.png
     width: 64
     height: 64
-  - name: hu.butyokai.Calendar-6e7f97e031951f16.png
+  - name: hu.butyokai.Calendar-965126e0b546d02c.png
     width: 128
     height: 128
 Releases:
-- version: 0.1.0~dev1+icon1+size1
-- version: 0.1.0~dev1+icon1
+- version: 0.1.0~dev5
 ---
 Type: desktop-application
 ID: hu.butyokai.Maps
@@ -149,35 +141,25 @@ ID: hu.butyokai.Chat
 Package: butyokos-chat-dev
 Name:
   C: Bütyök Chat
-  hu: Bütyök Chat
 Summary:
-  C: Native chat for your paired Bütyök DEV account
-  hu: Natív chat a párosított Bütyök DEV-fiókodhoz
-Categories:
-- Network
-- InstantMessaging
+  C: Native Linux client for BütyökAI chat
+  hu: BütyökAI csevegés natív Linux kliens
 Launchable:
   desktop-id:
   - hu.butyokai.Chat.desktop
 Icon:
   cached:
-  - name: hu.butyokai.Chat-0277c4dbac05a7dc.png
+  - name: hu.butyokai.Chat-8d9f5aed6b72e658.png
     width: 48
     height: 48
-  - name: hu.butyokai.Chat-0277c4dbac05a7dc.png
+  - name: hu.butyokai.Chat-aa90c76e0153aa46.png
     width: 64
     height: 64
-  - name: hu.butyokai.Chat-1026eb33ad91d85c.png
+  - name: hu.butyokai.Chat-a0105ed6a8dd8d7a.png
     width: 128
     height: 128
 Releases:
-- version: 0.1.0~dev4
-- version: 0.1.0~dev3
-- version: 0.1.0~dev2+size1
-- version: 0.1.0~dev2
-- version: 0.1.0~dev1+icon2
-- version: 0.1.0~dev1+icon1
-- version: 0.1.0~dev1
+- version: 0.1.0~dev11+voice2+volume1
 ---
 Type: desktop-application
 ID: hu.butyokai.browser.dev
@@ -238,3 +220,108 @@ Icon:
     height: 128
 Releases:
 - version: 0.1.0~dev15
+---
+Type: desktop-application
+ID: hu.butyokai.Notes
+Package: butyokos-notes-dev
+Name:
+  C: Bütyök Notes
+Summary:
+  C: Notes, notebooks and Post-its for BütyökOS
+  hu: Jegyzetek, füzetek és Post-it cetlik a BütyökOS-hez
+Launchable:
+  desktop-id:
+  - hu.butyokai.Notes.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.Notes-dee9d2edebe430d3.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.Notes-d8ed48a6198c1f87.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.Notes-112761e7013a78c2.png
+    width: 128
+    height: 128
+Releases:
+- version: 0.1.0~dev20
+---
+Type: desktop-application
+ID: hu.butyokai.Player
+Package: butyokos-player-dev
+Name:
+  C: Bütyök Player
+  hu: Bütyök Lejátszó
+Summary:
+  C: Native Bütyök media player
+  hu: Natív Bütyök média lejátszó
+Launchable:
+  desktop-id:
+  - hu.butyokai.Player.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.Player-c34ba7392ea13b5c.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.Player-f509809b9cfa5071.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.Player-2f9821d2fa5fd094.png
+    width: 128
+    height: 128
+Releases:
+- version: 0.1.0~dev6
+---
+Type: desktop-application
+ID: hu.butyokai.Reader
+Package: butyokos-reader-dev
+Name:
+  C: Bütyök Reader
+  hu: Bütyök Olvasó
+Summary:
+  C: Native document reader with an Okular part
+  hu: Natív olvasó kliens Okular résszel
+Categories:
+- Office
+- Viewer
+Launchable:
+  desktop-id:
+  - hu.butyokai.Reader.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.Reader-ada56a2281a7d09b.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.Reader-ac4cc471e0b9fdb4.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.Reader-ac6fe484441e44cf.png
+    width: 128
+    height: 128
+Releases:
+- version: 0.1.0~dev4
+---
+Type: desktop-application
+ID: hu.butyokai.Commander
+Package: butyokos-commander-dev
+Name:
+  C: Bütyök Commander
+Summary:
+  C: Two-pane file manager for BütyökOS
+  hu: Kétpaneles fájlkezelő a BütyökOS-hez
+Launchable:
+  desktop-id:
+  - hu.butyokai.Commander.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.Commander-c060ba7659bde14a.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.Commander-746be598680ead6f.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.Commander-52b1615bf82323cc.png
+    width: 128
+    height: 128
+Releases:
+- version: 0.1.0~dev43
