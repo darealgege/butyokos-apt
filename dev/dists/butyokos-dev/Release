@@ -2,19 +2,19 @@ Origin: ButyokOS
 Label: ButyokOS DEV
 Suite: butyokos-dev
 Codename: butyokos-dev
-Date: Wed, 16 Dec 2026 09:35:03 GMT
-Valid-Until: Wed, 23 Dec 2026 09:35:03 GMT
+Date: Wed, 16 Dec 2026 09:40:23 GMT
+Valid-Until: Wed, 23 Dec 2026 09:40:23 GMT
 Architectures: amd64
 Components: main
 NotAutomatic: yes
 ButAutomaticUpgrades: yes
 Acquire-By-Hash: yes
 MD5Sum:
- 6c386de572cf1d6427baf90f1e911823 36181 main/binary-amd64/Packages
- 5100f5be2c926a6b334de86cd1fd9df5 7613 main/binary-amd64/Packages.gz
+ 171b9934d999ace0a85a56909579fe1d 37162 main/binary-amd64/Packages
+ 040db9ed74850cc556b035eb90954a51 7678 main/binary-amd64/Packages.gz
 SHA1:
- f767d7cfd48d7496034e388eb723a8bdcd7b7736 36181 main/binary-amd64/Packages
- 4a47679b010c56d48a55efce454f2597a85e4987 7613 main/binary-amd64/Packages.gz
+ 585e5958a7c0da4ef8a2fb5aef1073b17aa1a5a7 37162 main/binary-amd64/Packages
+ 0e2a5246267e7291846e3b291fb295d0b4520cb0 7678 main/binary-amd64/Packages.gz
 SHA256:
- 5d9d7b51788c0d5f62e5af3cca217698583f59d0fe71c85427d9d55e57a7f081 36181 main/binary-amd64/Packages
- 8274175077ef5b31c6cca69ec03e3c2f130ff055b8233047def40464e503981d 7613 main/binary-amd64/Packages.gz
+ d7f5ed7727493a9f73637ab00b833317a3fa2adfc9d705e81529ae7d2ad1fdbc 37162 main/binary-amd64/Packages
+ e41e266cd6d854f17c3897f98b7c0a0e7a5117c54f9156e56028615b996b9365 7678 main/binary-amd64/Packages.gz
