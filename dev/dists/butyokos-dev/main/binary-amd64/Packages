@@ -1111,15 +1111,16 @@ Description: Bütyök Naptár — natív Qt/Plasma naptárkliens
  Éjkék felület sötét és világos témában, agent API jóváhagyási kapuval.
 
 Package: butyokos-notes-dev
-Version: 0.1.0~dev17
 Architecture: all
+Version: 0.1.0~dev18
 Maintainer: Muse (BütyökOS dev)
 Depends: python3, python3-pyside6.qtwidgets | python3-pyside6
-Filename: pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev17_all.deb
-Size: 40748
-MD5sum: 328de088822bda86161c0b86dc4a8cf2
-SHA1: 1256573367844e8164fd991ace8cf004b20e84d6
-SHA256: c49794d41c77f90e3422371424db46aaa4c43f2619ddc5d3d1bd6423fd4916f7
+Filename: pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev18_all.deb
+Size: 41628
+MD5sum: 3b97aeb30d6c0567b3af4fc12d533df7
+SHA1: a5cc4a3ed9c9f86e98eb686d2e544fe4f65a1ca1
+SHA256: e43ba516a72fc404262adf5accc27048924cb1021e03c283936f3f2d57d3b5fd
+SHA512: df38b64276f29969a54903edc208e50be3695c829cd91424d9bae1c441318946264300d72cbe588110f174130092408c7118d7dc3d334411bceca4aae9fd4e2f
 Description: Natív Bütyök Notes kliens (DEV)
 
 Package: butyokos-player-dev
@@ -1237,4 +1238,3 @@ Description: Bütyök Commander — kétpaneles fájlkezelő KParts-beágyazáss
  animált dokumentumpanel KParts partokkal (Kate, Okular, Calligra,
  Konsole), BütyökFS és Google Drive források, lemezhasználat-nézet,
  Baloo és QMD keresés.
-
