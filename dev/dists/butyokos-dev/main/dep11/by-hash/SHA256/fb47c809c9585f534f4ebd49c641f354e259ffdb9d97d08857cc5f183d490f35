@@ -107,8 +107,10 @@ Icon:
   - name: hu.butyokai.Calendar-965126e0b546d02c.png
     width: 128
     height: 128
+Url:
+  homepage: https://butyokai.hu
 Releases:
-- version: 0.1.0~dev5
+- version: 0.1.0~dev6
 ---
 Type: desktop-application
 ID: hu.butyokai.Maps
@@ -158,8 +160,10 @@ Icon:
   - name: hu.butyokai.Chat-a0105ed6a8dd8d7a.png
     width: 128
     height: 128
+Url:
+  homepage: https://butyokai.hu
 Releases:
-- version: 0.1.0~dev11+voice2+volume1
+- version: 0.1.0~dev12+voice2+volume1
 ---
 Type: desktop-application
 ID: hu.butyokai.browser.dev
@@ -187,9 +191,11 @@ Icon:
   - name: hu.butyokai.browser.dev-a1e868f78594fbcc.png
     width: 128
     height: 128
+Url:
+  homepage: https://butyokai.hu
 Releases:
-- version: 0.1.0~dev5
-- version: 0.1.0~dev4
+- version: 0.1.0~dev7+windows22
+- version: 0.1.0~dev7+windows22
 ---
 Type: desktop-application
 ID: hu.butyokai.CommanderCpp
@@ -243,8 +249,10 @@ Icon:
   - name: hu.butyokai.Notes-112761e7013a78c2.png
     width: 128
     height: 128
+Url:
+  homepage: https://butyokai.hu
 Releases:
-- version: 0.1.0~dev20
+- version: 0.1.0~dev21
 ---
 Type: desktop-application
 ID: hu.butyokai.Player
@@ -269,8 +277,10 @@ Icon:
   - name: hu.butyokai.Player-2f9821d2fa5fd094.png
     width: 128
     height: 128
+Url:
+  homepage: https://butyokai.hu
 Releases:
-- version: 0.1.0~dev6
+- version: 0.1.0~dev7
 ---
 Type: desktop-application
 ID: hu.butyokai.Reader
@@ -298,8 +308,10 @@ Icon:
   - name: hu.butyokai.Reader-ac6fe484441e44cf.png
     width: 128
     height: 128
+Url:
+  homepage: https://butyokai.hu
 Releases:
-- version: 0.1.0~dev4
+- version: 0.1.0~dev5
 ---
 Type: desktop-application
 ID: hu.butyokai.Commander
@@ -323,5 +335,7 @@ Icon:
   - name: hu.butyokai.Commander-52b1615bf82323cc.png
     width: 128
     height: 128
+Url:
+  homepage: https://butyokai.hu
 Releases:
-- version: 0.1.0~dev43
+- version: 0.1.0~dev44

@@ -1288,3 +1288,117 @@ Description: ButyokOS desktop, application menu and status icons
  Installs to the system icon directories only; per-user theme copies
  are refreshed by the session icon-sync mechanism, not by this package.
 
+Package: butyokos-notes-dev
+Architecture: all
+Version: 0.1.0~dev21
+Maintainer: Muse (BütyökOS dev)
+Depends: python3, python3-pyside6.qtwidgets | python3-pyside6
+Filename: pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev21_all.deb
+Size: 42510
+MD5sum: c670edcceb69a1bb3235435ef1f3a65d
+SHA1: d645d24c7fa754a532c7f8075da9a4717911805a
+SHA256: ccbfcf072945eb3e998cb31d4dd5a3c27efc02ac8a9fc31e88e12c21d78b01cd
+SHA512: bda2ffa96c27d83035a1d1a007917fd65c6d78cf4d90c48db2886030f72d01d353d36939856a70099af7a1ea0511102436c88e3e114c3dc64543cc6be1ccecbb
+Description: Natív Bütyök Notes kliens (DEV)
+
+Package: butyokos-calendar-dev
+Architecture: all
+Version: 0.1.0~dev6
+Priority: optional
+Section: office
+Maintainer: BütyökOS <dev@butyokai.hu>
+Depends: python3, python3-pyside6.qtwidgets, python3-pyside6.qtdbus
+Filename: pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0~dev6_all.deb
+Size: 18380
+MD5sum: a39417eadf1a3e81fd85ca65dae2f2d9
+SHA1: e6ff574a20c5d3ab3f929658f5bba3c0c5cfb263
+SHA256: 67c52f6918472a9b084c68dfaaf46816228e6645a0f238144e4325b163de568d
+SHA512: 6cd4b4834913ccfb59e5305402c0dcd8efbf48a9d57fe8f1b2d3f35e05b943768c4a94151ea33bd3db71a5077838f6293208ff835a3d8e4a99dba9f46f129704
+Description: Bütyök Naptár — natív Qt/Plasma naptárkliens
+ PySide6 alapú natív naptár: hónap/hét/nap nézet, eseményszerkesztés,
+ emlékeztetők, iCalendar tároló BütyökFS szinkronnal, CalDAV olvasás,
+ Éjkék felület sötét és világos témában, agent API jóváhagyási kapuval.
+
+Package: butyokos-player-dev
+Architecture: all
+Version: 0.1.0~dev7
+Priority: optional
+Section: sound
+Maintainer: BütyökOS <dev@butyokai.hu>
+Depends: python3, python3-pyside6.qtwidgets, python3-pyside6.qtdbus, mpv, yt-dlp, ffmpeg
+Recommends: python3-mutagen
+Filename: pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev7_all.deb
+Size: 158880
+MD5sum: 1102d2a68b286c9064b920fa48f4d25d
+SHA1: a1214e5ef9b5f79ad081609e3932c92d82001ff5
+SHA256: d1f717e4417f40a756005597c9b888135302fcf7111f6365459a6ed65c47b8e1
+SHA512: d4fa9f18311f9d42ad1dacfc62a8046c14e530fca1f6384214885f63eba1e976f13bfbe4b82edba14edd2da8e22b330803b5a24fa2572797a8705bc160ba5fd0
+Description: Bütyök Player — natív Qt/Plasma média lejátszó
+ PySide6 + libmpv/mpv alapú natív lejátszó: mini/kompakt/nagy mód,
+ skinrendszer (Éjkék alap + Winamp .wsz / XMMS skinek), világrádió,
+ YouTube/Videa online tartalmak, MPRIS és agent API.
+
+Package: butyokos-reader-dev
+Architecture: amd64
+Version: 0.1.0~dev5
+Priority: optional
+Section: office
+Maintainer: BütyökOS <dev@butyokai.hu>
+Depends: libqt6core6t64, libqt6gui6, libqt6widgets6, libqt6dbus6, libkf6parts6, libkf6xmlgui6, libokular6core4, okular
+Filename: pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev5_amd64.deb
+Size: 59158
+MD5sum: b29754cb1e2b1ab047353c75c0c7940f
+SHA1: 09276fabc4381734ce902b7315eeeb6a3276b3d4
+SHA256: 0c084f4d77b25ec5b2f2cd7f37c9fbeedda845dee783ddc02d678c40dbcb4552
+SHA512: 37564913d3dcd2ee710e41ddf8317dff66b8c0abaf2b6ea7d7aeddd52e206f199b700fb48ec9462e359246fb2115155452f924ae7bce50e1888085aa859adbb1
+Description: Bütyök Reader — natív olvasó kliens
+ Qt6/KF6 natív olvasó az Okular KParts részre épülve: megnyitás,
+ lapozás, keresés, könyvjelzők, Éjkék téma sötétben és világosban,
+ D-Bus agent-felület (org.butyokai.Reader).
+
+Package: butyokos-commander-dev
+Architecture: all
+Version: 0.1.0~dev44
+Priority: optional
+Section: utils
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Depends: python3 (>= 3.10), python3-pyside6.qtwidgets, python3-pyside6.qtgui, python3-pyside6.qtcore, python3-pyside6.qtsvg, python3-pyside6.qtdbus, python3-pygments, python3-pyte, libglib2.0-bin
+Recommends: python3-pyside6.qtwebenginewidgets, python3-yaml, python3-dbus, mpv, ffmpegthumbnailer, butyokos-player-dev
+Filename: pool/main/b/butyokos-commander-dev/butyokos-commander-dev_0.1.0~dev44_all.deb
+Size: 201820
+MD5sum: 5f5b6fd9f08689315d1f5df8978b2d08
+SHA1: 8545a5df317e2ea214f3e6ecf501ebf595e86b00
+SHA256: 61ca52a4eb6919d8eb78f527ef20e4fcf6989c1e77e6a24e5bb79c17e54007c8
+SHA512: 87b5e3e7e6dcac8aab75492478003344b24e02b33876100c436a22d62278d4894ab0f38b2c471dac19e720dcdcab927e1d1b7a63f1e01ef33857ace3ead7504b
+Description: Native two-pane Bütyök Commander DEV preview
+ Two-pane file manager for BütyökOS: local files, archives, paired
+ BütyökFS and Google Drive, embedded bush terminal, file previews,
+ disk-usage visualization, thumbnails, queued file operations with
+ conflict handling and undo, Explorer layout, search and settings.
+
+Package: butyokos-chat-dev
+Architecture: amd64
+Version: 0.1.0~dev12+voice2+volume1
+Maintainer: BütyökOS <opensource@butyokai.hu>
+Depends: ffmpeg, python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtqml, qml6-module-qtmultimedia, qml6-module-qtquick, qml6-module-qtqml, qml6-module-qtqml-models, qml6-module-qtqml-workerscript
+Filename: pool/main/b/butyokos-chat-dev/butyokos-chat-dev_0.1.0~dev12+voice2+volume1_amd64.deb
+Size: 64906
+MD5sum: fea152f0ce4efd249d6626be41df9e44
+SHA1: a4b6c9e8620fdd7369af0bc2d1665a96a23f1f7e
+SHA256: 9c501bbf6d8bd32c405728b9445f7a6e3253a883cf9ba08bae2b1343e8b683b5
+SHA512: 3f78cf1a7b11457c3abcc896be22fb0fcbe36bb6ee12aebb2981fe229cba88f363332f153650740171cb17e634d6306c9002b831145f6b8302f548e86429d8fd
+Description: Native Bütyök Chat for Plasma (DEV)
+
+Package: butyokos-browser-launcher-dev
+Version: 0.1.0~dev7+windows22
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Depends: python3, butyokos-window-placement-dev (>= 0.1.0~dev4+size1)
+Recommends: butyokos-plasma-appearance-dev (>= 0.1.0~dev1)
+Description: Butyok Browser launcher and native desktop identity
+ Preserves the existing signed Chromium runtime and user profile.
+Filename: pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows22_all.deb
+Size: 389630
+MD5sum: 9baf1da46b2a03fd051961d0fc96bd77
+SHA1: 3374a45632835426e57702f744be0abc79917d17
+SHA256: 562e47c83c7fcdc626df7a23ff5caf34b166f4a6b952ad5d6a3edf3dbfd09514
