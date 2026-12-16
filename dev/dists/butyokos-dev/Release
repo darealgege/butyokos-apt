@@ -2,28 +2,19 @@ Origin: ButyokOS
 Label: ButyokOS DEV
 Suite: butyokos-dev
 Codename: butyokos-dev
-Date: Tue, 15 Dec 2026 14:17:02 GMT
-Valid-Until: Tue, 22 Dec 2026 14:17:02 GMT
+Date: Wed, 16 Dec 2026 09:05:13 GMT
+Valid-Until: Wed, 23 Dec 2026 09:05:13 GMT
 Architectures: amd64
 Components: main
 NotAutomatic: yes
 ButAutomaticUpgrades: yes
 Acquire-By-Hash: yes
 MD5Sum:
- 642c55796f0fc729c12e1637ea4643fe 29464 main/binary-amd64/Packages
- 11800aed2b533390a41b80de8d773425 5420 main/binary-amd64/Packages.gz
+ bda82a2e4af95e8f0d82dd54f54179c3 32301 main/binary-amd64/Packages
+ f7207d533774347559381c986be3366c 6689 main/binary-amd64/Packages.gz
 SHA1:
- c98df620cf8b91de20194f93ef6e846a8c360878 29464 main/binary-amd64/Packages
- 39f93bddff3188756a58e2c69103cecf67e4a136 5420 main/binary-amd64/Packages.gz
+ 37687c7123d11c32b7b9efc2ae9f5f22acdb5245 32301 main/binary-amd64/Packages
+ d429b973a05d5a26232b476f3e075506e72dbfb3 6689 main/binary-amd64/Packages.gz
 SHA256:
- 000ac101fc16615e9c7b867875ffff73424d72356deb8dd7794ecfbb04379089 29464 main/binary-amd64/Packages
- 74a66f67e9010c9f875cf6048e8de917878444c958d2bfba81b430f9355d0686 5420 main/binary-amd64/Packages.gz
- 1ec93868bcc015200e0e818b3d6272d76a30c3e90f93494c06ecb19870d34d72 3915 main/dep11/Components-amd64.yml
- 12f59954d11f98b0b7633771670d42eed44373aa052e14f98c7ee76fb257b290 1160 main/dep11/Components-amd64.yml.gz
- d4104847b055ecf0c99c544fd6125d7c983d3fc8740039750ab8d4562452e4b2 61440 main/dep11/icons-128x128.tar
- bd4f7a0497a16c6977471a52a7cbae5ad5dcc418876b9280e6e8e4c64dbc9706 46500 main/dep11/icons-128x128.tar.gz
- 28599ea589302ed0c80789035d1bdb07126e5d66e32e4a18fbd3502b17bd5fea 51200 main/dep11/icons-64x64.tar
- b004d8385ff2b451a2e6acd811bcc97020e225393cdba4531a37c2d6f24d1031 34243 main/dep11/icons-64x64.tar.gz
-SHA512:
- 7154f761e90c844350d1915ce4d3d8b3d6b36bc06f8b73ac56022970571a57967a241757a26eacca0cd30664367d3e74be9a48e3682e2c979b38b1cc70c69bf1 29464 main/binary-amd64/Packages
- 44d73f4503a1efcfbe4df85db6d7d984970a58bb6743cac78fb1d7c135de1d79e9f359049ea7c54348331e75eb15bfa2bc62f3cfed55a4ebd0820d3f24b57b10 5420 main/binary-amd64/Packages.gz
+ ac822a7924fb395e1a461ef05dd823bedc9e18b8b8fe02f14dab9012083462f6 32301 main/binary-amd64/Packages
+ ca1e9278d96e2800592f48ffcd77774bd3ad4b5331afb42aa8fd5e9de4f26911 6689 main/binary-amd64/Packages.gz
