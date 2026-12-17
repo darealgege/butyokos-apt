@@ -1415,3 +1415,106 @@ Description: Bütyök Naptár — natív Qt/Plasma naptárkliens
  PySide6 alapú natív naptár: hónap/hét/nap nézet, eseményszerkesztés,
  emlékeztetők, iCalendar tároló BütyökFS szinkronnal, CalDAV olvasás,
  Éjkék felület sötét és világos témában, agent API jóváhagyási kapuval.
+
+Package: butyokos-cli
+Version: 0.1.0~dev26.27+model8+osc7501
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Installed-Size: 504
+Depends: bash, python3, python3-cryptography, findutils, python3-dbus, butyokos-companion, butyokos-fastfetch, apt, sudo, procps, pulseaudio-utils, whisper.cpp
+Recommends: bash-completion
+Suggests: konsole, whisper.cpp, ffmpeg, speech-dispatcher, python3-pil
+Filename: pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.27+model8+osc7501_all.deb
+Size: 139140
+MD5sum: 5f2218118ae49aff7c4b76d0c92be07a
+SHA1: b38c32b2c91dae8cc93d82e192ad652bc3756f0c
+SHA256: 2ec8d9ad67628f3a2a6bcb326425dafd6af15f2fb3970622c1cea08e1f4ece22
+Section: utils
+Priority: optional
+Description: ButyokOS terminal and interactive Bash companion (DEV)
+ Terminal menu, local status and paired DEV chat for ButyokOS.
+
+Package: butyokos-companion
+Version: 27~dev3.5+plasma+scrollbar4+admin8+trayicon6
+Architecture: amd64
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Depends: python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, dbus-user-session, butyokos-kernel-channel (= 0.1.0~dev6) | butyokos-kernel-channel (= 0.1.0~dev5) | butyokos-kernel-channel (= 0.1.0~dev4), butyokos-kernel-channel-dev-policy (= 0.1.0~dev1), butyokos-dev-kernel-source (= 0.1.0~dev1), butyokos-unattended-ubuntu-security (= 0.1.0~dev1), butyokos-plasma-dark-theme (= 0.1.0~dev1+pager1+size1+splash1+d01qa1), butyokos-icon-themes-appmarks-review (>= 1.0~dev3+laptop1), butyokos-plymouth-payload-dev (= 0.1.0~dev1), butyokos-ksplash-payload-dev (= 0.1.0~dev1), butyokos-plasma-splash-defaults (= 0.1.0~dev2), plasma-session-wayland (>= 4:6.6.7-0ubuntu0.1+butyokos3~tray1), kdialog, libglib2.0-bin, python3-cryptography, findutils
+Filename: pool/main/b/butyokos-companion/butyokos-companion_27~dev3.5+plasma+scrollbar4+admin8+trayicon6_amd64.deb
+Size: 1153422
+MD5sum: dc330ee86e1abe9b54895667947dc368
+SHA1: 7b1e6f047fbdb607d8fec4fdc66bec8ba8ec86d0
+SHA256: 6cf7cdcbf49b4ff6273a92f3b0593531e2bee17cb3747d42284279964b72ee2f
+Section: utils
+Priority: optional
+Description: BütyökOS Companion
+ The graphical Companion provides device pairing, account settings and
+ workspace access for BütyökOS.
+
+Package: butyokos-icon-sync
+Version: 0.1.0~dev3+dualtheme1
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Depends: python3, libgtk-3-bin | gtk-update-icon-cache
+Recommends: butyokos-icon-themes
+Filename: pool/main/b/butyokos-icon-sync/butyokos-icon-sync_0.1.0~dev3+dualtheme1_all.deb
+Size: 19342
+MD5sum: edf04788b20587530c4c38b789ebcf32
+SHA1: a3e4016a29c37e0a2b9dfd250625d0a8f062b5af
+SHA256: 1dc2c371f4dabbc701324e7a191cb2c4641eaff977657c86933b68a2f6b5788d
+Section: utils
+Priority: optional
+Description: BütyökOS icon-sync dual-theme icon generation
+ Generates dark and light variants for per-user BütyökOS icon copies:
+ deterministic recolouring of the dark glyph, frameless app icons
+ (tiles only for tray variants), contrast-checked output and a
+ manifest that preserves user-modified icons.
+
+Package: butyokos-icon-themes
+Version: 1.0~dev19
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Recommends: breeze-icon-theme
+Conflicts: butyokos-discover-icons (<< 1.0~dev2)
+Replaces: butyokos-discover-icons (<< 1.0~dev2), butyokos-cli (<< 0.1.0~dev26.27+model8+osc7501), butyokos-icon-themes-appmarks-review (<< 1.0~dev5), butyokos-plasma-menu-icons
+Filename: pool/main/b/butyokos-icon-themes/butyokos-icon-themes_1.0~dev19_all.deb
+Size: 885526
+MD5sum: f2929377e23840c4b8d4f522cfdb2496
+SHA1: df0fe96c2c3dca711a45daf2fe93ae60ba42f9ba
+SHA256: 5193bcb1bc3404c73bc58c702a86c86396305ac1ae8e79c9ab2fae9fb218f19b
+Section: x11
+Priority: optional
+Description: ButyokOS desktop, application menu and status icons
+ Versioned light and dark theme artwork with Breeze fallback.
+ Installs to the system icon directories only; per-user theme copies
+ are refreshed by the session icon-sync mechanism, not by this package.
+ dev16 (2026-12-17 uniformity audit round 2): light variants for
+ hu.butyokai.bush / hu.butyokai.Paint / hu.butyokai.Notes (Light was
+ the dark drawing), proper hu.butyokai.Calendar light variant plus
+ fixed sizes in both themes, firefox light variant, new jockey
+ (Additional Drivers) and preferences-desktop-emoticons pairs,
+ hu.butyokai.Kanban / org.kubuntu.manage-software /
+ butyokos-software-center theme names (desktop entries pointed at
+ absolute icon paths), tiled butyokos-kickoff / start-here /
+ start-here-kde pair for the Kickoff button. Every new pair measures
+ >= 3:1 contrast.
+ dev15: light variants for Commander/CommanderCpp/Maps/TV (were dark
+ drawings in the Light theme), hu.butyokai.Chat and
+ hu.butyokai.companion theme names (desktop Icon= names previously
+ unresolved in the themes), butyokfs-mancs in both themes (was
+ hicolor-only), and the hu.butyokai.Commander / hu.butyokai.Maps /
+ kubuntu-manage-software files missing from the dev14 package.
+ dev18 (2026-12-17 packaging normalization): directory modes fixed
+ to 755 (dev15-dev17 shipped 750, masked by dpkg keeping existing
+ directory modes); Replaces added for the file overlaps that forced
+ --force-overwrite on install: butyokos-cli bush icons (cli drops
+ them in dev26.27), butyokos-icon-themes-appmarks-review app marks
+ (absorbed in dev15), butyokos-plasma-menu-icons preferences set
+ (normalized here, incl. the frameless preferences-system pair).
+ Icon content is identical to dev17.
+ dev19 (2026-12-17 System Settings icon fix): preferences-system
+ and systemsettings now share one frameless six-tooth gear glyph in
+ both themes and every fixed size plus scalable. The previous
+ systemsettings drawing was a disc with eight detached rays and
+ read as a sun at taskbar sizes; the previous preferences-system
+ sliders diverged from it. Packaging normalization from dev18 is
+ unchanged.
