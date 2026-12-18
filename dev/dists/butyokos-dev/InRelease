@@ -12,7 +12,6 @@ Valid-Until: Fri, 08 Jan 2027 17:38:22 UTC
 Acquire-By-Hash: yes
 NotAutomatic: yes
 ButAutomaticUpgrades: yes
-
 MD5Sum:
  cfb00bc89615ae61d4f752bfbddb3a32           109501 main/binary-amd64/Packages
  c046de8f0ee8831feb288ccbb295214a            23592 main/binary-amd64/Packages.gz
@@ -48,8 +47,8 @@ SHA256:
  6c4ce7cbd5af8bd880b3c9d904da3f87a303bbca340920231ee0911e3308fb17            32578 main/dep11/icons-64x64.tar.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYIAB0WIQRNPkFoa6KLT0xd1GCOP/jpJvC2IAUCayV92QAKCRCOP/jpJvC2
-IOP2AQCXSMHoEUxs/GoyjKFBWW8bfWtYP5UKP6bupdNlLPF2GwD+MxmFtBEMBkD+
-0JVs1xFrGf3mO7r7JiEstUUXBwzmbQs=
-=qHzP
+iHQEARYIAB0WIQRNPkFoa6KLT0xd1GCOP/jpJvC2IAUCayWCmgAKCRCOP/jpJvC2
+ICaqAPiEjqcOMspT7zupY5vlhwjDy4UaLgbktK0BvgTViI4IAQCVzsaj7FKSav8n
+0D1AQQU1yAWBRqfgQYMtJKofumSPDw==
+=MqYZ
 -----END PGP SIGNATURE-----
