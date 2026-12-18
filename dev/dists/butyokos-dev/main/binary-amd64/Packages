@@ -2151,25 +2151,23 @@ Package: butyokos-kwin-defaults
 Version: 0.1.0~dev1
 Architecture: all
 Maintainer: BütyökOS development <dev@butyokai.hu>
-Installed-Size: 1
 Section: kde
 Priority: optional
 Description: BütyökOS defaults for stock KWin window effects
  Provides two overridable KConfig defaults for the existing KWin effects.
 Filename: pool/main/b/butyokos-kwin-defaults/butyokos-kwin-defaults_0.1.0~dev1_all.deb
-Size: 800
-SHA256: db562829e02e84da06ff0b74721b56a9a116e2d26e1e985c18a95a7e35fc0034
+Size: 896
+SHA256: bc752d9e19c422ee0ec4e6d2b2d9a906e1a5eba979c59caa5be5a4bb52569f68
 
 Package: butyokos-plasma-pager-defaults
 Version: 0.1.0~dev1
 Architecture: all
 Maintainer: BütyökOS development <dev@butyokai.hu>
-Installed-Size: 2
 Section: kde
 Priority: optional
 Description: BütyökOS Plasma virtual desktop defaults
  Sets two virtual desktops for new users and moves an existing pager next
  to the clock on the former stock BütyökOS panel at the next Plasma login.
 Filename: pool/main/b/butyokos-plasma-pager-defaults/butyokos-plasma-pager-defaults_0.1.0~dev1_all.deb
-Size: 1842
-SHA256: 0e4456b4b8b2c789c4f323ca4cd5726b01027f59941f9e5562312ad0d18033b7
+Size: 1840
+SHA256: f3aa09261fac0f822692060e4aa50b8e5a6ed0ccffedf2818f9f3027ea19bd24
