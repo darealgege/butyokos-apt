@@ -19,11 +19,21 @@ synthesized component and a printed warning. Icons are rendered from
 the package's own icons first, then from the butyokos-icon-themes
 package (ButyokOS-Dark preferred).
 
+Each component carries the metainfo's project license
+(<project_license> -> DEP-11 ProjectLicense) and a release artifact
+for the packaged version: synthesized from the Packages stanza
+(location, SHA256, download/installed sizes) unless the metainfo
+already provides one, in which case the metainfo artifact is kept and
+only its missing sizes are filled from the stanza. Without these,
+Discover shows "Méret: 0 B" / "Licencek: Ismeretlen".
+
 Usage: python3 tools/gen-dep11.py [--repo-root DIR] [--check]
   --check  generate into a temp dir and only report differences
 """
 import argparse
+import calendar
 import ctypes
+import datetime
 import gzip
 import hashlib
 import io
@@ -39,6 +49,11 @@ from pathlib import Path
 ORIGIN = "ButyokOS"
 SUITE = "butyokos-dev"
 ICON_SIZES = (48, 64, 128)
+# Public base URL of the dev/ tree; stanza Filename is relative to it.
+BASE_URL = "https://darealgege.github.io/butyokos-apt/dev/"
+# Debian Architecture -> AppStream artifact platform. Architectures not
+# listed here (notably "all") get no platform key.
+PLATFORM_BY_ARCH = {"amd64": "x86_64-linux-gnu"}
 
 # ---------------------------------------------------------------- SVG render
 _rsvg = ctypes.CDLL("librsvg-2.so.2")
@@ -205,7 +220,162 @@ def emit_localized(lines, key, values, indent=""):
             lines.append(f"{indent}  {lang}: {yq(values[lang])}")
 
 
-def build_component(meta_xml, desktop, package, version, icon_dirs,
+# ------------------------------------------------------- releases/artifacts
+def platform_for_arch(arch):
+    """AppStream artifact platform for a Debian Architecture, or None."""
+    return PLATFORM_BY_ARCH.get((arch or "").strip())
+
+
+def _int_or_none(value):
+    try:
+        return int(str(value).strip())
+    except (TypeError, ValueError):
+        return None
+
+
+def synthesize_artifact(stanza):
+    """Release artifact dict built from a Packages stanza, or None.
+
+    Shape matches `appstreamcli convert --format=yaml` output:
+    type/platform/locations/checksum{sha256}/size{download,installed}.
+    """
+    filename = (stanza.get("Filename") or "").strip()
+    if not filename:
+        return None
+    artifact = {"type": "binary",
+                "locations": [BASE_URL + filename],
+                "checksum": {}, "size": {}}
+    platform = platform_for_arch(stanza.get("Architecture"))
+    if platform:
+        artifact["platform"] = platform
+    sha256 = (stanza.get("SHA256") or "").strip()
+    if sha256:
+        artifact["checksum"]["sha256"] = sha256
+    download = _int_or_none(stanza.get("Size"))
+    if download is not None:
+        artifact["size"]["download"] = download
+    installed_kib = _int_or_none(stanza.get("Installed-Size"))
+    if installed_kib is not None:
+        artifact["size"]["installed"] = installed_kib * 1024
+    return artifact
+
+
+def _parse_artifact(elem):
+    artifact = {"type": elem.get("type", "binary"),
+                "locations": [], "checksum": {}, "size": {}}
+    if elem.get("platform"):
+        artifact["platform"] = elem.get("platform")
+    for loc in elem.findall("location"):
+        if loc.text and loc.text.strip():
+            artifact["locations"].append(loc.text.strip())
+    for chk in elem.findall("checksum"):
+        if chk.get("type") and chk.text and chk.text.strip():
+            artifact["checksum"][chk.get("type")] = chk.text.strip()
+    for size in elem.findall("size"):
+        value = _int_or_none(size.text)
+        if size.get("type") and value is not None:
+            artifact["size"][size.get("type")] = value
+    return artifact
+
+
+def _release_timestamp(release_elem):
+    date = (release_elem.get("date") or "").strip()
+    if not date:
+        return None
+    try:
+        parsed = datetime.date.fromisoformat(date[:10])
+    except ValueError:
+        return None
+    return calendar.timegm(parsed.timetuple())
+
+
+def parse_metainfo_releases(comp):
+    """[{version, timestamp, artifacts}] from <releases>, in file order."""
+    releases = []
+    rel = comp.find("releases") if comp is not None else None
+    if rel is None:
+        return releases
+    for r in rel.findall("release"):
+        version = (r.get("version") or "").strip()
+        if not version:
+            continue
+        artifacts = []
+        arts = r.find("artifacts")
+        if arts is not None:
+            artifacts = [_parse_artifact(a)
+                         for a in arts.findall("artifact")]
+        releases.append({"version": version,
+                         "timestamp": _release_timestamp(r),
+                         "artifacts": artifacts})
+    return releases
+
+
+def merge_releases(metainfo_releases, stanza):
+    """Attach the stanza artifact to the packaged version's release.
+
+    A metainfo artifact for the packaged version is preserved; only
+    its missing sizes are filled from the stanza. When the metainfo
+    has no release for the packaged version, one is prepended with
+    the synthesized artifact.
+    """
+    version = stanza["Version"]
+    synth = synthesize_artifact(stanza)
+    releases = [dict(r, artifacts=[dict(a, size=dict(a["size"]))
+                                   for a in r["artifacts"]])
+                for r in metainfo_releases]
+    for release in releases:
+        if release["version"] != version:
+            continue
+        if release["artifacts"]:
+            if synth:
+                for artifact in release["artifacts"]:
+                    for kind in ("download", "installed"):
+                        if kind not in artifact["size"] \
+                                and kind in synth["size"]:
+                            artifact["size"][kind] = synth["size"][kind]
+        elif synth:
+            release["artifacts"] = [synth]
+        return releases
+    releases.insert(0, {"version": version, "timestamp": None,
+                        "artifacts": [synth] if synth else []})
+    return releases
+
+
+def emit_releases(lines, releases):
+    lines.append("Releases:")
+    for release in releases:
+        lines.append(f"- version: {yq(release['version'])}")
+        if release.get("timestamp") is not None:
+            lines.append(f"  unix-timestamp: {release['timestamp']}")
+        if not release["artifacts"]:
+            continue
+        lines.append("  artifacts:")
+        for artifact in release["artifacts"]:
+            lines.append(f"  - type: {yq(artifact['type'])}")
+            if artifact.get("platform"):
+                lines.append(f"    platform: {yq(artifact['platform'])}")
+            if artifact["locations"]:
+                lines.append("    locations:")
+                lines += [f"    - {yq(loc)}"
+                          for loc in artifact["locations"]]
+            if artifact["checksum"]:
+                lines.append("    checksum:")
+                for algo in sorted(artifact["checksum"]):
+                    lines.append(f"      {algo}: "
+                                 f"{yq(artifact['checksum'][algo])}")
+            if artifact["size"]:
+                lines.append("    size:")
+                for kind in ("download", "installed"):
+                    if kind in artifact["size"]:
+                        lines.append(f"      {kind}: "
+                                     f"{artifact['size'][kind]}")
+                for kind in sorted(artifact["size"]):
+                    if kind not in ("download", "installed"):
+                        lines.append(f"      {kind}: "
+                                     f"{artifact['size'][kind]}")
+
+
+def build_component(meta_xml, desktop, package, stanza, icon_dirs,
                     warnings):
     """Return (yaml_doc_str, {size: png_bytes}, component_id)."""
     comp = ET.fromstring(meta_xml) if meta_xml else None
@@ -234,12 +404,8 @@ def build_component(meta_xml, desktop, package, version, icon_dirs,
                              "C")
                 if k.text:
                     keywords.setdefault(lang, []).append(k.text.strip())
-        releases = []
-        rel = comp.find("releases")
-        if rel is not None:
-            for r in rel.findall("release"):
-                if r.get("version"):
-                    releases.append(r.get("version"))
+        project_license = comp.findtext("project_license", "").strip()
+        releases = parse_metainfo_releases(comp)
         icon_name = None
         icon_elem = comp.find("icon")
         if icon_elem is not None and icon_elem.text:
@@ -250,6 +416,7 @@ def build_component(meta_xml, desktop, package, version, icon_dirs,
         name, summary, desc, cats = {}, {}, {}, []
         launch, urls, binaries = [], {}, []
         developer, rating_type, keywords, releases = "", None, {}, []
+        project_license = ""
         icon_name = None
         warnings.append(f"{package}: desktop file without metainfo "
                         f"({cid}) — synthesized minimal component")
@@ -281,8 +448,7 @@ def build_component(meta_xml, desktop, package, version, icon_dirs,
                     keywords[lang] = [w for w in v.split(";") if w]
     if not name.get("C"):
         name["C"] = cid
-    if not releases:
-        releases = [version]
+    releases = merge_releases(releases, stanza)
 
     # icon
     pngs = {}
@@ -304,6 +470,8 @@ def build_component(meta_xml, desktop, package, version, icon_dirs,
         warnings.append(f"{package}: no icon found for {icon_name!r}")
 
     lines = [f"Type: {ctype}", f"ID: {cid}", f"Package: {package}"]
+    if project_license:
+        lines.append(f"ProjectLicense: {yq(project_license)}")
     emit_localized(lines, "Name", name)
     emit_localized(lines, "Summary", summary)
     if desc:
@@ -350,9 +518,7 @@ def build_component(meta_xml, desktop, package, version, icon_dirs,
         lines.append("Provides:")
         lines.append("  binaries:")
         lines += [f"  - {yq(b)}" for b in binaries]
-    lines.append("Releases:")
-    for v in releases:
-        lines.append(f"- version: {yq(v)}")
+    emit_releases(lines, releases)
     return "\n".join(lines), pngs, cid
 
 
@@ -473,7 +639,7 @@ def main():
                     if desktop is None and desktops:
                         desktop = next(iter(desktops.values()))
                     doc, pngs, cid = build_component(
-                        meta_xml, desktop, name, stanza["Version"],
+                        meta_xml, desktop, name, stanza,
                         icon_dirs, warnings)
                     docs.append((cid, doc))
                     for size, data in pngs.items():
@@ -485,7 +651,7 @@ def main():
                     if desktop.get("NoDisplay", "").lower() == "true":
                         continue
                     doc, pngs, cid = build_component(
-                        None, desktop, name, stanza["Version"],
+                        None, desktop, name, stanza,
                         icon_dirs, warnings)
                     docs.append((cid, doc))
                     for size, data in pngs.items():
