@@ -2091,11 +2091,11 @@ Size: 331364
 SHA256: 090918c62ad64a004e02c99e55fc8dcfafa6bda496e21b347aa00cb98eb96358
 
 Package: butyokos-theme-offering
-Version: 0.1.0~dev1
+Version: 0.1.0~dev2
 Section: admin
 Priority: optional
 Architecture: all
-Installed-Size: 8
+Installed-Size: 20
 Maintainer: BütyökOS development <dev@butyokai.hu>
 Description: BütyökOS theme offering without the Kubuntu stock themes
  Hides the Kubuntu stock global theme (org.kubuntu.desktop) and the
@@ -2104,9 +2104,18 @@ Description: BütyökOS theme offering without the Kubuntu stock themes
  and the KDE Breeze base themes.  The kubuntu-settings-desktop
  package itself stays installed; removing this package restores
  the stock offering.
-Filename: pool/main/b/butyokos-theme-offering/butyokos-theme-offering_0.1.0~dev1_all.deb
-Size: 2640
-SHA256: fe7c94735838cf29e89118b82093cac9443ea27c9e357b3ee7dd1eee1828e742
+ .
+ Also retires stale per-user copies of the BütyökOS global themes
+ that shadow the system themes: at graphical login a one-time,
+ marker-gated migration moves a local copy of a BütyökOS theme
+ (hu.butyokai.butyokos.*) whose version is not newer than the
+ system one into a timestamped backup under
+ ~/.local/share/butyokos/lnf-shadow-backup/, so previews, applied
+ defaults and the session screens come from the system theme
+ again.  Moving a backup back restores the local copy.
+Filename: pool/main/b/butyokos-theme-offering/butyokos-theme-offering_0.1.0~dev2_all.deb
+Size: 5560
+SHA256: 499e3ee342b6860f89c7215571fbd111ef6345360549fa1dc0d82bafd70a17f1
 
 Package: butyokos-theme-previews
 Version: 0.1.0~dev3
