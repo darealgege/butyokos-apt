@@ -9,7 +9,6 @@ Valid-Until: Fri, 08 Jan 2027 17:38:22 UTC
 Acquire-By-Hash: yes
 NotAutomatic: yes
 ButAutomaticUpgrades: yes
-
 MD5Sum:
  cfb00bc89615ae61d4f752bfbddb3a32           109501 main/binary-amd64/Packages
  c046de8f0ee8831feb288ccbb295214a            23592 main/binary-amd64/Packages.gz
