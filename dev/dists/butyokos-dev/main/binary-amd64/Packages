@@ -1518,3 +1518,127 @@ Description: ButyokOS desktop, application menu and status icons
  read as a sun at taskbar sizes; the previous preferences-system
  sliders diverged from it. Packaging normalization from dev18 is
  unchanged.
+
+Package: butyokos-icon-themes
+Version: 1.0~dev24
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Recommends: breeze-icon-theme
+Conflicts: butyokos-discover-icons (<< 1.0~dev2)
+Replaces: butyokos-discover-icons (<< 1.0~dev2), butyokos-cli (<< 0.1.0~dev26.27+model8+osc7501), butyokos-icon-themes-appmarks-review (<< 1.0~dev5), butyokos-plasma-menu-icons, butyokos-commander-dev (<< 0.1.0~dev45), butyokos-maps-dev (<< 0.1.0~dev6)
+Section: x11
+Priority: optional
+Description: ButyokOS desktop, application menu and status icons
+ Versioned light and dark theme artwork with Breeze fallback.
+ Installs to the system icon directories only; per-user theme copies
+ are refreshed by the session icon-sync mechanism, not by this package.
+ dev16 (2026-12-17 uniformity audit round 2): light variants for
+ hu.butyokai.bush / hu.butyokai.Paint / hu.butyokai.Notes (Light was
+ the dark drawing), proper hu.butyokai.Calendar light variant plus
+ fixed sizes in both themes, firefox light variant, new jockey
+ (Additional Drivers) and preferences-desktop-emoticons pairs,
+ hu.butyokai.Kanban / org.kubuntu.manage-software /
+ butyokos-software-center theme names (desktop entries pointed at
+ absolute icon paths), tiled butyokos-kickoff / start-here /
+ start-here-kde pair for the Kickoff button. Every new pair measures
+ >= 3:1 contrast.
+ dev15: light variants for Commander/CommanderCpp/Maps/TV (were dark
+ drawings in the Light theme), hu.butyokai.Chat and
+ hu.butyokai.companion theme names (desktop Icon= names previously
+ unresolved in the themes), butyokfs-mancs in both themes (was
+ hicolor-only), and the hu.butyokai.Commander / hu.butyokai.Maps /
+ kubuntu-manage-software files missing from the dev14 package.
+ dev18 (2026-12-17 packaging normalization): directory modes fixed
+ to 755 (dev15-dev17 shipped 750, masked by dpkg keeping existing
+ directory modes); Replaces added for the file overlaps that forced
+ --force-overwrite on install: butyokos-cli bush icons (cli drops
+ them in dev26.27), butyokos-icon-themes-appmarks-review app marks
+ (absorbed in dev15), butyokos-plasma-menu-icons preferences set
+ (normalized here, incl. the frameless preferences-system pair).
+ Icon content is identical to dev17.
+ dev19 (2026-12-17 System Settings icon fix): preferences-system
+ and systemsettings now share one frameless six-tooth gear glyph in
+ both themes and every fixed size plus scalable. The previous
+ systemsettings drawing was a disc with eight detached rays and
+ read as a sun at taskbar sizes; the previous preferences-system
+ sliders diverged from it. Packaging normalization from dev18 is
+ unchanged.
+ dev20 (2026-12-17 Kickoff profile picture): butyokos-kickoff
+ is now the Butyok profile picture itself (512x512 source,
+ fixed sizes 16-64 plus scalable, identical in both themes),
+ replacing the dev16 tiled-cat drawing under that name. Kickoff
+ 6.6.7 does not render an absolute-path icon= value after a shell
+ reload, so profiles must use the theme name; the shipped
+ butyokos-kickoff-migrate user service rewrites missing or
+ absolute-path Kickoff icon settings to butyokos-kickoff at login
+ and never overwrites a manual theme-name choice. The theme
+ index gains the 64x64/apps directory the new fixed size needs.
+ dev21 (2026-12-17 taskbar optical-size normalization):
+ deframed glyphs kept their plate-inner size and read visibly
+ smaller than integral-form neighbours on the taskbar (Discord
+ 65%, Browser 63%, ChatGPT 65%, Kanban 66% of canvas vs bush 97%
+ and Commander 86%). Eighteen glyphs (Discord family, Browser
+ family, ChatGPT, Kanban, jockey, emoticons, mancs, kdeconnect,
+ multimedia-player, system monitor, ark, spectacle, Dolphin) are
+ scaled to the 88% taskbar band by viewBox rewrite in both
+ themes and every fixed size; glyph shapes are unchanged. The
+ light Dolphin folder becomes the Commander-family mid-teal
+ #2e7f96 (4.21:1 on the light panel) instead of the dark
+ #146277. Kickoff is untouched.
+ dev24 (2026-12-17 laptop upgrade failure fix): Replaces
+ butyokos-commander-dev (<< 0.1.0~dev45) and butyokos-maps-dev
+ (<< 0.1.0~dev6) so the theme-owned Commander and Maps scalable
+ icons take over cleanly from the app packages that used to ship
+ them; the PR #3 candidate dev19 lacked these and broke the laptop
+ upgrade with a dpkg overwrite error. Icon content is identical
+ to dev21; the dev22 light-contrast changes build on top.
+Filename: pool/main/b/butyokos-icon-themes/butyokos-icon-themes_1.0~dev24_all.deb
+Size: 934522
+MD5sum: bbfbf216202112c9329f528a9b012072
+SHA1: ae6d4d30be8983d7147f374ef1c00b726c22ed80
+SHA256: 043c81e037d4d2088d7c59f5c799d7546724abd70c10d35a14dfab544f403426
+SHA512: 9cf13182cc383402022f90b85fde9f7c8230de7d5a6c920859f58e4e8cc725505eb14486708aa9c5f52c75f3902edf8f1def62279133584b83a239134abf5851
+
+Package: butyokos-commander
+Version: 0.1.0~dev25
+Architecture: amd64
+Maintainer: BütyökAI <dev@butyokai.hu>
+Installed-Size: 1400
+Depends: kio6, kwallet6, libc6 (>= 2.34), libkf6archive6 (>= 6.13.0), libkf6baloo6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6configwidgets6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6iconthemes6 (>= 6.0.0), libkf6kiocore6 (>= 6.0.0), libkf6kiofilewidgets6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.17.0), libkf6parts6 (>= 6.0.0), libkf6texteditor-bin (>= 6.0.0), libkf6texteditor6 (>= 6.0.0), libkf6wallet6 (>= 6.0.0), libkf6widgetsaddons6 (>= 6.0.0), libkf6xmlgui6 (>= 6.0.0), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.3.0), libqt6gui6 (>= 6.9.1), libqt6network6 (>= 6.7.2), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 9), kate, okular, konsole, kio-extras
+Recommends: calligrawords, calligrasheets, calligrastage
+Section: kde
+Priority: optional
+Homepage: https://butyokai.hu
+Description: Bütyök Commander — kétpaneles fájlkezelő KParts-beágyazással
+ A BütyökOS natív fájlkezelője: kétpaneles Commander és Explorer mód,
+ animált dokumentumpanel KParts partokkal (Kate, Okular, Calligra,
+ Konsole), BütyökFS és Google Drive források, lemezhasználat-nézet,
+ Baloo keresés.
+Filename: pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev25_amd64.deb
+Size: 465538
+MD5sum: 64facf2438fcabd60e0caab36413b75d
+SHA1: 9ff573f4ecf628351d641a4c894be5fa04243e0a
+SHA256: 6546f849a570062a1e047c3caf1d344cd9c2a46bf70ee1512dc7998fb7a7978f
+SHA512: 407240243c19d48af0866527a7a79e08fed7dfbf1dd87651c10b235e56dea1199476d7e02b9a3c6d4f2876e223c2a3906e78ff2651bcf6708e71305da7da59a1
+
+Package: butyokos-commander-default
+Version: 0.1.0~dev1
+Architecture: all
+Maintainer: BütyökAI <dev@butyokai.hu>
+Installed-Size: 19
+Depends: butyokos-commander
+Section: kde
+Priority: optional
+Homepage: https://butyokai.hu
+Description: Bütyök Commander alapértelmezett fájlkezelőként
+ A Bütyök Commander (C++) beállítása alapértelmezett fájlkezelőnek:
+ inode/directory MIME-alapértelmezés és az
+ org.freedesktop.FileManager1 D-Bus aktiválás átvétele. A Dolphin
+ telepítve marad; a csomag eltávolítása visszaállítja a Dolphin
+ alapértelmezést.
+Filename: pool/main/b/butyokos-commander-default/butyokos-commander-default_0.1.0~dev1_all.deb
+Size: 2212
+MD5sum: a2d93ac4e1f9614488a7bbe0795af6b0
+SHA1: ceefdb1874263c156371d8a0b81dd79584339575
+SHA256: 83925722e23242b1ddb38a78e274e8a958b8d1f82ef62eab8737ff3778380d13
+SHA512: 4e2215d1d65157356ab3af0dfe0ecf92ce1a6ff4daf1d442a1d48610efef37bb07a4046c78a8544ccc614a0b3f0dad36eac0511221f1d04a07b0957957518257
