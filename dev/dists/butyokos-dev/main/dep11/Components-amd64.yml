@@ -222,17 +222,17 @@ Provides:
   binaries:
   - butyok-commander
 Releases:
-- version: 0.1.0~dev29
+- version: 0.1.0~dev30
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev29_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev30_amd64.deb"
     checksum:
-      sha256: f76daf808ea664a1946f1e9d25b04c7f1a2603a4912b466d05076412e45b20e7
+      sha256: 73be79b5c17e101f920a7eb3b141c459d7135eb613dc3bcacc0bb4b2756c15c1
     size:
-      download: 561166
-      installed: 2015232
+      download: 478276
+      installed: 1477632
 - version: 0.1.0~dev18
   unix-timestamp: 1797379200
 ---
@@ -326,7 +326,7 @@ Keywords:
   - Közlekedés
 Launchable:
   desktop-id:
-  - chrome-dev.butyokai.hu__linux-maps-Default.desktop
+  - hu.butyokai.Maps.desktop
 Icon:
   cached:
   - name: hu.butyokai.Maps.png
@@ -349,16 +349,16 @@ Provides:
   binaries:
   - butyokos-maps
 Releases:
-- version: 0.1.0~dev5+size1+readability4+accuracy2+appstream2
+- version: 0.1.0~dev5+size1+readability5+accuracy2+appstream2
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev5+size1+readability4+accuracy2+appstream2_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev5+size1+readability5+accuracy2+appstream2_all.deb"
     checksum:
-      sha256: 244caeeb8eda1fb3e3b40891d191b03abee94bf851d995c3e2e1a647ca7376a7
+      sha256: 93b3bb813277fb9916a0048e511b87b9fc338e424a28b334a00effb5f0cc5969
     size:
-      download: 12016
-      installed: 34816
+      download: 12152
+      installed: 52224
 ---
 Type: desktop-application
 ID: hu.butyokai.Notes
@@ -690,16 +690,16 @@ Provides:
   binaries:
   - butyok-browser
 Releases:
-- version: 0.1.0~dev7+windows23
+- version: 0.1.0~dev7+windows24
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows23_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows24_all.deb"
     checksum:
-      sha256: ea7e8ad884910e5cc4994eceb70f178e07508b2ca76b87fbeac6884e090bb0be
+      sha256: f5fb982c191a0cf4f75b858b93b8a294ea720078b4bf8c5aa5c47c654fdf3387
     size:
-      download: 390168
-      installed: 459776
+      download: 390556
+      installed: 461824
 ---
 Type: desktop-application
 ID: hu.butyokai.bush
@@ -824,16 +824,16 @@ Developer:
 ContentRating:
   oars-1.1: {}
 Releases:
-- version: 27~dev3.7+plasma+scrollbar5+admin9+trayicon6+lockfix5+appstream2+floatfix1+themes1
+- version: 27~dev3.7+plasma+scrollbar5+admin9+trayicon6+lockfix5+appstream2+floatfix1+themes1+scheme1
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.7+plasma+scrollbar5+admin9+trayicon6+lockfix5+appstream2+floatfix1+themes1_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.7+plasma+scrollbar5+admin9+trayicon6+lockfix5+appstream2+floatfix1+themes1+scheme1_amd64.deb"
     checksum:
-      sha256: d845b0bf0f9d84d821ef8c3244d81689cabda6747e37123f1e9557c7dad19e9f
+      sha256: 6b083810707f3029835d49285216b61d8c06d78c2854a9dedc9d22414bf98802
     size:
-      download: 1156364
+      download: 1156414
       installed: 2077696
 ---
 Type: desktop-application
@@ -863,7 +863,7 @@ Keywords:
   - jóváhagyás
 Launchable:
   desktop-id:
-  - hu.butyokai.remote.card.desktop
+  - hu.butyokai.remote.desktop
 Icon:
   cached:
   - name: hu.butyokai.remote.png
@@ -883,15 +883,17 @@ Developer:
 ContentRating:
   oars-1.1: {}
 Releases:
-- version: 0.1.0~dev9
+- version: 0.1.0~dev11
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev9_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev11_all.deb"
     checksum:
-      sha256: eb58444525fe5e19106394f18b6e42666d54760e8e580ebd2428df3352e40c33
+      sha256: 0cc8624cb7da5decd69b6e762490cc688a5672c78cd1ce4337cbcb5af32cc42d
     size:
-      download: 61198
-      installed: 304128
+      download: 72826
+      installed: 353280
+- version: 0.1.0~dev10
+  unix-timestamp: 1797638400
 - version: 0.1.0~dev3
   unix-timestamp: 1797379200

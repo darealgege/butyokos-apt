@@ -11,6 +11,8 @@ Description: Native two-pane Bütyök Commander
  Distinct launcher and payload paths do not replace the paired Commander package.
 Filename: pool/main/b/butyokos-commander-local-dev/butyokos-commander-local-dev_0.1.0-dev2-icons1-size1_all.deb
 Size: 26646
+MD5sum: 78fb4e5547644acbf22ec8623d3c39c2
+SHA1: 87a1245706149b6d4f820751564b1a11c3e85099
 SHA256: 35a9c7e3ab6cd68fa69524cca9564295e43e931385fc9de20cbc9d2167be6664
 
 Package: butyokos-paint-dev
@@ -26,6 +28,8 @@ Description: Bütyök Paint desktop launcher for the DEV service
  when a supported Chromium browser is installed.
 Filename: pool/main/b/butyokos-paint-dev/butyokos-paint-dev_0.1.0-dev4-size1_all.deb
 Size: 2266
+MD5sum: f6509e5618032fef281536a26c97cae5
+SHA1: 25842aa2e7c13460d411d8f9908d4fb5ce82fe57
 SHA256: a23757bfd529018a4c6634429b015725b7eda9ca9fa8dcd7d651dbcd019cfcef
 
 Package: butyokos-tv-dev
@@ -41,6 +45,8 @@ Description: Bütyök TV desktop launcher for the DEV service
  when a supported Chromium browser is installed.
 Filename: pool/main/b/butyokos-tv-dev/butyokos-tv-dev_0.1.0-dev4-size1_all.deb
 Size: 1908
+MD5sum: 48932a2eacb1c0be7929b001ba033aed
+SHA1: 4266b7f543d3c1065a44c681756b78d45bd3a22b
 SHA256: c6cf388a8de3dcab21951ec65e761afb607522144bae17b619bc6e4f1bf7029b
 
 Package: butyokos-calendar-dev
@@ -73,6 +79,8 @@ Description: Bütyök Maps desktop launcher for the DEV service
  Opens the existing Bütyök Maps application in a dedicated Chromium app window.
 Filename: pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0-dev2-size1_all.deb
 Size: 2826
+MD5sum: 726e52773674d30a55de3d00a4306b10
+SHA1: ffe19ee845f06b61e177f071e0b9c98f4d487b41
 SHA256: 8c4b92bb6673740363da3bd79b0a2257b5cfbf3d98b79e672de222f3a4bc8a60
 
 Package: butyokos-chat-dev
@@ -105,6 +113,8 @@ Description: Native Bütyök Chat for Plasma (DEV)
  its active pairing to your own Bütyök DEV account.
 Filename: pool/main/b/butyokos-chat-dev/butyokos-chat-dev_0.1.0-dev9_amd64.deb
 Size: 54544
+MD5sum: 149cdc701c5422a8fbb7fa5da8d8467b
+SHA1: 7c31ed3c74f2e1cbf72102dd318067ed0a449b1f
 SHA256: 6f6ed49ec42ecc74123b394eb40bf47a6e5182b5f99bf1b9fa73fdfcceb67b82
 
 Package: butyokos-chat-dev
@@ -124,6 +134,8 @@ Description: Native Bütyök Chat for Plasma (DEV)
  its active pairing to your own Bütyök DEV account.
 Filename: pool/main/b/butyokos-chat-dev/butyokos-chat-dev_0.1.0-dev8_amd64.deb
 Size: 52720
+MD5sum: 503be8c41e0e5f440a01b3036888e9f2
+SHA1: 91e6231d472c1b5d66bf6f7366c07cf27fa79c6d
 SHA256: c40a14d3436ae1e8e289424db382d3370d880790a08fe77687fdcfacd88e3826
 
 Package: butyokos-chat-dev
@@ -143,6 +155,8 @@ Description: Native Bütyök Chat for Plasma (DEV)
  its active pairing to your own Bütyök DEV account.
 Filename: pool/main/b/butyokos-chat-dev/butyokos-chat-dev_0.1.0-dev7_amd64.deb
 Size: 50936
+MD5sum: 0025b052d16bb052cc82bb5b9aa7cdbb
+SHA1: 471c520f4ace7e05fc2167af17ac8b1fc1fef833
 SHA256: d50c05fb4bc6e5bc50adfd2ff11ad1b7c23e8457658373050981c9baf70c409f
 
 Package: butyokos-companion
@@ -159,6 +173,8 @@ Description: BütyökOS Companion
  workspace access for BütyökOS.
 Filename: pool/main/b/butyokos-companion/butyokos-companion_26-dev2_all.deb
 Size: 970416
+MD5sum: 63795a893b6ff79c0d9136f2fa807851
+SHA1: 499b8c4a9d94044f86c1146d7e64ee11b24af02b
 SHA256: d1c47dcfb2361cf4f84cef76ac2986dcae9e355fbe8c68467d2c41c2e171c5d0
 
 Package: butyokos-companion
@@ -175,6 +191,8 @@ Description: BütyökOS Companion
  workspace access for BütyökOS.
 Filename: pool/main/b/butyokos-companion/butyokos-companion_26-dev1_all.deb
 Size: 970202
+MD5sum: ac96205775dfb58a43095f4fe0192680
+SHA1: 3f8270f9bea4e9a516d50ef37f7e088c5a182ce4
 SHA256: a2b4981966bbffdd0a75b728616174cc3673ac7cf9104170f733ddcec77ad7e0
 
 Package: butyokos-companion
@@ -191,6 +209,8 @@ Description: BütyökOS Companion
  workspace access for BütyökOS.
 Filename: pool/main/b/butyokos-companion/butyokos-companion_27-dev1_all.deb
 Size: 974768
+MD5sum: 71155e7869c6aa122b9b9f288a492f87
+SHA1: f9299d75ddcf1b3acc5c2f6749e4236ba162cb6d
 SHA256: f5c659058309725745a8078e2785a4d1cf5b0137e9842651d2aaff272eed7cf4
 
 Package: butyokos-companion
@@ -207,6 +227,8 @@ Description: BütyökOS Companion
  workspace access for BütyökOS.
 Filename: pool/main/b/butyokos-companion/butyokos-companion_27-dev1+avatar1_all.deb
 Size: 1023116
+MD5sum: a19390e9f80c21a32706a60f271bba97
+SHA1: eed901cfac974ad76e52afd2d444cc62249014cc
 SHA256: e9343391a3b8be4464a942525d4bb006b2e3978b6bea7461f0abbbf9e6cd642e
 
 Package: butyokos-browser-launcher-dev
@@ -221,6 +243,8 @@ Description: Butyok Browser launcher and native desktop identity
  Preserves the existing signed Chromium runtime and user profile.
 Filename: pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0-dev4_all.deb
 Size: 7432
+MD5sum: ce32014d6e0dc44b37ea36f9b9e60f98
+SHA1: bc9ea32e64a82f7705087c7330a0637a874ba3f6
 SHA256: 9350930e2a480576a8e5679a786f9e73d8f615fe89b279671f5c0dfea7ca94e9
 
 Package: butyokos-companion
@@ -237,6 +261,8 @@ Description: BütyökOS Companion
  workspace access for BütyökOS.
 Filename: pool/main/b/butyokos-companion/butyokos-companion_27-dev1+avatar1+browserapt1_all.deb
 Size: 1021644
+MD5sum: 7501b7714b1e5413467e5d26357e0af5
+SHA1: 61a907e1c2c9e5b37d35261548e5abdeb8e929f8
 SHA256: 03fcee3ad8077b6a753c8a71fb18f38de8f4c48279fa82084fff313dde992ba3
 
 Package: butyokos-browser-launcher-dev
@@ -251,6 +277,8 @@ Description: Butyok Browser launcher and native desktop identity
  Preserves the existing signed Chromium runtime and user profile.
 Filename: pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0-dev5_all.deb
 Size: 7440
+MD5sum: 7367d81a564b0baeb75cda6c784dfc85
+SHA1: 3bcee029a54d00e72e415ad18d870b5e7def27dd
 SHA256: 0cc87c2ca1091f174b014abb500e9d3bc9899bd84965e2a55546f0f54d00ab14
 
 Package: butyokos-dev-kernel-source
@@ -265,6 +293,8 @@ Description: Scoped BütyökOS DEV kernel update source
  kernel channel control. Provides repository configuration and a public key.
 Filename: pool/main/b/butyokos-dev-kernel-source/butyokos-dev-kernel-source_0.1.0-dev1_amd64.deb
 Size: 1230
+MD5sum: e00444e5a92441269e3406de717eed54
+SHA1: 44a99ec623b3195b74a9a3988035bb811fca1754
 SHA256: e16bd8fcc92dc5c374428c88d8f026e25ff93399a62ec8c1ee0a6cbea7a2e1af
 
 Package: butyokos-companion-dev-policy
@@ -279,6 +309,8 @@ Description: BütyökOS DEV Companion update policy
  for updates of the installed Companion at APT priority 100.
 Filename: pool/main/b/butyokos-companion-dev-policy/butyokos-companion-dev-policy_0.1.0-dev1_all.deb
 Size: 1044
+MD5sum: 5fa7bd3688f021efeac7821da60f21c6
+SHA1: ce56337ef455873f38b40fefe6305b373757efbc
 SHA256: e3de38b355ad83f117426c08bcf4aa17328521be9549a57e2a0363afd3cf1ff6
 
 Package: butyokos-companion
@@ -295,6 +327,8 @@ Description: BütyökOS Companion
  workspace access for BütyökOS.
 Filename: pool/main/b/butyokos-companion/butyokos-companion_27-dev2+kernel3_amd64.deb
 Size: 1024426
+MD5sum: bc461dc9bfa0ebf852e1005f0e7e873e
+SHA1: 43d8dc70838deb16631ee01aa0fbb524e8835495
 SHA256: e10c745f14f9150a157ec7bb8def1e258bf9a165e2d6d451bb69ef7571173d22
 
 Package: butyokos-kernel-channel
@@ -308,6 +342,8 @@ Description: BütyökOS system kernel update channel policy
  Provides the shared APT channel policy and the Companion settings helper.
 Filename: pool/main/b/butyokos-kernel-channel/butyokos-kernel-channel_0.1.0-dev4_all.deb
 Size: 5120
+MD5sum: 24365e61e3e28e449a02b2f2aff871db
+SHA1: 95142c900c6b5f1e1ed40f30f1b90b292bed1a03
 SHA256: a11e9d2ab1b156f8c65c4ae692a383ae3037214141bf076cc8ef357bc430e02a
 
 Package: butyokos-paint-dev
@@ -323,6 +359,8 @@ Description: Bütyök Paint desktop launcher for the DEV service
  when a supported Chromium browser is installed.
 Filename: pool/main/b/butyokos-paint-dev/butyokos-paint-dev_0.1.0-dev4-size1-icon1_all.deb
 Size: 8844
+MD5sum: 86b5aa8a2444d6071ad65688785b3a06
+SHA1: e497ebc695392fadb5f4fcd3d82db85f5338e0c2
 SHA256: 9f09bbbf90f9505d7e24f1851ee65fcc22f51f37dc5f5d0fcb93444c3b0060fa
 
 Package: butyokos-browser-launcher-dev
@@ -333,6 +371,8 @@ Installed-Size: 78
 Depends: python3
 Filename: pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0-dev6-local1_all.deb
 Size: 8604
+MD5sum: e3619527c8d29513bfd5989edf1bc31f
+SHA1: 48bcf2d88283f9e80c0335876dbddcf586926951
 SHA256: 82deeb43f88db947ac1b4d257f553d27e9f5d414571bda077bd237c3f8104e99
 Section: web
 Priority: optional
@@ -347,6 +387,8 @@ Installed-Size: 73
 Depends: python3
 Filename: pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0-dev5-rollback1_all.deb
 Size: 7468
+MD5sum: 03c36ef4d90dfe771a77d0f638190312
+SHA1: 459caecf45d05c9744e001b1f95eb2fdfa43bd95
 SHA256: a0480722741227702ff86b328eaf3acc1d1271e2ede91c4a7ff9518d53acdc52
 Section: web
 Priority: optional
@@ -362,6 +404,8 @@ Depends: python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, py
 Recommends: python3-pyqt6.qtwebengine, python3-cairo, fuse3, python3-pyfuse3, python3-trio
 Filename: pool/main/b/butyokos-companion/butyokos-companion_27-dev2-kernel3-security1_amd64.deb
 Size: 1021756
+MD5sum: 4ac6ca9ebbf802cd4c3e469cd4419890
+SHA1: dc68f9f9b407a05c1ee50deb782bdb6dd03d0ce1
 SHA256: ce787fee07b2bed4b0315cdf3a4b74fa351cc8d40f7766c94d8b7f2b35b707cd
 Section: utils
 Priority: optional
@@ -377,6 +421,8 @@ Installed-Size: 1
 Depends: unattended-upgrades
 Filename: pool/main/b/butyokos-unattended-ubuntu-security/butyokos-unattended-ubuntu-security_0.1.0-dev1_all.deb
 Size: 1184
+MD5sum: aeb3a40c09b729907f1a087f25828a13
+SHA1: 8bb17399b2bdf548ae6350534b5ebe2b7407834a
 SHA256: 7075480a22f549405fc0b6ce31b33e2e9410156a2c9bcc903cd5a89e8a03257f
 Section: admin
 Priority: optional
@@ -398,6 +444,8 @@ Description: BütyökOS Companion
  workspace access for BütyökOS.
 Filename: pool/main/b/butyokos-companion/butyokos-companion_27-dev2-kernel3-security1-pin2-accountvoice2-check1_amd64.deb
 Size: 1027872
+MD5sum: fe164b7231a59aa4b45148509650205d
+SHA1: fcabe8c9972757266b423a0e2cfa5ce15efb3a7b
 SHA256: 4f408eb7f16267a8f57c463805b68e127f2b625d69849d5fa242790d210a1c2f
 
 Package: butyokos-companion
@@ -414,6 +462,8 @@ Description: BütyökOS Companion
  workspace access for BütyökOS.
 Filename: pool/main/b/butyokos-companion/butyokos-companion_27-dev2-kernel3-security1-pin2-accountvoice2_amd64.deb
 Size: 1027744
+MD5sum: 66028279796df28b28d1f6f42c1e86bf
+SHA1: 2fdf3b7b4408c1869d4a72d11006d129046d7f71
 SHA256: c28c924d8c139106a7ea997abeda01eb8aa6311530f963d9e7efac6d6af6d106
 
 Package: butyokos-companion
@@ -425,6 +475,8 @@ Depends: python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, py
 Recommends: python3-pyqt6.qtwebengine, python3-cairo, fuse3, python3-pyfuse3, python3-trio
 Filename: pool/main/b/butyokos-companion/butyokos-companion_27-dev2-kernel3-security1-pin2_amd64.deb
 Size: 1021780
+MD5sum: c08aa84ac94bfa30e5ec5f4ad648ab8d
+SHA1: d7e599ce815d179ed3a2e403ebbf4c30665102f1
 SHA256: 56a79ddddf5b489bc889d8d396cb2002ab6855689a8eba47a19c260b693217dd
 Section: utils
 Priority: optional
@@ -439,6 +491,8 @@ Maintainer: BütyökOS development <dev@butyokai.hu>
 Installed-Size: 5
 Filename: pool/main/b/butyokos-kernel-channel-dev-policy/butyokos-kernel-channel-dev-policy_0.1.0-dev1_all.deb
 Size: 1000
+MD5sum: 507b7bf5f43c28a8d8d77db5e0a07465
+SHA1: 785b3ecacfdab22515a7071f8a33ae6fc9ab65c6
 SHA256: 27b524d9ab7a0b7ebfd33f44613b8eeb7a1e9c749029e0d057d994424eeaa6a5
 Section: admin
 Priority: optional
@@ -452,6 +506,8 @@ Maintainer: BütyökOS
 Depends: python3 (>= 3.10), python3-dbus, python3-gi, polkitd, dbus, systemd
 Filename: pool/main/b/butyokos-kernel-channel/butyokos-kernel-channel_0.1.0-dev5_all.deb
 Size: 6180
+MD5sum: fcadc192e6e9ab6d71b17a9578649393
+SHA1: fb44d0beb5adab5a17d64e0e79414cefa13750c6
 SHA256: 072d9eb570970d59226376185f4a90232273fda68eb77d8b9d3e845e0ac7804e
 Section: admin
 Priority: optional
@@ -742,6 +798,8 @@ Description: BütyökOS desktop app window placement DEV pilot
  Plasma extension to remember normal size and position of BütyökOS app windows.
 Filename: pool/main/b/butyokos-window-placement-dev/butyokos-window-placement-dev_0.1.0~dev4+size1_all.deb
 Size: 5078
+MD5sum: 397d3c0f94fc1715b5b544ab0406166a
+SHA1: d1383a4d060bbca96e46156cdfd46e165d7a2c7d
 SHA256: 08fd37477a60e01eb3d59750b4f9eb5e25bb1b99d215128a812a3c80009e1f29
 
 Package: butyokos-browser-launcher-dev
@@ -757,6 +815,8 @@ Description: Butyok Browser launcher and native desktop identity
 Installed-Size: 71
 Filename: pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows19_all.deb
 Size: 25534
+MD5sum: be085643076ce51607baaa93139f96df
+SHA1: a421958ccf54ad7b92db9dcff9abbf96f0e52aa9
 SHA256: c29b00cffb9d4b4b49be57ec05ba6f49430997c43133c3fcdf5060ece04e1f02
 
 Package: butyokos-commander-dev
@@ -774,6 +834,8 @@ Description: Native two-pane Bütyök Commander DEV preview
  conflict handling and undo, Explorer layout, search and settings.
 Filename: pool/main/b/butyokos-commander-dev/butyokos-commander-dev_0.1.0~dev35_all.deb
 Size: 188352
+MD5sum: c5b566aab6f815fe48a9561d556b5259
+SHA1: 029fb4b10585df3dfb168e0159e376f6b6321b26
 SHA256: ebd140f2ca598537256a5ca3fd9e397bb7480a2550cbf736055f66fa1f61b87e
 
 Package: butyokos-commander-dev
@@ -791,6 +853,8 @@ Description: Native two-pane Bütyök Commander DEV preview
  conflict handling and undo, Explorer layout, search and settings.
 Filename: pool/main/b/butyokos-commander-dev/butyokos-commander-dev_0.1.0~dev36_all.deb
 Size: 188500
+MD5sum: 41656da58d499995e2654d3fdc70bf1e
+SHA1: d3fc2e66df0c1a16fb7738366ac7110bf0856cdb
 SHA256: 2fca8522dc27634a4fa104e125b641c535808ac2e13e5b697afaaae05c697460
 
 Package: butyokos-commander-dev
@@ -808,6 +872,8 @@ Description: Native two-pane Bütyök Commander DEV preview
  conflict handling and undo, Explorer layout, search and settings.
 Filename: pool/main/b/butyokos-commander-dev/butyokos-commander-dev_0.1.0~dev38_all.deb
 Size: 189838
+MD5sum: a61767d5e39babaacf3bad6bb22a0f85
+SHA1: 48f53abaac342f9748bcfb2a97f55aa837c8ed9a
 SHA256: b9b795e29b66cad6ca7a17a78f96a441905e554e30824d1f8b6e3519eaee31df
 
 Package: butyokos-commander-dev
@@ -825,6 +891,8 @@ Description: Native two-pane Bütyök Commander DEV preview
  conflict handling and undo, Explorer layout, search and settings.
 Filename: pool/main/b/butyokos-commander-dev/butyokos-commander-dev_0.1.0~dev40_all.deb
 Size: 197320
+MD5sum: 0b7dfd5dc697617506d85f84ffe79eda
+SHA1: 7a5b0b70f13b096913b3b30cea88af389134f000
 SHA256: 371f4c3cb7e68cf0e9852c1c3feebf7103639290b2baecc0c0dc4fe48aec30c4
 
 Package: butyokos-icon-themes
@@ -1656,6 +1724,8 @@ Description: Bütyök Naptár — natív Qt/Plasma naptárkliens
  Éjkék felület sötét és világos témában, agent API jóváhagyási kapuval.
 Filename: pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0~dev9_all.deb
 Size: 22326
+MD5sum: 340daca707af8d16eed0e86d67abab9e
+SHA1: 6193945885911b8b6a4a37814a14296c80774c21
 SHA256: 40e49923ee381163be3e5be9d830d9fe5dc49c43131bdacdddc6e1dc84df62d5
 
 Package: butyokos-chat-dev
@@ -1675,6 +1745,8 @@ Description: Native Bütyök Chat for Plasma (DEV)
  its active pairing to your own Bütyök DEV account.
 Filename: pool/main/b/butyokos-chat-dev/butyokos-chat-dev_0.1.0~dev14+voice2+volume1_amd64.deb
 Size: 65992
+MD5sum: c0d06c1df4ee6cd4653ba7e8e10091a4
+SHA1: e75714093166dfd2b845406604c8f7d69a01ed92
 SHA256: e97dfa59f671a1efcd1dc11a3b4f08cd2d4a4d12ded7b119694fe154360d0468
 
 Package: butyokos-cli
@@ -1691,6 +1763,8 @@ Description: ButyokOS terminal and interactive Bash companion (DEV)
  Terminal menu, local status and paired DEV chat for ButyokOS.
 Filename: pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.28+model8+osc7501_all.deb
 Size: 139688
+MD5sum: 10e3d67f77e1b19acfe77e4dfdea770e
+SHA1: e8f0bd38214d6abdf1df4e36b487da8a2500e82e
 SHA256: 85e2a8d9ee8dfe91105bf8ee2411cc5c69bed58ab09188069c0a7f2ee694018f
 
 Package: butyokos-commander-default
@@ -1710,6 +1784,8 @@ Description: Bütyök Commander alapértelmezett fájlkezelőként
  alapértelmezést.
 Filename: pool/main/b/butyokos-commander-default/butyokos-commander-default_0.1.0~dev3_all.deb
 Size: 3596
+MD5sum: 4dda7aa0f0b9e5fa09cc33c95cbd7a0a
+SHA1: caa63d91d26bb2cb057c667200061ac49d51d2b7
 SHA256: eceb8c46005c3a533fd740defe2b23cb13a36ccc5632212d38632c129e2ee298
 
 Package: butyokos-commander-dev
@@ -1732,6 +1808,8 @@ Description: Native two-pane Bütyök Commander DEV preview
  cleanly in any order relative to butyokos-icon-themes.
 Filename: pool/main/b/butyokos-commander-dev/butyokos-commander-dev_0.1.0~dev47_all.deb
 Size: 202634
+MD5sum: 87f147b9b660c8308bc207d56c47a6e0
+SHA1: b882d02d381bdab845fb718f47e152ea6a987162
 SHA256: 2a5c3c132ef9bdf09598f258a4525a562a51ff2eb861b6ae785db5001b444e9f
 
 Package: butyokos-commander-local-dev
@@ -1746,6 +1824,8 @@ Description: Native two-pane Bütyök Commander
  Distinct launcher and payload paths do not replace the paired Commander package.
 Filename: pool/main/b/butyokos-commander-local-dev/butyokos-commander-local-dev_0.1.0~dev2+icons1+size1+appstream1_all.deb
 Size: 27040
+MD5sum: b22758de6375ca5ca8f4d90928a0e406
+SHA1: 03756b76caacc07df47ef595a1f5aea4c138d251
 SHA256: 2fe42aa119a94f67af9bcbfa2d45401677389296d847210e7079c09a9a541490
 
 Package: butyokos-commander
@@ -1765,22 +1845,26 @@ Description: Bütyök Commander — kétpaneles fájlkezelő KParts-beágyazáss
  Baloo keresés.
 Filename: pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev28_amd64.deb
 Size: 487166
+MD5sum: ad62dbd752d111da9f03b8632c2fa397
+SHA1: 90dbc7413121b46e8677bfdbc38d9dbbc151fc4a
 SHA256: 72b234f5218c933958e3ec01ccf17f9de5c7dc227998548880551c8c2fe0596d
 
 Package: butyokos-companion
-Priority: optional
-Section: utils
-Installed-Size: 2029
-Maintainer: BütyökOS development <dev@butyokai.hu>
+Version: 27~dev3.7+plasma+scrollbar5+admin9+trayicon6+lockfix5+appstream2+floatfix1+themes1+scheme1
 Architecture: amd64
-Version: 27~dev3.7+plasma+scrollbar5+admin9+trayicon6+lockfix5+appstream2+floatfix1+themes1
-Depends: python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, dbus-user-session, butyokos-kernel-channel (= 0.1.0~dev6) | butyokos-kernel-channel (= 0.1.0~dev5) | butyokos-kernel-channel (= 0.1.0~dev4), butyokos-kernel-channel-dev-policy (= 0.1.0~dev1), butyokos-dev-kernel-source (= 0.1.0~dev1), butyokos-unattended-ubuntu-security (= 0.1.0~dev1), butyokos-plasma-dark-theme (= 0.1.0~dev1+pager1+size1+splash1+d01qa1), butyokos-icon-themes-appmarks-review (>= 1.0~dev3+laptop1), butyokos-plymouth-payload-dev (= 0.1.0~dev1), butyokos-ksplash-payload-dev (= 0.1.0~dev1), butyokos-plasma-splash-defaults (= 0.1.0~dev2), plasma-session-wayland (>= 4:6.6.7-0ubuntu0.1+butyokos3~tray1), kdialog, libglib2.0-bin, python3-cryptography, findutils, butyokos-plasma-desktopthemes (>= 0.1.0~dev1)
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Installed-Size: 2029
+Depends: python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, dbus-user-session, butyokos-kernel-channel (= 0.1.0~dev6) | butyokos-kernel-channel (= 0.1.0~dev5) | butyokos-kernel-channel (= 0.1.0~dev4), butyokos-kernel-channel-dev-policy (= 0.1.0~dev1), butyokos-dev-kernel-source (= 0.1.0~dev1), butyokos-unattended-ubuntu-security (= 0.1.0~dev1), butyokos-plasma-dark-theme (= 0.1.0~dev1+pager1+size1+splash1+d01qa1) | butyokos-plasma-dark-theme (= 0.1.0~dev1+pager1+size1+splash1+d01qa1+scheme1), butyokos-icon-themes-appmarks-review (>= 1.0~dev3+laptop1), butyokos-plymouth-payload-dev (= 0.1.0~dev1), butyokos-ksplash-payload-dev (= 0.1.0~dev1), butyokos-plasma-splash-defaults (= 0.1.0~dev2), plasma-session-wayland (>= 4:6.6.7-0ubuntu0.1+butyokos3~tray1), kdialog, libglib2.0-bin, python3-cryptography, findutils, butyokos-plasma-desktopthemes (>= 0.1.0~dev1)
+Section: utils
+Priority: optional
 Description: BütyökOS Companion
  The graphical Companion provides device pairing, account settings and
  workspace access for BütyökOS.
-Filename: pool/main/b/butyokos-companion/butyokos-companion_27~dev3.7+plasma+scrollbar5+admin9+trayicon6+lockfix5+appstream2+floatfix1+themes1_amd64.deb
-Size: 1156364
-SHA256: d845b0bf0f9d84d821ef8c3244d81689cabda6747e37123f1e9557c7dad19e9f
+Filename: pool/main/b/butyokos-companion/butyokos-companion_27~dev3.7+plasma+scrollbar5+admin9+trayicon6+lockfix5+appstream2+floatfix1+themes1+scheme1_amd64.deb
+Size: 1156414
+MD5sum: 0d681a4ca1041b32607dd7fce4c1dd71
+SHA1: 4863361aa5e5b439a8802645dfe32ae32a17df76
+SHA256: 6b083810707f3029835d49285216b61d8c06d78c2854a9dedc9d22414bf98802
 
 Package: butyokos-icon-sync
 Version: 0.1.0~dev5+dualtheme4
@@ -1798,6 +1882,8 @@ Description: BütyökOS icon-sync dual-theme icon generation
  pre-package per-user units to the packaged units.
 Filename: pool/main/b/butyokos-icon-sync/butyokos-icon-sync_0.1.0~dev5+dualtheme4_all.deb
 Size: 34568
+MD5sum: 62d463e76a2fe6ffda2036afe791cc12
+SHA1: 6e3edb00670028ce9fb76fa86b2bbbda66286cdd
 SHA256: 527d3151a77216818938aaf22d6faea22e7d3b0afbcdef93f1a460a82f45491d
 
 Package: butyokos-icon-themes
@@ -1880,6 +1966,8 @@ Description: ButyokOS desktop, application menu and status icons
  files; icon-themes is the canonical icon source.
 Filename: pool/main/b/butyokos-icon-themes/butyokos-icon-themes_1.0~dev27_all.deb
 Size: 938182
+MD5sum: 4182b2b4abc97182aad3bc7ae93d3cac
+SHA1: 3b350c8f192a5661090e348290576a712a61cdd3
 SHA256: a9969b303f1ab1879f08db9ca95e35d709a1c4b319214afe39d19fa4175036ff
 
 Package: butyokos-ksplash-payload-dev
@@ -1893,21 +1981,25 @@ Description: ButyokOS laptop Plasma splash private payload
  Private visual payload test; does not activate the theme.
 Filename: pool/main/b/butyokos-ksplash-payload-dev/butyokos-ksplash-payload-dev_0.1.0~dev1_all.deb
 Size: 10918
+MD5sum: 589e8abe3f633ff9962d71f1bcd0b6cd
+SHA1: b68df48ba2ff79fb1d193a85191f6203af17fcaa
 SHA256: 9870487e6cd366cbb8034736fcc2384335b2f8447de32478413b5d1b4c51e83e
 
 Package: butyokos-maps-dev
-Version: 0.1.0~dev5+size1+readability4+accuracy2+appstream2
-Installed-Size: 34
-Section: net
-Priority: optional
+Version: 0.1.0~dev5+size1+readability5+accuracy2+appstream2
 Architecture: all
 Maintainer: ButyokOS
+Installed-Size: 51
 Depends: xdg-utils
+Section: net
+Priority: optional
 Description: Bütyök Maps desktop launcher for the DEV service
  Opens the existing Bütyök Maps application in a dedicated Chromium app window.
-Filename: pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev5+size1+readability4+accuracy2+appstream2_all.deb
-Size: 12016
-SHA256: 244caeeb8eda1fb3e3b40891d191b03abee94bf851d995c3e2e1a647ca7376a7
+Filename: pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev5+size1+readability5+accuracy2+appstream2_all.deb
+Size: 12152
+MD5sum: 9fa63e627bd9283b8014a7dbc6c1fbbe
+SHA1: a0a09dab1bf9e366fb17a2367eb92de111778108
+SHA256: 93b3bb813277fb9916a0048e511b87b9fc338e424a28b334a00effb5f0cc5969
 
 Package: butyokos-notes-dev
 Version: 0.1.0~dev30
@@ -1917,6 +2009,8 @@ Depends: python3, python3-pyside6.qtwidgets | python3-pyside6
 Description: Natív Bütyök Notes kliens (DEV)
 Filename: pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev30_all.deb
 Size: 67742
+MD5sum: ea4579025eec129e803e9d57b1dee183
+SHA1: 0ba5dcad4beb1318ebabc8ee77b398a844ae05dd
 SHA256: c9b646803bbcbecd3946c8b5c6d93c943eabc6d56a2a08fadf1d36fb7dd09a5a
 
 Package: butyokos-paint-dev
@@ -1931,22 +2025,26 @@ Description: Bütyök Paint desktop launcher for the DEV service
  when a supported Chromium browser is installed.
 Filename: pool/main/b/butyokos-paint-dev/butyokos-paint-dev_0.1.0~dev5+appstream1_all.deb
 Size: 2724
+MD5sum: 0f90458bd3dcd2260ed4cf683879e956
+SHA1: 4c0e420e5c620a72170714741748f7ede690c134
 SHA256: 4aeb29d1cb8f847dd3644445afbb210f456b19dcf0a73d110c49da576cae8bb8
 
 Package: butyokos-plasma-dark-theme
-Version: 0.1.0~dev1+pager1+size1+splash1+d01qa1
+Version: 0.1.0~dev1+pager1+size1+splash1+d01qa1+scheme1
 Architecture: all
 Maintainer: BütyökOS development <dev@butyokai.hu>
-Installed-Size: 632
+Installed-Size: 628
 Depends: butyokos-kwin-defaults (>= 0.1.0~dev1), butyokos-plasma-pager-defaults (>= 0.1.0~dev1), butyokos-icon-themes (>= 1.0~dev3), butyokos-ksplash-payload-dev (= 0.1.0~dev1)
 Section: kde
 Priority: optional
 Description: BütyökOS dark Plasma theme and default desktop layout
  Includes the plasma layout and the laptop's application launcher icon.
  The design is installed system-wide with the normal Plasma package layout.
-Filename: pool/main/b/butyokos-plasma-dark-theme/butyokos-plasma-dark-theme_0.1.0~dev1+pager1+size1+splash1+d01qa1_all.deb
-Size: 626916
-SHA256: c4045a416336102ce0537ab2a4176865d34d9d4f9c50e38c6667a9fb4ba61260
+Filename: pool/main/b/butyokos-plasma-dark-theme/butyokos-plasma-dark-theme_0.1.0~dev1+pager1+size1+splash1+d01qa1+scheme1_all.deb
+Size: 627218
+MD5sum: 6dd5a89f766424604c602202fe5c2dbf
+SHA1: 993c372964b3ab4effcabc03cfe97d4a8046e6be
+SHA256: 3d1c0cfe70285d9fd17a4917277ba6aae288c14c81fbc1bf21b02f90c505a89f
 
 Package: butyokos-plasma-splash-defaults
 Version: 0.1.0~dev2
@@ -1957,6 +2055,8 @@ Depends: butyokos-ksplash-payload-dev (= 0.1.0~dev1), python3, libkf6config-bin,
 Description: Default Plasma splash for new ButyokOS profiles
 Filename: pool/main/b/butyokos-plasma-splash-defaults/butyokos-plasma-splash-defaults_0.1.0~dev2_all.deb
 Size: 2052
+MD5sum: 9987b49ef3b16bb01089e1e2f9dc8a47
+SHA1: 0822615020399efac757a714698e53670f0e11bb
 SHA256: ac72c7f295681eb4619d1d1ae45af37a066a238ee7fb5f57e19250c46208bab1
 
 Package: butyokos-player-dev
@@ -1973,6 +2073,8 @@ Description: Bütyök Player — natív Qt/Plasma média lejátszó
  YouTube/Videa online tartalmak, MPRIS és agent API.
 Filename: pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev11_all.deb
 Size: 161620
+MD5sum: 5608eae6eb642b4b3923fd9e5fb6605d
+SHA1: d1596f60ccf785aa4ce5689cc916d2880ecf6d57
 SHA256: fed225eaa8a888e06801fe00422f16cb948f51d179770933359b7eb02bfeaf54
 
 Package: butyokos-plymouth-payload-dev
@@ -1986,6 +2088,8 @@ Description: ButyokOS laptop boot splash private payload
  Private visual payload test; does not activate the theme.
 Filename: pool/main/b/butyokos-plymouth-payload-dev/butyokos-plymouth-payload-dev_0.1.0~dev1_all.deb
 Size: 71760
+MD5sum: 142dd0b89eea858f968e1e12937eadcd
+SHA1: ea1277fcc37384bca79646b2afb267cbec833743
 SHA256: 36737e2909ebd5b02df26960e0c3d238d3eab9754d46d876e0b923fe39a602ee
 
 Package: butyokos-plymouth-theme
@@ -2002,6 +2106,8 @@ Description: BütyökOS Plymouth boot splash theme
  selected theme (or kubuntu-logo) and rebuilds the initramfs.
 Filename: pool/main/b/butyokos-plymouth-theme/butyokos-plymouth-theme_0.1.0~dev2_all.deb
 Size: 8866
+MD5sum: db9488114de1221fb82b56dd5eaf4a64
+SHA1: 21dd5a1599bc5320105df0361c16955a038e95c7
 SHA256: fc84022153f55ff07b075f40be8949cba474d90b88b27aca29492b3f2bffebe4
 
 Package: butyokos-postit-widget
@@ -2018,6 +2124,8 @@ Description: Bütyök Post-it desktop widget for BütyökOS
  butyok-postit-ctl control/agent interface.
 Filename: pool/main/b/butyokos-postit-widget/butyokos-postit-widget_0.1.0~dev8_all.deb
 Size: 22038
+MD5sum: c362d1240a7a49c1bd01d38f8cc873be
+SHA1: 87a859d374c9fa9197c16f768ca7139a471b5f26
 SHA256: 8f8f81566440cc4c1d013c292eb6b2f42462dd716f1b678a5497aa4dcdf873e9
 
 Package: butyokos-reader-dev
@@ -2033,6 +2141,8 @@ Description: Bütyök Reader — natív olvasó kliens
  D-Bus agent-felület (org.butyokai.Reader).
 Filename: pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev6_amd64.deb
 Size: 53108
+MD5sum: 3aab2875a2cee53276549badf97479cd
+SHA1: 83822fe3da2f64538a614d376a927ae96f764da1
 SHA256: 8d45aa4c5e076018eef4bface75b915ecda19a024dc5e980a544ab17a92b7712
 
 Package: butyokos-session-screens
@@ -2070,6 +2180,8 @@ Description: BütyökOS session screens (logout dialog and lock screen)
  screens.
 Filename: pool/main/b/butyokos-session-screens/butyokos-session-screens_0.1.0~dev19_all.deb
 Size: 1447434
+MD5sum: e1a5fbf68a4751d557b238764d949ee1
+SHA1: be6f4392e52042bf58596d541956860c7957f6e6
 SHA256: a85aa366cd92d6fe081a32c708796a1649dcf7193db127fb4ac0ad028890a7aa
 
 Package: butyokos-splash-defaults
@@ -2088,6 +2200,8 @@ Description: BütyökOS system splash defaults
  butyokos-plasma-splash-defaults (/etc/xdg/ksplashrc).
 Filename: pool/main/b/butyokos-splash-defaults/butyokos-splash-defaults_0.1.0~dev3_all.deb
 Size: 331364
+MD5sum: 2cc4ab8e42e99896aee7464e96fcff39
+SHA1: a35fa7532a939e261c5c2a8dd5f59c6268408732
 SHA256: 090918c62ad64a004e02c99e55fc8dcfafa6bda496e21b347aa00cb98eb96358
 
 Package: butyokos-theme-offering
@@ -2115,6 +2229,8 @@ Description: BütyökOS theme offering without the Kubuntu stock themes
  again.  Moving a backup back restores the local copy.
 Filename: pool/main/b/butyokos-theme-offering/butyokos-theme-offering_0.1.0~dev2_all.deb
 Size: 5560
+MD5sum: d53914ed3cbbf8dcdb36a6552815df81
+SHA1: ccaaf18f7fadeff19a67bd13f75e29ca36ad7534
 SHA256: 499e3ee342b6860f89c7215571fbd111ef6345360549fa1dc0d82bafd70a17f1
 
 Package: butyokos-theme-previews
@@ -2131,6 +2247,8 @@ Description: BütyökOS témaválasztó előnézetek (Dark/Light)
  a stock előnézetet (rollback).
 Filename: pool/main/b/butyokos-theme-previews/butyokos-theme-previews_0.1.0~dev3_all.deb
 Size: 1098532
+MD5sum: 2175c2f45f14ce76496d0ea6ca0eea91
+SHA1: 34e59e8ca9ed14bf2c908891638396b5f243944b
 SHA256: 22884841972206711f5d4a928a90013806a6992259ac296a723b565618e28fee
 
 Package: butyokos-tv-dev
@@ -2145,6 +2263,8 @@ Description: Bütyök TV desktop launcher for the DEV service
  when a supported Chromium browser is installed.
 Filename: pool/main/b/butyokos-tv-dev/butyokos-tv-dev_0.1.0~dev5+appstream1_all.deb
 Size: 2416
+MD5sum: e4376c7bcbf987d575d31447311a9e85
+SHA1: fd3e5d619fa0cec83527efb4048ec047d96b9021
 SHA256: 17d83b24f6c0afd50627ff2987858157c3b920d75869841a8acf57857d579463
 
 Package: butyokos-kwin-defaults
@@ -2157,6 +2277,8 @@ Description: BütyökOS defaults for stock KWin window effects
  Provides two overridable KConfig defaults for the existing KWin effects.
 Filename: pool/main/b/butyokos-kwin-defaults/butyokos-kwin-defaults_0.1.0~dev1_all.deb
 Size: 896
+MD5sum: cc17aff60de73f6d695b8456739da0f1
+SHA1: c15ee55ed9fa850f5a4f8f694668db37982a66ea
 SHA256: bc752d9e19c422ee0ec4e6d2b2d9a906e1a5eba979c59caa5be5a4bb52569f68
 
 Package: butyokos-plasma-pager-defaults
@@ -2170,24 +2292,26 @@ Description: BütyökOS Plasma virtual desktop defaults
  to the clock on the former stock BütyökOS panel at the next Plasma login.
 Filename: pool/main/b/butyokos-plasma-pager-defaults/butyokos-plasma-pager-defaults_0.1.0~dev1_all.deb
 Size: 1840
+MD5sum: e881edb642c76162628c19d35616033b
+SHA1: d9046e9a1083bcc9ce24ea2644589ed0f8e5b2d6
 SHA256: f3aa09261fac0f822692060e4aa50b8e5a6ed0ccffedf2818f9f3027ea19bd24
 
 Package: butyokos-browser-launcher-dev
-Version: 0.1.0~dev7+windows23
+Version: 0.1.0~dev7+windows24
 Architecture: all
 Maintainer: ButyokOS DEV <dev@butyokai.hu>
-Installed-Size: 449
+Installed-Size: 451
 Depends: python3, butyokos-window-placement-dev (>= 0.1.0~dev4+size1)
 Recommends: butyokos-plasma-appearance-dev (>= 0.1.0~dev1)
-Filename: pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows23_all.deb
-Size: 390168
-MD5sum: 8575cb92306116e60b1025aefe9ecd29
-SHA1: 5c8e00b4eb77a93400a98d10fa54cb846402c21c
-SHA256: ea7e8ad884910e5cc4994eceb70f178e07508b2ca76b87fbeac6884e090bb0be
 Section: web
 Priority: optional
 Description: Butyok Browser launcher and native desktop identity
  Preserves the existing signed Chromium runtime and user profile.
+Filename: pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows24_all.deb
+Size: 390556
+MD5sum: 11c312d715bacc2df07b543f866d9c61
+SHA1: 2bf02555d27e5c765052f35f5fd78f7de98db42a
+SHA256: f5fb982c191a0cf4f75b858b93b8a294ea720078b4bf8c5aa5c47c654fdf3387
 
 Package: butyokos-calendar-dev
 Version: 0.1.0~dev13
@@ -2203,6 +2327,8 @@ Description: Bütyök Naptár — natív Qt/Plasma naptárkliens
  Éjkék felület sötét és világos témában, agent API jóváhagyási kapuval.
 Filename: pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0~dev13_all.deb
 Size: 23994
+MD5sum: 30b94cb37cd8e7dc3f2a60d8b4c15df4
+SHA1: 3133af4886c9bb5f3daced446d4e125de894aa24
 SHA256: b96aa01cdee6c55767e536e0cedbcf9cce475ab2cc91ab1e91680c64a4308b0c
 
 Package: butyokos-cli
@@ -2224,24 +2350,25 @@ Description: ButyokOS terminal and interactive Bash companion (DEV)
  Terminal menu, local status and paired DEV chat for ButyokOS.
 
 Package: butyokos-commander
-Version: 0.1.0~dev29
+Version: 0.1.0~dev30
 Architecture: amd64
-Maintainer: BütyökOS <dev@butyokai.hu>
-Installed-Size: 1968
+Maintainer: BütyökAI <dev@butyokai.hu>
+Installed-Size: 1443
 Depends: kio6, kwallet6, libc6 (>= 2.34), libkf6archive6 (>= 6.13.0), libkf6baloo6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6configwidgets6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6iconthemes6 (>= 6.0.0), libkf6kiocore6 (>= 6.0.0), libkf6kiofilewidgets6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.17.0), libkf6parts6 (>= 6.0.0), libkf6texteditor-bin (>= 6.0.0), libkf6texteditor6 (>= 6.0.0), libkf6wallet6 (>= 6.0.0), libkf6widgetsaddons6 (>= 6.0.0), libkf6xmlgui6 (>= 6.0.0), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.3.0), libqt6gui6 (>= 6.9.1), libqt6multimedia6 (>= 6.6.1), libqt6network6 (>= 6.7.2), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 9), kate, okular, konsole, kio-extras
-Recommends: calligra, gwenview
-Filename: pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev29_amd64.deb
-Size: 561166
-MD5sum: 8213b9e90e2af6f383cf941958561391
-SHA1: b568e8d99abe3a97cc0f4b28d7f0ae3ad04e34e0
-SHA256: f76daf808ea664a1946f1e9d25b04c7f1a2603a4912b466d05076412e45b20e7
+Recommends: calligrawords, calligrasheets, calligrastage
 Section: kde
 Priority: optional
-Homepage: https://github.com/darealgege/butyokos
-Description: Bütyök Commander — native KDE file manager with embedded document viewer
- Native C++/Qt6/KF6 file manager for BütyökOS: dual-pane browsing,
- KParts-based document viewing and editing, embedded terminal,
- archive browsing and agent API.
+Homepage: https://butyokai.hu
+Description: Bütyök Commander — kétpaneles fájlkezelő KParts-beágyazással
+ A BütyökOS natív fájlkezelője: kétpaneles Commander és Explorer mód,
+ animált dokumentumpanel KParts partokkal (Kate, Okular, Calligra,
+ Konsole), BütyökFS és Google Drive források, lemezhasználat-nézet,
+ Baloo keresés.
+Filename: pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev30_amd64.deb
+Size: 478276
+MD5sum: b06983978ab2ca4f15ea1969d2ae5bee
+SHA1: 11f0548444c9ff93a74d02e0673a3f2f4a3a79b2
+SHA256: 73be79b5c17e101f920a7eb3b141c459d7135eb613dc3bcacc0bb4b2756c15c1
 
 Package: butyokos-commander-dev
 Version: 0.1.0~dev48
@@ -2287,15 +2414,15 @@ Description: Native two-pane Bütyök Commander
  Distinct launcher and payload paths do not replace the paired Commander package.
 
 Package: butyokos-icon-themes
-Version: 1.0~dev30
+Version: 1.0~dev31
 Architecture: all
-Section: x11
-Priority: optional
 Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Installed-Size: 13474
 Recommends: breeze-icon-theme
 Conflicts: butyokos-discover-icons (<< 1.0~dev2)
 Replaces: butyokos-discover-icons (<< 1.0~dev2), butyokos-cli (<< 0.1.0~dev26.27+model8+osc7501), butyokos-icon-themes-appmarks-review (<< 1.0~dev5), butyokos-plasma-menu-icons, butyokos-commander-dev (<< 0.1.0~dev47), butyokos-maps-dev (<< 0.1.0~dev6)
-Installed-Size: 13471
+Section: x11
+Priority: optional
 Description: ButyokOS desktop, application menu and status icons
  Versioned light and dark theme artwork with Breeze fallback.
  Installs to the system icon directories only; per-user theme copies
@@ -2393,9 +2520,21 @@ Description: ButyokOS desktop, application menu and status icons
  branding/test_launcher_icons.py resolves every launcher
  application's Icon= against both themes. Payload otherwise
  identical to dev29.
-Filename: pool/main/b/butyokos-icon-themes/butyokos-icon-themes_1.0~dev30_all.deb
-Size: 942564
-SHA256: 0dfeea2aa923215f94c834a3c00d885696d51527370781801dcd93ff5b9cf507
+ dev31 (2026-12-19 distributor logo): the synthesized
+ DEP-11 operating-system component (hu.butyokai.butyokos,
+ epic 65) references the stock icon distributor-logo-butyokos,
+ which existed in neither theme. dev31 adds it as an Éjkék
+ places icon in both themes (companion cat head outline in the
+ house app-icon palette, generated by
+ branding/extend-dev31-icons.py with palette contrast guards).
+ Guard test branding/test_launcher_icons.py also resolves the
+ distributor logo against both themes. Payload otherwise
+ identical to dev30.
+Filename: pool/main/b/butyokos-icon-themes/butyokos-icon-themes_1.0~dev31_all.deb
+Size: 943108
+MD5sum: 71394cff7b19be111c0a39099f22fd3e
+SHA1: 7594dfc1fbe2c43406163d6aa5409dfa3b017db0
+SHA256: 7960b25aa98f2f87d3f006e39a536e770cf377c20d1009eeb2ec0914360a0086
 
 Package: butyokos-notes-dev
 Version: 0.1.0~dev31
@@ -2465,20 +2604,22 @@ Description: Bütyök Reader — natív olvasó kliens
  D-Bus agent-felület (org.butyokai.Reader).
 
 Package: butyokos-remote-dev
-Version: 0.1.0~dev9
+Version: 0.1.0~dev11
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 345
+Depends: python3, python3-pyqt6
 Section: utils
 Priority: optional
-Architecture: all
-Depends: python3, python3-pyqt6
-Maintainer: BütyökOS <dev@butyokai.hu>
-Installed-Size: 297
 Description: Bütyök remote desktop service (approval-gated)
  Device-side service for BütyökAI remote work: terminal channel and
  structured app tools behind a local approval gate with saved rules
  and a hash-chained audit log.
-Filename: pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev9_all.deb
-Size: 61198
-SHA256: eb58444525fe5e19106394f18b6e42666d54760e8e580ebd2428df3352e40c33
+Filename: pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev11_all.deb
+Size: 72826
+MD5sum: 5a5ae77a6fe9b758f0925d68bd25ae16
+SHA1: ac397a6406aa984f4c47f4045448f0b7715dfc40
+SHA256: 0cc8624cb7da5decd69b6e762490cc688a5672c78cd1ce4337cbcb5af32cc42d
 
 Package: butyokos-session-screens
 Version: 0.1.0~dev21
@@ -2516,6 +2657,8 @@ Description: BütyökOS session screens (logout dialog and lock screen)
  screens.
 Filename: pool/main/b/butyokos-session-screens/butyokos-session-screens_0.1.0~dev21_all.deb
 Size: 2574966
+MD5sum: 3102994ba56f81b359379a4576dfc8c5
+SHA1: 936a8e95675c94298e0a50b8c6e218da1368eae2
 SHA256: 97fb57a0293ea52a39dcd94dd90d7eb64d9b8501ed08b124ccc3088c19972504
 
 Package: butyokos-theme-offering
@@ -2549,6 +2692,8 @@ Description: BütyökOS theme offering without the Kubuntu stock themes
  again.  Moving a backup back restores the local copy.
 Filename: pool/main/b/butyokos-theme-offering/butyokos-theme-offering_0.1.0~dev5_all.deb
 Size: 6072
+MD5sum: c00464e28f67638b62783f13f42d45ee
+SHA1: 919496179dd681434a86b6769437ce2b46b828f1
 SHA256: 51d829b22534f018e70f3d48030ae862bfdfc60bdd20c997f6ac032822ee7ba6
 
 Package: butyokos-tv-dev
@@ -2569,18 +2714,21 @@ Description: Bütyök TV desktop launcher for the DEV service
  when a supported Chromium browser is installed.
 
 Package: butyokos-plasma-desktopthemes
-Version: 0.1.0~dev1
+Version: 0.1.0~dev4
+Architecture: all
+Maintainer: BütyökOS DEV <dev@butyokai.hu>
+Installed-Size: 52
+Depends: plasma-workspace (>= 4:6.0)
+Replaces: butyokos-plasma-appearance-dev (<< 0.1.0~dev3), butyokos-plasma-profile-defaults (<< 0.1.0~dev4)
 Section: kde
 Priority: optional
-Architecture: all
-Depends: plasma-workspace (>= 4:6.0)
-Installed-Size: 32
-Maintainer: BütyökOS DEV <dev@butyokai.hu>
 Description: BütyökOS Éjkék Plasma desktop themes
  butyokos-light and butyokos-dark Plasma desktop themes: Éjkék
  dialog/widget backgrounds plus a colors file mirroring the matching
  BütyökOS colour scheme, so Plasma theme colours and scheme text
  always pair readably (notifications, KRunner, Alt+Tab).
-Filename: pool/main/b/butyokos-plasma-desktopthemes/butyokos-plasma-desktopthemes_0.1.0~dev1_all.deb
-Size: 2140
-SHA256: 3586e2c6273e49998ca064f0802ad242b2230f9a82d1b8b99014fa519fee5d5d
+Filename: pool/main/b/butyokos-plasma-desktopthemes/butyokos-plasma-desktopthemes_0.1.0~dev4_all.deb
+Size: 2772
+MD5sum: 3a35cc033492ffec7678584f5f985360
+SHA1: 05f6a75e476e929ab20af4cb304eebb55102bee9
+SHA256: 434f351c4c01b323bb5b9bf8e7cb72ecebde5446713a9ecb9195773904bcb489
