@@ -48,15 +48,15 @@ Provides:
   binaries:
   - butyok-calendar
 Releases:
-- version: 0.1.0~dev12
+- version: 0.1.0~dev13
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0~dev12_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0~dev13_all.deb"
     checksum:
-      sha256: 3e2093cada0514be8050d0929784dc04c1cdd4d5b6f0e6c42ff251648c481ffd
+      sha256: b96aa01cdee6c55767e536e0cedbcf9cce475ab2cc91ab1e91680c64a4308b0c
     size:
-      download: 23890
+      download: 23994
       installed: 89088
 ---
 Type: desktop-application
@@ -760,6 +760,30 @@ Releases:
       download: 140154
       installed: 520192
 ---
+Type: operating-system
+ID: hu.butyokai.butyokos
+Name:
+  C: BütyökOS
+Summary:
+  C: Kubuntu-based system with an Éjkék interface and native BütyökAI integration
+  hu: Kubuntu alapú rendszer Éjkék felülettel és natív BütyökAI integrációval
+Description:
+  C: >-
+    <p>BütyökOS is a Kubuntu-based operating system with its own KDE Plasma look (Éjkék design) and native BütyökAI integration. System components and applications are delivered as signed APT updates.</p>
+  hu: >-
+    <p>A BütyökOS Kubuntu alapú operációs rendszer saját KDE Plasma megjelenéssel (Éjkék design) és natív BütyökAI integrációval. A rendszerkomponensek és alkalmazások aláírt APT-frissítésként érkeznek.</p>
+Icon:
+  stock: distributor-logo-butyokos
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+Releases:
+- version: 26.04
+  date: 2026-12-19
+  type: stable
+---
 Type: desktop-application
 ID: hu.butyokai.companion
 Package: butyokos-companion
@@ -800,16 +824,16 @@ Developer:
 ContentRating:
   oars-1.1: {}
 Releases:
-- version: 27~dev3.6+plasma+scrollbar5+admin9+trayicon6+lockfix5+appstream2
+- version: 27~dev3.7+plasma+scrollbar5+admin9+trayicon6+lockfix5+appstream2+floatfix1+themes1
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.6+plasma+scrollbar5+admin9+trayicon6+lockfix5+appstream2_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.7+plasma+scrollbar5+admin9+trayicon6+lockfix5+appstream2+floatfix1+themes1_amd64.deb"
     checksum:
-      sha256: 679d6885abeb032a2cfe4227603408e4d2d8252fbbdda2671eb7dccc0d7f5082
+      sha256: d845b0bf0f9d84d821ef8c3244d81689cabda6747e37123f1e9557c7dad19e9f
     size:
-      download: 1155388
+      download: 1156364
       installed: 2077696
 ---
 Type: desktop-application
@@ -859,14 +883,15 @@ Developer:
 ContentRating:
   oars-1.1: {}
 Releases:
-- version: 0.1.0~dev8
+- version: 0.1.0~dev9
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev8_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev9_all.deb"
     checksum:
-      sha256: d2a966ad654e7b48581a4ce8308adeb1c9ae118b01209b7f1c7017ae59aaed59
+      sha256: eb58444525fe5e19106394f18b6e42666d54760e8e580ebd2428df3352e40c33
     size:
-      download: 61150
+      download: 61198
+      installed: 304128
 - version: 0.1.0~dev3
   unix-timestamp: 1797379200
