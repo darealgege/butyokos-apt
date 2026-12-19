@@ -186,7 +186,6 @@ class DesktopOnlyTests(unittest.TestCase):
         self.assertIn("      download: 5000", doc)
 
 
-
 class OsComponentTests(unittest.TestCase):
     """Epic 65: synthesized operating-system (distro) component."""
 
