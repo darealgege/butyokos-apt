@@ -2171,3 +2171,390 @@ Description: BütyökOS Plasma virtual desktop defaults
 Filename: pool/main/b/butyokos-plasma-pager-defaults/butyokos-plasma-pager-defaults_0.1.0~dev1_all.deb
 Size: 1840
 SHA256: f3aa09261fac0f822692060e4aa50b8e5a6ed0ccffedf2818f9f3027ea19bd24
+
+Package: butyokos-browser-launcher-dev
+Version: 0.1.0~dev7+windows23
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Installed-Size: 449
+Depends: python3, butyokos-window-placement-dev (>= 0.1.0~dev4+size1)
+Recommends: butyokos-plasma-appearance-dev (>= 0.1.0~dev1)
+Filename: pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows23_all.deb
+Size: 390168
+MD5sum: 8575cb92306116e60b1025aefe9ecd29
+SHA1: 5c8e00b4eb77a93400a98d10fa54cb846402c21c
+SHA256: ea7e8ad884910e5cc4994eceb70f178e07508b2ca76b87fbeac6884e090bb0be
+Section: web
+Priority: optional
+Description: Butyok Browser launcher and native desktop identity
+ Preserves the existing signed Chromium runtime and user profile.
+
+Package: butyokos-calendar-dev
+Version: 0.1.0~dev12
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 87
+Depends: python3, python3-pyside6.qtwidgets, python3-pyside6.qtdbus
+Filename: pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0~dev12_all.deb
+Size: 23890
+MD5sum: 8bc1260b8594b08879e69cb7e7663817
+SHA1: 92179650f7667650f191721e459f143129d07a10
+SHA256: 3e2093cada0514be8050d0929784dc04c1cdd4d5b6f0e6c42ff251648c481ffd
+Section: office
+Priority: optional
+Description: Bütyök Naptár — natív Qt/Plasma naptárkliens
+ PySide6 alapú natív naptár: hónap/hét/nap nézet, eseményszerkesztés,
+ emlékeztetők, iCalendar tároló BütyökFS szinkronnal, CalDAV olvasás,
+ Éjkék felület sötét és világos témában, agent API jóváhagyási kapuval.
+
+Package: butyokos-cli
+Version: 0.1.0~dev26.32+model8+osc7501
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Installed-Size: 508
+Depends: bash, python3, python3-cryptography, findutils, python3-dbus, butyokos-companion, butyokos-fastfetch, apt, sudo, procps, pulseaudio-utils, whisper.cpp
+Recommends: bash-completion
+Suggests: konsole, whisper.cpp, ffmpeg, speech-dispatcher, python3-pil
+Filename: pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.32+model8+osc7501_all.deb
+Size: 140154
+MD5sum: 02f6b50667e429d426402215b7972b70
+SHA1: f783f8b02fb230ad081fce11f00d3d6b6a8599ef
+SHA256: 118fbc6080a41b4a248c265bbba0398ded1acd56b2757c5c8f7726cbb0f1323a
+Section: utils
+Priority: optional
+Description: ButyokOS terminal and interactive Bash companion (DEV)
+ Terminal menu, local status and paired DEV chat for ButyokOS.
+
+Package: butyokos-commander
+Version: 0.1.0~dev29
+Architecture: amd64
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 1968
+Depends: kio6, kwallet6, libc6 (>= 2.34), libkf6archive6 (>= 6.13.0), libkf6baloo6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6configwidgets6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6iconthemes6 (>= 6.0.0), libkf6kiocore6 (>= 6.0.0), libkf6kiofilewidgets6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.17.0), libkf6parts6 (>= 6.0.0), libkf6texteditor-bin (>= 6.0.0), libkf6texteditor6 (>= 6.0.0), libkf6wallet6 (>= 6.0.0), libkf6widgetsaddons6 (>= 6.0.0), libkf6xmlgui6 (>= 6.0.0), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.3.0), libqt6gui6 (>= 6.9.1), libqt6multimedia6 (>= 6.6.1), libqt6network6 (>= 6.7.2), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 9), kate, okular, konsole, kio-extras
+Recommends: calligra, gwenview
+Filename: pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev29_amd64.deb
+Size: 561166
+MD5sum: 8213b9e90e2af6f383cf941958561391
+SHA1: b568e8d99abe3a97cc0f4b28d7f0ae3ad04e34e0
+SHA256: f76daf808ea664a1946f1e9d25b04c7f1a2603a4912b466d05076412e45b20e7
+Section: kde
+Priority: optional
+Homepage: https://github.com/darealgege/butyokos
+Description: Bütyök Commander — native KDE file manager with embedded document viewer
+ Native C++/Qt6/KF6 file manager for BütyökOS: dual-pane browsing,
+ KParts-based document viewing and editing, embedded terminal,
+ archive browsing and agent API.
+
+Package: butyokos-commander-dev
+Version: 0.1.0~dev48
+Architecture: all
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Installed-Size: 983
+Depends: python3 (>= 3.10), python3-pyside6.qtwidgets, python3-pyside6.qtgui, python3-pyside6.qtcore, python3-pyside6.qtsvg, python3-pyside6.qtdbus, python3-pygments, python3-pyte, libglib2.0-bin
+Recommends: python3-pyside6.qtwebenginewidgets, python3-yaml, python3-dbus, mpv, ffmpegthumbnailer, butyokos-player-dev
+Filename: pool/main/b/butyokos-commander-dev/butyokos-commander-dev_0.1.0~dev48_all.deb
+Size: 202740
+MD5sum: eb38756acb69ffe7e93486fd5bec5a22
+SHA1: 1b26ec4c4c18c14fd8c45a0c8a94b000fed9c430
+SHA256: 3382934269b1ba0a6dd338e60955b0a306700ef9e5e5882e89ead6709b05243a
+Section: utils
+Priority: optional
+Description: Native two-pane Bütyök Commander DEV preview
+ Two-pane file manager for BütyökOS: local files, archives, paired
+ BütyökFS and Google Drive, embedded bush terminal, file previews,
+ disk-usage visualization, thumbnails, queued file operations with
+ conflict handling and undo, Explorer layout, search and settings.
+ dev48: Installed-Size metadata added (DEP-11 size reporting).
+ dev47: the ButyokOS-Dark/Light theme icons are shipped by
+ butyokos-icon-themes (canonical owner; dev46 also put the dark
+ drawing on the Light path). This package ships the hicolor icon
+ set and the bundled window-icon fallback only, so it installs
+ cleanly in any order relative to butyokos-icon-themes.
+
+Package: butyokos-commander-local-dev
+Version: 0.1.0~dev3+icons1+appstream1
+Architecture: all
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Installed-Size: 109
+Depends: python3 (>= 3.10), python3-pyqt6, python3-pyqt6.qtsvg, libglib2.0-bin
+Filename: pool/main/b/butyokos-commander-local-dev/butyokos-commander-local-dev_0.1.0~dev3+icons1+appstream1_all.deb
+Size: 27044
+MD5sum: 8ad23e3fc7f7f846b9db0ac6ba61926d
+SHA1: 59ec83f0c3cc6ad29c33650865cf720a70ac616a
+SHA256: 590bb50b49775f7f41b0814df4dee8577d96ddfc8a5835632bd16c338973d193
+Section: utils
+Priority: optional
+Description: Native two-pane Bütyök Commander
+ Local filesystem preview with no cloud or pairing in its application entry.
+ Distinct launcher and payload paths do not replace the paired Commander package.
+
+Package: butyokos-icon-themes
+Version: 1.0~dev28
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Recommends: breeze-icon-theme
+Conflicts: butyokos-discover-icons (<< 1.0~dev2)
+Replaces: butyokos-discover-icons (<< 1.0~dev2), butyokos-cli (<< 0.1.0~dev26.27+model8+osc7501), butyokos-icon-themes-appmarks-review (<< 1.0~dev5), butyokos-plasma-menu-icons, butyokos-commander-dev (<< 0.1.0~dev47), butyokos-maps-dev (<< 0.1.0~dev6)
+Filename: pool/main/b/butyokos-icon-themes/butyokos-icon-themes_1.0~dev28_all.deb
+Size: 938122
+MD5sum: 10df6bf30bcecf4565792aadbb06abb5
+SHA1: e26b15be98993f77c614a5bbe90eba1767c5e6e7
+SHA256: 336e98e7f9ccb2c1847f7c2788e97750523bd0488f3df64af0978c1efb1d6f65
+Section: x11
+Priority: optional
+Description: ButyokOS desktop, application menu and status icons
+ Versioned light and dark theme artwork with Breeze fallback.
+ Installs to the system icon directories only; per-user theme copies
+ are refreshed by the session icon-sync mechanism, not by this package.
+ dev16 (2026-12-17 uniformity audit round 2): light variants for
+ hu.butyokai.bush / hu.butyokai.Paint / hu.butyokai.Notes (Light was
+ the dark drawing), proper hu.butyokai.Calendar light variant plus
+ fixed sizes in both themes, firefox light variant, new jockey
+ (Additional Drivers) and preferences-desktop-emoticons pairs,
+ hu.butyokai.Kanban / org.kubuntu.manage-software /
+ butyokos-software-center theme names (desktop entries pointed at
+ absolute icon paths), tiled butyokos-kickoff / start-here /
+ start-here-kde pair for the Kickoff button. Every new pair measures
+ >= 3:1 contrast.
+ dev15: light variants for Commander/CommanderCpp/Maps/TV (were dark
+ drawings in the Light theme), hu.butyokai.Chat and
+ hu.butyokai.companion theme names (desktop Icon= names previously
+ unresolved in the themes), butyokfs-mancs in both themes (was
+ hicolor-only), and the hu.butyokai.Commander / hu.butyokai.Maps /
+ kubuntu-manage-software files missing from the dev14 package.
+ dev18 (2026-12-17 packaging normalization): directory modes fixed
+ to 755 (dev15-dev17 shipped 750, masked by dpkg keeping existing
+ directory modes); Replaces added for the file overlaps that forced
+ --force-overwrite on install: butyokos-cli bush icons (cli drops
+ them in dev26.27), butyokos-icon-themes-appmarks-review app marks
+ (absorbed in dev15), butyokos-plasma-menu-icons preferences set
+ (normalized here, incl. the frameless preferences-system pair).
+ Icon content is identical to dev17.
+ dev19 (2026-12-17 System Settings icon fix): preferences-system
+ and systemsettings now share one frameless six-tooth gear glyph in
+ both themes and every fixed size plus scalable. The previous
+ systemsettings drawing was a disc with eight detached rays and
+ read as a sun at taskbar sizes; the previous preferences-system
+ sliders diverged from it. Packaging normalization from dev18 is
+ unchanged.
+ dev20 (2026-12-17 Kickoff profile picture): butyokos-kickoff
+ is now the Butyok profile picture itself (512x512 source,
+ fixed sizes 16-64 plus scalable, identical in both themes),
+ replacing the dev16 tiled-cat drawing under that name. Kickoff
+ 6.6.7 does not render an absolute-path icon= value after a shell
+ reload, so profiles must use the theme name; the shipped
+ butyokos-kickoff-migrate user service rewrites missing or
+ absolute-path Kickoff icon settings to butyokos-kickoff at login
+ and never overwrites a manual theme-name choice. The theme
+ index gains the 64x64/apps directory the new fixed size needs.
+ dev21 (2026-12-17 taskbar optical-size normalization):
+ deframed glyphs kept their plate-inner size and read visibly
+ smaller than integral-form neighbours on the taskbar (Discord
+ 65%, Browser 63%, ChatGPT 65%, Kanban 66% of canvas vs bush 97%
+ and Commander 86%). Eighteen glyphs (Discord family, Browser
+ family, ChatGPT, Kanban, jockey, emoticons, mancs, kdeconnect,
+ multimedia-player, system monitor, ark, spectacle, Dolphin) are
+ scaled to the 88% taskbar band by viewBox rewrite in both
+ themes and every fixed size; glyph shapes are unchanged. The
+ light Dolphin folder becomes the Commander-family mid-teal
+ #2e7f96 (4.21:1 on the light panel) instead of the dark
+ #146277. Kickoff is untouched.
+ dev27 (2026-12-18 Commander dev46 Replaces extension):
+ Replaces butyokos-commander-dev bound extended from
+ (<< 0.1.0~dev45) to (<< 0.1.0~dev47): commander-dev dev46
+ (PR #164) still ships the two hu.butyokai.Commander scalable
+ icons that icon-themes owns. The Dark file is byte-identical;
+ the dev46 Light-path file carries the dark drawing, so the
+ icon-themes light variant is canonical and wins on install.
+ Icon content is byte-identical to dev26; only the control
+ Replaces bound and this note change. Installing commander-dev
+ dev46 after icon-themes still conflicts (dev46 declares no
+ Replaces) — the Commander package should drop the two icon
+ files; icon-themes is the canonical icon source.
+ dev28 (2026-12-18 dark camera-off contrast refinement):
+ the dark camera-off state slash renders below the 3:1
+ non-text floor at tray size (2.68:1 against its tile in the
+ section-18 VM trial; the tile outline at 9.72:1 carries the
+ shape). The slash lightens one step (#ff9f9b -> #ffb0ab,
+ vector 7.21:1 against the #173746 tile) and widens
+ 1.8 -> 2.2 so the rendered core survives antialiasing over
+ its tile-coloured halo (band median 4.85:1 at 20 px,
+ 5.59:1 at 22 px). Halo, tile outline, camera glyph, all
+ other states and the light theme are byte-identical to
+ dev27. Carries the dev27 Replaces bound.
+
+Package: butyokos-notes-dev
+Version: 0.1.0~dev31
+Architecture: all
+Maintainer: Muse (BütyökOS dev)
+Installed-Size: 290
+Depends: python3, python3-pyside6.qtwidgets | python3-pyside6
+Filename: pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev31_all.deb
+Size: 67758
+MD5sum: 2b2eee997d4bd8a392e2d5ba7e523005
+SHA1: dc9e0873ada3e40a43c9b5b4f728ebe7cfaa2b01
+SHA256: ce5d535b25e0edaf7f7845c3415361610069ea496c6bd4e27ccddc76a681802e
+Description: Natív Bütyök Notes kliens (DEV)
+
+Package: butyokos-paint-dev
+Version: 0.1.0~dev6+appstream1
+Architecture: all
+Maintainer: ButyokOS
+Installed-Size: 6
+Depends: xdg-utils
+Filename: pool/main/b/butyokos-paint-dev/butyokos-paint-dev_0.1.0~dev6+appstream1_all.deb
+Size: 2736
+MD5sum: 29cbdf46836ba61e4ebd50ef5d5fe171
+SHA1: 05289e70fb452ebf75f1a9e4d6926e228ce35914
+SHA256: 38abc12bc035ab834e0ccb814b1c84f9d4bf93f2eceee7a7315dac158af10197
+Section: graphics
+Priority: optional
+Description: Bütyök Paint desktop launcher for the DEV service
+ Opens the Bütyök Paint web editor in a dedicated browser app window
+ when a supported Chromium browser is installed.
+
+Package: butyokos-player-dev
+Version: 0.1.0~dev13
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 254
+Depends: python3, python3-pyside6.qtwidgets, python3-pyside6.qtdbus, mpv, yt-dlp, ffmpeg
+Recommends: python3-mutagen
+Filename: pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev13_all.deb
+Size: 161718
+MD5sum: be218028dcade1cc0d62415213e4dec7
+SHA1: 4d5381d808b20ec8dffce29a7aa72486eb253544
+SHA256: 23a54bf4c1fb8bb6ee7d8b04fff9215820de35afdd113b31e667c55ecae832ab
+Section: sound
+Priority: optional
+Description: Bütyök Player — natív Qt/Plasma média lejátszó
+ PySide6 + libmpv/mpv alapú natív lejátszó: mini/kompakt/nagy mód,
+ skinrendszer (Éjkék alap + Winamp .wsz / XMMS skinek), világrádió,
+ YouTube/Videa online tartalmak, MPRIS és agent API.
+
+Package: butyokos-reader-dev
+Version: 0.1.0~dev7
+Architecture: amd64
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 220
+Depends: libqt6core6t64, libqt6gui6, libqt6widgets6, libqt6dbus6, libkf6parts6, libkf6xmlgui6, libokular6core4, okular
+Filename: pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev7_amd64.deb
+Size: 59378
+MD5sum: 12818975fd740035966d75f0967000c6
+SHA1: 5b8b26c4f651016a90d7f1df3a8441cd45e3f38a
+SHA256: 2a80d761586f01b03ea575226ec2db5af2dcaacec627ff9c0adb96ced08d813a
+Section: office
+Priority: optional
+Description: Bütyök Reader — natív olvasó kliens
+ Qt6/KF6 natív olvasó az Okular KParts részre épülve: megnyitás,
+ lapozás, keresés, könyvjelzők, Éjkék téma sötétben és világosban,
+ D-Bus agent-felület (org.butyokai.Reader).
+
+Package: butyokos-remote-dev
+Version: 0.1.0~dev8
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Depends: python3, python3-pyqt6
+Filename: pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev8_all.deb
+Size: 61150
+MD5sum: 09b1c642c8ff750a4cd22a047b4978ba
+SHA1: 945a0c4f1f15a72a5a8f1160192a2a7682cce918
+SHA256: d2a966ad654e7b48581a4ce8308adeb1c9ae118b01209b7f1c7017ae59aaed59
+Section: utils
+Priority: optional
+Description: Bütyök remote desktop service (approval-gated)
+ Device-side service for BütyökAI remote work: terminal channel and
+ structured app tools behind a local approval gate with saved rules
+ and a hash-chained audit log.
+
+Package: butyokos-session-screens
+Version: 0.1.0~dev20
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Depends: plasma-workspace (>= 6.6), sddm-theme-breeze
+Recommends: butyokos-icon-themes, butyokos-plasma-dark-theme,
+ butyokos-plasma-appearance-dev
+Filename: pool/main/b/butyokos-session-screens/butyokos-session-screens_0.1.0~dev20_all.deb
+Size: 2575456
+MD5sum: d38466928bbd2561d427ce7fd9a48ece
+SHA1: 0c4d749cbfbed9aa550bae6db6dd425919ba3e8f
+SHA256: bb3b2e73b438e71c60eb7f7a2ce3fe34213b1a86012150d843bf5a8107f87a08
+Section: misc
+Priority: optional
+Description: BütyökOS session screens (logout dialog and lock screen)
+ Éjkék logout/shutdown confirmation dialog and lock screen for the
+ BütyökOS look-and-feel packages, in light and dark variants with
+ measured text contrast, plus the adaptive lockscreen shell package
+ selected through a KWin user-unit drop-in and the BütyökOS SDDM
+ greeter themes (light and dark), with the active greeter theme
+ following the system default colour scheme. Both greeter themes
+ show the BütyökOS wallpaper as their background (moderately
+ blurred, with baked soft readability bands behind the clock,
+ delegate and action-row zones) and carry the BütyökOS profile
+ picture as the default user face; new accounts receive the
+ same face through /etc/skel (diverting the stock Kubuntu skel
+ face, restored on removal), and a user's own picture always
+ takes precedence. The package also ships the
+ BütyökOS Plasma wallpaper packages (dark and light) referenced
+ by the look-and-feel defaults. The lock screen implements the
+ full kscreenlocker greeter contract (including suspend actions),
+ and a per-user login migration removes stale local look-and-feel
+ copies that would shadow the system logout, lock screen and
+ theme previews and points the lock-screen wallpaper at the
+ scheme-following dynamic wallpaper package (with backup; only
+ BütyökOS's own entries are migrated, user settings otherwise
+ untouched). Removing the package restores the stock Plasma
+ screens.
+
+Package: butyokos-theme-offering
+Version: 0.1.0~dev4
+Architecture: all
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Installed-Size: 20
+Depends: butyokos-session-screens (>= 0.1.0~dev19)
+Filename: pool/main/b/butyokos-theme-offering/butyokos-theme-offering_0.1.0~dev4_all.deb
+Size: 6064
+MD5sum: d2f49ba8654190b6dc8ad72b8ae2c722
+SHA1: 54088b2d9504367f8fc58f96c71568e8f9fe9fad
+SHA256: 1326c672696aaa1164f180f9bf54d7867548239d8ed35fb2fbe98ba28e25ec77
+Section: admin
+Priority: optional
+Description: BütyökOS theme offering without the Kubuntu stock themes
+ Hides the Kubuntu stock global themes (org.kubuntu.desktop and its
+ org.kubuntudark.desktop / org.kubuntulight.desktop variants), the
+ KubuntuLight colour scheme and the Kubuntu SDDM greeter themes
+ (kubuntu, kubuntu-light) from the BütyökOS theme selectors with
+ dpkg diversions, so the offering lists the BütyökOS Éjkék themes
+ and the KDE Breeze base themes.  The kubuntu-settings-desktop
+ package itself stays installed; removing this package restores
+ the stock offering.  The session-screens dependency guarantees
+ SDDM's active theme is a BütyökOS theme (selector oneshot), so a
+ diverted Kubuntu greeter metadata can never break the login
+ screen.
+ .
+ Also retires stale per-user copies of the BütyökOS global themes
+ that shadow the system themes: at graphical login a one-time,
+ marker-gated migration moves a local copy of a BütyökOS theme
+ (hu.butyokai.butyokos.*) whose version is not newer than the
+ system one into a timestamped backup under
+ ~/.local/share/butyokos/lnf-shadow-backup/, so previews, applied
+ defaults and the session screens come from the system theme
+ again.  Moving a backup back restores the local copy.
+
+Package: butyokos-tv-dev
+Version: 0.1.0~dev6+appstream1
+Architecture: all
+Maintainer: ButyokOS
+Installed-Size: 5
+Depends: xdg-utils
+Filename: pool/main/b/butyokos-tv-dev/butyokos-tv-dev_0.1.0~dev6+appstream1_all.deb
+Size: 2424
+MD5sum: 64204f3cea8064deff9ea952f516a0b2
+SHA1: 71a7057131dfa268d5a5b3bcf717d9a2fd7c613e
+SHA256: 09d7d158f605b1af0857cb4e99a44ebc509689327c05d095e47b53bce1237429
+Section: video
+Priority: optional
+Description: Bütyök TV desktop launcher for the DEV service
+ Opens the Bütyök TV player in a dedicated browser app window
+ when a supported Chromium browser is installed.
+

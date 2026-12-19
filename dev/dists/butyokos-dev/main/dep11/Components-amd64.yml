@@ -6,6 +6,7 @@ Origin: ButyokOS
 Type: desktop-application
 ID: hu.butyokai.Calendar
 Package: butyokos-calendar-dev
+ProjectLicense: LicenseRef-Proprietary
 Name:
   C: Bütyök Calendar
   en: Bütyök Calendar
@@ -47,11 +48,21 @@ Provides:
   binaries:
   - butyok-calendar
 Releases:
-- version: 0.1.0~dev9
+- version: 0.1.0~dev12
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0~dev12_all.deb"
+    checksum:
+      sha256: 3e2093cada0514be8050d0929784dc04c1cdd4d5b6f0e6c42ff251648c481ffd
+    size:
+      download: 23890
+      installed: 89088
 ---
 Type: desktop-application
 ID: hu.butyokai.Chat
 Package: butyokos-chat-dev
+ProjectLicense: LicenseRef-Proprietary
 Name:
   C: Bütyök Chat
   en: Bütyök Chat
@@ -93,10 +104,21 @@ Provides:
   - butyokos-chat
 Releases:
 - version: 0.1.0~dev14+voice2+volume1
+  artifacts:
+  - type: binary
+    platform: x86_64-linux-gnu
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-chat-dev/butyokos-chat-dev_0.1.0~dev14+voice2+volume1_amd64.deb"
+    checksum:
+      sha256: e97dfa59f671a1efcd1dc11a3b4f08cd2d4a4d12ded7b119694fe154360d0468
+    size:
+      download: 65992
+      installed: 339968
 ---
 Type: desktop-application
 ID: hu.butyokai.Commander
 Package: butyokos-commander-dev
+ProjectLicense: LicenseRef-Proprietary
 Name:
   C: Bütyök Commander
 Summary:
@@ -142,11 +164,21 @@ Provides:
   binaries:
   - butyokos-commander-dev
 Releases:
-- version: 0.1.0~dev47
+- version: 0.1.0~dev48
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander-dev/butyokos-commander-dev_0.1.0~dev48_all.deb"
+    checksum:
+      sha256: 3382934269b1ba0a6dd338e60955b0a306700ef9e5e5882e89ead6709b05243a
+    size:
+      download: 202740
+      installed: 1006592
 ---
 Type: desktop-application
 ID: hu.butyokai.CommanderCpp
 Package: butyokos-commander
+ProjectLicense: GPL-3.0-or-later
 Name:
   C: Bütyök Commander (C++)
   hu: Bütyök Commander (C++)
@@ -190,11 +222,24 @@ Provides:
   binaries:
   - butyok-commander
 Releases:
+- version: 0.1.0~dev29
+  artifacts:
+  - type: binary
+    platform: x86_64-linux-gnu
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev29_amd64.deb"
+    checksum:
+      sha256: f76daf808ea664a1946f1e9d25b04c7f1a2603a4912b466d05076412e45b20e7
+    size:
+      download: 561166
+      installed: 2015232
 - version: 0.1.0~dev18
+  unix-timestamp: 1797379200
 ---
 Type: desktop-application
 ID: hu.butyokai.CommanderLocal
 Package: butyokos-commander-local-dev
+ProjectLicense: LicenseRef-Proprietary
 Name:
   C: Bütyök Commander
   hu: Bütyök Commander
@@ -240,11 +285,21 @@ Provides:
   binaries:
   - butyokos-commander-local-dev
 Releases:
-- version: 0.1.0~dev2+icons1+size1+appstream1
+- version: 0.1.0~dev3+icons1+appstream1
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander-local-dev/butyokos-commander-local-dev_0.1.0~dev3+icons1+appstream1_all.deb"
+    checksum:
+      sha256: 590bb50b49775f7f41b0814df4dee8577d96ddfc8a5835632bd16c338973d193
+    size:
+      download: 27044
+      installed: 111616
 ---
 Type: desktop-application
 ID: hu.butyokai.Maps
 Package: butyokos-maps-dev
+ProjectLicense: LicenseRef-Proprietary
 Name:
   C: Bütyök Maps
 Summary:
@@ -295,10 +350,20 @@ Provides:
   - butyokos-maps
 Releases:
 - version: 0.1.0~dev5+size1+readability4+accuracy2+appstream2
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev5+size1+readability4+accuracy2+appstream2_all.deb"
+    checksum:
+      sha256: 244caeeb8eda1fb3e3b40891d191b03abee94bf851d995c3e2e1a647ca7376a7
+    size:
+      download: 12016
+      installed: 34816
 ---
 Type: desktop-application
 ID: hu.butyokai.Notes
 Package: butyokos-notes-dev
+ProjectLicense: LicenseRef-Proprietary
 Name:
   C: Bütyök Notes
 Summary:
@@ -337,11 +402,21 @@ Provides:
   binaries:
   - butyok-notes
 Releases:
-- version: 0.1.0~dev30
+- version: 0.1.0~dev31
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev31_all.deb"
+    checksum:
+      sha256: ce5d535b25e0edaf7f7845c3415361610069ea496c6bd4e27ccddc76a681802e
+    size:
+      download: 67758
+      installed: 296960
 ---
 Type: desktop-application
 ID: hu.butyokai.Paint
 Package: butyokos-paint-dev
+ProjectLicense: LicenseRef-Proprietary
 Name:
   C: Bütyök Paint
 Summary:
@@ -392,11 +467,21 @@ Provides:
   binaries:
   - butyokos-paint
 Releases:
-- version: 0.1.0~dev5+appstream1
+- version: 0.1.0~dev6+appstream1
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-paint-dev/butyokos-paint-dev_0.1.0~dev6+appstream1_all.deb"
+    checksum:
+      sha256: 38abc12bc035ab834e0ccb814b1c84f9d4bf93f2eceee7a7315dac158af10197
+    size:
+      download: 2736
+      installed: 6144
 ---
 Type: desktop-application
 ID: hu.butyokai.Player
 Package: butyokos-player-dev
+ProjectLicense: LicenseRef-Proprietary
 Name:
   C: Bütyök Player
   hu: Bütyök Lejátszó
@@ -436,11 +521,21 @@ Provides:
   binaries:
   - butyok-player
 Releases:
-- version: 0.1.0~dev11
+- version: 0.1.0~dev13
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev13_all.deb"
+    checksum:
+      sha256: 23a54bf4c1fb8bb6ee7d8b04fff9215820de35afdd113b31e667c55ecae832ab
+    size:
+      download: 161718
+      installed: 260096
 ---
 Type: desktop-application
 ID: hu.butyokai.Reader
 Package: butyokos-reader-dev
+ProjectLicense: GPL-2.0-or-later
 Name:
   C: Bütyök Reader
   hu: Bütyök Olvasó
@@ -477,11 +572,22 @@ Provides:
   binaries:
   - butyok-reader
 Releases:
-- version: 0.1.0~dev6
+- version: 0.1.0~dev7
+  artifacts:
+  - type: binary
+    platform: x86_64-linux-gnu
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev7_amd64.deb"
+    checksum:
+      sha256: 2a80d761586f01b03ea575226ec2db5af2dcaacec627ff9c0adb96ced08d813a
+    size:
+      download: 59378
+      installed: 225280
 ---
 Type: desktop-application
 ID: hu.butyokai.TV
 Package: butyokos-tv-dev
+ProjectLicense: LicenseRef-Proprietary
 Name:
   C: Bütyök TV
 Summary:
@@ -531,11 +637,21 @@ Provides:
   binaries:
   - butyokos-tv
 Releases:
-- version: 0.1.0~dev5+appstream1
+- version: 0.1.0~dev6+appstream1
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-tv-dev/butyokos-tv-dev_0.1.0~dev6+appstream1_all.deb"
+    checksum:
+      sha256: 09d7d158f605b1af0857cb4e99a44ebc509689327c05d095e47b53bce1237429
+    size:
+      download: 2424
+      installed: 5120
 ---
 Type: desktop-application
 ID: hu.butyokai.browser.dev
 Package: butyokos-browser-launcher-dev
+ProjectLicense: LicenseRef-Proprietary
 Name:
   C: Bütyök Browser
 Summary:
@@ -574,7 +690,16 @@ Provides:
   binaries:
   - butyok-browser
 Releases:
-- version: 0.1.0~dev7+windows22
+- version: 0.1.0~dev7+windows23
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows23_all.deb"
+    checksum:
+      sha256: ea7e8ad884910e5cc4994eceb70f178e07508b2ca76b87fbeac6884e090bb0be
+    size:
+      download: 390168
+      installed: 459776
 ---
 Type: desktop-application
 ID: hu.butyokai.bush
@@ -582,8 +707,13 @@ Package: butyokos-cli
 Name:
   C: Bütyök Shell
 Summary:
-  C: Run shell commands locally or ask Bütyök
-  hu: Parancsok helyben és beszélgetés Bütyökkel
+  C: AI terminal for BütyökOS
+  hu: AI-terminál a BütyökOS-hez
+Description:
+  C: >-
+    <p>Run shell commands locally or ask Bütyök: bush runs input as a command first and passes it to the AI only when it cannot, with model selection, approval-gated machine actions and an agent API.</p>
+  hu: >-
+    <p>Parancsok helyben és beszélgetés Bütyökkel: a bush a bemenetet először parancsként futtatja, és csak akkor adja át az AI-nak, ha nem tudja; modellválasztóval, jóváhagyás-kapus gépműveletekkel és agent API-val.</p>
 Categories:
 - System
 - TerminalEmulator
@@ -608,12 +738,32 @@ Icon:
   - name: hu.butyokai.bush.png
     width: 128
     height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - bush
 Releases:
-- version: 0.1.0~dev26.28+model8+osc7501
+- version: 0.1.0~dev26.32+model8+osc7501
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.32+model8+osc7501_all.deb"
+    checksum:
+      sha256: 118fbc6080a41b4a248c265bbba0398ded1acd56b2757c5c8f7726cbb0f1323a
+    size:
+      download: 140154
+      installed: 520192
 ---
 Type: desktop-application
 ID: hu.butyokai.companion
 Package: butyokos-companion
+ProjectLicense: LicenseRef-Proprietary
 Name:
   C: Bütyök Companion
 Summary:
@@ -651,3 +801,72 @@ ContentRating:
   oars-1.1: {}
 Releases:
 - version: 27~dev3.6+plasma+scrollbar5+admin9+trayicon6+lockfix5+appstream2
+  artifacts:
+  - type: binary
+    platform: x86_64-linux-gnu
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.6+plasma+scrollbar5+admin9+trayicon6+lockfix5+appstream2_amd64.deb"
+    checksum:
+      sha256: 679d6885abeb032a2cfe4227603408e4d2d8252fbbdda2671eb7dccc0d7f5082
+    size:
+      download: 1155388
+      installed: 2077696
+---
+Type: desktop-application
+ID: hu.butyokai.remote
+Package: butyokos-remote-dev
+ProjectLicense: LicenseRef-Proprietary
+Name:
+  C: Bütyök Remote Desktop
+  hu: Bütyök távoli munkaasztal
+Summary:
+  C: Approval-gated remote desktop service for BütyökAI
+  hu: Jóváhagyási kapuval védett távoli munkaasztal szolgáltatás a BütyökAI-hoz
+Description:
+  C: >-
+    <p>Device-side service that lets BütyökAI work on this machine through a terminal channel and structured app tools, always behind a local approval gate with a tamper-evident audit log.</p>
+  hu: >-
+    <p>Gépoldali szolgáltatás, amellyel a BütyökAI terminál-csatornán és strukturált eszközökön dolgozhat ezen a gépen, mindig helyi jóváhagyási kapu és hamisításbiztos auditnapló mögött.</p>
+Categories:
+- System
+- Security
+Keywords:
+  C:
+  - remote
+  - approval
+  hu:
+  - távoli
+  - jóváhagyás
+Launchable:
+  desktop-id:
+  - hu.butyokai.remote.card.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.remote.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.remote.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.remote.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökAI
+ContentRating:
+  oars-1.1: {}
+Releases:
+- version: 0.1.0~dev8
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev8_all.deb"
+    checksum:
+      sha256: d2a966ad654e7b48581a4ce8308adeb1c9ae118b01209b7f1c7017ae59aaed59
+    size:
+      download: 61150
+- version: 0.1.0~dev3
+  unix-timestamp: 1797379200
