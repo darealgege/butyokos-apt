@@ -824,17 +824,17 @@ Developer:
 ContentRating:
   oars-1.1: {}
 Releases:
-- version: 27~dev3.7+plasma+scrollbar5+admin9+trayicon6+lockfix5+appstream2+floatfix1+themes1+scheme1
+- version: 27~dev3.7+plasma+scrollbar5+admin10+trayicon6+lockfix5+appstream2+floatfix1+themes1+scheme1+heal1+fetchfix1+typefix1+idem1
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.7+plasma+scrollbar5+admin9+trayicon6+lockfix5+appstream2+floatfix1+themes1+scheme1_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.7+plasma+scrollbar5+admin10+trayicon6+lockfix5+appstream2+floatfix1+themes1+scheme1+heal1+fetchfix1+typefix1+idem1_amd64.deb"
     checksum:
-      sha256: 6b083810707f3029835d49285216b61d8c06d78c2854a9dedc9d22414bf98802
+      sha256: a2349e15c3034bc05c93a6003818763a2f9c4981b7f1560af6d0b59adf2c47a4
     size:
-      download: 1156414
-      installed: 2077696
+      download: 1162342
+      installed: 2079744
 ---
 Type: desktop-application
 ID: hu.butyokai.remote

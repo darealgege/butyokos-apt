@@ -787,20 +787,24 @@ Description: Bütyök Maps desktop launcher for the DEV service
  Opens the existing Bütyök Maps application in a dedicated Chromium app window.
 
 Package: butyokos-window-placement-dev
-Version: 0.1.0~dev4+size1
+Version: 0.1.0~dev6+paint2
 Section: kde
 Priority: optional
 Architecture: all
-Installed-Size: 28
+Installed-Size: 32
 Maintainer: ButyokOS
-Depends: kwin-wayland (>= 4:6.6~), qml6-module-qtcore, qml6-module-qtquick
+Depends: kwin-wayland (>= 4:6.6~), qml6-module-qtcore, qml6-module-qtquick, butyokos-plasma-profile-defaults (>= 0.1.0~dev4)
 Description: BütyökOS desktop app window placement DEV pilot
  Plasma extension to remember normal size and position of BütyökOS app windows.
-Filename: pool/main/b/butyokos-window-placement-dev/butyokos-window-placement-dev_0.1.0~dev4+size1_all.deb
-Size: 5078
-MD5sum: 397d3c0f94fc1715b5b544ab0406166a
-SHA1: d1383a4d060bbca96e46156cdfd46e165d7a2c7d
-SHA256: 08fd37477a60e01eb3d59750b4f9eb5e25bb1b99d215128a812a3c80009e1f29
+ The profile-defaults dependency is the candidate-7 pull-in trigger:
+ it brings the fresh-profile defaults layer (and its meta-dependencies)
+ onto machines that only run plain upgrades. No dependency cycle:
+ profile-defaults does not depend on this package.
+Filename: pool/main/b/butyokos-window-placement-dev/butyokos-window-placement-dev_0.1.0~dev6+paint2_all.deb
+Size: 6426
+MD5sum: ada363d18a8d516bdaed5027b4f6cdac
+SHA1: 14a518180ffca7e9d14a1ca8af10a3f4a072a5ad
+SHA256: 94dd4297a217283d2f9226f63c1e0632d40534865103936b2bc822f1630c55a4
 
 Package: butyokos-browser-launcher-dev
 Version: 0.1.0~dev7+windows19
@@ -1141,7 +1145,6 @@ MD5sum: 7da33f8f0d3d44f6484991b411142f9f
 SHA1: fa06960734866619768782b24a44897c196f9445
 SHA256: 1786f55240e8ad19054f2c1f13acb2f2a2b5f7baa6a299ef550017c734a254dd
 Description: Natív Bütyök Notes kliens (DEV)
-
 
 Package: butyokos-calendar-dev
 Architecture: all
@@ -1768,10 +1771,10 @@ SHA1: e8f0bd38214d6abdf1df4e36b487da8a2500e82e
 SHA256: 85e2a8d9ee8dfe91105bf8ee2411cc5c69bed58ab09188069c0a7f2ee694018f
 
 Package: butyokos-commander-default
-Version: 0.1.0~dev3
+Version: 0.1.0~dev4
 Architecture: all
 Maintainer: BütyökAI <dev@butyokai.hu>
-Installed-Size: 21
+Installed-Size: 22
 Depends: butyokos-commander
 Section: kde
 Priority: optional
@@ -1782,11 +1785,11 @@ Description: Bütyök Commander alapértelmezett fájlkezelőként
  org.freedesktop.FileManager1 D-Bus aktiválás átvétele. A Dolphin
  telepítve marad; a csomag eltávolítása visszaállítja a Dolphin
  alapértelmezést.
-Filename: pool/main/b/butyokos-commander-default/butyokos-commander-default_0.1.0~dev3_all.deb
-Size: 3596
-MD5sum: 4dda7aa0f0b9e5fa09cc33c95cbd7a0a
-SHA1: caa63d91d26bb2cb057c667200061ac49d51d2b7
-SHA256: eceb8c46005c3a533fd740defe2b23cb13a36ccc5632212d38632c129e2ee298
+Filename: pool/main/b/butyokos-commander-default/butyokos-commander-default_0.1.0~dev4_all.deb
+Size: 3890
+MD5sum: f2d42b8c2ecd340bbbce8603c6d3b4f6
+SHA1: 35566af6b59b3bd3efa0168438187055bbafeef8
+SHA256: 2edf0f2da076d0325f57b891ea57400a5a118cea5a4e32e89046d418e18d8419
 
 Package: butyokos-commander-dev
 Version: 0.1.0~dev47
@@ -1850,21 +1853,21 @@ SHA1: 90dbc7413121b46e8677bfdbc38d9dbbc151fc4a
 SHA256: 72b234f5218c933958e3ec01ccf17f9de5c7dc227998548880551c8c2fe0596d
 
 Package: butyokos-companion
-Version: 27~dev3.7+plasma+scrollbar5+admin9+trayicon6+lockfix5+appstream2+floatfix1+themes1+scheme1
-Architecture: amd64
-Maintainer: BütyökOS development <dev@butyokai.hu>
-Installed-Size: 2029
-Depends: python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, dbus-user-session, butyokos-kernel-channel (= 0.1.0~dev6) | butyokos-kernel-channel (= 0.1.0~dev5) | butyokos-kernel-channel (= 0.1.0~dev4), butyokos-kernel-channel-dev-policy (= 0.1.0~dev1), butyokos-dev-kernel-source (= 0.1.0~dev1), butyokos-unattended-ubuntu-security (= 0.1.0~dev1), butyokos-plasma-dark-theme (= 0.1.0~dev1+pager1+size1+splash1+d01qa1) | butyokos-plasma-dark-theme (= 0.1.0~dev1+pager1+size1+splash1+d01qa1+scheme1), butyokos-icon-themes-appmarks-review (>= 1.0~dev3+laptop1), butyokos-plymouth-payload-dev (= 0.1.0~dev1), butyokos-ksplash-payload-dev (= 0.1.0~dev1), butyokos-plasma-splash-defaults (= 0.1.0~dev2), plasma-session-wayland (>= 4:6.6.7-0ubuntu0.1+butyokos3~tray1), kdialog, libglib2.0-bin, python3-cryptography, findutils, butyokos-plasma-desktopthemes (>= 0.1.0~dev1)
-Section: utils
 Priority: optional
+Section: utils
+Installed-Size: 2031
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Architecture: amd64
+Version: 27~dev3.7+plasma+scrollbar5+admin10+trayicon6+lockfix5+appstream2+floatfix1+themes1+scheme1+heal1+fetchfix1+typefix1+idem1
+Depends: python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, dbus-user-session, butyokos-kernel-channel (= 0.1.0~dev6) | butyokos-kernel-channel (= 0.1.0~dev5) | butyokos-kernel-channel (= 0.1.0~dev4), butyokos-kernel-channel-dev-policy (= 0.1.0~dev1), butyokos-dev-kernel-source (= 0.1.0~dev1), butyokos-unattended-ubuntu-security (= 0.1.0~dev1), butyokos-plasma-dark-theme (= 0.1.0~dev1+pager1+size1+splash1+d01qa1) | butyokos-plasma-dark-theme (= 0.1.0~dev1+pager1+size1+splash1+d01qa1+scheme1), butyokos-icon-themes-appmarks-review (>= 1.0~dev3+laptop1), butyokos-plymouth-payload-dev (= 0.1.0~dev1), butyokos-ksplash-payload-dev (= 0.1.0~dev1), butyokos-plasma-splash-defaults (= 0.1.0~dev2), plasma-session-wayland (>= 4:6.6.7-0ubuntu0.1+butyokos3~tray1), kdialog, libglib2.0-bin, python3-cryptography, findutils, butyokos-plasma-desktopthemes (>= 0.1.0~dev1)
 Description: BütyökOS Companion
  The graphical Companion provides device pairing, account settings and
  workspace access for BütyökOS.
-Filename: pool/main/b/butyokos-companion/butyokos-companion_27~dev3.7+plasma+scrollbar5+admin9+trayicon6+lockfix5+appstream2+floatfix1+themes1+scheme1_amd64.deb
-Size: 1156414
-MD5sum: 0d681a4ca1041b32607dd7fce4c1dd71
-SHA1: 4863361aa5e5b439a8802645dfe32ae32a17df76
-SHA256: 6b083810707f3029835d49285216b61d8c06d78c2854a9dedc9d22414bf98802
+Filename: pool/main/b/butyokos-companion/butyokos-companion_27~dev3.7+plasma+scrollbar5+admin10+trayicon6+lockfix5+appstream2+floatfix1+themes1+scheme1+heal1+fetchfix1+typefix1+idem1_amd64.deb
+Size: 1162342
+MD5sum: 386377193cffe9c3c1bcf2591f1c9731
+SHA1: d97772032e40024643f3f374d6cd99644d6354fd
+SHA256: a2349e15c3034bc05c93a6003818763a2f9c4981b7f1560af6d0b59adf2c47a4
 
 Package: butyokos-icon-sync
 Version: 0.1.0~dev5+dualtheme4
@@ -2414,15 +2417,15 @@ Description: Native two-pane Bütyök Commander
  Distinct launcher and payload paths do not replace the paired Commander package.
 
 Package: butyokos-icon-themes
-Version: 1.0~dev31
+Version: 1.0~dev32
 Architecture: all
+Section: x11
+Priority: optional
 Maintainer: ButyokOS DEV <dev@butyokai.hu>
-Installed-Size: 13474
 Recommends: breeze-icon-theme
 Conflicts: butyokos-discover-icons (<< 1.0~dev2)
 Replaces: butyokos-discover-icons (<< 1.0~dev2), butyokos-cli (<< 0.1.0~dev26.27+model8+osc7501), butyokos-icon-themes-appmarks-review (<< 1.0~dev5), butyokos-plasma-menu-icons, butyokos-commander-dev (<< 0.1.0~dev47), butyokos-maps-dev (<< 0.1.0~dev6)
-Section: x11
-Priority: optional
+Installed-Size: 13475
 Description: ButyokOS desktop, application menu and status icons
  Versioned light and dark theme artwork with Breeze fallback.
  Installs to the system icon directories only; per-user theme copies
@@ -2530,11 +2533,25 @@ Description: ButyokOS desktop, application menu and status icons
  Guard test branding/test_launcher_icons.py also resolves the
  distributor logo against both themes. Payload otherwise
  identical to dev30.
-Filename: pool/main/b/butyokos-icon-themes/butyokos-icon-themes_1.0~dev31_all.deb
-Size: 943108
-MD5sum: 71394cff7b19be111c0a39099f22fd3e
-SHA1: 7594dfc1fbe2c43406163d6aa5409dfa3b017db0
-SHA256: 7960b25aa98f2f87d3f006e39a536e770cf377c20d1009eeb2ec0914360a0086
+ dev32 (2026-12-19 light camera-off contrast refinement):
+ epic 19 follow-up measurement on the dev31 payload closed the
+ dark section-18 residual (the dev28 slash renders 4.85:1 at
+ 20 px, 5.59:1 at 22 px; the dev27 slash reproduces 2.98:1 as
+ negative control) and found the mirror defect in the light
+ theme: the light camera-off slash renders 2.63:1 at 20 px
+ against its #e0f3f5 tile, below the 3:1 non-text floor. The
+ slash darkens one step (#a6312b -> #96281f, vector 6.99:1
+ against the tile) and widens 1.8 -> 2.2 so the rendered core
+ survives antialiasing over its tile-coloured halo (band
+ median 4.38:1 at 20 px, 5.25:1 at 22 px). Halo, tile
+ outline, camera glyph, all other states and the dark theme
+ are byte-identical to dev31. Carries the dev31 distributor
+ logo and the dev27 Replaces bound.
+Filename: pool/main/b/butyokos-icon-themes/butyokos-icon-themes_1.0~dev32_all.deb
+Size: 943376
+MD5sum: 1f8667aebb962cf1d2fea33562b47cc3
+SHA1: cf8947db01bf24f07bc3ffeac6d59719de577e62
+SHA256: ac52eb754860a11f074040df66a2ba04b8dd67755571825a4a5494f92df57ae4
 
 Package: butyokos-notes-dev
 Version: 0.1.0~dev31
@@ -2732,3 +2749,163 @@ Size: 2772
 MD5sum: 3a35cc033492ffec7678584f5f985360
 SHA1: 05f6a75e476e929ab20af4cb304eebb55102bee9
 SHA256: 434f351c4c01b323bb5b9bf8e7cb72ecebde5446713a9ecb9195773904bcb489
+
+Package: butyokos-plasma-menu-icons
+Priority: optional
+Section: kde
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Architecture: all
+Version: 0.1.0~dev2+laptop1
+Replaces: butyokos-icon-themes-extra-review (= 1.0~dev3)
+Depends: butyokos-icon-themes (>= 1.0~dev3)
+Description: Private laptop reference menu icons for #32
+Filename: pool/main/b/butyokos-plasma-menu-icons/butyokos-plasma-menu-icons_0.1.0~dev2+laptop1_all.deb
+Size: 7900
+MD5sum: a5fa13956a7e98e637ae53d93acaeb70
+SHA1: dfd282f14c52683d43318675faa01df17226ef2d
+SHA256: 1b80f2a684a9be28c70b8991dccf3aa4cd3e8701f0f14e2a47a5b6f694b53513
+
+Package: butyokos-plasma-profile-defaults
+Version: 0.1.0~dev4
+Architecture: all
+Maintainer: BütyökAI <dev@butyokai.hu>
+Installed-Size: 614
+Depends: libkf6config-bin, kwin-addons, kwin-decoration-oxygen, butyokos-plasma-dark-theme (>= 0.1.0~dev1+pager1+size1+splash1), butyokos-plasma-desktopthemes, butyokos-session-screens, butyokos-icon-themes, butyokos-plasma-splash-defaults, butyokos-commander-default, butyokos-icon-sync (>= 0.1.0~dev2), butyokos-plasma-menu-icons (>= 0.1.0~dev2), butyokos-sddm-avatar-defaults (>= 0.1.0~dev1+portraitqa3), butyokos-skel-avatar-defaults, butyokos-skel-desktop-defaults
+Section: kde
+Priority: optional
+Homepage: https://butyokai.hu
+Description: BütyökOS Plasma theme default for new profiles
+ Friss felhasználói profilok BütyökOS alapértelmezése APT-úton:
+ a Plasma env-szkript a BütyökOS réteget a Kubuntu alapréteg elé
+ fűzi (meglévő felhasználói választást nem ír felül), a réteg a
+ LookAndFeel csomagot, a színsémát és a terminált adja, a
+ kdedefaults ugyanabból a forrásból (defaults.conf) származik,
+ így az SDDM-témaválasztó és a friss profil összhangban van.
+ Meta-függőségei behúzzák a kész rendszer csomagjait
+ (session-screens, desktopthemes, icon-themes, splash,
+ commander-default), hogy friss profil mindkét gépen azonos
+ rendszert kapjon. A kézi kdedefaults/SDDM fájlokat mentéssel
+ veszi át.
+Filename: pool/main/b/butyokos-plasma-profile-defaults/butyokos-plasma-profile-defaults_0.1.0~dev4_all.deb
+Size: 35984
+MD5sum: 33ca82d045f9bcb136f50051b0602ef7
+SHA1: 10d0f525be706e37d8dbb0e23539c7e67ca1f8c2
+SHA256: d1d8cf72fc7da851fd1eca269805a7e84be97f1b3c9e6d139e3639f1f1b0862f
+
+Package: butyokos-sddm-avatar-defaults
+Priority: optional
+Section: x11
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Architecture: all
+Version: 0.1.0~dev1+portraitqa3+gold2
+Conffiles: 
+ /usr/share/sddm/themes/butyokos/faces/.face.icon bbf721455983bf8689a2dff7bd4d4329
+Description: Local-only ButyokOS fallback avatar packaging test
+ Packages only the existing SDDM theme fallback; no changes to user profiles.
+Filename: pool/main/b/butyokos-sddm-avatar-defaults/butyokos-sddm-avatar-defaults_0.1.0~dev1+portraitqa3+gold2_all.deb
+Size: 111060
+MD5sum: 08195b711c093aed9b5edf3170d1b5f1
+SHA1: c0836fee7054d994bff8de0c46fa4118c9556344
+SHA256: 956f4657bae1e9ae58244f217fdcd7f310d66a3f6d6714ce32da5170fdffcad7
+
+Package: butyokos-skel-avatar-defaults
+Maintainer: ButyokOS QA <dev@butyokai.hu>
+Architecture: all
+Version: 0.1.0~dev1+gold3
+Depends: kubuntu-settings-desktop, python3, python3-dbus
+Description: Set the ButyokOS avatar template for newly created accounts
+ Private VM trial. Migrates exact legacy artwork on login.
+Filename: pool/main/b/butyokos-skel-avatar-defaults/butyokos-skel-avatar-defaults_0.1.0~dev1+gold3_all.deb
+Size: 438594
+MD5sum: 58d26f309ef2702252f696abf37e044b
+SHA1: c0ffb3a5907b663e09c3ec04ebac52675d4d116c
+SHA256: 2436c5fbb1cc67eb97e1fcf3aa9ad24e8098dfa7b43bf47acdd14067b626e5a5
+
+Package: butyokos-skel-desktop-defaults
+Maintainer: BütyökOS QA
+Architecture: all
+Version: 0.1.0~dev1
+Depends: kubuntu-settings-desktop
+Description: Omit two stock desktop links in newly created homes
+ Existing desktop files and application launchers are not edited.
+Filename: pool/main/b/butyokos-skel-desktop-defaults/butyokos-skel-desktop-defaults_0.1.0~dev1_all.deb
+Size: 1554
+MD5sum: 7eb26134ab111965821ca526306288d4
+SHA1: 984778f891c70eef4c0d38d7b932bfcdf04c04a0
+SHA256: 9329b71b8cad03c72c3d417142eda3a68d5ea832e59dfaaf036be4ba25352aa3
+
+Package: plasma-session-wayland
+Source: plasma-workspace
+Version: 4:6.6.7-0ubuntu0.1+butyokos3~tray1+chatgptqa1
+Architecture: amd64
+Maintainer: Kubuntu Developers <kubuntu-devel@lists.ubuntu.com>
+Installed-Size: 188
+Depends: kwin-wayland (>= 4:6.4.0~), plasma-workspace (= 4:6.6.7-0ubuntu0.1+butyokos3~tray1+chatgptqa1)
+Breaks: plasma-workspace (<< 4:6.4.3), plasma-workspace-wayland
+Replaces: plasma-workspace (<< 4:6.4.3), plasma-workspace-wayland
+Section: kde
+Priority: optional
+Homepage: https://invent.kde.org/plasma/plasma-workspace
+Description: Plasma Workspace for KF6
+ Plasma Workspace for KF6. Workspaces provide
+ support for KDE Plasma Widgets, integrated search,
+ hardware management and a high degree of customizability.
+ .
+ This package contains the Wayland session files.
+ .
+ (Repackaged on Sat, 19 Dec 2026 21:18:39 +0100 by dpkg-repack.)
+Filename: pool/main/p/plasma-session-wayland/plasma-session-wayland_6.6.7-0ubuntu0.1+butyokos3~tray1+chatgptqa1_amd64.deb
+Size: 38788
+MD5sum: 362da4facdae12954f6828b63a49575d
+SHA1: f9b2dae7f0ec248f3ce5334aae23c76a799a384e
+SHA256: e15e648abf97ba176184174841c367e221a40c406caeba08c2727c6f51bf6b31
+
+Package: plasma-workspace-data
+Source: plasma-workspace
+Version: 4:6.6.7-0ubuntu0.1+butyokos3~tray1+chatgptqa1
+Architecture: all
+Maintainer: Kubuntu Developers <kubuntu-devel@lists.ubuntu.com>
+Installed-Size: 34223
+Breaks: breeze (<< 4:5.23.90~), plasma-desktop (<< 4:5.24.0~), plasma-desktop-data (<< 4:6.6.3~), plasma-workspace (<< 4:6.6.3~), xdg-desktop-portal-kde (<< 6.2.0~)
+Replaces: breeze (<< 4:5.23.90~), plasma-desktop (<< 4:5.24.0~), plasma-desktop-data (<< 4:6.3.90~), plasma-workspace (<< 4:6.6.3~), xdg-desktop-portal-kde (<< 6.2.0~)
+Section: kde
+Priority: optional
+Homepage: https://invent.kde.org/plasma/plasma-workspace
+Description: Plasma Workspace data files
+ Plasma Workspace is used as the base for Plasma Desktop, Mobile, and
+ Bigscreen. It contains shared KCM configuration screens, applets as
+ well as multiple libraries.
+ .
+ This contains the data files for Plasma Workspace.
+ .
+ (Repackaged on Sat, 19 Dec 2026 21:18:59 +0100 by dpkg-repack.)
+Filename: pool/main/p/plasma-workspace-data/plasma-workspace-data_6.6.7-0ubuntu0.1+butyokos3~tray1+chatgptqa1_all.deb
+Size: 16093210
+MD5sum: 22985c56c0ffb6b26f628cf6ef5d258d
+SHA1: a8027e108110b607f81b4f445ec45be054b7489e
+SHA256: a90cfcf11dbc0b4c584e3006ee8a9279eac70fe40c4a7eac4779fbe2d6fd2f71
+
+Package: plasma-workspace
+Version: 4:6.6.7-0ubuntu0.1+butyokos3~tray1+chatgptqa1
+Architecture: amd64
+Maintainer: Kubuntu Developers <kubuntu-devel@lists.ubuntu.com>
+Installed-Size: 25767
+Depends: default-dbus-session-bus | dbus-session-bus, frameworkintegration6, gdb, iso-codes, kactivitymanagerd (>= 6.2.90~), kded6, kglobalacceld (>= 6.2.90~), knighttime (>= 6.5.0~), kwin-common (>= 4:6.2.90~), kwin-wayland (>= 4:6.2.90~), libgeoclue-2-0, libkf6config-bin, libqt6wlshellintegration6, milou (>= 4:6.2.90~), plasma-desktoptheme, plasma-integration (>= 6.2.90~), plasma-workspace-data (>= 4:6.6.7-0ubuntu0.1+butyokos3~tray1+chatgptqa1), python3:any, qdbus-qt6, qml6-module-org-kde-activities, qml6-module-org-kde-breeze, qml6-module-org-kde-config, qml6-module-org-kde-coreaddons, qml6-module-org-kde-draganddrop, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kholidays, qml6-module-org-kde-kirigami, qml6-module-org-kde-kirigamiaddons-components, qml6-module-org-kde-kitemmodels, qml6-module-org-kde-kquickcontrols, qml6-module-org-kde-kquickcontrolsaddons, qml6-module-org-kde-ksvg, qml6-module-org-kde-ksysguard, qml6-module-org-kde-kwindowsystem, qml6-module-org-kde-newstuff, qml6-module-org-kde-notifications, qml6-module-org-kde-pipewire, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-prison, qml6-module-org-kde-quickcharts, qml6-module-org-kde-userfeedback, qml6-module-qt5compat-graphicaleffects, qml6-module-qtcore, qml6-module-qtlocation, qml6-module-qtpositioning, qml6-module-qtqml, qml6-module-qtqml-models, qml6-module-qtqml-workerscript, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-dialogs, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-templates, qml6-module-qtquick-virtualkeyboard, qml6-module-qtquick-window, qt6-base-dev-tools, qt6-location-plugins, qt6-svg-plugins, qt6-wayland, udisks2, x11-utils, x11-xserver-utils, kio6, kwallet6, libappstreamqt3 (>= 1.1.2), libbatterycontrol6 (>= 4:6.6.7), libc6 (>= 2.38), libcanberra0 (>= 0.2), libcrypt1 (>= 1:4.1.0), libdbus-1-3 (>= 1.10), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.2.1), libgcc-s1 (>= 3.0), libice6 (>= 1:1.0.0), libicu78 (>= 78.1-1~), libkexiv2qt6-0 (>= 24.05.1), libkf6archive6 (>= 6.22.0~), libkf6authcore6 (>= 6.22.0~), libkf6baloo6 (>= 6.22.0~), libkf6bookmarks6 (>= 6.0.0), libkf6calendarevents6 (>= 6.22.0~), libkf6colorscheme6 (>= 6.20.0), libkf6completion6 (>= 6.0.0), libkf6configcore6 (>= 6.16.0), libkf6configgui6 (>= 6.3.0), libkf6configqml6 (>= 6.0.0), libkf6configwidgets6 (>= 6.0.0), libkf6coreaddons6 (>= 6.22.0~), libkf6crash6 (>= 6.22.0~), libkf6dbusaddons6 (>= 6.22.0~), libkf6globalaccel6 (>= 6.22.0~), libkf6guiaddons6 (>= 6.22.0~), libkf6holidays6 (>= 6.22.0~), libkf6i18n6 (>= 6.22.0~), libkf6i18nlocaledata6 (>= 6.22.0~), libkf6iconthemes6 (>= 6.22.0~), libkf6idletime6 (>= 6.22.0~), libkf6jobwidgets6 (>= 6.0.0), libkf6kcmutils6 (>= 6.22.0~), libkf6kcmutilscore6 (>= 6.22.0~), libkf6kcmutilsquick6 (>= 6.22.0~), libkf6kiocore6 (>= 6.22.0~), libkf6kiofilewidgets6 (>= 6.22.0~), libkf6kiogui6 (>= 6.22.0~), libkf6kiowidgets6 (>= 6.22.0~), libkf6networkmanagerqt6 (>= 6.22.0~), libkf6newstuffcore6 (>= 6.22.0~), libkf6newstuffwidgets6 (>= 6.22.0~), libkf6notifications6 (>= 6.22.0~), libkf6package6 (>= 6.22.0~), libkf6parts6 (>= 6.22.0~), libkf6runner6 (>= 6.22.0~), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6solid6 (>= 6.11.0), libkf6statusnotifieritem6 (>= 6.22.0~), libkf6svg6 (>= 6.22.0~), libkf6texteditor-bin (>= 6.22.0~), libkf6texteditor6 (>= 6.22.0~), libkf6textwidgets6 (>= 6.22.0~), libkf6userfeedbackcore6 (>= 6.22.0~), libkf6wallet6 (>= 6.22.0~), libkf6widgetsaddons6 (>= 6.0.0), libkf6windowsystem6 (>= 6.19.0), libkf6xmlgui6 (>= 6.0.0), libkfontinst6 (>= 4:6.6.7), libkfontinstui6 (>= 4:6.6.7), libklipper6 (>= 4:6.4.90), libklookandfeel6 (>= 4:6.6.0), libkmpris6 (>= 4:6.6.7), libknighttime0 (>= 6.6.5~), libkscreenlocker6 (>= 6.6.5~), libksysguardsensorfaces2 (>= 4:6.6.7~), libkwaylandclient6 (>= 4:6.6.4~), libkworkspace6-6 (>= 4:6.1.0), liblayershellqtinterface6 (>= 6.6.4~), libnotificationmanager1 (>= 4:6.1.0), libplasma7 (>= 6.6.7~), libplasmaactivities7 (>= 6.6.4~), libplasmaactivitiesstats1 (>= 6.6.4~), libplasmaquick7 (>= 6.6.7~), libpolkit-qt6-1-1 (>= 0.200.0), libprocesscore10 (>= 4:6.6.7~), libqalculate23 (>= 5.9.0), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.10.0~), libqt6gui6 (>= 6.10.0~), libqt6network6 (>= 6.10.0~), libqt6positioning6 (>= 6.10.0~), libqt6printsupport6 (>= 6.10.0~), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.10.0~), libqt6sql6 (>= 6.10.0~), libqt6svg6 (>= 6.10.0~), libqt6waylandclient6 (>= 6.10.2), libqt6widgets6 (>= 6.10.0~), libqt6xml6 (>= 6.10.0~), libsm6 (>= 2:1.2.6), libstdc++6 (>= 13.1), libsystemd0, libtaskmanager6 (>= 4:6.6.0), libudev1 (>= 183), libwayland-client0 (>= 1.20.0), libx11-6, libxcb-composite0, libxcb-cursor0 (>= 0.0.99), libxcb-damage0, libxcb-image0 (>= 0.2), libxcb-shape0, libxcb-util1 (>= 0.4.0), libxcb1 (>= 1.6), libxcursor1 (>> 1.1.2), libxfixes3, libxft2 (>> 2.1.1), libxtst6 (>= 2:1.2.5), qt6-base-private-abi (= 6.10.2), qt6-declarative-private-abi (= 6.10.2), zlib1g (>= 1:1.1.4)
+Recommends: appmenu-gtk3-module, kde-cli-tools (>= 4:6.2.90~), kio-extras, kio-fuse, ksystemstats (>= 6.2.90~), plasma-session-wayland, powerdevil (>= 4:6.2.90~), systemsettings
+Breaks: breeze (<< 4:5.23.90~), plasma-desktop (<< 4:6.3.90~), plasma-desktop-data (<< 4:5.22.90~), plasma-workspace-data (<< 4:6.6.3~), plasma-workspace-wayland
+Replaces: breeze (<< 4:5.23.90~), plasma-desktop (<< 4:6.3.90~), plasma-desktop-data (<< 4:5.22.90~), plasma-workspace-data (<< 4:6.6.3~), plasma-workspace-wayland
+Provides: notification-daemon, x-session-manager
+Section: kde
+Priority: optional
+Homepage: https://invent.kde.org/plasma/plasma-workspace
+Description: Plasma Workspace for KF6
+ Plasma Workspace for KF6. Workspaces provide
+ support for KDE Plasma Widgets, integrated search,
+ hardware management and a high degree of customizability.
+ .
+ (Repackaged on Sat, 19 Dec 2026 21:18:25 +0100 by dpkg-repack.)
+Filename: pool/main/p/plasma-workspace/plasma-workspace_6.6.7-0ubuntu0.1+butyokos3~tray1+chatgptqa1_amd64.deb
+Size: 15607244
+MD5sum: 07807614cb7f049040537a7de50f3b79
+SHA1: 07a46d4267cc3f99af8d6efeb079768d8af33f51
+SHA256: 46d5150b4cd00c3d4d4de474bc81ea147b217cf7600d11e2e4ae675732e48a2b
