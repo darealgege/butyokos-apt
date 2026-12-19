@@ -522,6 +522,68 @@ def build_component(meta_xml, desktop, package, stanza, icon_dirs,
     return "\n".join(lines), pngs, cid
 
 
+# ------------------------------------------------------- distro component
+# PackageKit looks up an operating-system component whose ID matches
+# the distro ("No distro component found for hu.butyokai.butyokos"
+# without it; the Discover error page then links bug reports to the
+# Ubuntu launchpad). No package ships this metainfo, so the catalog
+# synthesizes it — the same pattern as the Origin header and the
+# minimal components for metainfo-less packages. Content mirrors
+# hu.butyokai.butyokos.metainfo.xml (epic 65); keep the two in sync.
+OS_ID = "hu.butyokai.butyokos"
+OS_NAME = {"C": "BütyökOS"}
+OS_SUMMARY = {
+    "C": "Kubuntu-based system with an Éjkék interface and native "
+         "BütyökAI integration",
+    "hu": "Kubuntu alapú rendszer Éjkék felülettel és natív BütyökAI "
+          "integrációval",
+}
+OS_DESCRIPTION = {
+    "C": ["BütyökOS is a Kubuntu-based operating system with its own "
+          "KDE Plasma look (Éjkék design) and native BütyökAI "
+          "integration. System components and applications are "
+          "delivered as signed APT updates."],
+    "hu": ["A BütyökOS Kubuntu alapú operációs rendszer saját KDE "
+           "Plasma megjelenéssel (Éjkék design) és natív BütyökAI "
+           "integrációval. A rendszerkomponensek és alkalmazások "
+           "aláírt APT-frissítésként érkeznek."],
+}
+# (version, date) — version MUST match /etc/os-release VERSION_ID on
+# the target systems (VM-verified 2026-12-19: VERSION_ID="26.04",
+# ID=butyokos); PackageKit compares it for upgrade detection.
+OS_RELEASES = [("26.04", "2026-12-19")]
+
+
+def build_os_component():
+    """Return the synthesized operating-system DEP-11 document.
+
+    No Package line and no stanza artifact: the OS component does
+    not belong to a single DEB. The stock icon
+    distributor-logo-butyokos ships with icon-themes dev31.
+    """
+    lines = ["Type: operating-system", f"ID: {OS_ID}"]
+    emit_localized(lines, "Name", OS_NAME)
+    emit_localized(lines, "Summary", OS_SUMMARY)
+    lines.append("Description:")
+    for lang in ["C"] + sorted(k for k in OS_DESCRIPTION if k != "C"):
+        lines.append(f"  {lang}: >-")
+        for para in OS_DESCRIPTION[lang]:
+            lines.append(f"    <p>{para}</p>")
+    lines.append("Icon:")
+    lines.append("  stock: distributor-logo-butyokos")
+    lines.append("Url:")
+    lines.append(f"  homepage: {yq('https://butyokai.hu')}")
+    lines.append("Developer:")
+    lines.append("  name:")
+    lines.append(f"    C: {yq('BütyökOS')}")
+    lines.append("Releases:")
+    for version, date in OS_RELEASES:
+        lines.append(f"- version: {yq(version)}")
+        lines.append(f"  date: {yq(date)}")
+        lines.append("  type: stable")
+    return "\n".join(lines)
+
+
 # ---------------------------------------------------------------- Release
 def update_release(release_path, dist_dir, files):
     """Refresh hash entries for dep11 files; keep everything else intact.
@@ -658,6 +720,9 @@ def main():
                         icons[size][f"{cid}.png"] = data
                     coverage.append((name, stanza["Version"], cid,
                                      "desktop-only"))
+
+    docs.append((OS_ID, build_os_component()))
+    coverage.append(("(synthesized)", "-", OS_ID, "operating-system"))
 
     header = "---\nFile: DEP-11\nVersion: '1.0'\n" f"Origin: {ORIGIN}\n"
     docs.sort(key=lambda d: d[0])
