@@ -186,5 +186,32 @@ class DesktopOnlyTests(unittest.TestCase):
         self.assertIn("      download: 5000", doc)
 
 
+class OsComponentTests(unittest.TestCase):
+    """Epic 65: synthesized operating-system (distro) component."""
+
+    def test_type_and_id(self):
+        doc = gen.build_os_component()
+        self.assertIn("Type: operating-system", doc)
+        self.assertIn(f"ID: {gen.OS_ID}", doc)
+
+    def test_no_package_or_artifact(self):
+        doc = gen.build_os_component()
+        self.assertNotIn("\nPackage:", doc)
+        self.assertNotIn("artifacts:", doc)
+
+    def test_release_matches_os_releases(self):
+        doc = gen.build_os_component()
+        version, date = gen.OS_RELEASES[0]
+        self.assertIn(f"- version: {version}", doc)
+        self.assertIn(f"  date: {date}", doc)
+        self.assertIn("  type: stable", doc)
+
+    def test_localized_summary_and_stock_icon(self):
+        doc = gen.build_os_component()
+        self.assertIn("Summary:", doc)
+        self.assertIn("Kubuntu alapú rendszer", doc)
+        self.assertIn("  stock: distributor-logo-butyokos", doc)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
