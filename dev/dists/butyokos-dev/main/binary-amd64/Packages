@@ -2811,15 +2811,15 @@ SHA256: 956f4657bae1e9ae58244f217fdcd7f310d66a3f6d6714ce32da5170fdffcad7
 Package: butyokos-skel-avatar-defaults
 Maintainer: ButyokOS QA <dev@butyokai.hu>
 Architecture: all
-Version: 0.1.0~dev1+gold4
+Version: 0.1.0~dev1+gold5
 Depends: kubuntu-settings-desktop, python3, python3-dbus
 Description: Set the ButyokOS avatar template for newly created accounts
  Private VM trial. Migrates exact legacy artwork on login.
-Filename: pool/main/b/butyokos-skel-avatar-defaults/butyokos-skel-avatar-defaults_0.1.0~dev1+gold4_all.deb
-Size: 438970
-MD5sum: 8535d2c5c85693580e0a0267a3024934
-SHA1: 6db71b887aa99c4f0fb3bdaa1c8b8945c9d3f14c
-SHA256: 0f07f9d24ce34a1cd8c65124b11653463392259540d15fc0c6dfa35e17089f57
+Filename: pool/main/b/butyokos-skel-avatar-defaults/butyokos-skel-avatar-defaults_0.1.0~dev1+gold5_all.deb
+Size: 441070
+MD5sum: ab512455dcc4714603422c087f108386
+SHA1: a855f56c8dc47a8ec91a1e9f695549f44baa95f4
+SHA256: 98c91fa8f573742088b769fe2ff7e88f5948e5f4b3ccf0447a84b32ee41229e3
 
 Package: butyokos-skel-desktop-defaults
 Maintainer: BütyökOS QA
