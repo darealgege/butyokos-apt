@@ -749,16 +749,16 @@ Provides:
   binaries:
   - bush
 Releases:
-- version: 0.1.0~dev26.39+model9+osc7501
+- version: 0.1.0~dev26.40+model9+osc7501
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.39+model9+osc7501_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.40+model9+osc7501_all.deb"
     checksum:
-      sha256: 2516b90815f58754d856c386bc88176f3a6d7bfd4678ad7af0c088f898179fe6
+      sha256: dea62d71c39a13dbf37c20e6aa23a318c6667b80bf6f7011cfe14f93bc98fd25
     size:
-      download: 147284
-      installed: 552960
+      download: 148238
+      installed: 555008
 ---
 Type: operating-system
 ID: hu.butyokai.butyokos

@@ -3124,3 +3124,63 @@ MD5sum: fcf6eb66241ed6c132f6feca043f3dee
 SHA1: abd758822271eca020f754c561cc0331de6c0e6a
 SHA256: f8767ec0c31c34449dac4fb530b2b63614576d9688eb9e988ac1aaa7f70178d9
 
+Package: butyokos-cli
+Version: 0.1.0~dev26.40+model9+osc7501
+Architecture: all
+Section: utils
+Priority: optional
+Installed-Size: 542
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Depends: bash, python3, python3-cryptography, findutils, python3-dbus, butyokos-companion, butyokos-fastfetch, apt, sudo, procps, pulseaudio-utils, whisper.cpp
+Recommends: bash-completion
+Suggests: konsole, whisper.cpp, ffmpeg, speech-dispatcher, python3-pil
+Description: ButyokOS terminal and interactive Bash companion (DEV)
+ Terminal menu, local status and paired DEV chat for ButyokOS.
+Filename: pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.40+model9+osc7501_all.deb
+Size: 148238
+MD5sum: 5e737580dbfafba31483a1c3ab2c30ba
+SHA1: 81e82501f1604a35adea6707f184644e27550682
+SHA256: dea62d71c39a13dbf37c20e6aa23a318c6667b80bf6f7011cfe14f93bc98fd25
+
+Package: butyokos-fastfetch
+Version: 0.1.0~dev14+gold6.3
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Depends: fastfetch (>= 2.57), chafa (>= 1.14), libmagickwand-7.q16-10, python3, python3-pil
+Section: utils
+Priority: optional
+Description: ButyokOS terminal system overview using Fastfetch
+ Displays local system information and the verified system portrait when
+ available. Run fastfetch in Konsole. Includes a Linux VT login default.
+Installed-Size: 491
+Filename: pool/main/b/butyokos-fastfetch/butyokos-fastfetch_0.1.0~dev14+gold6.3_all.deb
+Size: 342078
+MD5sum: c1df2a4117f4c2220e09501b32e53548
+SHA1: 09f94df692eb66e6e5dda1747963ce96a1139496
+SHA256: b424dbee9eeea546af3c6bd10d736b68304b575f3f297fd3c4589910a24458ee
+
+Package: butyokos-theme-previews
+Version: 0.1.0~dev5+colors1
+Section: kde
+Priority: optional
+Architecture: all
+Installed-Size: 2337
+Depends: butyokos-session-screens (>= 0.1.0~dev19)
+Maintainer: BütyökOS DEV <dev@butyokai.hu>
+Description: BütyökOS témaválasztó előnézetek és alap téma
+ A BütyökOS globális témák (BütyökOS, BütyökOS Dark, BütyökOS
+ Light, BütyökOS Splash DEV) előnézeti képei a Rendszerbeállítások
+ témaválasztójához, a tényleges asztali megjelenésről készült
+ képernyőképekkel, hogy a választó a valós felületet mutassa.
+ .
+ Tartalmazza a hu.butyokai.butyokos rendszer-témacsomagot is
+ (alapértelmezések, színek, zárolási/kijelentkezési és nyitó
+ képernyő tartalom), amely a régi felhasználói splash-másolatot
+ váltja; a másolat visszavonását a butyokos-theme-offering
+ migrációja végzi biztonsági másolattal.
+Filename: pool/main/b/butyokos-theme-previews/butyokos-theme-previews_0.1.0~dev5+colors1_all.deb
+Size: 2146572
+MD5sum: 48706ed071102c64fa7cce1bad6f16ec
+SHA1: 5172aa52d5bcfdc739c1288c5ddf57a4811084c6
+SHA256: 33025f5da8a4f20cc3192ab9a8512cc477035fd97cec0a1b39f39612e86a4561
+
