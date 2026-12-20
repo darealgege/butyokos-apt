@@ -3553,3 +3553,24 @@ MD5sum: c076f5b2a77571f6511d18d4139212cb
 SHA1: 848db6b89586c9c4fa2797ab8ad9fb1bb63436f1
 SHA256: 0ff4f6e1fdd6b7c865603d73adde94d7561a3ebb85b8d992b761ba82fa1c985c
 
+Package: butyokos-commander
+Version: 0.1.0~dev39+thumb1
+Architecture: amd64
+Maintainer: BütyökAI <dev@butyokai.hu>
+Installed-Size: 1750
+Depends: kio6, kwallet6, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6archive6 (>= 6.13.0), libkf6baloo6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6configwidgets6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6iconthemes6 (>= 6.0.0), libkf6kiocore6 (>= 6.0.0), libkf6kiofilewidgets6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.17.0), libkf6parts6 (>= 6.0.0), libkf6texteditor-bin (>= 6.0.0), libkf6texteditor6 (>= 6.0.0), libkf6wallet6 (>= 6.0.0), libkf6widgetsaddons6 (>= 6.0.0), libkf6xmlgui6 (>= 6.0.0), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.3.0), libqt6gui6 (>= 6.9.1), libqt6multimedia6 (>= 6.6.1), libqt6network6 (>= 6.7.2), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 11), kate, okular, konsole, kio-extras
+Recommends: calligrawords, calligrasheets, calligrastage
+Section: kde
+Priority: optional
+Homepage: https://butyokai.hu
+Description: Bütyök Commander — kétpaneles fájlkezelő KParts-beágyazással
+ A BütyökOS natív fájlkezelője: kétpaneles Commander és Explorer mód,
+ animált dokumentumpanel KParts partokkal (Kate, Okular, Calligra,
+ Konsole), BütyökFS és Google Drive források, lemezhasználat-nézet,
+ Baloo keresés.
+Filename: pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev39+thumb1_amd64.deb
+Size: 584850
+MD5sum: dcc9276509954582c4b47dab21feac8a
+SHA1: 7b590d05e7f9f30040b8a7d4851ebdfca9037933
+SHA256: eb993a15ad7c886f55b88f8cc99ed88bc6f5bfa7846903c14fa2c10c3aaedc26
+
