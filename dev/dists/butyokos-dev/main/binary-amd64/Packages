@@ -3690,3 +3690,65 @@ MD5sum: ee85be8271bbc7a56583c726f327cec8
 SHA1: dfdda868ceed3af56951891ee71119d9b79ebe5a
 SHA256: 9b5e20c763317d2d92ce4bc82bf39825dc04c7607cd0af69c3b381c606ab8ad0
 
+Package: butyokos-cli
+Version: 0.1.0~dev26.40+model9+osc7501+fetch1+prefs2
+Architecture: all
+Section: utils
+Priority: optional
+Installed-Size: 808
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Depends: butyokos-cursors-holdko, butyokos-cursors-ejfel (>= 0.1.0~dev3), bash, python3, python3-cryptography, findutils, python3-dbus, butyokos-companion, butyokos-fastfetch, apt, sudo, procps, pulseaudio-utils, whisper.cpp
+Recommends: bash-completion
+Suggests: konsole, whisper.cpp, ffmpeg, speech-dispatcher, python3-pil
+Description: ButyokOS terminal and interactive Bash companion (DEV)
+ Terminal menu, local status and paired DEV chat for ButyokOS.
+Filename: pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.40+model9+osc7501+fetch1+prefs2_all.deb
+Size: 158112
+MD5sum: 8f8b011d1a1a48a607b025a93a1eeed5
+SHA1: 74f13ed4932b3ea5c9bc9a97fafc2cd24af78238
+SHA256: 9eea3aac9e3a25184ba59362819df19e49714cda7d4a4aa57fd895c6fb3b7119
+
+Package: butyokos-plasma-dark-theme
+Version: 0.1.0~dev1+pager1+size1+splash1+d01qa1+scheme1+solid1+paw1+prefs2
+Architecture: all
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Installed-Size: 716
+Depends: butyokos-cursors-ejfel (>= 0.1.0~dev3), butyokos-cursors-holdko, butyokos-kwin-defaults (>= 0.1.0~dev1), butyokos-plasma-pager-defaults (>= 0.1.0~dev1), butyokos-icon-themes (>= 1.0~dev3), butyokos-ksplash-payload-dev (= 0.1.0~dev1)
+Section: kde
+Priority: optional
+Description: BütyökOS dark Plasma theme and default desktop layout
+ Includes the plasma layout and the laptop's application launcher icon.
+ The design is installed system-wide with the normal Plasma package layout.
+Filename: pool/main/b/butyokos-plasma-dark-theme/butyokos-plasma-dark-theme_0.1.0~dev1+pager1+size1+splash1+d01qa1+scheme1+solid1+paw1+prefs2_all.deb
+Size: 629164
+MD5sum: 1c42e9cd66fa1b6da75489c9e34d593a
+SHA1: 89a0d9af2608d9a24fc61027cb3cfeadbd48fa01
+SHA256: eda18f481ac0a33ea04fdaf9483e3548d4be3e1d1d50d904d8bdd2f98b18a9a5
+
+Package: butyokos-plasma-profile-defaults
+Version: 0.1.0~dev4+solid1+paw1+prefs2
+Architecture: all
+Maintainer: BütyökAI <dev@butyokai.hu>
+Installed-Size: 2244
+Depends: butyokos-cursors-ejfel (>= 0.1.0~dev3), butyokos-cursors-holdko, libkf6config-bin, kwin-addons, kwin-decoration-oxygen, butyokos-plasma-dark-theme (>= 0.1.0~dev1+pager1+size1+splash1), butyokos-plasma-desktopthemes, butyokos-session-screens, butyokos-icon-themes, butyokos-plasma-splash-defaults, butyokos-commander-default, butyokos-icon-sync (>= 0.1.0~dev2), butyokos-plasma-menu-icons (>= 0.1.0~dev2), butyokos-sddm-avatar-defaults (>= 0.1.0~dev1+portraitqa3), butyokos-skel-avatar-defaults, butyokos-skel-desktop-defaults
+Section: kde
+Priority: optional
+Homepage: https://butyokai.hu
+Description: BütyökOS Plasma theme default for new profiles
+ Friss felhasználói profilok BütyökOS alapértelmezése APT-úton:
+ a Plasma env-szkript a BütyökOS réteget a Kubuntu alapréteg elé
+ fűzi (meglévő felhasználói választást nem ír felül), a réteg a
+ LookAndFeel csomagot, a színsémát és a terminált adja, a
+ kdedefaults ugyanabból a forrásból (defaults.conf) származik,
+ így az SDDM-témaválasztó és a friss profil összhangban van.
+ Meta-függőségei behúzzák a kész rendszer csomagjait
+ (session-screens, desktopthemes, icon-themes, splash,
+ commander-default), hogy friss profil mindkét gépen azonos
+ rendszert kapjon. A kézi kdedefaults/SDDM fájlokat mentéssel
+ veszi át.
+Filename: pool/main/b/butyokos-plasma-profile-defaults/butyokos-plasma-profile-defaults_0.1.0~dev4+solid1+paw1+prefs2_all.deb
+Size: 86544
+MD5sum: 58a20350de549d323fff85a571dad99c
+SHA1: b60f11e04a801297ec4bc4440571ede41bd8aea0
+SHA256: 1445919ac6e184c658c42d2ab2b6a96f8127b95a0cc990d407d5eaeb18a3c9ba
+
