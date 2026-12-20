@@ -3808,3 +3808,22 @@ MD5sum: 552776a59cfcc3bf11115c54b8d808a2
 SHA1: 2b1ac3b2e548b50a3f9134af56bd57f869af390b
 SHA256: 63cbf1f15e663c14a2d57387aa03518fbd824d1b92d2081f8ea39bba03732644
 
+Package: butyokos-calendar-dev
+Version: 0.1.0~dev18
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Depends: python3, python3-pyside6.qtwidgets, python3-pyside6.qtdbus, python3-dbus
+Section: office
+Priority: optional
+Installed-Size: 171
+Description: Bütyök Naptár — natív Qt/Plasma naptárkliens
+ PySide6 alapú natív naptár: hónap/hét/nap/lista nézet, oldalsáv
+ mini-naptárral, kereséssel és szűrőkkel, eseményszerkesztés,
+ emlékeztetők, iCalendar tároló BütyökFS szinkronnal, CalDAV olvasás,
+ Éjkék felület sötét és világos témában, agent API jóváhagyási kapuval.
+Filename: pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0~dev18_all.deb
+Size: 41028
+MD5sum: c67f3d45f2f703a2227a9efd95947efd
+SHA1: 67aa0bf9c65cbaea2d45ceaac60a0bb33849456a
+SHA256: dd85dedbb1d456bdfaa85f87ce11b4121bb4392e879ee8a47c578a12767ee954
+
