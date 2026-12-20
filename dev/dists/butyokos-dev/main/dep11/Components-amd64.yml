@@ -222,17 +222,17 @@ Provides:
   binaries:
   - butyok-commander
 Releases:
-- version: 0.1.0~dev30
+- version: 0.1.0~dev37+thumb1
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev30_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev37+thumb1_amd64.deb"
     checksum:
-      sha256: 73be79b5c17e101f920a7eb3b141c459d7135eb613dc3bcacc0bb4b2756c15c1
+      sha256: 8a69312a76b8448eb0292bd617d15510d6fb2a491add65866b919a451f72594d
     size:
-      download: 478276
-      installed: 1477632
+      download: 517590
+      installed: 1574912
 - version: 0.1.0~dev18
   unix-timestamp: 1797379200
 ---
@@ -349,15 +349,15 @@ Provides:
   binaries:
   - butyokos-maps
 Releases:
-- version: 0.1.0~dev5+size1+readability5+accuracy2+appstream2
+- version: 0.1.0~dev5+size1+readability5+accuracy2+appstream2+menu1
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev5+size1+readability5+accuracy2+appstream2_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev5+size1+readability5+accuracy2+appstream2+menu1_all.deb"
     checksum:
-      sha256: 93b3bb813277fb9916a0048e511b87b9fc338e424a28b334a00effb5f0cc5969
+      sha256: 17f8d13e00b0e43acc8eb3302a2040075e2e4e820d47815322f65390e3bab6e0
     size:
-      download: 12152
+      download: 12168
       installed: 52224
 ---
 Type: desktop-application
@@ -749,16 +749,16 @@ Provides:
   binaries:
   - bush
 Releases:
-- version: 0.1.0~dev26.32+model8+osc7501
+- version: 0.1.0~dev26.39+model9+osc7501
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.32+model8+osc7501_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.39+model9+osc7501_all.deb"
     checksum:
-      sha256: 118fbc6080a41b4a248c265bbba0398ded1acd56b2757c5c8f7726cbb0f1323a
+      sha256: 2516b90815f58754d856c386bc88176f3a6d7bfd4678ad7af0c088f898179fe6
     size:
-      download: 140154
-      installed: 520192
+      download: 147284
+      installed: 552960
 ---
 Type: operating-system
 ID: hu.butyokai.butyokos
