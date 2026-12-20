@@ -8,7 +8,7 @@ A BütyökOS nyilvános, aláírt alkalmazástárolója. A jelenlegi `butyokos-d
 | --- | --- |
 | Bütyök Companion | `butyokos-companion` |
 | Bütyök Chat | `butyokos-chat-dev` |
-| Bütyök Commander, helyi fájlkezelés | `butyokos-commander-local-dev` |
+| Bütyök Commander (C++), kétpaneles fájlkezelés | `butyokos-commander` |
 | Bütyök Maps | `butyokos-maps-dev` |
 | Bütyök Naptár | `butyokos-calendar-dev` |
 | Bütyök Paint | `butyokos-paint-dev` |
