@@ -3216,3 +3216,22 @@ MD5sum: cc8e01ce49b50edf67d1d848b4e03b07
 SHA1: 2a71b7d08099219655e8db741a9a76e27c73c839
 SHA256: a505d9192d125984422854852d3245705baa36da9fc8bebd4e5e37dd7cc0cf84
 
+Package: butyokos-postit-widget
+Version: 0.1.0~dev14
+Section: kde
+Priority: optional
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Depends: plasma-workspace (>= 6.0), qdbus-qt6, python3
+Installed-Size: 99
+Description: Bütyök Post-it desktop widget for BütyökOS
+ Per-instance sticky notes on the Plasma desktop, synced with
+ Bütyök Notes through the shared local store and the BütyökAI
+ Post-it endpoint contract. Includes the sync service and the
+ butyok-postit-ctl control/agent interface.
+Filename: pool/main/b/butyokos-postit-widget/butyokos-postit-widget_0.1.0~dev14_all.deb
+Size: 26862
+MD5sum: 4f576656a2f82b78984bf99d6a61f006
+SHA1: f2b1edeb8796457171c26e6265165b1792898151
+SHA256: a4f382a5a05676ddcc400f7c795f9b543910af85ef41ca0813dfa4c6b8922c9b
+
