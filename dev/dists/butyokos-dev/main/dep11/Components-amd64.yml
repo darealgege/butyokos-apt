@@ -363,9 +363,9 @@ Releases:
 Type: desktop-application
 ID: hu.butyokai.Notes
 Package: butyokos-notes-dev
-ProjectLicense: LicenseRef-Proprietary
 Name:
   C: Bütyök Notes
+  hu: Bütyök Jegyzetek
 Summary:
   C: "Notes, notebooks and Post-its for BütyökOS"
   hu: "Jegyzetek, füzetek és Post-it cetlik a BütyökOS-hez"
@@ -402,16 +402,16 @@ Provides:
   binaries:
   - butyok-notes
 Releases:
-- version: 0.1.0~dev31
+- version: 0.1.0~dev35+tray1
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev31_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev35+tray1_all.deb"
     checksum:
-      sha256: ce5d535b25e0edaf7f7845c3415361610069ea496c6bd4e27ccddc76a681802e
+      sha256: b024bcdd5933f7fe37f9e4d0009cb4f18d043fd607818fe018f8a6c0daf0a7a7
     size:
-      download: 67758
-      installed: 296960
+      download: 80612
+      installed: 360448
 ---
 Type: desktop-application
 ID: hu.butyokai.Paint
