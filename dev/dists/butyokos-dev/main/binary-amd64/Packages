@@ -3795,3 +3795,16 @@ MD5sum: 2435be930091bf1bd8b4d0f35b487558
 SHA1: e607c02010d9ae60901610f90b41ce81758ac52a
 SHA256: d769290156365d840a879c2d691862302178ef03f1d57acced78caf601d7fe2d
 
+Package: butyokos-notes-dev
+Version: 0.1.0~dev41+tray2+book1
+Architecture: all
+Maintainer: Muse (BütyökOS dev)
+Depends: butyokos-postit-widget (>= 0.1.0~dev16), python3, python3-pyside6.qtwidgets | python3-pyside6
+Installed-Size: 476
+Description: Natív Bütyök Notes kliens (DEV)
+Filename: pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev41+tray2+book1_all.deb
+Size: 105088
+MD5sum: 552776a59cfcc3bf11115c54b8d808a2
+SHA1: 2b1ac3b2e548b50a3f9134af56bd57f869af390b
+SHA256: 63cbf1f15e663c14a2d57387aa03518fbd824d1b92d2081f8ea39bba03732644
+
