@@ -3280,3 +3280,20 @@ MD5sum: ebe21d08efbb639e9fcb6b377475f00a
 SHA1: 1ffcd71e8402680583b47552af27e903992c20a7
 SHA256: 14cfa5ad9c518298efbab37144ecdbf12bfe686af58142774828c875b7b66cfc
 
+Package: butyokos-companion
+Priority: optional
+Section: utils
+Installed-Size: 2039
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Architecture: amd64
+Version: 27~dev3.7+plasma+scrollbar5+admin10+trayicon6+lockfix5+appstream2+floatfix1+themes1+scheme1+heal1+fetchfix1+typefix1+idem1+grants1
+Depends: python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, dbus-user-session, butyokos-kernel-channel (= 0.1.0~dev6) | butyokos-kernel-channel (= 0.1.0~dev5) | butyokos-kernel-channel (= 0.1.0~dev4), butyokos-kernel-channel-dev-policy (= 0.1.0~dev1), butyokos-dev-kernel-source (= 0.1.0~dev1), butyokos-unattended-ubuntu-security (= 0.1.0~dev1), butyokos-plasma-dark-theme (= 0.1.0~dev1+pager1+size1+splash1+d01qa1) | butyokos-plasma-dark-theme (= 0.1.0~dev1+pager1+size1+splash1+d01qa1+scheme1), butyokos-icon-themes-appmarks-review (>= 1.0~dev3+laptop1), butyokos-plymouth-payload-dev (= 0.1.0~dev1), butyokos-ksplash-payload-dev (= 0.1.0~dev1), butyokos-plasma-splash-defaults (= 0.1.0~dev2), plasma-session-wayland (>= 4:6.6.7-0ubuntu0.1+butyokos3~tray1), kdialog, libglib2.0-bin, python3-cryptography, findutils, butyokos-plasma-desktopthemes (>= 0.1.0~dev1)
+Description: BütyökOS Companion
+ The graphical Companion provides device pairing, account settings and
+ workspace access for BütyökOS.
+Filename: pool/main/b/butyokos-companion/butyokos-companion_27~dev3.7+plasma+scrollbar5+admin10+trayicon6+lockfix5+appstream2+floatfix1+themes1+scheme1+heal1+fetchfix1+typefix1+idem1+grants1_amd64.deb
+Size: 1154000
+MD5sum: 1664117278eae3f665c16f1652ecfd35
+SHA1: 72db0b07610a13bdea671f117306f2e0e27bb29c
+SHA256: 685a9e6d44974db11c14959e5abbb71e6bcebf7bd759261140920321281ca2b0
+
