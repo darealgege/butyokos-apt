@@ -3752,3 +3752,25 @@ MD5sum: 58a20350de549d323fff85a571dad99c
 SHA1: b60f11e04a801297ec4bc4440571ede41bd8aea0
 SHA256: 1445919ac6e184c658c42d2ab2b6a96f8127b95a0cc990d407d5eaeb18a3c9ba
 
+Package: butyokos-teams
+Version: 0.11.0-1+tray1
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: BütyökOS <darealgege@users.noreply.github.com>
+Installed-Size: 215916
+Depends: libc6 (>= 2.35), libgcc-s1, libstdc++6, libglib2.0-0, libasound2, libfontconfig1, libfreetype6, libxcb1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libvulkan1 | libegl1, libpulse0
+Recommends: kdialog, mesa-vulkan-drivers, libegl1, libwayland-egl1, libpipewire-0.3-0, libva2, libva-drm2, libdrm2, libgbm1, libxcomposite1, libxdamage1, libxext6, libxfixes3, libxrandr2, xdg-desktop-portal, libmpv2
+Suggests: chromium | google-chrome-stable | microsoft-edge-stable | firefox | firefox-esr
+Conflicts: teams, rusty-teams
+Homepage: https://github.com/darealgege/butyok-teams
+Description: A fast, native Microsoft Teams chat client.
+ Chats, channels, meetings and calls with video and screen sharing, desktop
+ notifications and a tray icon. Signs in through a Teams web page in a
+ Chromium- or Firefox-based browser and never sees the password.
+Filename: pool/main/b/butyokos-teams/butyokos-teams_0.11.0-1+tray1_amd64.deb
+Size: 100187340
+MD5sum: 1a0d780126cc76220c78555d72c5656d
+SHA1: 893f5f7e90f7612aca554488b01cf164fc70c9d8
+SHA256: 4831d823a825ea2e3696520c94ac026442590129e1d186201231442be2638009
+
