@@ -3423,3 +3423,98 @@ MD5sum: 812c846d1e91f7be5c6034f49ce78753
 SHA1: 5a2516db36191a2075aa10d7c379fc9d1f85abb1
 SHA256: 79c858e6f93049ebad2035708efc398d3044439daa75ed9f2c1fc15bb8456d33
 
+Package: butyokos-companion
+Priority: optional
+Section: utils
+Installed-Size: 2039
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Architecture: amd64
+Version: 27~dev3.7+plasma+scrollbar5+admin10+trayicon6+lockfix5+appstream2+floatfix1+themes1+scheme1+heal1+fetchfix1+typefix1+idem1+grants1+solid1+paw1
+Depends: python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, dbus-user-session, butyokos-kernel-channel (= 0.1.0~dev6) | butyokos-kernel-channel (= 0.1.0~dev5) | butyokos-kernel-channel (= 0.1.0~dev4), butyokos-kernel-channel-dev-policy (= 0.1.0~dev1), butyokos-dev-kernel-source (= 0.1.0~dev1), butyokos-unattended-ubuntu-security (= 0.1.0~dev1), butyokos-plasma-dark-theme (= 0.1.0~dev1+pager1+size1+splash1+d01qa1) | butyokos-plasma-dark-theme (= 0.1.0~dev1+pager1+size1+splash1+d01qa1+scheme1) | butyokos-plasma-dark-theme (= 0.1.0~dev1+pager1+size1+splash1+d01qa1+scheme1+solid1) | butyokos-plasma-dark-theme (= 0.1.0~dev1+pager1+size1+splash1+d01qa1+scheme1+solid1+paw1), butyokos-icon-themes-appmarks-review (>= 1.0~dev3+laptop1), butyokos-plymouth-payload-dev (= 0.1.0~dev1), butyokos-ksplash-payload-dev (= 0.1.0~dev1), butyokos-plasma-splash-defaults (= 0.1.0~dev2), plasma-session-wayland (>= 4:6.6.7-0ubuntu0.1+butyokos3~tray1), kdialog, libglib2.0-bin, python3-cryptography, findutils, butyokos-plasma-desktopthemes (>= 0.1.0~dev1)
+Description: BütyökOS Companion
+ The graphical Companion provides device pairing, account settings and
+ workspace access for BütyökOS.
+Filename: pool/main/b/butyokos-companion/butyokos-companion_27~dev3.7+plasma+scrollbar5+admin10+trayicon6+lockfix5+appstream2+floatfix1+themes1+scheme1+heal1+fetchfix1+typefix1+idem1+grants1+solid1+paw1_amd64.deb
+Size: 1154004
+MD5sum: fce5f5389452c48231f5c3f0e0a9c073
+SHA1: 6a9900ec572f1a689f626ebf3872bc4f5ad4592b
+SHA256: d0be6fb6f3babee361ceb3b7ac36efd9abdabeedbc684966152cedcdd6ae56e8
+
+Package: butyokos-cursors-holdko
+Version: 0.1.0~dev1
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Section: kde
+Priority: optional
+Installed-Size: 17284
+Description: ButyokOS Holdko cursors for Plasma, dark and light
+Filename: pool/main/b/butyokos-cursors-holdko/butyokos-cursors-holdko_0.1.0~dev1_all.deb
+Size: 769200
+MD5sum: 335cd7396e29504c7c1a7945f926483f
+SHA1: e2396130d58b1f57ae7ad8d62d9768d86f83e4de
+SHA256: ad39bb0c0760f96f6421e5220df48f640816c51f8ca07e67a7c3f79ccd8b4824
+
+Package: butyokos-plasma-dark-theme
+Version: 0.1.0~dev1+pager1+size1+splash1+d01qa1+scheme1+solid1+paw1
+Architecture: all
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Installed-Size: 716
+Depends: butyokos-cursors-holdko, butyokos-kwin-defaults (>= 0.1.0~dev1), butyokos-plasma-pager-defaults (>= 0.1.0~dev1), butyokos-icon-themes (>= 1.0~dev3), butyokos-ksplash-payload-dev (= 0.1.0~dev1)
+Section: kde
+Priority: optional
+Description: BütyökOS dark Plasma theme and default desktop layout
+ Includes the plasma layout and the laptop's application launcher icon.
+ The design is installed system-wide with the normal Plasma package layout.
+Filename: pool/main/b/butyokos-plasma-dark-theme/butyokos-plasma-dark-theme_0.1.0~dev1+pager1+size1+splash1+d01qa1+scheme1+solid1+paw1_all.deb
+Size: 628008
+MD5sum: f84f6453d0367cc6a69fd9df471aa264
+SHA1: 01fe9934628e32bac27bfb62962e5d0596723ff3
+SHA256: 211cb07e5bbebecbfcc4eef3ca4dfc11cb22450b03d852c1a69f592316e2afb1
+
+Package: butyokos-plasma-desktopthemes
+Version: 0.1.0~dev4+solid1+paw1
+Section: kde
+Priority: optional
+Architecture: all
+Depends: butyokos-cursors-holdko, plasma-workspace (>= 4:6.0)
+Replaces: butyokos-plasma-appearance-dev (<< 0.1.0~dev3), butyokos-plasma-profile-defaults (<< 0.1.0~dev4)
+Installed-Size: 112
+Maintainer: BütyökOS DEV <dev@butyokai.hu>
+Description: BütyökOS Éjkék Plasma desktop themes
+ butyokos-light and butyokos-dark Plasma desktop themes: Éjkék
+ dialog/widget backgrounds plus a colors file mirroring the matching
+ BütyökOS colour scheme, so Plasma theme colours and scheme text
+ always pair readably (notifications, KRunner, Alt+Tab).
+Filename: pool/main/b/butyokos-plasma-desktopthemes/butyokos-plasma-desktopthemes_0.1.0~dev4+solid1+paw1_all.deb
+Size: 3352
+MD5sum: 8abdf7adee8de2768a7284187b772f69
+SHA1: b210a1580103630251531660bf93c557e69b2dbd
+SHA256: 198d6e4ad5152da5f516153df3a5c5982ea79a2feb7d109c9ff77b4f16a4eb4c
+
+Package: butyokos-plasma-profile-defaults
+Version: 0.1.0~dev4+solid1+paw1
+Architecture: all
+Maintainer: BütyökAI <dev@butyokai.hu>
+Installed-Size: 2244
+Depends: butyokos-cursors-holdko, libkf6config-bin, kwin-addons, kwin-decoration-oxygen, butyokos-plasma-dark-theme (>= 0.1.0~dev1+pager1+size1+splash1), butyokos-plasma-desktopthemes, butyokos-session-screens, butyokos-icon-themes, butyokos-plasma-splash-defaults, butyokos-commander-default, butyokos-icon-sync (>= 0.1.0~dev2), butyokos-plasma-menu-icons (>= 0.1.0~dev2), butyokos-sddm-avatar-defaults (>= 0.1.0~dev1+portraitqa3), butyokos-skel-avatar-defaults, butyokos-skel-desktop-defaults
+Section: kde
+Priority: optional
+Homepage: https://butyokai.hu
+Description: BütyökOS Plasma theme default for new profiles
+ Friss felhasználói profilok BütyökOS alapértelmezése APT-úton:
+ a Plasma env-szkript a BütyökOS réteget a Kubuntu alapréteg elé
+ fűzi (meglévő felhasználói választást nem ír felül), a réteg a
+ LookAndFeel csomagot, a színsémát és a terminált adja, a
+ kdedefaults ugyanabból a forrásból (defaults.conf) származik,
+ így az SDDM-témaválasztó és a friss profil összhangban van.
+ Meta-függőségei behúzzák a kész rendszer csomagjait
+ (session-screens, desktopthemes, icon-themes, splash,
+ commander-default), hogy friss profil mindkét gépen azonos
+ rendszert kapjon. A kézi kdedefaults/SDDM fájlokat mentéssel
+ veszi át.
+Filename: pool/main/b/butyokos-plasma-profile-defaults/butyokos-plasma-profile-defaults_0.1.0~dev4+solid1+paw1_all.deb
+Size: 82296
+MD5sum: 9c9f3ac8440ccf7c4a9607118b6e2ba9
+SHA1: c0fb113627ac357f10a30b74b0bf783086b875e3
+SHA256: a84aeb2680c1ac1319b6228378f970c5a142812dddd3368c842e2530ed683816
+
