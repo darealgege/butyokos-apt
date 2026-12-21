@@ -3909,3 +3909,50 @@ MD5sum: 6ad55939c7db3d692fa219da804342b5
 SHA1: 05b6855ca188629d69782c59ab1a0526bdd8db1d
 SHA256: a2618a1f9004566500e872224a016a68e6accdf59562d6557942e0633cb1658b
 
+Package: butyokos-cli
+Version: 0.1.0~dev26.42+model10+osc7501+fetch1+prefs2+audit1
+Architecture: all
+Section: utils
+Priority: optional
+Installed-Size: 561
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Depends: butyokos-cursors-holdko, butyokos-cursors-ejfel (>= 0.1.0~dev3), bash, python3, python3-cryptography, findutils, python3-dbus, butyokos-companion, butyokos-fastfetch, apt, sudo, procps, pulseaudio-utils, whisper.cpp
+Recommends: bash-completion
+Suggests: konsole, whisper.cpp, ffmpeg, speech-dispatcher, python3-pil
+Description: ButyokOS terminal and interactive Bash companion (DEV)
+ Terminal menu, local status and paired DEV chat for ButyokOS.
+Filename: pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.42+model10+osc7501+fetch1+prefs2+audit1_all.deb
+Size: 153292
+MD5sum: 0ac94f90f6be62fa8ea7a6901b50c16a
+SHA1: 5be6bd20aef596b45d5321c5048973cbfe29292b
+SHA256: bde92d3148dd5bdec5e9e975c2a5a64f7dedc7fad4e0dfa500790268d135d12d
+
+Package: butyokos-maps-dev
+Version: 0.1.0~dev5+size1+readability5+accuracy2+appstream2+menu1+postit1
+Installed-Size: 59
+Section: net
+Priority: optional
+Architecture: all
+Maintainer: ButyokOS
+Depends: xdg-utils
+Description: Bütyök Maps desktop launcher for the DEV service
+ Opens the existing Bütyök Maps application in a dedicated Chromium app window.
+Filename: pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev5+size1+readability5+accuracy2+appstream2+menu1+postit1_all.deb
+Size: 14060
+MD5sum: a27936f5a1e4621497e2a155b12c2609
+SHA1: fb315ee2fd65952f864369bc548feae1be4f3cb0
+SHA256: f1b8054785fd5c06a3190370809fc7cda3c231b7d0b852588c5d841137818d5b
+
+Package: butyokos-notes-dev
+Version: 0.1.0~dev44+tray2+book1
+Architecture: all
+Maintainer: Muse (BütyökOS dev)
+Depends: butyokos-postit-widget (>= 0.1.0~dev16), python3, python3-pyside6.qtwidgets | python3-pyside6
+Installed-Size: 486
+Description: Natív Bütyök Notes kliens (DEV)
+Filename: pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev44+tray2+book1_all.deb
+Size: 107242
+MD5sum: 5dcea950b3a0899e3feef5ee67b5e3a8
+SHA1: dcdfe77fcf93f6569960f5a3cb2b550c631156dc
+SHA256: cee292c01532d32f70cc273d6971463f04c997c98799f5dfcf8fd32b4c144bd4
+
