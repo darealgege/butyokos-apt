@@ -4132,3 +4132,21 @@ MD5sum: 6de0ec176590284dcbc3c7527eefa820
 SHA1: b9592b799437db5eaacae95b1a8f5ac1745b1548
 SHA256: 8ee97e953620ff9cea66f32b550628fe0532fb3c95a4d80024b565f71b39821c
 
+Package: butyokos-cli
+Version: 0.1.0~dev26.43+model11+osc7501+fetch1+prefs2+audit1
+Architecture: all
+Section: utils
+Priority: optional
+Installed-Size: 562
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Depends: butyokos-cursors-holdko, butyokos-cursors-ejfel (>= 0.1.0~dev3), bash, python3, python3-cryptography, findutils, python3-dbus, butyokos-companion, butyokos-fastfetch, apt, sudo, procps, pulseaudio-utils, whisper.cpp
+Recommends: bash-completion
+Suggests: konsole, whisper.cpp, ffmpeg, speech-dispatcher, python3-pil
+Description: ButyokOS terminal and interactive Bash companion (DEV)
+ Terminal menu, local status and paired DEV chat for ButyokOS.
+Filename: pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.43+model11+osc7501+fetch1+prefs2+audit1_all.deb
+Size: 153394
+MD5sum: 4fb55279b869e24c68da54cf690cab6b
+SHA1: 3ebe7b49ed7f1ac049f38234f1b1f8071db7d93b
+SHA256: 258b3dc302085168ef6f1a90c9e5c089669f732b309c1de688d2872aa5120d86
+
