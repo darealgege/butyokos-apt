@@ -4111,3 +4111,24 @@ MD5sum: a16f35d368965a90457fa88864c9f09d
 SHA1: fb9d78ad5d03d0ab396939f9b670b6674b9d9d62
 SHA256: bb1161f0b3cd3319c29f95540aad40444d8cc9d4c927aa5962b3ca7c20889c5f
 
+Package: butyokos-icon-sync
+Version: 0.1.0~dev6+dualtheme9
+Section: kde
+Priority: optional
+Architecture: all
+Depends: python3 (>= 3.10), libgtk-3-bin | gtk-update-icon-cache
+Installed-Size: 204
+Maintainer: BütyökOS DEV <dev@butyokai.hu>
+Description: BütyökOS icon-sync dual-theme icon generation
+ Generates dark and light Éjkék variants for placed application
+ icons, deframes factory tiled copies (tiles are tray-only),
+ normalizes taskbar glyphs to the 88% optical band, and migrates
+ proven-legacy per-user icon-sync units (service, timer, path)
+ to the packaged units. The postinst triggers the migration in
+ active user sessions so updates converge without a relogin.
+Filename: pool/main/b/butyokos-icon-sync/butyokos-icon-sync_0.1.0~dev6+dualtheme9_all.deb
+Size: 38740
+MD5sum: 6de0ec176590284dcbc3c7527eefa820
+SHA1: b9592b799437db5eaacae95b1a8f5ac1745b1548
+SHA256: 8ee97e953620ff9cea66f32b550628fe0532fb3c95a4d80024b565f71b39821c
+
