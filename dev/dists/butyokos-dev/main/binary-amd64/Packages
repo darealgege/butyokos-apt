@@ -3858,3 +3858,54 @@ MD5sum: d5793a4782fb9f408d462c1e9610a801
 SHA1: 9cff699d89c1f8a002c0f60250cf0daf7a55a5a7
 SHA256: eb1927d99b3cb4828e62e57bc63c3779dbe29b1bc47c9c45358edeaf8ebce1b4
 
+Package: butyokos-theme-previews
+Version: 0.1.0~dev6+colors1
+Section: kde
+Priority: optional
+Architecture: all
+Installed-Size: 2337
+Depends: butyokos-session-screens (>= 0.1.0~dev19), butyokos-theme-variants (>= 0.1.0~dev5)
+Maintainer: BütyökOS DEV <dev@butyokai.hu>
+Description: BütyökOS témaválasztó előnézetek és alap téma
+ A BütyökOS globális témák (BütyökOS, BütyökOS Dark, BütyökOS
+ Light, BütyökOS Splash DEV) előnézeti képei a Rendszerbeállítások
+ témaválasztójához, a tényleges asztali megjelenésről készült
+ képernyőképekkel, hogy a választó a valós felületet mutassa.
+ .
+ Tartalmazza a hu.butyokai.butyokos rendszer-témacsomagot is
+ (alapértelmezések, színek, zárolási/kijelentkezési és nyitó
+ képernyő tartalom), amely a régi felhasználói splash-másolatot
+ váltja; a másolat visszavonását a butyokos-theme-offering
+ migrációja végzi biztonsági másolattal.
+Filename: pool/main/b/butyokos-theme-previews/butyokos-theme-previews_0.1.0~dev6+colors1_all.deb
+Size: 2144150
+MD5sum: 5e948ea76802cd1a77335de247f8f0a7
+SHA1: 1f8b56299294a7e1f3cd0f524b25ce96bab357cd
+SHA256: 4197aa8ca7d9ed43164028f50d898cbdca2065faf7eaa307c0786dcb3ecc7efa
+
+Package: butyokos-theme-variants
+Version: 0.1.0~dev5
+Section: kde
+Priority: optional
+Architecture: all
+Depends: plasma-workspace (>= 4:6.0), butyokos-plasma-desktopthemes, butyokos-icon-themes
+Installed-Size: 72748
+Maintainer: BütyökOS DEV <dev@butyokai.hu>
+Description: BütyökOS Éjkék theme variants (7 dark + 7 light)
+ Fourteen Éjkék theme variants beside BütyökOS Dark/Light: Mély, Tó,
+ Ibolya, Grafit, Éjfél, Fekete (true black) and Szürke (neutral
+ gray) dark; Hajnal, Menta, Homok, Porcelán, Levendula, Rózsa
+ (rose-magenta) and Fűz (willow green) light,
+ each on its own hue direction with restrained saturation. Every
+ variant ships a colour scheme, a Plasma desktop theme, a global
+ theme with previews, a palette-matched icon theme inheriting the
+ base ButyokOS icon trees, a black-cat wallpaper graded into the
+ palette, and a CatPaws cursor theme in the variant colours. All
+ palettes pass measured WCAG 2.2 AA contrast floors and
+ colour-vision-deficiency separation checks.
+Filename: pool/main/b/butyokos-theme-variants/butyokos-theme-variants_0.1.0~dev5_all.deb
+Size: 11497372
+MD5sum: 6ad55939c7db3d692fa219da804342b5
+SHA1: 05b6855ca188629d69782c59ab1a0526bdd8db1d
+SHA256: a2618a1f9004566500e872224a016a68e6accdf59562d6557942e0633cb1658b
+
