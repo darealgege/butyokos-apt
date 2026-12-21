@@ -4150,3 +4150,34 @@ MD5sum: 4fb55279b869e24c68da54cf690cab6b
 SHA1: 3ebe7b49ed7f1ac049f38234f1b1f8071db7d93b
 SHA256: 258b3dc302085168ef6f1a90c9e5c089669f732b309c1de688d2872aa5120d86
 
+Package: butyokos-postit-widget
+Version: 0.1.0~dev22
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 131
+Depends: plasma-workspace (>= 6.0), qdbus-qt6, python3
+Filename: pool/main/b/butyokos-postit-widget/butyokos-postit-widget_0.1.0~dev22_all.deb
+Size: 33622
+MD5sum: 2e6f0906d019d322f92bb184e7fab989
+SHA1: 797bcec34f96d65170858311f69c5840b5e85f76
+SHA256: 405469bb52a226d2053913767dbb375ea7bb6eddf5336a1c790999c3fac75b09
+Section: kde
+Priority: optional
+Description: Bütyök Post-it desktop widget for BütyökOS
+ Per-instance sticky notes on the Plasma desktop, synced with
+ Bütyök Notes through the shared local store and the BütyökAI
+ Post-it endpoint contract. Includes the sync service and the
+ butyok-postit-ctl control/agent interface.
+
+Package: butyokos-notes-dev
+Version: 0.1.0~dev57+tray2+book1
+Architecture: all
+Maintainer: Muse (BütyökOS dev)
+Installed-Size: 578
+Depends: butyokos-postit-widget (>= 0.1.0~dev16), python3, python3-pyside6.qtwidgets | python3-pyside6
+Filename: pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev57+tray2+book1_all.deb
+Size: 127382
+MD5sum: 33288547f3830f65641f0624669a9bf2
+SHA1: 365a6a39a12f3469a552db01abd5d8de3fa3d3cc
+SHA256: 27146c919c08c9b51c0bbc4cc21f3f2153e7269f21c36af20c144d9ec8947374
+Description: Natív Bütyök Notes kliens (DEV)
