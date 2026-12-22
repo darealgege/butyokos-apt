@@ -222,17 +222,17 @@ Provides:
   binaries:
   - butyok-commander
 Releases:
-- version: 0.1.0~dev57
+- version: 0.1.0~dev60
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev57_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev60_amd64.deb"
     checksum:
-      sha256: ae27202f57435b92dbddc1aeea42adfba4dcbde8ca303aaf4e33c012c6d8d33d
+      sha256: c9d1850307a7474bf87f7bf132e743bdf0af4527e38f2496540c32d16716b4da
     size:
-      download: 1207394
-      installed: 3637248
+      download: 1212796
+      installed: 3646464
 - version: 0.1.0~dev18
   unix-timestamp: 1797379200
 ---
@@ -659,17 +659,17 @@ Provides:
   binaries:
   - butyok-reader
 Releases:
-- version: 0.1.0~dev13
+- version: 0.1.0~dev15
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev13_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev15_amd64.deb"
     checksum:
-      sha256: cb0de45c6cce8a2411142a3c63dd6453691bdd28770c028f8ceffc376fd29a3d
+      sha256: 793bfa802ea7cfe68b6769e9c78fefd3c58471278eef16ce5a01e84a3a39c947
     size:
-      download: 77568
-      installed: 280576
+      download: 80980
+      installed: 281600
 ---
 Type: desktop-application
 ID: hu.butyokai.TV
@@ -836,16 +836,16 @@ Provides:
   binaries:
   - bush
 Releases:
-- version: 0.1.0~dev26.43+model11+osc7501+fetch1+prefs2+audit1
+- version: 0.1.0~dev26.48+model11+osc7501+fetch1+prefs2+audit1+keepawake1+tema2+bushheal1+iconvar2+cascade2+kwallet1+chain1+ydotoolmask1+ydotooldlimit1
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.43+model11+osc7501+fetch1+prefs2+audit1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.48+model11+osc7501+fetch1+prefs2+audit1+keepawake1+tema2+bushheal1+iconvar2+cascade2+kwallet1+chain1+ydotoolmask1+ydotooldlimit1_all.deb"
     checksum:
-      sha256: 258b3dc302085168ef6f1a90c9e5c089669f732b309c1de688d2872aa5120d86
+      sha256: e5528e532f44bb52370b2ddbf42ea84fafc46c4a9808ee5c9fcddabe167c6ab7
     size:
-      download: 153394
-      installed: 575488
+      download: 171896
+      installed: 652288
 ---
 Type: operating-system
 ID: hu.butyokai.butyokos
