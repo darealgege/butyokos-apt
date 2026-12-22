@@ -222,17 +222,17 @@ Provides:
   binaries:
   - butyok-commander
 Releases:
-- version: 0.1.0~dev60
+- version: 0.1.0~dev62
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev60_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev62_amd64.deb"
     checksum:
-      sha256: c9d1850307a7474bf87f7bf132e743bdf0af4527e38f2496540c32d16716b4da
+      sha256: 5bce7dff494b738bfdc47ba87af8c2f0cbd2fc426fdab7b86a944a5f650627c0
     size:
-      download: 1212796
-      installed: 3646464
+      download: 1218588
+      installed: 3667968
 - version: 0.1.0~dev18
   unix-timestamp: 1797379200
 ---
@@ -836,16 +836,16 @@ Provides:
   binaries:
   - bush
 Releases:
-- version: 0.1.0~dev26.48+model11+osc7501+fetch1+prefs2+audit1+keepawake1+tema2+bushheal1+iconvar2+cascade2+kwallet1+chain1+ydotoolmask1+ydotooldlimit1
+- version: 0.1.0~dev26.48+model11+osc7501+fetch1+prefs2+audit1+keepawake1+tema2+bushheal1+iconvar2+cascade2+kwallet1+chain1+ydotoolmask1+ydotooldlimit1+startmodel1
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.48+model11+osc7501+fetch1+prefs2+audit1+keepawake1+tema2+bushheal1+iconvar2+cascade2+kwallet1+chain1+ydotoolmask1+ydotooldlimit1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.48+model11+osc7501+fetch1+prefs2+audit1+keepawake1+tema2+bushheal1+iconvar2+cascade2+kwallet1+chain1+ydotoolmask1+ydotooldlimit1+startmodel1_all.deb"
     checksum:
-      sha256: e5528e532f44bb52370b2ddbf42ea84fafc46c4a9808ee5c9fcddabe167c6ab7
+      sha256: 5ef264b1e5507a3c29f9bc6f023c09e5e19b63be818a0eefaac1c6d0e4a17952
     size:
-      download: 171896
-      installed: 652288
+      download: 172448
+      installed: 654336
 ---
 Type: operating-system
 ID: hu.butyokai.butyokos
