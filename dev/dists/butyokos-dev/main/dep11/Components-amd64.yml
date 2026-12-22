@@ -103,17 +103,16 @@ Provides:
   binaries:
   - butyokos-chat
 Releases:
-- version: 0.1.0~dev14+voice2+volume1
+- version: 0.1.0~dev15
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-chat-dev/butyokos-chat-dev_0.1.0~dev14+voice2+volume1_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-chat-dev/butyokos-chat-dev_0.1.0~dev15_amd64.deb"
     checksum:
-      sha256: e97dfa59f671a1efcd1dc11a3b4f08cd2d4a4d12ded7b119694fe154360d0468
+      sha256: 19a3ede8eefca3de9144afda509d6a3e51a107249a14c1b16eecfe11dc9b3793
     size:
-      download: 65992
-      installed: 339968
+      download: 2884
 ---
 Type: desktop-application
 ID: hu.butyokai.Commander
@@ -987,16 +986,16 @@ Developer:
 ContentRating:
   oars-1.1: {}
 Releases:
-- version: 27~dev3.11
+- version: 27~dev3.12
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.11_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.12_amd64.deb"
     checksum:
-      sha256: 67d1392f3007dd14f15516d0b61478ba1cead2eb9e089c5b7928ccb1f6986ddf
+      sha256: 0fe85a80cc6e76cba88401590b7a96458a1d85d83a0dd8f87aec59be8d87b41e
     size:
-      download: 2014692
+      download: 2016496
       installed: 6393856
 ---
 Type: desktop-application
