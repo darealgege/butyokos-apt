@@ -911,16 +911,16 @@ Developer:
 ContentRating:
   oars-1.1: {}
 Releases:
-- version: 27~dev3.8
+- version: 27~dev3.9
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.8_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.9_amd64.deb"
     checksum:
-      sha256: ab510ba6ae71820cde1d31282544d4b16a09a0481287c07c3aa8c6c8a2d11e5d
+      sha256: 1c6481854563d8500187e952627cb47bf6801c7949edc0c7fc57fdf8181e0cc2
     size:
-      download: 2014572
+      download: 2014644
       installed: 6393856
 ---
 Type: desktop-application
