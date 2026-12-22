@@ -48,16 +48,16 @@ Provides:
   binaries:
   - butyok-calendar
 Releases:
-- version: 0.1.0~dev13
+- version: 0.1.0~dev25
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0~dev13_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0~dev25_all.deb"
     checksum:
-      sha256: b96aa01cdee6c55767e536e0cedbcf9cce475ab2cc91ab1e91680c64a4308b0c
+      sha256: 8b5f4ef3fdbbbbcaa58b0acf63b8e420162b0bf2de8a141e7f4b70ec15097b41
     size:
-      download: 23994
-      installed: 89088
+      download: 53472
+      installed: 229376
 ---
 Type: desktop-application
 ID: hu.butyokai.Chat
@@ -164,16 +164,16 @@ Provides:
   binaries:
   - butyokos-commander-dev
 Releases:
-- version: 0.1.0~dev48
+- version: 0.1.0~dev54
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander-dev/butyokos-commander-dev_0.1.0~dev48_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander-dev/butyokos-commander-dev_0.1.0~dev54_all.deb"
     checksum:
-      sha256: 3382934269b1ba0a6dd338e60955b0a306700ef9e5e5882e89ead6709b05243a
+      sha256: f07791e8e000191771d77132fc486826e258f4e05e95d1f14e8a90022f1d7303
     size:
-      download: 202740
-      installed: 1006592
+      download: 210012
+      installed: 1032192
 ---
 Type: desktop-application
 ID: hu.butyokai.CommanderCpp
@@ -222,17 +222,17 @@ Provides:
   binaries:
   - butyok-commander
 Releases:
-- version: 0.1.0~dev38+thumb1
+- version: 0.1.0~dev57
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev38+thumb1_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev57_amd64.deb"
     checksum:
-      sha256: 9ea7031d72d123ea5d4f1fc9fed41eb42a5f4282a029701f8ebb1321320a48cb
+      sha256: ae27202f57435b92dbddc1aeea42adfba4dcbde8ca303aaf4e33c012c6d8d33d
     size:
-      download: 567540
-      installed: 1730560
+      download: 1207394
+      installed: 3637248
 - version: 0.1.0~dev18
   unix-timestamp: 1797379200
 ---
@@ -296,6 +296,92 @@ Releases:
       download: 27044
       installed: 111616
 ---
+Type: generic
+ID: hu.butyokai.Cursors.Ejfel
+Package: butyokos-cursors-ejfel
+Name:
+  C: BütyökOS kurzor – Éjfél
+Summary:
+  C: Light and dark paw cursors for Plasma
+  hu: Világos és sötét mancsos kurzorok a Plasmához
+Description:
+  C: >-
+    <p>Choose either variant in System Settings under Cursors. Installing an update keeps your current selection.</p>
+  hu: >-
+    <p>A két változat a Rendszerbeállítások Kurzorok lapján választható ki. A frissítés megőrzi a korábbi választást.</p>
+Categories:
+- Settings
+Icon:
+  cached:
+  - name: hu.butyokai.Cursors.Ejfel.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.Cursors.Ejfel.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.Cursors.Ejfel.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu/"
+Developer:
+  name:
+    C: BütyökOS
+Releases:
+- version: 0.1.0~dev3+prefs1
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cursors-ejfel/butyokos-cursors-ejfel_0.1.0~dev3+prefs1_all.deb"
+    checksum:
+      sha256: aa9298106d56df285561b3fc064f047754bc3b7c15c60783fe3f1064fcf4004f
+    size:
+      download: 834744
+      installed: 17739776
+---
+Type: generic
+ID: hu.butyokai.Cursors.Holdko
+Package: butyokos-cursors-holdko
+Name:
+  C: BütyökOS kurzor – Holdkő
+Summary:
+  C: Light and dark paw cursors for Plasma
+  hu: Világos és sötét mancsos kurzorok a Plasmához
+Description:
+  C: >-
+    <p>Choose either variant in System Settings under Cursors. Installing an update keeps your current selection.</p>
+  hu: >-
+    <p>A két változat a Rendszerbeállítások Kurzorok lapján választható ki. A frissítés megőrzi a korábbi választást.</p>
+Categories:
+- Settings
+Icon:
+  cached:
+  - name: hu.butyokai.Cursors.Holdko.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.Cursors.Holdko.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.Cursors.Holdko.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu/"
+Developer:
+  name:
+    C: BütyökOS
+Releases:
+- version: 0.1.0~dev1
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cursors-holdko/butyokos-cursors-holdko_0.1.0~dev1_all.deb"
+    checksum:
+      sha256: ad39bb0c0760f96f6421e5220df48f640816c51f8ca07e67a7c3f79ccd8b4824
+    size:
+      download: 769200
+      installed: 17698816
+---
 Type: desktop-application
 ID: hu.butyokai.Maps
 Package: butyokos-maps-dev
@@ -349,20 +435,21 @@ Provides:
   binaries:
   - butyokos-maps
 Releases:
-- version: 0.1.0~dev5+size1+readability5+accuracy2+appstream2+menu1
+- version: 0.1.0~dev5+size1+readability5+accuracy2+appstream2+menu1+postit1+tema1
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev5+size1+readability5+accuracy2+appstream2+menu1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev5+size1+readability5+accuracy2+appstream2+menu1+postit1+tema1_all.deb"
     checksum:
-      sha256: 17f8d13e00b0e43acc8eb3302a2040075e2e4e820d47815322f65390e3bab6e0
+      sha256: 025ffcf25c941590893b1ac725f5b146a68365837136f09d91de9fe1253ad6e9
     size:
-      download: 12168
-      installed: 52224
+      download: 26652
+      installed: 119808
 ---
 Type: desktop-application
 ID: hu.butyokai.Notes
 Package: butyokos-notes-dev
+ProjectLicense: LicenseRef-Proprietary
 Name:
   C: Bütyök Notes
   hu: Bütyök Jegyzetek
@@ -402,16 +489,16 @@ Provides:
   binaries:
   - butyok-notes
 Releases:
-- version: 0.1.0~dev35+tray1
+- version: 0.1.0~dev60+tray2+book1
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev35+tray1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev60+tray2+book1_all.deb"
     checksum:
-      sha256: b024bcdd5933f7fe37f9e4d0009cb4f18d043fd607818fe018f8a6c0daf0a7a7
+      sha256: 83c9c585c3bb3bb156f63ef20d1419d5f95669687c46e2fe69200436a55af853
     size:
-      download: 80612
-      installed: 360448
+      download: 129002
+      installed: 600064
 ---
 Type: desktop-application
 ID: hu.butyokai.Paint
@@ -467,16 +554,16 @@ Provides:
   binaries:
   - butyokos-paint
 Releases:
-- version: 0.1.0~dev6+appstream1
+- version: 0.1.0~dev7+appstream1+tema1
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-paint-dev/butyokos-paint-dev_0.1.0~dev6+appstream1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-paint-dev/butyokos-paint-dev_0.1.0~dev7+appstream1+tema1_all.deb"
     checksum:
-      sha256: 38abc12bc035ab834e0ccb814b1c84f9d4bf93f2eceee7a7315dac158af10197
+      sha256: 4ddb449bb46dc7801b4b2cf57316c42304a0002e99f51bdc30f5f43b087ab24e
     size:
-      download: 2736
-      installed: 6144
+      download: 6508
+      installed: 21504
 ---
 Type: desktop-application
 ID: hu.butyokai.Player
@@ -521,16 +608,16 @@ Provides:
   binaries:
   - butyok-player
 Releases:
-- version: 0.1.0~dev13
+- version: 0.1.0~dev18
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev13_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev18_all.deb"
     checksum:
-      sha256: 23a54bf4c1fb8bb6ee7d8b04fff9215820de35afdd113b31e667c55ecae832ab
+      sha256: 17533d88c02cb8d9871235fd98e20a2093ac256477fe993ccf1299ac18e52f9d
     size:
-      download: 161718
-      installed: 260096
+      download: 173900
+      installed: 312320
 ---
 Type: desktop-application
 ID: hu.butyokai.Reader
@@ -572,17 +659,17 @@ Provides:
   binaries:
   - butyok-reader
 Releases:
-- version: 0.1.0~dev7
+- version: 0.1.0~dev13
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev7_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev13_amd64.deb"
     checksum:
-      sha256: 2a80d761586f01b03ea575226ec2db5af2dcaacec627ff9c0adb96ced08d813a
+      sha256: cb0de45c6cce8a2411142a3c63dd6453691bdd28770c028f8ceffc376fd29a3d
     size:
-      download: 59378
-      installed: 225280
+      download: 77568
+      installed: 280576
 ---
 Type: desktop-application
 ID: hu.butyokai.TV
@@ -637,16 +724,16 @@ Provides:
   binaries:
   - butyokos-tv
 Releases:
-- version: 0.1.0~dev6+appstream1
+- version: 0.1.0~dev7+appstream1+tema1
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-tv-dev/butyokos-tv-dev_0.1.0~dev6+appstream1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-tv-dev/butyokos-tv-dev_0.1.0~dev7+appstream1+tema1_all.deb"
     checksum:
-      sha256: 09d7d158f605b1af0857cb4e99a44ebc509689327c05d095e47b53bce1237429
+      sha256: 9f07207e75ccb1981c94bd0bbf88fc362d31e6a295b7c9c25bab58f3e826b6e7
     size:
-      download: 2424
-      installed: 5120
+      download: 6212
+      installed: 21504
 ---
 Type: desktop-application
 ID: hu.butyokai.browser.dev
@@ -690,16 +777,16 @@ Provides:
   binaries:
   - butyok-browser
 Releases:
-- version: 0.1.0~dev7+windows24
+- version: 0.1.0~dev7+windows29
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows24_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows29_all.deb"
     checksum:
-      sha256: f5fb982c191a0cf4f75b858b93b8a294ea720078b4bf8c5aa5c47c654fdf3387
+      sha256: 5b4f0a14458ebcde7886c1f461b2d5f59025f8f561b6e0f7601e50c8f20b19a0
     size:
-      download: 390556
-      installed: 461824
+      download: 420512
+      installed: 548864
 ---
 Type: desktop-application
 ID: hu.butyokai.bush
@@ -749,16 +836,16 @@ Provides:
   binaries:
   - bush
 Releases:
-- version: 0.1.0~dev26.40+model9+osc7501
+- version: 0.1.0~dev26.43+model11+osc7501+fetch1+prefs2+audit1
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.40+model9+osc7501_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.43+model11+osc7501+fetch1+prefs2+audit1_all.deb"
     checksum:
-      sha256: dea62d71c39a13dbf37c20e6aa23a318c6667b80bf6f7011cfe14f93bc98fd25
+      sha256: 258b3dc302085168ef6f1a90c9e5c089669f732b309c1de688d2872aa5120d86
     size:
-      download: 148238
-      installed: 555008
+      download: 153394
+      installed: 575488
 ---
 Type: operating-system
 ID: hu.butyokai.butyokos
@@ -824,17 +911,17 @@ Developer:
 ContentRating:
   oars-1.1: {}
 Releases:
-- version: 27~dev3.7+plasma+scrollbar5+admin10+trayicon6+lockfix5+appstream2+floatfix1+themes1+scheme1+heal1+fetchfix1+typefix1+idem1
+- version: 27~dev3.7+plasma+scrollbar5+admin10+trayicon7+lockfix5+appstream2+floatfix1+themes1+scheme1+heal2+fetchfix1+typefix1+idem1+admin11+chat1+plusmenu1+unified2+dtpin1+devsearch1+permroute1+tema4+restore15
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.7+plasma+scrollbar5+admin10+trayicon6+lockfix5+appstream2+floatfix1+themes1+scheme1+heal1+fetchfix1+typefix1+idem1_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.7+plasma+scrollbar5+admin10+trayicon7+lockfix5+appstream2+floatfix1+themes1+scheme1+heal2+fetchfix1+typefix1+idem1+admin11+chat1+plusmenu1+unified2+dtpin1+devsearch1+permroute1+tema4+restore15_amd64.deb"
     checksum:
-      sha256: a2349e15c3034bc05c93a6003818763a2f9c4981b7f1560af6d0b59adf2c47a4
+      sha256: 25f6bb5ea68d499bc489fdc75225418d0f81361617ed9199e51d23429a6c2989
     size:
-      download: 1162342
-      installed: 2079744
+      download: 2008568
+      installed: 6365184
 ---
 Type: desktop-application
 ID: hu.butyokai.remote
@@ -883,17 +970,81 @@ Developer:
 ContentRating:
   oars-1.1: {}
 Releases:
-- version: 0.1.0~dev11
+- version: 0.1.0~dev15
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev11_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev15_all.deb"
     checksum:
-      sha256: 0cc8624cb7da5decd69b6e762490cc688a5672c78cd1ce4337cbcb5af32cc42d
+      sha256: 78ab1906e08641a9da057be47b03a3bbf8fd1332171dee0a259a1192925053b4
     size:
-      download: 72826
-      installed: 353280
+      download: 79048
+      installed: 379904
 - version: 0.1.0~dev10
   unix-timestamp: 1797638400
 - version: 0.1.0~dev3
   unix-timestamp: 1797379200
+---
+Type: desktop-application
+ID: hu.butyokai.teams
+Package: butyokos-teams
+ProjectLicense: MIT
+Name:
+  C: Bütyök Teams
+  hu: Bütyök Teams
+Summary:
+  C: "A fast, native Microsoft Teams chat client"
+  hu: "Gyors, natív Microsoft Teams csevegőkliens"
+Description:
+  C: >-
+    <p>Bütyök Teams is the BütyökOS edition of Rusty Teams, a native Microsoft Teams client
+      written in Rust. It signs in through a Teams web page in your own browser, never sees
+      your password and keeps a local cache, so chats open instantly and stay readable offline.</p>
+Categories:
+- Network
+- InstantMessaging
+- Chat
+Keywords:
+  C:
+  - Teams
+  - Chat
+  - Microsoft
+Launchable:
+  desktop-id:
+  - hu.butyokai.teams.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.teams.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.teams.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.teams.png
+    width: 128
+    height: 128
+Url:
+  bugtracker: "https://github.com/darealgege/butyok-teams/issues"
+  homepage: "https://github.com/darealgege/butyok-teams"
+Developer:
+  name:
+    C: BütyökOS (darealgege)
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - butyok-teams
+Releases:
+- version: 0.11.0-1+tray1
+  artifacts:
+  - type: binary
+    platform: x86_64-linux-gnu
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-teams/butyokos-teams_0.11.0-1+tray1_amd64.deb"
+    checksum:
+      sha256: 4831d823a825ea2e3696520c94ac026442590129e1d186201231442be2638009
+    size:
+      download: 100187340
+      installed: 221097984
+- version: 0.11.0
+  unix-timestamp: 1797724800
