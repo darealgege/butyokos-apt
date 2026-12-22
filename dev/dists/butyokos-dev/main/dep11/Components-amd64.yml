@@ -836,16 +836,16 @@ Provides:
   binaries:
   - bush
 Releases:
-- version: 0.1.0~dev26.48+model11+osc7501+fetch1+prefs2+audit1+keepawake1+tema2+bushheal1+iconvar2+cascade2+kwallet1+chain1+ydotoolmask1+ydotooldlimit1+startmodel1
+- version: 0.1.0~dev26.48+model11+osc7501+fetch1+prefs2+audit1+keepawake1+tema2+bushheal1+iconvar2+cascade2+kwallet1+chain1+ydotoolmask1+ydotooldlimit1+startmodel2
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.48+model11+osc7501+fetch1+prefs2+audit1+keepawake1+tema2+bushheal1+iconvar2+cascade2+kwallet1+chain1+ydotoolmask1+ydotooldlimit1+startmodel1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.48+model11+osc7501+fetch1+prefs2+audit1+keepawake1+tema2+bushheal1+iconvar2+cascade2+kwallet1+chain1+ydotoolmask1+ydotooldlimit1+startmodel2_all.deb"
     checksum:
-      sha256: 5ef264b1e5507a3c29f9bc6f023c09e5e19b63be818a0eefaac1c6d0e4a17952
+      sha256: 4f91736d13d0bf7f7c02c3f17de1b3d3bff7e268ca9a313fc2ed66f0230ef6c3
     size:
-      download: 172448
-      installed: 654336
+      download: 173482
+      installed: 658432
 ---
 Type: operating-system
 ID: hu.butyokai.butyokos
