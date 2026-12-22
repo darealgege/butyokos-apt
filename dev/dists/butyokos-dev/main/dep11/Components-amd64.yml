@@ -383,6 +383,83 @@ Releases:
       installed: 17698816
 ---
 Type: desktop-application
+ID: hu.butyokai.Kreta
+Package: butyokos-kreta-dev
+ProjectLicense: GPL-3.0-or-later
+Name:
+  C: Bütyök Kréta
+  en: Bütyök Kréta
+Summary:
+  C: Read-only school diary for your linked account
+  hu: Csak olvasó iskolai napló az összekapcsolt fiókhoz
+Description:
+  C: >-
+    <p>Bütyök Kréta shows the timetable, grades, absences, homework and school messages as paper sheets on a calm background that follows the Plasma colour scheme. The school connection stays in your BütyökAI account; the app never asks for the school password. Development preview.</p>
+  hu: >-
+    <p>A Bütyök Kréta az órarendet, a jegyeket, a mulasztásokat, a házi feladatot és az iskolai üzeneteket mutatja papírlapokon, a Plasma színsémáját követő nyugodt háttéren. Az iskolai kapcsolat a BütyökAI-fiókban marad; az alkalmazás sosem kér KRÉTA-jelszót. Fejlesztői előzetes.</p>
+Categories:
+- Qt
+- KDE
+- Education
+Keywords:
+  C:
+  - school
+  - diary
+  - timetable
+  - grades
+  hu:
+  - iskola
+  - napló
+  - órarend
+  - jegy
+  - hiányzás
+  - ellenőrző
+Launchable:
+  desktop-id:
+  - hu.butyokai.Kreta.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.Kreta.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.Kreta.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.Kreta.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - butyok-kreta
+Releases:
+- version: 0.1.0~dev14
+  artifacts:
+  - type: binary
+    platform: x86_64-linux-gnu
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-kreta-dev/butyokos-kreta-dev_0.1.0~dev14_amd64.deb"
+    checksum:
+      sha256: c5b7cf2b2b41148d732b3e083c0e6d7771b9f4482dcff3f7ef9b2ac551cd7816
+    size:
+      download: 5920432
+      installed: 7266304
+- version: 0.1.0~dev4
+  unix-timestamp: 1797897600
+- version: 0.1.0~dev3
+  unix-timestamp: 1797897600
+- version: 0.1.0~dev2
+  unix-timestamp: 1797897600
+- version: 0.1.0~dev1
+  unix-timestamp: 1797897600
+---
+Type: desktop-application
 ID: hu.butyokai.Maps
 Package: butyokos-maps-dev
 ProjectLicense: LicenseRef-Proprietary
@@ -776,16 +853,16 @@ Provides:
   binaries:
   - butyok-browser
 Releases:
-- version: 0.1.0~dev7+windows31
+- version: 0.1.0~dev7+windows35
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows31_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows35_all.deb"
     checksum:
-      sha256: 6dc913dd3dd7890a3818368e40a7b0de2db35ff0368416a7a92cb3bcac803913
+      sha256: 3470349b19584837892363589ac13871d1f559dd82503bc541f5934ecdeb5907
     size:
-      download: 462408
-      installed: 596992
+      download: 466920
+      installed: 664576
 ---
 Type: desktop-application
 ID: hu.butyokai.bush
