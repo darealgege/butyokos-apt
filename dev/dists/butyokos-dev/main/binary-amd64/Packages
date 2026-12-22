@@ -5469,3 +5469,45 @@ Description: Bütyök Kréta — natív, csak olvasó iskolai napló nézet (DEV
  Órarend, jegyek, mulasztások, házi feladat és e-Ügyintézés füzetlapos,
  a Plasma színsémáit követő felületen. A KRÉTA-kapcsolat a BütyökAI-fiókban
  marad; az alkalmazás nem kér KRÉTA-jelszót. Fejlesztői előzetes.
+
+Package: butyokos-kreta-dev
+Version: 0.1.0~dev15
+Architecture: amd64
+Maintainer: BütyökOS DEV <dev@butyokai.hu>
+Installed-Size: 9209
+Depends: kwallet6, libc6 (>= 2.38), libkf6configcore6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6wallet6 (>= 6.0.0), libpoppler-qt6-3t64 (>= 0.24.5), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.9.1), libqt6network6 (>= 6.7.2), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 6), breeze-icon-theme
+Filename: pool/main/b/butyokos-kreta-dev/butyokos-kreta-dev_0.1.0~dev15_amd64.deb
+Size: 6732888
+MD5sum: c46b04b8877b4fe63ed8dee4444c2b0d
+SHA1: fa0abca1070f5ac8e763defcebeb36e386f4d149
+SHA256: 52e552f241754923982060eb17c92a23e200502843c669790dba2f8707fc64ea
+Section: kde
+Priority: optional
+Homepage: https://butyokai.hu
+Description: Bütyök Kréta — natív, csak olvasó iskolai napló nézet (DEV)
+ Órarend, jegyek, mulasztások, házi feladat és e-Ügyintézés füzetlapos,
+ a Plasma színsémáit követő felületen. A KRÉTA-kapcsolat a BütyökAI-fiókban
+ marad; az alkalmazás nem kér KRÉTA-jelszót. Fejlesztői előzetes.
+
+Package: butyokos-commander
+Version: 0.1.0~dev66
+Architecture: amd64
+Maintainer: BütyökAI <dev@butyokai.hu>
+Installed-Size: 4061
+Depends: kio6, kwallet6, libarchive13t64 (>= 3.2.1), libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libkf6archive6 (>= 6.13.0), libkf6baloo6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6configwidgets6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6filemetadata3 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6iconthemes6 (>= 6.0.0), libkf6jobwidgets6 (>= 6.0.0), libkf6kiocore6 (>= 6.0.0), libkf6kiofilewidgets6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.17.0), libkf6parts6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6texteditor-bin (>= 6.0.0), libkf6texteditor6 (>= 6.0.0), libkf6wallet6 (>= 6.0.0), libkf6widgetsaddons6 (>= 6.0.0), libkf6xmlgui6 (>= 6.0.0), libpoppler-qt6-3t64 (>= 0.24.5), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.3.0), libqt6gui6 (>= 6.9.1), libqt6multimedia6 (>= 6.6.1), libqt6network6 (>= 6.7.2), libqt6webenginecore6 (>= 6.6.0), libqt6webenginecore6-bin (>= 6.6.0), libqt6webenginewidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 11), kate, okular, konsole, kio-extras
+Recommends: calligrawords, calligrasheets, calligrastage, gwenview, svgpart, markdownpart, kpart6-kompare, kuiviewer, kgraphviewer
+Conflicts: butyokos-commander-dev, butyokos-commander-local-dev
+Replaces: butyokos-commander-dev, butyokos-commander-local-dev
+Filename: pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev66_amd64.deb
+Size: 1369114
+MD5sum: e9e6160017bf160618685861db2d637c
+SHA1: 88a4f68070663073b4951cee5a0513eaaa3522f6
+SHA256: a08a431776ca72d2fc988131705a41c13768388541142186f8f64145bca63f1b
+Section: kde
+Priority: optional
+Homepage: https://butyokai.hu
+Description: Bütyök Commander — kétpaneles fájlkezelő KParts-beágyazással
+ A BütyökOS natív fájlkezelője: kétpaneles Commander és Explorer mód,
+ animált dokumentumpanel KParts partokkal (Kate, Okular, Calligra,
+ Konsole), BütyökFS és Google Drive források, lemezhasználat-nézet,
+ Baloo keresés.

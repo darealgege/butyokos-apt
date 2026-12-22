@@ -180,8 +180,8 @@ ID: hu.butyokai.CommanderCpp
 Package: butyokos-commander
 ProjectLicense: GPL-3.0-or-later
 Name:
-  C: Bütyök Commander (C++)
-  hu: Bütyök Commander (C++)
+  C: Bütyök Commander
+  hu: Bütyök Commander
 Summary:
   C: Two-panel file manager with embedded KParts document panel
   hu: Kétpaneles fájlkezelő beágyazott KParts dokumentumpanellel
@@ -222,17 +222,17 @@ Provides:
   binaries:
   - butyok-commander
 Releases:
-- version: 0.1.0~dev62
+- version: 0.1.0~dev66
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev62_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev66_amd64.deb"
     checksum:
-      sha256: 5bce7dff494b738bfdc47ba87af8c2f0cbd2fc426fdab7b86a944a5f650627c0
+      sha256: a08a431776ca72d2fc988131705a41c13768388541142186f8f64145bca63f1b
     size:
-      download: 1218588
-      installed: 3667968
+      download: 1369114
+      installed: 4158464
 - version: 0.1.0~dev18
   unix-timestamp: 1797379200
 ---
@@ -439,17 +439,17 @@ Provides:
   binaries:
   - butyok-kreta
 Releases:
-- version: 0.1.0~dev14
+- version: 0.1.0~dev15
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-kreta-dev/butyokos-kreta-dev_0.1.0~dev14_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-kreta-dev/butyokos-kreta-dev_0.1.0~dev15_amd64.deb"
     checksum:
-      sha256: c5b7cf2b2b41148d732b3e083c0e6d7771b9f4482dcff3f7ef9b2ac551cd7816
+      sha256: 52e552f241754923982060eb17c92a23e200502843c669790dba2f8707fc64ea
     size:
-      download: 5920432
-      installed: 7266304
+      download: 6732888
+      installed: 9430016
 - version: 0.1.0~dev4
   unix-timestamp: 1797897600
 - version: 0.1.0~dev3
