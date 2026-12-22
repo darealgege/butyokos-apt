@@ -285,15 +285,15 @@ Provides:
   binaries:
   - butyokos-commander-local-dev
 Releases:
-- version: 0.1.0~dev3+icons1+appstream1
+- version: 0.1.0~dev4
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander-local-dev/butyokos-commander-local-dev_0.1.0~dev3+icons1+appstream1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander-local-dev/butyokos-commander-local-dev_0.1.0~dev4_all.deb"
     checksum:
-      sha256: 590bb50b49775f7f41b0814df4dee8577d96ddfc8a5835632bd16c338973d193
+      sha256: 01dbdfa29db1b7efa7ba3434b4ce2389537cbe272d4f6bce773847bd6ac2cc10
     size:
-      download: 27044
+      download: 27048
       installed: 111616
 ---
 Type: generic
@@ -463,7 +463,6 @@ Description:
     <p>Natív Bütyök Notes kliens: jegyzetek, vonalas és kockás füzetek rajzolással, valamint csak olvasható Post-it cetlik, a BütyökAI WebUI designjával.</p>
 Categories:
 - Office
-- TextEditor
 Launchable:
   desktop-id:
   - hu.butyokai.Notes.desktop
@@ -489,15 +488,15 @@ Provides:
   binaries:
   - butyok-notes
 Releases:
-- version: 0.1.0~dev60+tray2+book1
+- version: 0.1.0~dev61+tray2+book1
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev60+tray2+book1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev61+tray2+book1_all.deb"
     checksum:
-      sha256: 83c9c585c3bb3bb156f63ef20d1419d5f95669687c46e2fe69200436a55af853
+      sha256: 3aebd83c26d8e2e1f5becc29aacd3806419a66a52351f13b9caf1f25f0586b82
     size:
-      download: 129002
+      download: 128988
       installed: 600064
 ---
 Type: desktop-application
@@ -777,16 +776,16 @@ Provides:
   binaries:
   - butyok-browser
 Releases:
-- version: 0.1.0~dev7+windows29
+- version: 0.1.0~dev7+windows31
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows29_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows31_all.deb"
     checksum:
-      sha256: 5b4f0a14458ebcde7886c1f461b2d5f59025f8f561b6e0f7601e50c8f20b19a0
+      sha256: 6dc913dd3dd7890a3818368e40a7b0de2db35ff0368416a7a92cb3bcac803913
     size:
-      download: 420512
-      installed: 548864
+      download: 462408
+      installed: 596992
 ---
 Type: desktop-application
 ID: hu.butyokai.bush
@@ -836,16 +835,16 @@ Provides:
   binaries:
   - bush
 Releases:
-- version: 0.1.0~dev26.48+model11+osc7501+fetch1+prefs2+audit1+keepawake1+tema2+bushheal1+iconvar2+cascade2+kwallet1+chain1+ydotoolmask1+ydotooldlimit1+startmodel2
+- version: 0.1.0~dev26.50+model11+osc7501+fetch1+prefs2+audit1+keepawake1+tema2+bushheal1+iconvar2+cascade2+kwallet1+chain1+ydotoolmask1+ydotooldlimit1+startmodel2
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.48+model11+osc7501+fetch1+prefs2+audit1+keepawake1+tema2+bushheal1+iconvar2+cascade2+kwallet1+chain1+ydotoolmask1+ydotooldlimit1+startmodel2_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.50+model11+osc7501+fetch1+prefs2+audit1+keepawake1+tema2+bushheal1+iconvar2+cascade2+kwallet1+chain1+ydotoolmask1+ydotooldlimit1+startmodel2_all.deb"
     checksum:
-      sha256: 4f91736d13d0bf7f7c02c3f17de1b3d3bff7e268ca9a313fc2ed66f0230ef6c3
+      sha256: e6dda69e4e7a2e338c7e7e43b91ae2e994dd0d32eb0ed0b2bd7fd6eaca285f41
     size:
-      download: 173482
-      installed: 658432
+      download: 173882
+      installed: 659456
 ---
 Type: operating-system
 ID: hu.butyokai.butyokos
@@ -911,16 +910,16 @@ Developer:
 ContentRating:
   oars-1.1: {}
 Releases:
-- version: 27~dev3.10
+- version: 27~dev3.11
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.10_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.11_amd64.deb"
     checksum:
-      sha256: 4b41a25696a2d4c9570bed3f77011f2f77ee87959d0a2883691b1ef3a929a8eb
+      sha256: 67d1392f3007dd14f15516d0b61478ba1cead2eb9e089c5b7928ccb1f6986ddf
     size:
-      download: 2014696
+      download: 2014692
       installed: 6393856
 ---
 Type: desktop-application
