@@ -4647,3 +4647,159 @@ Section: utils
 Priority: optional
 Description: ButyokOS terminal and interactive Bash companion (DEV)
  Terminal menu, local status and paired DEV chat for ButyokOS.
+
+Package: butyokos-companion
+Version: 27~dev3.8
+Architecture: amd64
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Installed-Size: 6244
+Depends: python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, python3-pyqt6.qtqml, qml6-module-qtmultimedia, python3-pyqt6.qtwebengine, ffmpeg, dbus-user-session, butyokos-kernel-channel (= 0.1.0~dev6) | butyokos-kernel-channel (= 0.1.0~dev5) | butyokos-kernel-channel (= 0.1.0~dev4), butyokos-kernel-channel-dev-policy (>= 0.1.0~dev2), butyokos-dev-kernel-source (= 0.1.0~dev1), butyokos-unattended-ubuntu-security (= 0.1.0~dev1), butyokos-plasma-dark-theme (>= 0.1.0~dev1+pager1+size1+splash1+d01qa1), butyokos-icon-themes-appmarks-review (>= 1.0~dev3+laptop1), butyokos-plymouth-payload-dev (= 0.1.0~dev1), butyokos-ksplash-payload-dev (= 0.1.0~dev1), butyokos-plasma-splash-defaults (= 0.1.0~dev2), plasma-session-wayland (>= 4:6.6.7-0ubuntu0.1+butyokos3~tray1), kdialog, libglib2.0-bin, python3-cryptography, python3-pyfuse3, python3-trio, fuse3, findutils, butyokos-plasma-desktopthemes (>= 0.1.0~dev1), libjs-katex
+Filename: pool/main/b/butyokos-companion/butyokos-companion_27~dev3.8_amd64.deb
+Size: 2014572
+MD5sum: 8c886326d4230da4a3a65db4062246fe
+SHA1: 327bba54c6843b552c1cd8ab3c8ff80712b028eb
+SHA256: ab510ba6ae71820cde1d31282544d4b16a09a0481287c07c3aa8c6c8a2d11e5d
+Section: utils
+Priority: optional
+Description: BütyökOS Companion
+ The graphical Companion provides device pairing, account settings and
+ workspace access for BütyökOS.
+
+Package: butyokos-player-dev
+Version: 0.1.0~dev21
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 345
+Depends: python3, python3-pyside6.qtwidgets, python3-pyside6.qtdbus, mpv, yt-dlp, ffmpeg
+Recommends: python3-mutagen, python3-mpv
+Filename: pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev21_all.deb
+Size: 182780
+MD5sum: 8646e8afbebb4aab3e795dbd4ffa59fa
+SHA1: f61bf6a64dcc680cf2448056e68be0f92ab82f95
+SHA256: 6d4872e0cecfe7d24fc4df83b01fbcf71b890d4ee27d4b350dcabe29ea78c947
+Section: sound
+Priority: optional
+Description: Bütyök Player — natív Qt/Plasma média lejátszó
+ PySide6 + libmpv/mpv alapú natív lejátszó: mini/kompakt/nagy mód,
+ skinrendszer (Éjkék alap + Winamp .wsz / XMMS skinek), világrádió,
+ YouTube/Videa online tartalmak, MPRIS és agent API.
+
+Package: butyokos-remote-dev
+Version: 0.1.0~dev16
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 402
+Depends: python3, python3-pyqt6
+Filename: pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev16_all.deb
+Size: 84668
+MD5sum: 83aa2e541a82c30cad0e1bb8ef0f9dc2
+SHA1: 35e176fc4495e05992982982fc0ca52f17053c1b
+SHA256: 7aa9bebbe954faf2f53117ad5559dcd70362c521ad2012e255a1409f171ee831
+Section: utils
+Priority: optional
+Description: Bütyök remote desktop service (approval-gated)
+ Device-side service for BütyökAI remote work: terminal channel and
+ structured app tools behind a local approval gate with saved rules
+ and a hash-chained audit log.
+
+Package: butyokos-commander-dev
+Version: 0.1.0~dev56
+Architecture: all
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Installed-Size: 1035
+Depends: python3 (>= 3.10), python3-pyside6.qtwidgets, python3-pyside6.qtgui, python3-pyside6.qtcore, python3-pyside6.qtsvg, python3-pyside6.qtdbus, python3-pyside6.qtopenglwidgets, python3-pygments, python3-pyte, libglib2.0-bin
+Recommends: python3-pyside6.qtwebenginewidgets, python3-yaml, python3-dbus, mpv, ffmpegthumbnailer, butyokos-player-dev
+Filename: pool/main/b/butyokos-commander-dev/butyokos-commander-dev_0.1.0~dev56_all.deb
+Size: 214234
+MD5sum: 884062974ce7df0759e492718b8edf13
+SHA1: 102bef3bf25f7525c8e52d923fdab592ac744641
+SHA256: 01fbac56929c15c94a6f17ac672a7b023967c909906a80123ddf03d0589da227
+Section: utils
+Priority: optional
+Description: Native two-pane Bütyök Commander DEV preview
+ Two-pane file manager for BütyökOS: local files, archives, paired
+ BütyökFS and Google Drive, embedded bush terminal, file previews,
+ disk-usage visualization, thumbnails, queued file operations with
+ conflict handling and undo, Explorer layout, search and settings.
+ dev56: Python redo parity (redo stack, fail-closed guards, UI +
+ agent redo/can_redo through the H4 audit gate).
+ dev55: the agent API audit gate fails closed (H4): consequential
+ actions write an intent audit entry before running; an enabled but
+ unwritable audit log refuses them with audit_unavailable. A
+ user-disabled audit log remains a user decision and lets them run.
+ dev54: progress fill/track margin 3.2 where feasible.
+ dev53: rendered-contrast round — the line token (button/pane/
+ menu borders) now derives from the scheme border at >=3.3:1
+ on every surface (was 1.26-1.91 rendered), text-token targets
+ raised for antialiasing margin (muted/error/marked 5.3,
+ accent 5.0), base Éjkék line/muted/marked adjusted to match.
+ dev52: materialized scheme resolution — Plasma 6.6 keeps no
+ ColorScheme key in kdeglobals, so resolution also derives
+ from the materialized [Colors:*] values and the watcher
+ compares content fingerprints (Calendar dev21 propagation).
+ dev51: system theme mode follows the global theme variant
+ (kdeglobals ColorScheme + .colors mapping, contract
+ PR #407). Explicit dark/light keep the Éjkék pair.
+ dev50: python3-pyside6.qtopenglwidgets is a hard Depends (was a
+ Recommends that --no-install-recommends updates skipped, so the
+ embedded preview never got its widget on either VM, 2026-12-21);
+ the dev49 fail-closed fallback stays as the safety net.
+ dev49: the embedded mpv OpenGL preview fails closed when
+ PySide6.QtOpenGLWidgets is unavailable (startup no longer crashes);
+ the package recommends python3-pyside6.qtopenglwidgets for it.
+ dev48: Installed-Size metadata added (DEP-11 size reporting).
+ dev47: the ButyokOS-Dark/Light theme icons are shipped by
+ butyokos-icon-themes (canonical owner; dev46 also put the dark
+ drawing on the Light path). This package ships the hicolor icon
+ set and the bundled window-icon fallback only, so it installs
+ cleanly in any order relative to butyokos-icon-themes.
+
+Package: butyokos-paint-dev
+Version: 0.1.0~dev7+appstream1+tema1+agent1
+Architecture: all
+Maintainer: ButyokOS
+Installed-Size: 33
+Depends: xdg-utils
+Filename: pool/main/b/butyokos-paint-dev/butyokos-paint-dev_0.1.0~dev7+appstream1+tema1+agent1_all.deb
+Size: 9280
+MD5sum: a58054b3a037bb510bb65fc83430478d
+SHA1: cfd72bea95eacaf121cd927581db128e4d90944b
+SHA256: 2a446453a7943f8704c5b4764f22eeed67bbc9e1378390735def38ea62ad2995
+Section: graphics
+Priority: optional
+Description: Bütyök Paint desktop launcher for the DEV service
+ Opens the Bütyök Paint web editor in a dedicated browser app window
+ when a supported Chromium browser is installed.
+
+Package: butyokos-tv-dev
+Version: 0.1.0~dev8+appstream1+tema1+agent1
+Architecture: all
+Maintainer: ButyokOS
+Installed-Size: 32
+Depends: xdg-utils
+Filename: pool/main/b/butyokos-tv-dev/butyokos-tv-dev_0.1.0~dev8+appstream1+tema1+agent1_all.deb
+Size: 8878
+MD5sum: 55f631976f4f824962f0716ecd5b52ae
+SHA1: 3a90e159acbd788ea52380ebd56b86ddd1a41c76
+SHA256: 7dfdce7983638a6f50549282e601b1da87bbfd4c42709daf76c81f77b0a15245
+Section: video
+Priority: optional
+Description: Bütyök TV desktop launcher for the DEV service
+ Opens the Bütyök TV player in a dedicated browser app window
+ when a supported Chromium browser is installed.
+
+Package: butyokos-maps-dev
+Version: 0.1.0~dev5+size1+readability5+accuracy2+appstream2+menu1+postit1+tema1+agent1
+Architecture: all
+Maintainer: ButyokOS
+Installed-Size: 130
+Depends: xdg-utils
+Filename: pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev5+size1+readability5+accuracy2+appstream2+menu1+postit1+tema1+agent1_all.deb
+Size: 29496
+MD5sum: c80da827502a4d767e76e49388b196a8
+SHA1: 0ab12c3928944b7f4d81b915cd050ab76addcb71
+SHA256: 3562eae18406e7976e197c8696a05cc7979eb34455f4715df78b23c5e8068d9b
+Section: net
+Priority: optional
+Description: Bütyök Maps desktop launcher for the DEV service
+ Opens the existing Bütyök Maps application in a dedicated Chromium app window.
