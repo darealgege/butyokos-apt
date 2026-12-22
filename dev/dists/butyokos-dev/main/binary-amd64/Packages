@@ -4837,3 +4837,85 @@ Priority: optional
 Description: BütyökOS Companion
  The graphical Companion provides device pairing, account settings and
  workspace access for BütyökOS.
+
+Package: butyokos-cli
+Version: 0.1.0~dev26.48+model11+osc7501+fetch1+prefs2+audit1+keepawake1+tema2+bushheal1+iconvar2+cascade2+kwallet1+chain1+ydotoolmask1+ydotooldlimit1+startmodel2
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Installed-Size: 643
+Depends: butyokos-cursors-holdko, butyokos-cursors-ejfel (>= 0.1.0~dev3), bash, python3, python3-cryptography, findutils, python3-dbus, butyokos-companion, butyokos-fastfetch, apt, sudo, procps, pulseaudio-utils, whisper.cpp, ydotool
+Recommends: bash-completion
+Suggests: konsole, whisper.cpp, ffmpeg, speech-dispatcher, python3-pil
+Filename: pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.48+model11+osc7501+fetch1+prefs2+audit1+keepawake1+tema2+bushheal1+iconvar2+cascade2+kwallet1+chain1+ydotoolmask1+ydotooldlimit1+startmodel2_all.deb
+Size: 173482
+MD5sum: fc7e1917fdb1a03b2f483ebc52038482
+SHA1: c4504b0f6fe78947abdaaccb825ec617e4b70d8a
+SHA256: 4f91736d13d0bf7f7c02c3f17de1b3d3bff7e268ca9a313fc2ed66f0230ef6c3
+Section: utils
+Priority: optional
+Description: ButyokOS terminal and interactive Bash companion (DEV)
+ Terminal menu, local status and paired DEV chat for ButyokOS.
+
+Package: butyokos-icon-sync
+Version: 0.1.0~dev7+dualtheme14
+Architecture: all
+Maintainer: BütyökOS DEV <dev@butyokai.hu>
+Installed-Size: 240
+Depends: python3 (>= 3.10), libgtk-3-bin | gtk-update-icon-cache
+Filename: pool/main/b/butyokos-icon-sync/butyokos-icon-sync_0.1.0~dev7+dualtheme14_all.deb
+Size: 49338
+MD5sum: b1d906c3557748ad9ffc775dfa81ecea
+SHA1: 769086f97f52a1c519917b3e30ff278e3848d438
+SHA256: 3a649112d3b8def554f40d23a7023b4843d80e5d9423dca1b2dfc12d61e1f722
+Section: kde
+Priority: optional
+Description: BütyökOS icon-sync dual-theme icon generation
+ Generates dark and light Éjkék variants for placed application
+ icons, recolours them into the active global-theme variant tree
+ (tray tiles included) when a BütyökOS variant is selected,
+ deframes factory tiled copies (tiles are tray-only),
+ normalizes taskbar glyphs to the 88% optical band, and migrates
+ proven-legacy per-user icon-sync units (service, timer, path)
+ to the packaged units. The postinst triggers the migration in
+ active user sessions so updates converge without a relogin.
+
+Package: butyokos-session-screens
+Version: 0.1.0~dev24+cache1
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 3126
+Depends: plasma-workspace (>= 6.6), sddm-theme-breeze
+Recommends: butyokos-icon-themes, butyokos-plasma-dark-theme,
+ butyokos-plasma-appearance-dev
+Filename: pool/main/b/butyokos-session-screens/butyokos-session-screens_0.1.0~dev24+cache1_all.deb
+Size: 2578380
+MD5sum: d81f6e894784bffec2abdf26d8513bcb
+SHA1: 5992735adfbc0bc6c66de57dae8c2360b998f229
+SHA256: 8efd0c2d383d3d30b680d57214f7f1b3733ed294ae403da95ea9961e303ab893
+Section: misc
+Priority: optional
+Description: BütyökOS session screens (logout dialog and lock screen)
+ Éjkék logout/shutdown confirmation dialog and lock screen for the
+ BütyökOS look-and-feel packages, following the active colour
+ scheme variant (all 16 BütyökOS schemes) at runtime through
+ Kirigami with measured text contrast, plus the lockscreen shell package
+ selected through a KWin user-unit drop-in and the BütyökOS SDDM
+ greeter themes (light and dark), with the active greeter theme
+ following the system default colour scheme. Both greeter themes
+ show the BütyökOS wallpaper as their background (moderately
+ blurred, with baked soft readability bands behind the clock,
+ delegate and action-row zones) and carry the BütyökOS profile
+ picture as the default user face; new accounts receive the
+ same face through /etc/skel (diverting the stock Kubuntu skel
+ face, restored on removal), and a user's own picture always
+ takes precedence. The package also ships the
+ BütyökOS Plasma wallpaper packages (dark and light) referenced
+ by the look-and-feel defaults. The lock screen implements the
+ full kscreenlocker greeter contract (including suspend actions),
+ and a per-user login migration removes stale local look-and-feel
+ copies that would shadow the system logout, lock screen and
+ theme previews and points the lock-screen wallpaper at the
+ scheme-following dynamic wallpaper package (with backup; only
+ BütyökOS's own entries are migrated, user settings otherwise
+ untouched). Removing the package restores the stock Plasma
+ screens.
