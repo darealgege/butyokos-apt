@@ -164,16 +164,16 @@ Provides:
   binaries:
   - butyokos-commander-dev
 Releases:
-- version: 0.1.0~dev54
+- version: 0.1.0~dev56
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander-dev/butyokos-commander-dev_0.1.0~dev54_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander-dev/butyokos-commander-dev_0.1.0~dev56_all.deb"
     checksum:
-      sha256: f07791e8e000191771d77132fc486826e258f4e05e95d1f14e8a90022f1d7303
+      sha256: 01fbac56929c15c94a6f17ac672a7b023967c909906a80123ddf03d0589da227
     size:
-      download: 210012
-      installed: 1032192
+      download: 214234
+      installed: 1059840
 ---
 Type: desktop-application
 ID: hu.butyokai.CommanderCpp
@@ -435,16 +435,16 @@ Provides:
   binaries:
   - butyokos-maps
 Releases:
-- version: 0.1.0~dev5+size1+readability5+accuracy2+appstream2+menu1+postit1+tema1
+- version: 0.1.0~dev5+size1+readability5+accuracy2+appstream2+menu1+postit1+tema1+agent1
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev5+size1+readability5+accuracy2+appstream2+menu1+postit1+tema1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev5+size1+readability5+accuracy2+appstream2+menu1+postit1+tema1+agent1_all.deb"
     checksum:
-      sha256: 025ffcf25c941590893b1ac725f5b146a68365837136f09d91de9fe1253ad6e9
+      sha256: 3562eae18406e7976e197c8696a05cc7979eb34455f4715df78b23c5e8068d9b
     size:
-      download: 26652
-      installed: 119808
+      download: 29496
+      installed: 133120
 ---
 Type: desktop-application
 ID: hu.butyokai.Notes
@@ -554,16 +554,16 @@ Provides:
   binaries:
   - butyokos-paint
 Releases:
-- version: 0.1.0~dev7+appstream1+tema1
+- version: 0.1.0~dev7+appstream1+tema1+agent1
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-paint-dev/butyokos-paint-dev_0.1.0~dev7+appstream1+tema1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-paint-dev/butyokos-paint-dev_0.1.0~dev7+appstream1+tema1+agent1_all.deb"
     checksum:
-      sha256: 4ddb449bb46dc7801b4b2cf57316c42304a0002e99f51bdc30f5f43b087ab24e
+      sha256: 2a446453a7943f8704c5b4764f22eeed67bbc9e1378390735def38ea62ad2995
     size:
-      download: 6508
-      installed: 21504
+      download: 9280
+      installed: 33792
 ---
 Type: desktop-application
 ID: hu.butyokai.Player
@@ -608,16 +608,16 @@ Provides:
   binaries:
   - butyok-player
 Releases:
-- version: 0.1.0~dev18
+- version: 0.1.0~dev21
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev18_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev21_all.deb"
     checksum:
-      sha256: 17533d88c02cb8d9871235fd98e20a2093ac256477fe993ccf1299ac18e52f9d
+      sha256: 6d4872e0cecfe7d24fc4df83b01fbcf71b890d4ee27d4b350dcabe29ea78c947
     size:
-      download: 173900
-      installed: 312320
+      download: 182780
+      installed: 353280
 ---
 Type: desktop-application
 ID: hu.butyokai.Reader
@@ -724,16 +724,16 @@ Provides:
   binaries:
   - butyokos-tv
 Releases:
-- version: 0.1.0~dev7+appstream1+tema1
+- version: 0.1.0~dev8+appstream1+tema1+agent1
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-tv-dev/butyokos-tv-dev_0.1.0~dev7+appstream1+tema1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-tv-dev/butyokos-tv-dev_0.1.0~dev8+appstream1+tema1+agent1_all.deb"
     checksum:
-      sha256: 9f07207e75ccb1981c94bd0bbf88fc362d31e6a295b7c9c25bab58f3e826b6e7
+      sha256: 7dfdce7983638a6f50549282e601b1da87bbfd4c42709daf76c81f77b0a15245
     size:
-      download: 6212
-      installed: 21504
+      download: 8878
+      installed: 32768
 ---
 Type: desktop-application
 ID: hu.butyokai.browser.dev
@@ -911,17 +911,17 @@ Developer:
 ContentRating:
   oars-1.1: {}
 Releases:
-- version: 27~dev3.7+plasma+scrollbar5+admin10+trayicon7+lockfix5+appstream2+floatfix1+themes1+scheme1+heal2+fetchfix1+typefix1+idem1+admin11+chat1+plusmenu1+unified2+dtpin1+devsearch1+permroute1+tema4+restore15
+- version: 27~dev3.8
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.7+plasma+scrollbar5+admin10+trayicon7+lockfix5+appstream2+floatfix1+themes1+scheme1+heal2+fetchfix1+typefix1+idem1+admin11+chat1+plusmenu1+unified2+dtpin1+devsearch1+permroute1+tema4+restore15_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.8_amd64.deb"
     checksum:
-      sha256: 25f6bb5ea68d499bc489fdc75225418d0f81361617ed9199e51d23429a6c2989
+      sha256: ab510ba6ae71820cde1d31282544d4b16a09a0481287c07c3aa8c6c8a2d11e5d
     size:
-      download: 2008568
-      installed: 6365184
+      download: 2014572
+      installed: 6393856
 ---
 Type: desktop-application
 ID: hu.butyokai.remote
@@ -970,16 +970,23 @@ Developer:
 ContentRating:
   oars-1.1: {}
 Releases:
-- version: 0.1.0~dev15
+- version: 0.1.0~dev16
+  unix-timestamp: 1797897600
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev15_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev16_all.deb"
     checksum:
-      sha256: 78ab1906e08641a9da057be47b03a3bbf8fd1332171dee0a259a1192925053b4
+      sha256: 7aa9bebbe954faf2f53117ad5559dcd70362c521ad2012e255a1409f171ee831
     size:
-      download: 79048
-      installed: 379904
+      download: 84668
+      installed: 411648
+- version: 0.1.0~dev15
+  unix-timestamp: 1797811200
+- version: 0.1.0~dev14
+  unix-timestamp: 1797811200
+- version: 0.1.0~dev13
+  unix-timestamp: 1797811200
 - version: 0.1.0~dev10
   unix-timestamp: 1797638400
 - version: 0.1.0~dev3
