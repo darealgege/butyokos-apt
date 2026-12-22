@@ -4919,3 +4919,52 @@ Description: BütyökOS session screens (logout dialog and lock screen)
  BütyökOS's own entries are migrated, user settings otherwise
  untouched). Removing the package restores the stock Plasma
  screens.
+
+Package: butyokos-plasma-desktopthemes
+Version: 0.1.0~dev8
+Architecture: all
+Maintainer: BütyökOS DEV <dev@butyokai.hu>
+Installed-Size: 9820
+Depends: plasma-workspace (>= 4:6.0)
+Breaks: butyokos-theme-variants (<< 0.1.0~dev8)
+Replaces: butyokos-plasma-appearance-dev (<< 0.1.0~dev3), butyokos-plasma-profile-defaults (<< 0.1.0~dev4), butyokos-theme-variants (<< 0.1.0~dev8)
+Filename: pool/main/b/butyokos-plasma-desktopthemes/butyokos-plasma-desktopthemes_0.1.0~dev8_all.deb
+Size: 8471652
+MD5sum: 6b470d3e69e022981b80375af78cb7a9
+SHA1: 6e6fec964fd572492f8fa221181ac62bd7ad581e
+SHA256: 7f1460e3d618c85a2ac961d49de2111a109147a5aedd07857f223743b044c2b2
+Section: kde
+Priority: optional
+Description: BütyökOS Éjkék Plasma desktop themes
+ butyokos-light and butyokos-dark Plasma desktop themes: Éjkék
+ dialog/widget backgrounds plus a colors file mirroring the matching
+ BütyökOS colour scheme, so Plasma theme colours and scheme text
+ always pair readably (notifications, KRunner, Alt+Tab). Ships the
+ 14 Éjkék theme variants (global themes, colour schemes, desktop
+ themes) and the app token files under /usr/share/butyokos/tokens
+ that BütyökOS apps read to follow the selected variant.
+
+Package: butyokos-theme-variants
+Version: 0.1.0~dev10
+Architecture: all
+Maintainer: BütyökOS DEV <dev@butyokai.hu>
+Installed-Size: 54112
+Depends: plasma-workspace (>= 4:6.0), butyokos-plasma-desktopthemes (>= 0.1.0~dev6), butyokos-icon-themes
+Filename: pool/main/b/butyokos-theme-variants/butyokos-theme-variants_0.1.0~dev10_all.deb
+Size: 10039862
+MD5sum: 10141201d8e561886e6deed825f0ee38
+SHA1: 0ef298bcc3449f821912b6b03cfb60cce7f701c9
+SHA256: 96d863efc262f9a9411b5d5cf8fa302f48da157c7d38b4326cc7a0cc11b7593f
+Section: kde
+Priority: optional
+Description: BütyökOS Éjkék theme variant icons, cursors and wallpapers
+ Fourteen Éjkék theme variants beside BütyökOS Dark/Light: Mély, Tó,
+ Ibolya, Grafit, Éjfél, Fekete (true black) and Szürke (neutral
+ gray) dark; Hajnal, Menta, Homok, Porcelán, Levendula, Rózsa
+ (rose-magenta) and Fűz (willow green) light,
+ each on its own hue direction with restrained saturation. This
+ package ships a palette-matched icon theme inheriting the base
+ ButyokOS icon trees, a black-cat wallpaper graded into the palette
+ and a CatPaws cursor theme for every variant. The colour schemes,
+ Plasma desktop themes and global themes come from
+ butyokos-plasma-desktopthemes.
