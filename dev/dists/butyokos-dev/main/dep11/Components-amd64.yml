@@ -471,17 +471,17 @@ Provides:
   binaries:
   - butyok-kreta
 Releases:
-- version: 0.1.0~dev17
+- version: 0.1.0~dev18
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-kreta-dev/butyokos-kreta-dev_0.1.0~dev17_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-kreta-dev/butyokos-kreta-dev_0.1.0~dev18_amd64.deb"
     checksum:
-      sha256: 302a8d172b3e70266f960ffda0f07752751a6d1df8fbd553766bdd81b64e8a0b
+      sha256: fb11ed477ec6ccaa723f735503f31d1dbfdcc222923011e0acd1df6d49810837
     size:
-      download: 6838980
-      installed: 9758720
+      download: 6850766
+      installed: 9785344
 - version: 0.1.0~dev4
   unix-timestamp: 1797897600
 - version: 0.1.0~dev3
