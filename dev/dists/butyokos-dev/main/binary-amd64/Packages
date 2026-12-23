@@ -5941,3 +5941,132 @@ Description: Bütyök Kréta — natív, csak olvasó iskolai napló nézet (DEV
  Órarend, jegyek, mulasztások, házi feladat és e-Ügyintézés füzetlapos,
  a Plasma színsémáit követő felületen. A KRÉTA-kapcsolat a BütyökAI-fiókban
  marad; az alkalmazás nem kér KRÉTA-jelszót. Fejlesztői előzetes.
+
+Package: butyokos-companion
+Version: 27~dev3.17
+Architecture: amd64
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Installed-Size: 6244
+Depends: python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, python3-pyqt6.qtqml, qml6-module-qtmultimedia, python3-pyqt6.qtwebengine, ffmpeg, dbus-user-session, butyokos-kernel-channel (= 0.1.0~dev6) | butyokos-kernel-channel (= 0.1.0~dev5) | butyokos-kernel-channel (= 0.1.0~dev4), butyokos-kernel-channel-dev-policy (>= 0.1.0~dev2), butyokos-dev-kernel-source (= 0.1.0~dev1), butyokos-unattended-ubuntu-security (= 0.1.0~dev1), butyokos-plasma-dark-theme (>= 0.1.0~dev1+pager1+size1+splash1+d01qa1), butyokos-icon-themes-appmarks-review (>= 1.0~dev3+laptop1), butyokos-plymouth-payload-dev (= 0.1.0~dev1), butyokos-ksplash-payload-dev (= 0.1.0~dev1), butyokos-plasma-splash-defaults (= 0.1.0~dev2), plasma-session-wayland (>= 4:6.6.7-0ubuntu0.1+butyokos3~tray1), kdialog, libglib2.0-bin, python3-cryptography, python3-pyfuse3, python3-trio, fuse3, findutils, butyokos-plasma-desktopthemes (>= 0.1.0~dev1), libjs-katex
+Filename: pool/main/b/butyokos-companion/butyokos-companion_27~dev3.17_amd64.deb
+Size: 2042344
+MD5sum: 327adc52fef06583d777f233e39d450e
+SHA1: 846d45efdcb62929437284331a7380eb415b7388
+SHA256: 32da1ac2bc4be057c3ded17276aa3231006126f9c5cf1c8ecc85e991c1d2bbfb
+Section: utils
+Priority: optional
+Description: BütyökOS Companion
+ The graphical Companion provides device pairing, account settings and
+ workspace access for BütyökOS.
+
+Package: butyokos-calendar-dev
+Version: 0.1.0~dev26
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 206
+Depends: butyokos-controls (>= 0.1.0~dev1), python3, python3-pyside6.qtwidgets, python3-pyside6.qtdbus, python3-pyside6.qtsvg, python3-dbus
+Filename: pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0~dev26_all.deb
+Size: 51336
+MD5sum: 936f54950653607e8589498887f0af53
+SHA1: f6ecfdf03998b47d264e07289b4cb94478a9905f
+SHA256: 619393a4f75b6a1603553080d7ec030fd4eb91b4de4ff478363fd3851e31f570
+Section: office
+Priority: optional
+Description: Bütyök Naptár — natív Qt/Plasma naptárkliens
+ PySide6 alapú natív naptár: hónap/hét/nap/lista nézet, oldalsáv
+ mini-naptárral, kereséssel és szűrőkkel, eseményszerkesztés,
+ emlékeztetők, iCalendar tároló BütyökFS szinkronnal, CalDAV olvasás,
+ Éjkék felület sötét és világos témában, agent API jóváhagyási kapuval.
+
+Package: butyokos-commander
+Version: 0.1.0~dev71
+Architecture: amd64
+Maintainer: BütyökAI <dev@butyokai.hu>
+Installed-Size: 4322
+Depends: kio6, kwallet6, libarchive13t64 (>= 3.2.1), libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libkf6archive6 (>= 6.13.0), libkf6baloo6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6configwidgets6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6filemetadata3 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6iconthemes6 (>= 6.0.0), libkf6jobwidgets6 (>= 6.0.0), libkf6kiocore6 (>= 6.0.0), libkf6kiofilewidgets6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.17.0), libkf6parts6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6texteditor-bin (>= 6.0.0), libkf6texteditor6 (>= 6.0.0), libkf6wallet6 (>= 6.0.0), libkf6widgetsaddons6 (>= 6.0.0), libkf6xmlgui6 (>= 6.0.0), libpoppler-qt6-3t64 (>= 0.24.5), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.3.0), libqt6gui6 (>= 6.9.1), libqt6multimedia6 (>= 6.6.1), libqt6network6 (>= 6.7.2), libqt6webenginecore6 (>= 6.6.0), libqt6webenginecore6-bin (>= 6.6.0), libqt6webenginewidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 11), kate, okular, konsole, kio-extras
+Recommends: calligrawords, calligrasheets, calligrastage, gwenview, svgpart, markdownpart, kpart6-kompare, kuiviewer, kgraphviewer
+Conflicts: butyokos-commander-dev, butyokos-commander-local-dev
+Replaces: butyokos-commander-dev, butyokos-commander-local-dev
+Filename: pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev71_amd64.deb
+Size: 1464338
+MD5sum: a02795cb3567ac252c0bb3255870c4e1
+SHA1: f1dd37c4f6d89dcfc1f67fe82d3a89771cfd710a
+SHA256: 76c6372078f161366c54763aeb2b5aeb73ca89905236bf823e43b592e73a961e
+Section: kde
+Priority: optional
+Homepage: https://butyokai.hu
+Description: Bütyök Commander — kétpaneles fájlkezelő KParts-beágyazással
+ A BütyökOS natív fájlkezelője: kétpaneles Commander és Explorer mód,
+ animált dokumentumpanel KParts partokkal (Kate, Okular, Calligra,
+ Konsole), BütyökFS és Google Drive források, lemezhasználat-nézet,
+ Baloo keresés.
+
+Package: butyokos-controls
+Version: 0.1.0~dev1
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 38
+Depends: python3
+Recommends: python3-pyside6.qtwidgets | python3-pyqt6
+Filename: pool/main/b/butyokos-controls/butyokos-controls_0.1.0~dev1_all.deb
+Size: 10832
+MD5sum: 1eb4cfabc94708a1b725cc6389ce962c
+SHA1: 06ba638a767053fd619d0a61240b589843c10023
+SHA256: fb2d3a7610f62181c78a80f4d94592fa87e60bbfd5ed9040996803bbcad4cbd4
+Section: libs
+Priority: optional
+Description: BütyökOS közös Éjkék vezérlőkészlet Python/Qt appokhoz
+ Egy integrált vezérlő minden állapotban, a legördülő nyila a
+ vezérlő része; 36 px célméret, élő globális téma-változat
+ követés. Fogyasztók: Player, Remote, Post-it (Notes), Notes,
+ Naptár.
+
+Package: butyokos-notes-dev
+Version: 0.1.0~dev64+tray2+book1
+Architecture: all
+Maintainer: Muse (BütyökOS dev)
+Installed-Size: 569
+Depends: butyokos-controls (>= 0.1.0~dev1), butyokos-postit-widget (>= 0.1.0~dev16), python3, python3-pyside6.qtwidgets | python3-pyside6
+Filename: pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev64+tray2+book1_all.deb
+Size: 127190
+MD5sum: 253962acdb6fa67ac58aa4619230ee45
+SHA1: 092727db04b36d377178c58b92f9751af29548c7
+SHA256: 9a5a6ba9411fa5cb4c27865ff49782e32d5a1e271ee3bbb529ba04355c757a92
+Description: Natív Bütyök Notes kliens (DEV)
+
+Package: butyokos-player-dev
+Version: 0.1.0~dev23
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 331
+Depends: butyokos-controls (>= 0.1.0~dev1), python3, python3-pyside6.qtwidgets, python3-pyside6.qtdbus, mpv, yt-dlp, ffmpeg
+Recommends: python3-mutagen, python3-mpv
+Filename: pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev23_all.deb
+Size: 187892
+MD5sum: b3ab70823b294cab96f0209f20156e2f
+SHA1: 585aa0ab1dca7dd46973aaa1bb4c0b9f7cc2c0c5
+SHA256: a4e1e7b840883516b3f75d53c2ed494ae7769382f9bfad3cc403f1696562df15
+Section: sound
+Priority: optional
+Description: Bütyök Player — natív Qt/Plasma média lejátszó
+ PySide6 + libmpv/mpv alapú natív lejátszó: mini/kompakt/nagy mód,
+ skinrendszer (Éjkék alap + Winamp .wsz / XMMS skinek), világrádió,
+ YouTube/Videa online tartalmak, MPRIS és agent API.
+
+Package: butyokos-remote-dev
+Version: 0.1.0~dev18
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 414
+Depends: butyokos-controls (>= 0.1.0~dev1), python3, python3-pyqt6
+Filename: pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev18_all.deb
+Size: 89202
+MD5sum: 6af7f1ae92750e2ab29aca5c9c317d48
+SHA1: 3feb26868b8637461db8229477dd77a1f66cffb9
+SHA256: 9ca7a34bb64cc5a3d7e7a5b41e89a82080087c1a2130a5a7ea0e59af8cbd3308
+Section: utils
+Priority: optional
+Description: Bütyök remote desktop service (approval-gated)
+ Device-side service for BütyökAI remote work: terminal channel and
+ structured app tools behind a local approval gate with saved rules
+ and a hash-chained audit log.
