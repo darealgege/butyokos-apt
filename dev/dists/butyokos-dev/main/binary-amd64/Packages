@@ -7113,3 +7113,53 @@ Description: Bütyök remote desktop service (approval-gated)
  Device-side service for BütyökAI remote work: terminal channel and
  structured app tools behind a local approval gate with saved rules
  and a hash-chained audit log.
+
+Package: butyokos-browser-launcher-dev
+Version: 0.1.0~dev7+windows40+appstream1
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Installed-Size: 685
+Depends: python3, butyokos-window-placement-dev (>= 0.1.0~dev4+size1)
+Recommends: butyokos-plasma-appearance-dev (>= 0.1.0~dev1)
+Filename: pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows40+appstream1_all.deb
+Size: 475584
+MD5sum: 43562c37b6978ef22711c559aa2cb244
+SHA1: 561414afddde21630d2a8479435983a496528a37
+SHA256: 5ed4213cdbe0952463089b719bc90aeafceba11f45bf8d0d4eebbc915a3ee866
+Section: web
+Priority: optional
+Description: Butyok Browser launcher and native desktop identity
+ Preserves the existing signed Chromium runtime and user profile.
+
+Package: butyokos-maps-dev
+Version: 0.1.0~dev7+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1+resil1+gpx1+a11y1+idle1
+Architecture: all
+Maintainer: ButyokOS
+Installed-Size: 158
+Depends: xdg-utils
+Filename: pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev7+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1+resil1+gpx1+a11y1+idle1_all.deb
+Size: 38572
+MD5sum: 1a6e2dca61ef2d98e00a248279ed9cac
+SHA1: 5c4873a08584a062acc68a6631491019f4f06728
+SHA256: 06455f2ac98e837f3ad28587bd6e1113f1a2721f103e908344929ceead9b983a
+Section: net
+Priority: optional
+Description: Bütyök Maps desktop launcher for the DEV service
+ Opens the existing Bütyök Maps application in a dedicated Chromium app window.
+
+Package: butyokos-perm-guard
+Version: 0.1.0~dev2
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 17
+Depends: python3, systemd
+Filename: pool/main/b/butyokos-perm-guard/butyokos-perm-guard_0.1.0~dev2_all.deb
+Size: 7588
+MD5sum: a8db608529ede460e3b7c37ba268d7c7
+SHA1: 29d6a6f664ca911a625726264180e5d5aa07293d
+SHA256: 60a13d473a4b01fc1cd1336ed9c61631d7528d3969a3df1bed13908df5c8a636
+Section: admin
+Priority: optional
+Description: BütyökOS jogőr: felülírt fájl- és mappajogok jelzése
+ Minden csomagművelet után és naponta összeveti a csomagfájlok jogait
+ és tulajdonosát az elfogadott állapottal. Semmit nem ír át, csak jelez.
