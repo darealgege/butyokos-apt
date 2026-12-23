@@ -7413,3 +7413,19 @@ Description: Bütyök remote desktop service (approval-gated)
  Device-side service for BütyökAI remote work: terminal channel and
  structured app tools behind a local approval gate with saved rules
  and a hash-chained audit log.
+
+Package: butyokos-maps-dev
+Version: 0.1.0~dev8+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1+resil1+gpx1+a11y1+idle1
+Architecture: all
+Maintainer: ButyokOS
+Installed-Size: 168
+Depends: xdg-utils
+Filename: pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev8+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1+resil1+gpx1+a11y1+idle1_all.deb
+Size: 41368
+MD5sum: 80a0b8af70fb6f3858a8a85e6468b605
+SHA1: 1ee0ddf9e03e2a6a3db156c5a19a7c73932f08f9
+SHA256: e998c6e6e9dec7b0a04d43820ded83d8b69e093fc429afa497dd7278727d4d49
+Section: net
+Priority: optional
+Description: Bütyök Maps desktop launcher for the DEV service
+ Opens the existing Bütyök Maps application in a dedicated Chromium app window.
