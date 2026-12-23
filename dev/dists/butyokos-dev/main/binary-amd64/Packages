@@ -7515,3 +7515,38 @@ Description: Bütyök Naptár — natív Qt/Plasma naptárkliens
  mini-naptárral, kereséssel és szűrőkkel, eseményszerkesztés,
  emlékeztetők, iCalendar tároló BütyökFS szinkronnal, CalDAV olvasás,
  Éjkék felület sötét és világos témában, agent API jóváhagyási kapuval.
+
+Package: butyokos-companion
+Version: 27~dev3.28
+Architecture: amd64
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Installed-Size: 6244
+Depends: butyokos-controls (>= 0.1.0~dev2), butyokos-device-key, python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, python3-pyqt6.qtqml, qml6-module-qtmultimedia, python3-pyqt6.qtwebengine, ffmpeg, dbus-user-session, butyokos-kernel-channel (= 0.1.0~dev6) | butyokos-kernel-channel (= 0.1.0~dev5) | butyokos-kernel-channel (= 0.1.0~dev4), butyokos-kernel-channel-dev-policy (>= 0.1.0~dev2), butyokos-dev-kernel-source (= 0.1.0~dev1), butyokos-unattended-ubuntu-security (= 0.1.0~dev1), butyokos-plasma-dark-theme (>= 0.1.0~dev1+pager1+size1+splash1+d01qa1), butyokos-icon-themes (>= 1.0~dev49), butyokos-plymouth-payload-dev (= 0.1.0~dev1), butyokos-ksplash-payload-dev (= 0.1.0~dev1), butyokos-plasma-splash-defaults (= 0.1.0~dev2), plasma-session-wayland (>= 4:6.6.7-0ubuntu0.1+butyokos3~tray1), kdialog, libglib2.0-bin, python3-cryptography, python3-pyfuse3, python3-trio, fuse3, findutils, butyokos-plasma-desktopthemes (>= 0.1.0~dev1), libjs-katex
+Filename: pool/main/b/butyokos-companion/butyokos-companion_27~dev3.28_amd64.deb
+Size: 2062580
+MD5sum: e6e28e58227d6c49a213a7f6f272b7b1
+SHA1: 685c3e39965cfce47280f4425cd22dcc2b377605
+SHA256: 428b680d323f92de25cf24cb26225db4d230b993792fea4af0fdecea849cb6ca
+Section: utils
+Priority: optional
+Description: BütyökOS Companion
+ The graphical Companion provides device pairing, account settings and
+ workspace access for BütyökOS.
+
+Package: butyokos-cli
+Version: 0.1.0~dev26.55
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Installed-Size: 668
+Depends: butyokos-device-key, butyokos-cursors-holdko, butyokos-cursors-ejfel (>= 0.1.0~dev3), bash, python3, python3-cryptography, findutils, python3-dbus, butyokos-companion, butyokos-fastfetch, apt, sudo, procps, pulseaudio-utils, whisper.cpp, ydotool
+Recommends: bash-completion
+Suggests: konsole, whisper.cpp, ffmpeg, speech-dispatcher, python3-pil
+Filename: pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.55_all.deb
+Size: 182034
+MD5sum: 1654e5f367017daf3c45df41c4fec9b6
+SHA1: 22b6b8668cff213138a27046b008f0e4668d819a
+SHA256: ca5d740153069ec16841f020bb868d87e2fa1e2ed94919653ade01ba7f838679
+Section: utils
+Priority: optional
+Description: ButyokOS terminal and interactive Bash companion (DEV)
+ Terminal menu, local status and paired DEV chat for ButyokOS.

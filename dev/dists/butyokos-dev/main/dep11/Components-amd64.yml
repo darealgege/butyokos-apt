@@ -1049,17 +1049,19 @@ Provides:
   binaries:
   - bush
 Releases:
-- version: 0.1.0~dev26.54
+- version: 0.1.0~dev26.55
   unix-timestamp: 1797984000
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.54_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.55_all.deb"
     checksum:
-      sha256: f540a633ba700ca42d37afcfad1bdc8b729ca29710d83173914a121baea668be
+      sha256: ca5d740153069ec16841f020bb868d87e2fa1e2ed94919653ade01ba7f838679
     size:
-      download: 180830
-      installed: 678912
+      download: 182034
+      installed: 684032
+- version: 0.1.0~dev26.54
+  unix-timestamp: 1797984000
 - version: 0.1.0~dev26.52
   unix-timestamp: 1797984000
 - version: 0.1.0~dev26.50+model11+osc7501+fetch1+prefs2+audit1+keepawake1+tema2+bushheal1+iconvar2+cascade2+kwallet1+chain1+ydotoolmask1+ydotooldlimit1+startmodel2+keepawake2+trialguard3+sec1+keepawake3+appstream1+ford1+trialscrub1
@@ -1142,18 +1144,20 @@ Developer:
 ContentRating:
   oars-1.1: {}
 Releases:
-- version: 27~dev3.27
+- version: 27~dev3.28
   unix-timestamp: 1797984000
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.27_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.28_amd64.deb"
     checksum:
-      sha256: 18f71a30c1ba5d387596144cd9593ab33ade546ee0f4dab0db53d6193fd54e38
+      sha256: 428b680d323f92de25cf24cb26225db4d230b993792fea4af0fdecea849cb6ca
     size:
-      download: 2062276
+      download: 2062580
       installed: 6393856
+- version: 27~dev3.27
+  unix-timestamp: 1797984000
 - version: 27~dev3.26
   unix-timestamp: 1797984000
 - version: 27~dev3.25
