@@ -190,12 +190,23 @@ Description:
     classic two-panel commander with a Konqueror-style embedded document
     panel: open a text file, PDF or office document and edit it in place,
     without a separate application window.</p>
+  hu: >-
+    <p>A Bütyök Commander a BütyökOS natív fájlkezelője: klasszikus kétpaneles commander beágyazott dokumentumpanellel, ahol szöveg, PDF vagy irodai dokumentum külön ablak nélkül, helyben szerkeszthető.</p>
 Categories:
 - Qt
 - KDE
 - System
 - FileTools
 - FileManager
+Keywords:
+  C:
+  - Files
+  - Folders
+  - Commander
+  hu:
+  - Fájlok
+  - Mappák
+  - Commander
 Launchable:
   desktop-id:
   - hu.butyokai.CommanderCpp.desktop
@@ -221,17 +232,17 @@ Provides:
   binaries:
   - butyok-commander
 Releases:
-- version: 0.1.0~dev68
+- version: 0.1.0~dev69
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev68_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev69_amd64.deb"
     checksum:
-      sha256: e434a1b7ac5d2752cc7c10695fe2073570f0f41fb7cdf2c0535c1e329d0c431a
+      sha256: 9639e4ac872bdbee1864a68df412f43f2251b6a51581945604c1b464da77dc40
     size:
-      download: 1387328
-      installed: 4204544
+      download: 1413516
+      installed: 4287488
 - version: 0.1.0~dev18
   unix-timestamp: 1797379200
 ---
@@ -438,17 +449,17 @@ Provides:
   binaries:
   - butyok-kreta
 Releases:
-- version: 0.1.0~dev15
+- version: 0.1.0~dev16
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-kreta-dev/butyokos-kreta-dev_0.1.0~dev15_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-kreta-dev/butyokos-kreta-dev_0.1.0~dev16_amd64.deb"
     checksum:
-      sha256: 52e552f241754923982060eb17c92a23e200502843c669790dba2f8707fc64ea
+      sha256: 6e377fcecd869f84b175ab11c9cd47179e78c7826957576fd88fcf9c65d6d3ad
     size:
-      download: 6732888
-      installed: 9430016
+      download: 6835870
+      installed: 9738240
 - version: 0.1.0~dev4
   unix-timestamp: 1797897600
 - version: 0.1.0~dev3
