@@ -619,17 +619,19 @@ Provides:
   binaries:
   - butyok-notes
 Releases:
-- version: 0.1.0~dev72+tray2+book1+sugo1+appstream1
+- version: 0.1.0~dev73+tray2+book1+sugo1+appstream1
   unix-timestamp: 1797984000
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev72+tray2+book1+sugo1+appstream1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev73+tray2+book1+sugo1+appstream1_all.deb"
     checksum:
-      sha256: 5aca7ba14819ba55557d801cd980b20ad7064e8e00c8733782f0b4d39755ae92
+      sha256: f1b257e0d5ce204b5b349fefcbf95fc8046974d3e5d2495e0d67848cfc0d766f
     size:
-      download: 148010
-      installed: 676864
+      download: 151452
+      installed: 694272
+- version: 0.1.0~dev72+tray2+book1+sugo1+appstream1
+  unix-timestamp: 1797984000
 - version: 0.1.0~dev71+tray2+book1+sugo1+appstream1
   unix-timestamp: 1797984000
 - version: 0.1.0~dev70+tray2+book1+sugo1+appstream1
@@ -753,17 +755,19 @@ Provides:
   binaries:
   - butyok-player
 Releases:
-- version: 0.1.0~dev33
+- version: 0.1.0~dev34
   unix-timestamp: 1797984000
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev33_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev34_all.deb"
     checksum:
-      sha256: fa4b4684cfc223b73957c9ede9b686b8030e405b0a3cc8781cdbc66015e41274
+      sha256: 50df171bf966ad33379924f5154d250efae955b09c30b344011808aa6d48bf6b
     size:
-      download: 208968
-      installed: 427008
+      download: 213848
+      installed: 453632
+- version: 0.1.0~dev33
+  unix-timestamp: 1797984000
 - version: 0.1.0~dev32
   unix-timestamp: 1797984000
 - version: 0.1.0~dev31
@@ -825,18 +829,20 @@ Provides:
   binaries:
   - butyok-reader
 Releases:
-- version: 0.1.0~dev26
+- version: 0.1.0~dev27
   unix-timestamp: 1797984000
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev26_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev27_amd64.deb"
     checksum:
-      sha256: b6647bb8910f2846bcd6770875a9336bc0fc584881b1c4fe1b0816243f23d192
+      sha256: 4dc7f85974186eb39115e59c4b96756fd3baf0345faf11595a9c4d5bbda48101
     size:
-      download: 134542
-      installed: 470016
+      download: 138810
+      installed: 480256
+- version: 0.1.0~dev26
+  unix-timestamp: 1797984000
 - version: 0.1.0~dev24
   unix-timestamp: 1797984000
 - version: 0.1.0~dev23
