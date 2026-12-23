@@ -6745,3 +6745,61 @@ Description: BütyökOS share targets for the KDE Share menu
  attachment) and "Upload to BütyökFS" to the Dolphin/FolderView
  Share submenu, with Éjkék icons and honest unavailable states
  (locked wallet, missing pairing, missing server endpoint).
+
+Package: butyokos-browser-launcher-dev
+Version: 0.1.0~dev7+windows38+appstream1
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Installed-Size: 661
+Depends: python3, butyokos-window-placement-dev (>= 0.1.0~dev4+size1)
+Recommends: butyokos-plasma-appearance-dev (>= 0.1.0~dev1)
+Filename: pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows38+appstream1_all.deb
+Size: 470068
+MD5sum: feaf9e0ae1fb564356ee1bbe75d6a5a7
+SHA1: b6efe822bebc93d9ab59e19af6672bbedb727336
+SHA256: d24e02bf29a87c714184a8fd8a25cb7cdc4c6a01382a04c8bce78bea16a6e573
+Section: web
+Priority: optional
+Description: Butyok Browser launcher and native desktop identity
+ Preserves the existing signed Chromium runtime and user profile.
+
+Package: butyokos-maps-dev
+Version: 0.1.0~dev5+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1
+Architecture: all
+Maintainer: ButyokOS
+Installed-Size: 135
+Depends: xdg-utils
+Filename: pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev5+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1_all.deb
+Size: 32268
+MD5sum: 189df6e31c15022f37ca16ee8df4846f
+SHA1: 1d5b3f94e2002b2f4af46d6a372fc72085447382
+SHA256: 0e9a97a3390e07e13b15a4ba8c2a5d9654aac80a55bbffa8d8b70356a293a6db
+Section: net
+Priority: optional
+Description: Bütyök Maps desktop launcher for the DEV service
+ Opens the existing Bütyök Maps application in a dedicated Chromium app window.
+
+Package: butyokos-theme-variants
+Version: 0.1.0~dev14
+Architecture: all
+Maintainer: BütyökOS DEV <dev@butyokai.hu>
+Installed-Size: 47216
+Depends: plasma-workspace (>= 4:6.0), butyokos-plasma-desktopthemes (>= 0.1.0~dev6), butyokos-icon-themes
+Filename: pool/main/b/butyokos-theme-variants/butyokos-theme-variants_0.1.0~dev14_all.deb
+Size: 10426798
+MD5sum: b023c73ac581ad1a1e60f4725673af03
+SHA1: 7ded537e7c7315bae21e0344777c01407d1f6b0a
+SHA256: dcd0688f355839830c57fb50a155e7d6bdb048e8de684f1371577c3958ab8719
+Section: kde
+Priority: optional
+Description: BütyökOS Éjkék theme variant icons, cursors and wallpapers
+ Fourteen Éjkék theme variants beside BütyökOS Dark/Light: Mély, Tó,
+ Ibolya, Grafit, Éjfél, Fekete (true black) and Szürke (neutral
+ gray) dark; Hajnal, Menta, Homok, Porcelán, Levendula, Rózsa
+ (rose-magenta) and Fűz (willow green) light,
+ each on its own hue direction with restrained saturation. This
+ package ships a palette-matched icon theme inheriting the base
+ ButyokOS icon trees, a black-cat wallpaper graded into the palette
+ and a CatPaws cursor theme for every variant. The colour schemes,
+ Plasma desktop themes and global themes come from
+ butyokos-plasma-desktopthemes.
