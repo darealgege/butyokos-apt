@@ -539,16 +539,21 @@ Provides:
   binaries:
   - butyokos-maps
 Releases:
-- version: 0.1.0~dev5+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1
+- version: 0.1.0~dev7+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1+resil1+gpx1+a11y1+idle1
+  unix-timestamp: 1797984000
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev5+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev7+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1+resil1+gpx1+a11y1+idle1_all.deb"
     checksum:
-      sha256: 0e9a97a3390e07e13b15a4ba8c2a5d9654aac80a55bbffa8d8b70356a293a6db
+      sha256: 06455f2ac98e837f3ad28587bd6e1113f1a2721f103e908344929ceead9b983a
     size:
-      download: 32268
-      installed: 138240
+      download: 38572
+      installed: 161792
+- version: 0.1.0~dev6+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1+resil1
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev6+size1+readability5+accuracy3+appstream3+menu1+postit1+tema1+agent1+resil1
+  unix-timestamp: 1797984000
 - version: 0.1.0~dev5+size1+readability5+accuracy3+appstream3+menu1+postit1+tema1+agent1
   unix-timestamp: 1797984000
 ---
@@ -943,16 +948,17 @@ Provides:
   binaries:
   - butyok-browser
 Releases:
-- version: 0.1.0~dev7+windows38+appstream1
+- version: 0.1.0~dev7+windows40+appstream1
+  unix-timestamp: 1797984000
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows38+appstream1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows40+appstream1_all.deb"
     checksum:
-      sha256: d24e02bf29a87c714184a8fd8a25cb7cdc4c6a01382a04c8bce78bea16a6e573
+      sha256: 5ed4213cdbe0952463089b719bc90aeafceba11f45bf8d0d4eebbc915a3ee866
     size:
-      download: 470068
-      installed: 676864
+      download: 475584
+      installed: 701440
 - version: 0.1.0~dev7+windows37+appstream1
   unix-timestamp: 1797984000
 - version: 0.1.0~dev7+windows36+appstream1
