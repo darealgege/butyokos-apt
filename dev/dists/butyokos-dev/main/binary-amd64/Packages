@@ -6256,3 +6256,229 @@ Priority: optional
 Description: BütyökOS jogőr: felülírt fájl- és mappajogok jelzése
  Minden csomagművelet után és naponta összeveti a csomagfájlok jogait
  és tulajdonosát az elfogadott állapottal. Semmit nem ír át, csak jelez.
+
+Package: butyokos-calendar-dev
+Version: 0.1.0~dev29
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 211
+Depends: butyokos-controls (>= 0.1.0~dev1), python3, python3-pyside6.qtwidgets, python3-pyside6.qtdbus, python3-pyside6.qtsvg, python3-dbus
+Filename: pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0~dev29_all.deb
+Size: 52530
+MD5sum: 0624b05a994e96c80ce021814d21a4fd
+SHA1: 00aba5e41af278c37c50b6cb8eb90f44de1b24dd
+SHA256: 11ceaf24c0269df5116d28a6dd5a96f9b43804e29fa67bc0ff8b6b7e40307a8b
+Section: office
+Priority: optional
+Description: Bütyök Naptár — natív Qt/Plasma naptárkliens
+ PySide6 alapú natív naptár: hónap/hét/nap/lista nézet, oldalsáv
+ mini-naptárral, kereséssel és szűrőkkel, eseményszerkesztés,
+ emlékeztetők, iCalendar tároló BütyökFS szinkronnal, CalDAV olvasás,
+ Éjkék felület sötét és világos témában, agent API jóváhagyási kapuval.
+
+Package: butyokos-cli
+Version: 0.1.0~dev26.50+model11+osc7501+fetch1+prefs2+audit1+keepawake1+tema2+bushheal1+iconvar2+cascade2+kwallet1+chain1+ydotoolmask1+ydotooldlimit1+startmodel2+keepawake2+trialguard3+sec1+keepawake3+appstream1+ford1
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Installed-Size: 659
+Depends: butyokos-cursors-holdko, butyokos-cursors-ejfel (>= 0.1.0~dev3), bash, python3, python3-cryptography, findutils, python3-dbus, butyokos-companion, butyokos-fastfetch, apt, sudo, procps, pulseaudio-utils, whisper.cpp, ydotool
+Recommends: bash-completion
+Suggests: konsole, whisper.cpp, ffmpeg, speech-dispatcher, python3-pil
+Filename: pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.50+model11+osc7501+fetch1+prefs2+audit1+keepawake1+tema2+bushheal1+iconvar2+cascade2+kwallet1+chain1+ydotoolmask1+ydotooldlimit1+startmodel2+keepawake2+trialguard3+sec1+keepawake3+appstream1+ford1_all.deb
+Size: 178734
+MD5sum: d442cf2f23bbdcd3eab96702de5367f8
+SHA1: 6e89cf48430af53bc12c3d61051e99a664fb0f62
+SHA256: 926fb5d351f3af829a357dbc71fe421e7af674d74afa23682e5c19ccd974f07c
+Section: utils
+Priority: optional
+Description: ButyokOS terminal and interactive Bash companion (DEV)
+ Terminal menu, local status and paired DEV chat for ButyokOS.
+
+Package: butyokos-commander-default
+Version: 0.1.0~dev7
+Architecture: all
+Maintainer: BütyökAI <dev@butyokai.hu>
+Installed-Size: 26
+Depends: butyokos-commander
+Filename: pool/main/b/butyokos-commander-default/butyokos-commander-default_0.1.0~dev7_all.deb
+Size: 5136
+MD5sum: 718b6d35df8e51e90f2d75c4bd5aa0d5
+SHA1: 9e3f0e937f87dc0af2bbab47760fec9178e3a7cd
+SHA256: 6336dbc08e77bbe513c87e26a42f32a2cac519c0f206fe99c4ef809fdb4bbaef
+Section: kde
+Priority: optional
+Homepage: https://butyokai.hu
+Description: Bütyök Commander alapértelmezett fájlkezelőként
+ A Bütyök Commander beállítása alapértelmezett fájlkezelőnek:
+ inode/directory MIME-alapértelmezés és az
+ org.freedesktop.FileManager1 D-Bus aktiválás átvétele. A Dolphin
+ telepítve marad; a csomag eltávolítása visszaállítja a Dolphin
+ alapértelmezést.
+
+Package: butyokos-controls
+Version: 0.1.0~dev3
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 41
+Depends: python3
+Recommends: python3-pyside6.qtwidgets | python3-pyqt6
+Filename: pool/main/b/butyokos-controls/butyokos-controls_0.1.0~dev3_all.deb
+Size: 11662
+MD5sum: 55033c2b7fd61314515778c67305aaad
+SHA1: 4269f70fd129bea40a570c5ca031b2ddd5495cd6
+SHA256: 7884146faf3c57a781f42be01ac126d8e0e51ab80eab16604397ee04e8fafc5b
+Section: libs
+Priority: optional
+Description: BütyökOS közös Éjkék vezérlőkészlet Python/Qt appokhoz
+ Egy integrált vezérlő minden állapotban, a legördülő nyila a
+ vezérlő része; 36 px célméret, élő globális téma-változat
+ követés. Fogyasztók: Player, Remote, Post-it (Notes), Notes,
+ Naptár.
+
+Package: butyokos-icon-sync
+Version: 0.1.0~dev8+dualtheme16+jog1
+Architecture: all
+Maintainer: BütyökOS DEV <dev@butyokai.hu>
+Installed-Size: 264
+Depends: python3 (>= 3.10), libgtk-3-bin | gtk-update-icon-cache
+Filename: pool/main/b/butyokos-icon-sync/butyokos-icon-sync_0.1.0~dev8+dualtheme16+jog1_all.deb
+Size: 53764
+MD5sum: f99a8fa07452e456de7cae72eba8d986
+SHA1: 3f36283f0b06f58bb0cfa154d3b1a2a5f86828bd
+SHA256: d39a0fd3345f55009d808cf1619bf1169c94ac5bc53b609d1ec36638cab7f1ca
+Section: kde
+Priority: optional
+Description: BütyökOS icon-sync dual-theme icon generation
+ Generates dark and light Éjkék variants for placed application
+ icons, recolours them into the active global-theme variant tree
+ (tray tiles included) when a BütyökOS variant is selected,
+ deframes factory tiled copies (tiles are tray-only),
+ normalizes taskbar glyphs to the 88% optical band, and migrates
+ proven-legacy per-user icon-sync units (service, timer, path)
+ to the packaged units. The postinst triggers the migration in
+ active user sessions so updates converge without a relogin.
+
+Package: butyokos-notes-dev
+Version: 0.1.0~dev65+tray2+book1+sugo1+appstream1
+Architecture: all
+Maintainer: Muse (BütyökOS dev)
+Installed-Size: 570
+Depends: butyokos-controls (>= 0.1.0~dev1), butyokos-postit-widget (>= 0.1.0~dev16), python3, python3-pyside6.qtwidgets | python3-pyside6
+Filename: pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev65+tray2+book1+sugo1+appstream1_all.deb
+Size: 127450
+MD5sum: 92f62203bd51f59ea56738370f935448
+SHA1: 657f449151b0aac8d6894f76d9d0ec0126fad581
+SHA256: 5c7a9ebdd50f9039f6ad6356151ac62011c5b5ecc500ef9f904ba8ca95daba8e
+Description: Natív Bütyök Notes kliens (DEV)
+
+Package: butyokos-paint-dev
+Version: 0.1.0~dev7+appstream2+tema1+agent1
+Architecture: all
+Maintainer: ButyokOS
+Installed-Size: 34
+Depends: xdg-utils
+Filename: pool/main/b/butyokos-paint-dev/butyokos-paint-dev_0.1.0~dev7+appstream2+tema1+agent1_all.deb
+Size: 9794
+MD5sum: 1bbc97429354d7b4aafeb9378f6ddc4e
+SHA1: f3ba5ec4f20a87af7409c7bc7d642bfed7945260
+SHA256: d20aa71ee951d4c39394a256083b7579ab107ab456d770541c7e7a6cea20a920
+Section: graphics
+Priority: optional
+Description: Bütyök Paint desktop launcher for the DEV service
+ Opens the Bütyök Paint web editor in a dedicated browser app window
+ when a supported Chromium browser is installed.
+
+Package: butyokos-player-dev
+Version: 0.1.0~dev26
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 337
+Depends: butyokos-controls (>= 0.1.0~dev1), python3, python3-pyside6.qtwidgets, python3-pyside6.qtdbus, mpv, yt-dlp, ffmpeg
+Recommends: python3-mutagen, python3-mpv
+Filename: pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev26_all.deb
+Size: 189566
+MD5sum: 112d5e4339d435fcd4008ed008291a42
+SHA1: 313f094e21f8603fd405982e9b93f5de274916f1
+SHA256: b7213deee7db443bd390b5dbdc30e992e8b031e4ab092ac9002bc201d096818c
+Section: sound
+Priority: optional
+Description: Bütyök Player — natív Qt/Plasma média lejátszó
+ PySide6 + libmpv/mpv alapú natív lejátszó: mini/kompakt/nagy mód,
+ skinrendszer (Éjkék alap + Winamp .wsz / XMMS skinek), világrádió,
+ YouTube/Videa online tartalmak, MPRIS és agent API.
+
+Package: butyokos-postit-widget
+Version: 0.1.0~dev29+ford1
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 144
+Depends: plasma-workspace (>= 6.0), qdbus-qt6, python3
+Filename: pool/main/b/butyokos-postit-widget/butyokos-postit-widget_0.1.0~dev29+ford1_all.deb
+Size: 38056
+MD5sum: cf5103fb5bccc95e3bfd26af0dbdf1f8
+SHA1: e8e2d7022d58425b87898e8fe6c0d32773ded730
+SHA256: 1142a55590bb774ee3346d82fac424ea3c5dc388d2984b504803183f183918e7
+Section: kde
+Priority: optional
+Description: Bütyök Post-it desktop widget for BütyökOS
+ Per-instance sticky notes on the Plasma desktop, synced with
+ Bütyök Notes through the shared local store and the BütyökAI
+ Post-it endpoint contract. Includes the sync service and the
+ butyok-postit-ctl control/agent interface.
+
+Package: butyokos-remote-dev
+Version: 0.1.0~dev21
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 419
+Depends: butyokos-controls (>= 0.1.0~dev1), python3, python3-pyqt6
+Filename: pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev21_all.deb
+Size: 90218
+MD5sum: 96a995d959706bb14625362184824d13
+SHA1: 1c785ecf2976f00f1ad7c20d839f2ab524c31522
+SHA256: 160f9de6ef5dafb8184e1386641dd1bd3ca005adbfc5dafa638fd70453f46733
+Section: utils
+Priority: optional
+Description: Bütyök remote desktop service (approval-gated)
+ Device-side service for BütyökAI remote work: terminal channel and
+ structured app tools behind a local approval gate with saved rules
+ and a hash-chained audit log.
+
+Package: butyokos-tv-dev
+Version: 0.1.0~dev8+appstream2+tema1+agent1
+Architecture: all
+Maintainer: ButyokOS
+Installed-Size: 33
+Depends: xdg-utils
+Filename: pool/main/b/butyokos-tv-dev/butyokos-tv-dev_0.1.0~dev8+appstream2+tema1+agent1_all.deb
+Size: 9344
+MD5sum: 872b1a4a2c03c0f2368546d28f84ef72
+SHA1: 92011e0904be63d598d643bc4464a981bba67808
+SHA256: b1116a9f4e9771245f9b6bf545f5665e54f667b198a4a53a60957acad9351eb3
+Section: video
+Priority: optional
+Description: Bütyök TV desktop launcher for the DEV service
+ Opens the Bütyök TV player in a dedicated browser app window
+ when a supported Chromium browser is installed.
+
+Package: butyokos-teams
+Version: 0.11.0-2+tray5
+Architecture: amd64
+Maintainer: BütyökOS <darealgege@users.noreply.github.com>
+Installed-Size: 216249
+Depends: libc6 (>= 2.35), libgcc-s1, libstdc++6, libglib2.0-0, libasound2, libfontconfig1, libfreetype6, libxcb1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libvulkan1 | libegl1, libpulse0
+Recommends: mesa-vulkan-drivers, libegl1, libwayland-egl1, libpipewire-0.3-0, libva2, libva-drm2, libdrm2, libgbm1, libxcomposite1, libxdamage1, libxext6, libxfixes3, libxrandr2, xdg-desktop-portal, libmpv2
+Suggests: chromium | google-chrome-stable | microsoft-edge-stable | firefox | firefox-esr
+Conflicts: teams, rusty-teams
+Filename: pool/main/b/butyokos-teams/butyokos-teams_0.11.0-2+tray5_amd64.deb
+Size: 101901364
+MD5sum: 99916d91acc5ca68fee01c62eb6f3e19
+SHA1: 2f05bb851085ad5ae9fa02d365ee5252d9b8805c
+SHA256: 744d806ce25b128c31a7c88bc24300399567f3a607576a4999c6498ca2a6bb85
+Section: net
+Priority: optional
+Homepage: https://github.com/darealgege/butyok-teams
+Description: A fast, native Microsoft Teams chat client.
+ Chats, channels, meetings and calls with video and screen sharing, desktop
+ notifications and a tray icon. Signs in through a Teams web page in a
+ Chromium- or Firefox-based browser and never sees the password.
