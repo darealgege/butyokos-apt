@@ -1,0 +1,1132 @@
+---
+File: DEP-11
+Version: '1.0'
+Origin: ButyokOS
+---
+Type: desktop-application
+ID: hu.butyokai.Calendar
+Package: butyokos-calendar-dev
+ProjectLicense: LicenseRef-Proprietary
+Name:
+  C: Bütyök Calendar
+  en: Bütyök Calendar
+  hu: Bütyök Naptár
+Summary:
+  C: "BütyökAI calendar, native Linux client"
+  hu: BütyökAI naptár natív Linux kliens
+Description:
+  C: >-
+    <p>Native Bütyök calendar: month, week and day views, event editing, reminders and BütyökFS sync with an Éjkék interface in dark and light themes.</p>
+  hu: >-
+    <p>Natív Bütyök naptár: hónap-, hét- és napnézet, eseményszerkesztés, emlékeztetők és BütyökFS szinkron Éjkék felülettel, sötét és világos témában.</p>
+Categories:
+- Office
+- Calendar
+- Qt
+Launchable:
+  desktop-id:
+  - hu.butyokai.Calendar.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.Calendar.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.Calendar.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.Calendar.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - butyok-calendar
+Releases:
+- version: 0.1.0~dev25
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0~dev25_all.deb"
+    checksum:
+      sha256: 8b5f4ef3fdbbbbcaa58b0acf63b8e420162b0bf2de8a141e7f4b70ec15097b41
+    size:
+      download: 53472
+      installed: 229376
+---
+Type: desktop-application
+ID: hu.butyokai.Chat
+Package: butyokos-chat-dev
+ProjectLicense: LicenseRef-Proprietary
+Name:
+  C: Bütyök Chat
+  en: Bütyök Chat
+Summary:
+  C: Native Linux client for BütyökAI chat
+  hu: BütyökAI csevegés natív Linux kliens
+Description:
+  C: >-
+    <p>Native Bütyök chat window with attachments and an agent API with approval gating.</p>
+  hu: >-
+    <p>Natív Bütyök csevegőablak csatolmányokkal és jóváhagyás-kapus agent API-val.</p>
+Categories:
+- Network
+- Chat
+- InstantMessaging
+Launchable:
+  desktop-id:
+  - hu.butyokai.Chat.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.Chat.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.Chat.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.Chat.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - butyokos-chat
+Releases:
+- version: 0.1.0~dev15
+  artifacts:
+  - type: binary
+    platform: x86_64-linux-gnu
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-chat-dev/butyokos-chat-dev_0.1.0~dev15_amd64.deb"
+    checksum:
+      sha256: 19a3ede8eefca3de9144afda509d6a3e51a107249a14c1b16eecfe11dc9b3793
+    size:
+      download: 2884
+---
+Type: desktop-application
+ID: hu.butyokai.Commander
+Package: butyokos-commander-dev
+ProjectLicense: LicenseRef-Proprietary
+Name:
+  C: Bütyök Commander
+Summary:
+  C: Two-pane file manager for BütyökOS
+  hu: Kétpaneles fájlkezelő a BütyökOS-hez
+Description:
+  C: >-
+    <p>Two-pane file manager with tabs, archives in place, an embedded bush terminal, disk-usage views and an agent API with approval gating.</p>
+  hu: >-
+    <p>Kétpaneles fájlkezelő fülekkel, helyben kezelt archívumokkal, beágyazott bush terminállal, lemezhasználat-nézetekkel és jóváhagyás-kapus agent API-val.</p>
+Categories:
+- System
+- FileManager
+- Utility
+Keywords:
+  C:
+  - File
+  - Folder
+  - Drive
+  - BütyökFS
+Launchable:
+  desktop-id:
+  - hu.butyokai.Commander.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.Commander.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.Commander.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.Commander.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - butyokos-commander-dev
+Releases:
+- version: 0.1.0~dev56
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander-dev/butyokos-commander-dev_0.1.0~dev56_all.deb"
+    checksum:
+      sha256: 01fbac56929c15c94a6f17ac672a7b023967c909906a80123ddf03d0589da227
+    size:
+      download: 214234
+      installed: 1059840
+---
+Type: desktop-application
+ID: hu.butyokai.CommanderCpp
+Package: butyokos-commander
+ProjectLicense: GPL-3.0-or-later
+Name:
+  C: Bütyök Commander
+  hu: Bütyök Commander
+Summary:
+  C: Two-panel file manager with embedded KParts document panel
+  hu: Kétpaneles fájlkezelő beágyazott KParts dokumentumpanellel
+Description:
+  C: >-
+    <p>Bütyök Commander is the native file manager of BütyökOS. It combines a
+    classic two-panel commander with a Konqueror-style embedded document
+    panel: open a text file, PDF or office document and edit it in place,
+    without a separate application window.</p>
+Categories:
+- Qt
+- KDE
+- System
+- FileTools
+- FileManager
+Launchable:
+  desktop-id:
+  - hu.butyokai.CommanderCpp.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.CommanderCpp.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.CommanderCpp.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.CommanderCpp.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - butyok-commander
+Releases:
+- version: 0.1.0~dev66
+  artifacts:
+  - type: binary
+    platform: x86_64-linux-gnu
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev66_amd64.deb"
+    checksum:
+      sha256: a08a431776ca72d2fc988131705a41c13768388541142186f8f64145bca63f1b
+    size:
+      download: 1369114
+      installed: 4158464
+- version: 0.1.0~dev18
+  unix-timestamp: 1797379200
+---
+Type: desktop-application
+ID: hu.butyokai.CommanderLocal
+Package: butyokos-commander-local-dev
+ProjectLicense: LicenseRef-Proprietary
+Name:
+  C: Bütyök Commander
+  hu: Bütyök Commander
+Summary:
+  C: Two-pane file manager for local files
+  hu: Kétpaneles fájlkezelő helyi fájlokhoz
+Description:
+  C: >-
+    <p>Bütyök Commander (local) is a two-pane file manager for local files on BütyökOS.</p>
+  hu: >-
+    <p>A Bütyök Commander (helyi) kétpaneles fájlkezelő helyi fájlokhoz a BütyökOS-en.</p>
+Categories:
+- System
+- FileTools
+- FileManager
+Keywords:
+  C:
+  - File
+  - Folder
+  - Drive
+Launchable:
+  desktop-id:
+  - hu.butyokai.CommanderLocal.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.CommanderLocal.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.CommanderLocal.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.CommanderLocal.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - butyokos-commander-local-dev
+Releases:
+- version: 0.1.0~dev4
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander-local-dev/butyokos-commander-local-dev_0.1.0~dev4_all.deb"
+    checksum:
+      sha256: 01dbdfa29db1b7efa7ba3434b4ce2389537cbe272d4f6bce773847bd6ac2cc10
+    size:
+      download: 27048
+      installed: 111616
+---
+Type: generic
+ID: hu.butyokai.Cursors.Ejfel
+Package: butyokos-cursors-ejfel
+Name:
+  C: BütyökOS kurzor – Éjfél
+Summary:
+  C: Light and dark paw cursors for Plasma
+  hu: Világos és sötét mancsos kurzorok a Plasmához
+Description:
+  C: >-
+    <p>Choose either variant in System Settings under Cursors. Installing an update keeps your current selection.</p>
+  hu: >-
+    <p>A két változat a Rendszerbeállítások Kurzorok lapján választható ki. A frissítés megőrzi a korábbi választást.</p>
+Categories:
+- Settings
+Icon:
+  cached:
+  - name: hu.butyokai.Cursors.Ejfel.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.Cursors.Ejfel.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.Cursors.Ejfel.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu/"
+Developer:
+  name:
+    C: BütyökOS
+Releases:
+- version: 0.1.0~dev3+prefs1
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cursors-ejfel/butyokos-cursors-ejfel_0.1.0~dev3+prefs1_all.deb"
+    checksum:
+      sha256: aa9298106d56df285561b3fc064f047754bc3b7c15c60783fe3f1064fcf4004f
+    size:
+      download: 834744
+      installed: 17739776
+---
+Type: generic
+ID: hu.butyokai.Cursors.Holdko
+Package: butyokos-cursors-holdko
+Name:
+  C: BütyökOS kurzor – Holdkő
+Summary:
+  C: Light and dark paw cursors for Plasma
+  hu: Világos és sötét mancsos kurzorok a Plasmához
+Description:
+  C: >-
+    <p>Choose either variant in System Settings under Cursors. Installing an update keeps your current selection.</p>
+  hu: >-
+    <p>A két változat a Rendszerbeállítások Kurzorok lapján választható ki. A frissítés megőrzi a korábbi választást.</p>
+Categories:
+- Settings
+Icon:
+  cached:
+  - name: hu.butyokai.Cursors.Holdko.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.Cursors.Holdko.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.Cursors.Holdko.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu/"
+Developer:
+  name:
+    C: BütyökOS
+Releases:
+- version: 0.1.0~dev1
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cursors-holdko/butyokos-cursors-holdko_0.1.0~dev1_all.deb"
+    checksum:
+      sha256: ad39bb0c0760f96f6421e5220df48f640816c51f8ca07e67a7c3f79ccd8b4824
+    size:
+      download: 769200
+      installed: 17698816
+---
+Type: desktop-application
+ID: hu.butyokai.Kreta
+Package: butyokos-kreta-dev
+ProjectLicense: GPL-3.0-or-later
+Name:
+  C: Bütyök Kréta
+  en: Bütyök Kréta
+Summary:
+  C: Read-only school diary for your linked account
+  hu: Csak olvasó iskolai napló az összekapcsolt fiókhoz
+Description:
+  C: >-
+    <p>Bütyök Kréta shows the timetable, grades, absences, homework and school messages as paper sheets on a calm background that follows the Plasma colour scheme. The school connection stays in your BütyökAI account; the app never asks for the school password. Development preview.</p>
+  hu: >-
+    <p>A Bütyök Kréta az órarendet, a jegyeket, a mulasztásokat, a házi feladatot és az iskolai üzeneteket mutatja papírlapokon, a Plasma színsémáját követő nyugodt háttéren. Az iskolai kapcsolat a BütyökAI-fiókban marad; az alkalmazás sosem kér KRÉTA-jelszót. Fejlesztői előzetes.</p>
+Categories:
+- Qt
+- KDE
+- Education
+Keywords:
+  C:
+  - school
+  - diary
+  - timetable
+  - grades
+  hu:
+  - iskola
+  - napló
+  - órarend
+  - jegy
+  - hiányzás
+  - ellenőrző
+Launchable:
+  desktop-id:
+  - hu.butyokai.Kreta.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.Kreta.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.Kreta.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.Kreta.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - butyok-kreta
+Releases:
+- version: 0.1.0~dev15
+  artifacts:
+  - type: binary
+    platform: x86_64-linux-gnu
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-kreta-dev/butyokos-kreta-dev_0.1.0~dev15_amd64.deb"
+    checksum:
+      sha256: 52e552f241754923982060eb17c92a23e200502843c669790dba2f8707fc64ea
+    size:
+      download: 6732888
+      installed: 9430016
+- version: 0.1.0~dev4
+  unix-timestamp: 1797897600
+- version: 0.1.0~dev3
+  unix-timestamp: 1797897600
+- version: 0.1.0~dev2
+  unix-timestamp: 1797897600
+- version: 0.1.0~dev1
+  unix-timestamp: 1797897600
+---
+Type: desktop-application
+ID: hu.butyokai.Maps
+Package: butyokos-maps-dev
+ProjectLicense: LicenseRef-Proprietary
+Name:
+  C: Bütyök Maps
+Summary:
+  C: "Find places, plan routes and view live transport"
+  hu: "Helykeresés, útvonaltervezés és élő közlekedés"
+Description:
+  C: >-
+    <p>Bütyök Maps helps find places, plan routes and follow live public transport information on BütyökOS.</p>
+  hu: >-
+    <p>A Bütyök Maps helykeresést, útvonaltervezést és élő közösségi közlekedési információkat kínál a BütyökOS-en.</p>
+Categories:
+- Network
+- Geography
+Keywords:
+  C:
+  - Maps
+  - Places
+  - Directions
+  - Transport
+  hu:
+  - Térkép
+  - Helyek
+  - Útvonal
+  - Közlekedés
+Launchable:
+  desktop-id:
+  - hu.butyokai.Maps.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.Maps.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.Maps.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.Maps.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - butyokos-maps
+Releases:
+- version: 0.1.0~dev5+size1+readability5+accuracy2+appstream2+menu1+postit1+tema1+agent1
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev5+size1+readability5+accuracy2+appstream2+menu1+postit1+tema1+agent1_all.deb"
+    checksum:
+      sha256: 3562eae18406e7976e197c8696a05cc7979eb34455f4715df78b23c5e8068d9b
+    size:
+      download: 29496
+      installed: 133120
+---
+Type: desktop-application
+ID: hu.butyokai.Notes
+Package: butyokos-notes-dev
+ProjectLicense: LicenseRef-Proprietary
+Name:
+  C: Bütyök Notes
+  hu: Bütyök Jegyzetek
+Summary:
+  C: "Notes, notebooks and Post-its for BütyökOS"
+  hu: "Jegyzetek, füzetek és Post-it cetlik a BütyökOS-hez"
+Description:
+  C: >-
+    <p>Native Bütyök Notes client: notes, lined and squared notebooks with drawing, and read-only Post-its, matching the BütyökAI WebUI design.</p>
+  hu: >-
+    <p>Natív Bütyök Notes kliens: jegyzetek, vonalas és kockás füzetek rajzolással, valamint csak olvasható Post-it cetlik, a BütyökAI WebUI designjával.</p>
+Categories:
+- Office
+Launchable:
+  desktop-id:
+  - hu.butyokai.Notes.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.Notes.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.Notes.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.Notes.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - butyok-notes
+Releases:
+- version: 0.1.0~dev61+tray2+book1
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev61+tray2+book1_all.deb"
+    checksum:
+      sha256: 3aebd83c26d8e2e1f5becc29aacd3806419a66a52351f13b9caf1f25f0586b82
+    size:
+      download: 128988
+      installed: 600064
+---
+Type: desktop-application
+ID: hu.butyokai.Paint
+Package: butyokos-paint-dev
+ProjectLicense: LicenseRef-Proprietary
+Name:
+  C: Bütyök Paint
+Summary:
+  C: Create and edit drawings with Bütyök Paint
+  hu: Rajzok készítése és szerkesztése a Bütyök Paintben
+Description:
+  C: >-
+    <p>Bütyök Paint is a drawing and image-editing application with layers for BütyökOS.</p>
+  hu: >-
+    <p>A Bütyök Paint réteges rajzoló és képszerkesztő alkalmazás a BütyökOS-hez.</p>
+Categories:
+- Graphics
+- 2DGraphics
+- RasterGraphics
+Keywords:
+  C:
+  - Paint
+  - Image
+  - Drawing
+  - Layers
+  hu:
+  - Paint
+  - Kép
+  - Rajz
+  - Rétegek
+Launchable:
+  desktop-id:
+  - hu.butyokai.Paint.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.Paint.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.Paint.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.Paint.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - butyokos-paint
+Releases:
+- version: 0.1.0~dev7+appstream1+tema1+agent1
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-paint-dev/butyokos-paint-dev_0.1.0~dev7+appstream1+tema1+agent1_all.deb"
+    checksum:
+      sha256: 2a446453a7943f8704c5b4764f22eeed67bbc9e1378390735def38ea62ad2995
+    size:
+      download: 9280
+      installed: 33792
+---
+Type: desktop-application
+ID: hu.butyokai.Player
+Package: butyokos-player-dev
+ProjectLicense: LicenseRef-Proprietary
+Name:
+  C: Bütyök Player
+  hu: Bütyök Lejátszó
+Summary:
+  C: Native Bütyök media player
+  hu: Natív Bütyök média lejátszó
+Description:
+  C: >-
+    <p>Native Qt/Plasma media player with Éjkék skins, world radio, YouTube and Videa support, and an agent API with approval gating.</p>
+  hu: >-
+    <p>Natív Qt/Plasma médialejátszó Éjkék skinekkel, világ-rádióval, YouTube- és Videa-támogatással, jóváhagyás-kapus agent API-val.</p>
+Categories:
+- AudioVideo
+- Player
+Launchable:
+  desktop-id:
+  - hu.butyokai.Player.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.Player.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.Player.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.Player.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - butyok-player
+Releases:
+- version: 0.1.0~dev21
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev21_all.deb"
+    checksum:
+      sha256: 6d4872e0cecfe7d24fc4df83b01fbcf71b890d4ee27d4b350dcabe29ea78c947
+    size:
+      download: 182780
+      installed: 353280
+---
+Type: desktop-application
+ID: hu.butyokai.Reader
+Package: butyokos-reader-dev
+ProjectLicense: GPL-2.0-or-later
+Name:
+  C: Bütyök Reader
+  hu: Bütyök Olvasó
+Summary:
+  C: Native document reader with an Okular part
+  hu: Natív olvasó kliens Okular résszel
+Description:
+  C: >-
+    <p>Read PDFs and documents in a BütyökOS interface: paging, search, bookmarks, Éjkék theme in dark and light, and an agent surface for Bütyök.</p>
+  hu: >-
+    <p>PDF és dokumentumok olvasása BütyökOS felületen: lapozás, keresés, könyvjelzők, Éjkék téma sötétben és világosban, agent-felület Bütyök számára.</p>
+Categories:
+- Office
+- Viewer
+Launchable:
+  desktop-id:
+  - hu.butyokai.Reader.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.Reader.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.Reader.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.Reader.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - butyok-reader
+Releases:
+- version: 0.1.0~dev15
+  artifacts:
+  - type: binary
+    platform: x86_64-linux-gnu
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev15_amd64.deb"
+    checksum:
+      sha256: 793bfa802ea7cfe68b6769e9c78fefd3c58471278eef16ce5a01e84a3a39c947
+    size:
+      download: 80980
+      installed: 281600
+---
+Type: desktop-application
+ID: hu.butyokai.TV
+Package: butyokos-tv-dev
+ProjectLicense: LicenseRef-Proprietary
+Name:
+  C: Bütyök TV
+Summary:
+  C: "Watch live channels, the programme guide and recordings"
+  hu: "Élő csatornák, műsorújság és felvételek"
+Description:
+  C: >-
+    <p>Bütyök TV plays live television channels with an electronic programme guide and recordings on BütyökOS.</p>
+  hu: >-
+    <p>A Bütyök TV élő televíziós csatornákat játszik le elektronikus műsorújsággal és felvételekkel a BütyökOS-en.</p>
+Categories:
+- AudioVideo
+- Video
+Keywords:
+  C:
+  - TV
+  - Television
+  - Channels
+  - Recorder
+  hu:
+  - TV
+  - Televízió
+  - Csatornák
+  - Felvevő
+Launchable:
+  desktop-id:
+  - hu.butyokai.TV.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.TV.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.TV.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.TV.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - butyokos-tv
+Releases:
+- version: 0.1.0~dev8+appstream1+tema1+agent1
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-tv-dev/butyokos-tv-dev_0.1.0~dev8+appstream1+tema1+agent1_all.deb"
+    checksum:
+      sha256: 7dfdce7983638a6f50549282e601b1da87bbfd4c42709daf76c81f77b0a15245
+    size:
+      download: 8878
+      installed: 32768
+---
+Type: desktop-application
+ID: hu.butyokai.browser.dev
+Package: butyokos-browser-launcher-dev
+ProjectLicense: LicenseRef-Proprietary
+Name:
+  C: Bütyök Browser
+Summary:
+  C: BütyökOS web browser with AI mode
+  hu: BütyökOS webböngésző AI móddal
+Description:
+  C: >-
+    <p>The BütyökOS web browser: Éjkék dark and light themes, a personalised new-tab page and an AI mode tied into BütyökAI.</p>
+  hu: >-
+    <p>A BütyökOS webböngészője: Éjkék sötét és világos téma, személyre szabott új lap oldal és a BütyökAI-hoz kötött AI mód.</p>
+Categories:
+- Network
+- WebBrowser
+Launchable:
+  desktop-id:
+  - hu.butyokai.browser.dev.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.browser.dev.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.browser.dev.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.browser.dev.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - butyok-browser
+Releases:
+- version: 0.1.0~dev7+windows35
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows35_all.deb"
+    checksum:
+      sha256: 3470349b19584837892363589ac13871d1f559dd82503bc541f5934ecdeb5907
+    size:
+      download: 466920
+      installed: 664576
+---
+Type: desktop-application
+ID: hu.butyokai.bush
+Package: butyokos-cli
+Name:
+  C: Bütyök Shell
+Summary:
+  C: AI terminal for BütyökOS
+  hu: AI-terminál a BütyökOS-hez
+Description:
+  C: >-
+    <p>Run shell commands locally or ask Bütyök: bush runs input as a command first and passes it to the AI only when it cannot, with model selection, approval-gated machine actions and an agent API.</p>
+  hu: >-
+    <p>Parancsok helyben és beszélgetés Bütyökkel: a bush a bemenetet először parancsként futtatja, és csak akkor adja át az AI-nak, ha nem tudja; modellválasztóval, jóváhagyás-kapus gépműveletekkel és agent API-val.</p>
+Categories:
+- System
+- TerminalEmulator
+Keywords:
+  C:
+  - bush
+  - BütyökOS
+  - Bash
+  - Konsole
+  - AI
+Launchable:
+  desktop-id:
+  - hu.butyokai.bush.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.bush.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.bush.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.bush.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - bush
+Releases:
+- version: 0.1.0~dev26.50+model11+osc7501+fetch1+prefs2+audit1+keepawake1+tema2+bushheal1+iconvar2+cascade2+kwallet1+chain1+ydotoolmask1+ydotooldlimit1+startmodel2
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.50+model11+osc7501+fetch1+prefs2+audit1+keepawake1+tema2+bushheal1+iconvar2+cascade2+kwallet1+chain1+ydotoolmask1+ydotooldlimit1+startmodel2_all.deb"
+    checksum:
+      sha256: e6dda69e4e7a2e338c7e7e43b91ae2e994dd0d32eb0ed0b2bd7fd6eaca285f41
+    size:
+      download: 173882
+      installed: 659456
+---
+Type: operating-system
+ID: hu.butyokai.butyokos
+Name:
+  C: BütyökOS
+Summary:
+  C: Kubuntu-based system with an Éjkék interface and native BütyökAI integration
+  hu: Kubuntu alapú rendszer Éjkék felülettel és natív BütyökAI integrációval
+Description:
+  C: >-
+    <p>BütyökOS is a Kubuntu-based operating system with its own KDE Plasma look (Éjkék design) and native BütyökAI integration. System components and applications are delivered as signed APT updates.</p>
+  hu: >-
+    <p>A BütyökOS Kubuntu alapú operációs rendszer saját KDE Plasma megjelenéssel (Éjkék design) és natív BütyökAI integrációval. A rendszerkomponensek és alkalmazások aláírt APT-frissítésként érkeznek.</p>
+Icon:
+  stock: distributor-logo-butyokos
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+Releases:
+- version: 26.04
+  date: 2026-12-19
+  type: stable
+---
+Type: desktop-application
+ID: hu.butyokai.companion
+Package: butyokos-companion
+ProjectLicense: LicenseRef-Proprietary
+Name:
+  C: Bütyök Companion
+Summary:
+  C: "Device pairing, account and workspace for BütyökOS"
+  en: "Device pairing, account, and workspace"
+  hu: "Eszközpárosítás, fiók és munkaterület a BütyökOS-hez"
+Description:
+  C: >-
+    <p>Bütyök Companion pairs this device with your BütyökAI account, manages the workspace, and provides Messenger access and administration surfaces.</p>
+  hu: >-
+    <p>A Bütyök Companion párosítja az eszközt a BütyökAI-fiókkal, kezeli a munkaterületet, valamint Messenger-hozzáférést és adminisztrációs felületeket biztosít.</p>
+Categories:
+- Network
+- Utility
+Launchable:
+  desktop-id:
+  - hu.butyokai.companion.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.companion.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.companion.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.companion.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Releases:
+- version: 27~dev3.14
+  artifacts:
+  - type: binary
+    platform: x86_64-linux-gnu
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.14_amd64.deb"
+    checksum:
+      sha256: 33a3cc949fd0326b41ce87309c1bf3cd3bbf8f0e03fd000a174de5c520e5f4a9
+    size:
+      download: 2032076
+      installed: 6393856
+---
+Type: desktop-application
+ID: hu.butyokai.remote
+Package: butyokos-remote-dev
+ProjectLicense: LicenseRef-Proprietary
+Name:
+  C: Bütyök Remote Desktop
+  hu: Bütyök távoli munkaasztal
+Summary:
+  C: Approval-gated remote desktop service for BütyökAI
+  hu: Jóváhagyási kapuval védett távoli munkaasztal szolgáltatás a BütyökAI-hoz
+Description:
+  C: >-
+    <p>Device-side service that lets BütyökAI work on this machine through a terminal channel and structured app tools, always behind a local approval gate with a tamper-evident audit log.</p>
+  hu: >-
+    <p>Gépoldali szolgáltatás, amellyel a BütyökAI terminál-csatornán és strukturált eszközökön dolgozhat ezen a gépen, mindig helyi jóváhagyási kapu és hamisításbiztos auditnapló mögött.</p>
+Categories:
+- System
+- Security
+Keywords:
+  C:
+  - remote
+  - approval
+  hu:
+  - távoli
+  - jóváhagyás
+Launchable:
+  desktop-id:
+  - hu.butyokai.remote.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.remote.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.remote.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.remote.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökAI
+ContentRating:
+  oars-1.1: {}
+Releases:
+- version: 0.1.0~dev16
+  unix-timestamp: 1797897600
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev16_all.deb"
+    checksum:
+      sha256: 7aa9bebbe954faf2f53117ad5559dcd70362c521ad2012e255a1409f171ee831
+    size:
+      download: 84668
+      installed: 411648
+- version: 0.1.0~dev15
+  unix-timestamp: 1797811200
+- version: 0.1.0~dev14
+  unix-timestamp: 1797811200
+- version: 0.1.0~dev13
+  unix-timestamp: 1797811200
+- version: 0.1.0~dev10
+  unix-timestamp: 1797638400
+- version: 0.1.0~dev3
+  unix-timestamp: 1797379200
+---
+Type: desktop-application
+ID: hu.butyokai.teams
+Package: butyokos-teams
+ProjectLicense: MIT
+Name:
+  C: Bütyök Teams
+  hu: Bütyök Teams
+Summary:
+  C: "A fast, native Microsoft Teams chat client"
+  hu: "Gyors, natív Microsoft Teams csevegőkliens"
+Description:
+  C: >-
+    <p>Bütyök Teams is the BütyökOS edition of Rusty Teams, a native Microsoft Teams client
+      written in Rust. It signs in through a Teams web page in your own browser, never sees
+      your password and keeps a local cache, so chats open instantly and stay readable offline.</p>
+Categories:
+- Network
+- InstantMessaging
+- Chat
+Keywords:
+  C:
+  - Teams
+  - Chat
+  - Microsoft
+Launchable:
+  desktop-id:
+  - hu.butyokai.teams.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.teams.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.teams.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.teams.png
+    width: 128
+    height: 128
+Url:
+  bugtracker: "https://github.com/darealgege/butyok-teams/issues"
+  homepage: "https://github.com/darealgege/butyok-teams"
+Developer:
+  name:
+    C: BütyökOS (darealgege)
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - butyok-teams
+Releases:
+- version: 0.11.0-1+tray1
+  artifacts:
+  - type: binary
+    platform: x86_64-linux-gnu
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-teams/butyokos-teams_0.11.0-1+tray1_amd64.deb"
+    checksum:
+      sha256: 4831d823a825ea2e3696520c94ac026442590129e1d186201231442be2638009
+    size:
+      download: 100187340
+      installed: 221097984
+- version: 0.11.0
+  unix-timestamp: 1797724800
