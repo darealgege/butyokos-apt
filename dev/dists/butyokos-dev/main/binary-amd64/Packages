@@ -7496,3 +7496,22 @@ Description: Bütyök Reader — natív olvasó kliens
  Qt6/KF6 natív olvasó az Okular KParts részre épülve: megnyitás,
  lapozás, keresés, könyvjelzők, Éjkék téma sötétben és világosban,
  D-Bus agent-felület (org.butyokai.Reader).
+
+Package: butyokos-calendar-dev
+Version: 0.1.0~dev39
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 368
+Depends: butyokos-controls (>= 0.1.0~dev5), butyokos-device-key, python3, python3-pyside6.qtwidgets, python3-pyside6.qtdbus, python3-pyside6.qtsvg, python3-dbus
+Filename: pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0~dev39_all.deb
+Size: 97406
+MD5sum: 7c832583db66c747147548828db02153
+SHA1: 836337042eae06c850af466392601bb053c98945
+SHA256: 1d3488a93b8a5292dfd0ad35558e36dfae3b3202f11e938e8f4a63b51e8bee10
+Section: office
+Priority: optional
+Description: Bütyök Naptár — natív Qt/Plasma naptárkliens
+ PySide6 alapú natív naptár: hónap/hét/nap/lista nézet, oldalsáv
+ mini-naptárral, kereséssel és szűrőkkel, eseményszerkesztés,
+ emlékeztetők, iCalendar tároló BütyökFS szinkronnal, CalDAV olvasás,
+ Éjkék felület sötét és világos témában, agent API jóváhagyási kapuval.

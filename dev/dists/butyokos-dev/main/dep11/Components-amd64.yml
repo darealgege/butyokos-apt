@@ -47,17 +47,21 @@ Provides:
   binaries:
   - butyok-calendar
 Releases:
-- version: 0.1.0~dev37
+- version: 0.1.0~dev39
   unix-timestamp: 1797984000
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0~dev37_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0~dev39_all.deb"
     checksum:
-      sha256: 7afa400342abd2e2d8eaf3aafaf8b97c8deb5ad9b845ae6baf8ed271c51c7079
+      sha256: 1d3488a93b8a5292dfd0ad35558e36dfae3b3202f11e938e8f4a63b51e8bee10
     size:
-      download: 94154
-      installed: 362496
+      download: 97406
+      installed: 376832
+- version: 0.1.0~dev38
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev37
+  unix-timestamp: 1797984000
 - version: 0.1.0~dev36
   unix-timestamp: 1797984000
 - version: 0.1.0~dev35
