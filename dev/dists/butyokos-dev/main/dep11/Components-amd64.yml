@@ -547,17 +547,19 @@ Provides:
   binaries:
   - butyokos-maps
 Releases:
-- version: 0.1.0~dev7+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1+resil1+gpx1+a11y1+idle1
+- version: 0.1.0~dev8+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1+resil1+gpx1+a11y1+idle1
   unix-timestamp: 1797984000
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev7+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1+resil1+gpx1+a11y1+idle1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev8+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1+resil1+gpx1+a11y1+idle1_all.deb"
     checksum:
-      sha256: 06455f2ac98e837f3ad28587bd6e1113f1a2721f103e908344929ceead9b983a
+      sha256: e998c6e6e9dec7b0a04d43820ded83d8b69e093fc429afa497dd7278727d4d49
     size:
-      download: 38572
-      installed: 161792
+      download: 41368
+      installed: 172032
+- version: 0.1.0~dev7+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1+resil1+gpx1+a11y1+idle1
+  unix-timestamp: 1797984000
 - version: 0.1.0~dev6+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1+resil1
   unix-timestamp: 1797984000
 - version: 0.1.0~dev6+size1+readability5+accuracy3+appstream3+menu1+postit1+tema1+agent1+resil1
