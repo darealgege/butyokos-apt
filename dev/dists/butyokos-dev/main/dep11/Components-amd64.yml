@@ -221,17 +221,17 @@ Provides:
   binaries:
   - butyok-commander
 Releases:
-- version: 0.1.0~dev67
+- version: 0.1.0~dev68
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev67_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev68_amd64.deb"
     checksum:
-      sha256: 5e1acc084e576770f6f8d23acd6020ec7b14f4a4f0ad17674437178bc7cc7ae1
+      sha256: e434a1b7ac5d2752cc7c10695fe2073570f0f41fb7cdf2c0535c1e329d0c431a
     size:
-      download: 1380322
-      installed: 4188160
+      download: 1387328
+      installed: 4204544
 - version: 0.1.0~dev18
   unix-timestamp: 1797379200
 ---
@@ -464,6 +464,7 @@ Package: butyokos-maps-dev
 ProjectLicense: LicenseRef-Proprietary
 Name:
   C: Bütyök Maps
+  hu: Bütyök Maps
 Summary:
   C: "Find places, plan routes and view live transport"
   hu: "Helykeresés, útvonaltervezés és élő közlekedés"
@@ -511,16 +512,17 @@ Provides:
   binaries:
   - butyokos-maps
 Releases:
-- version: 0.1.0~dev5+size1+readability5+accuracy2+appstream2+menu1+postit1+tema1+agent1
+- version: 0.1.0~dev5+size1+readability5+accuracy3+appstream2+menu1+postit1+tema1+agent1
+  unix-timestamp: 1797984000
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev5+size1+readability5+accuracy2+appstream2+menu1+postit1+tema1+agent1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev5+size1+readability5+accuracy3+appstream2+menu1+postit1+tema1+agent1_all.deb"
     checksum:
-      sha256: 3562eae18406e7976e197c8696a05cc7979eb34455f4715df78b23c5e8068d9b
+      sha256: fb9751e2815681be179d98dabb47ff4cc15672324a9a2cdedd0804f09edea50a
     size:
-      download: 29496
-      installed: 133120
+      download: 30324
+      installed: 135168
 ---
 Type: desktop-application
 ID: hu.butyokai.Notes
@@ -539,6 +541,15 @@ Description:
     <p>Natív Bütyök Notes kliens: jegyzetek, vonalas és kockás füzetek rajzolással, valamint csak olvasható Post-it cetlik, a BütyökAI WebUI designjával.</p>
 Categories:
 - Office
+Keywords:
+  C:
+  - Notes
+  - Notebook
+  - Post-it
+  hu:
+  - Jegyzetek
+  - Füzet
+  - Post-it
 Launchable:
   desktop-id:
   - hu.butyokai.Notes.desktop
@@ -564,16 +575,16 @@ Provides:
   binaries:
   - butyok-notes
 Releases:
-- version: 0.1.0~dev61+tray2+book1
+- version: 0.1.0~dev63+tray2+book1
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev61+tray2+book1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev63+tray2+book1_all.deb"
     checksum:
-      sha256: 3aebd83c26d8e2e1f5becc29aacd3806419a66a52351f13b9caf1f25f0586b82
+      sha256: 763f34a66ecc67f80e60de0f1f621fc3e279b137b3e4bbf1d48e240c22ba954f
     size:
-      download: 128988
-      installed: 600064
+      download: 130216
+      installed: 604160
 ---
 Type: desktop-application
 ID: hu.butyokai.Paint
@@ -683,16 +694,17 @@ Provides:
   binaries:
   - butyok-player
 Releases:
-- version: 0.1.0~dev21
+- version: 0.1.0~dev22
+  unix-timestamp: 1797984000
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev21_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev22_all.deb"
     checksum:
-      sha256: 6d4872e0cecfe7d24fc4df83b01fbcf71b890d4ee27d4b350dcabe29ea78c947
+      sha256: a880f7e71c602832b7805f911d160140d42010f097dda535307e66bb8591cdcf
     size:
-      download: 182780
-      installed: 353280
+      download: 183620
+      installed: 356352
 ---
 Type: desktop-application
 ID: hu.butyokai.Reader
@@ -734,17 +746,18 @@ Provides:
   binaries:
   - butyok-reader
 Releases:
-- version: 0.1.0~dev15
+- version: 0.1.0~dev16
+  unix-timestamp: 1797984000
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev15_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev16_amd64.deb"
     checksum:
-      sha256: 793bfa802ea7cfe68b6769e9c78fefd3c58471278eef16ce5a01e84a3a39c947
+      sha256: 742f8720fb689b43c30d977f8a14d03250e1b539a344ff3f65b46f0d6a3ebdf5
     size:
-      download: 80980
-      installed: 281600
+      download: 82052
+      installed: 292864
 ---
 Type: desktop-application
 ID: hu.butyokai.TV
@@ -816,6 +829,7 @@ Package: butyokos-browser-launcher-dev
 ProjectLicense: LicenseRef-Proprietary
 Name:
   C: Bütyök Browser
+  hu: Bütyök Browser
 Summary:
   C: BütyökOS web browser with AI mode
   hu: BütyökOS webböngésző AI móddal
@@ -827,6 +841,15 @@ Description:
 Categories:
 - Network
 - WebBrowser
+Keywords:
+  C:
+  - Browser
+  - Web
+  - Internet
+  hu:
+  - Böngésző
+  - Web
+  - Internet
 Launchable:
   desktop-id:
   - hu.butyokai.browser.dev.desktop
@@ -852,16 +875,17 @@ Provides:
   binaries:
   - butyok-browser
 Releases:
-- version: 0.1.0~dev7+windows35
+- version: 0.1.0~dev7+windows36
+  unix-timestamp: 1797984000
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows35_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows36_all.deb"
     checksum:
-      sha256: 3470349b19584837892363589ac13871d1f559dd82503bc541f5934ecdeb5907
+      sha256: d5156a73ab7922bc8e35d1d1c0a98ba206d2e603ea038c26e1e016d98ce96224
     size:
-      download: 466920
-      installed: 664576
+      download: 467368
+      installed: 665600
 ---
 Type: desktop-application
 ID: hu.butyokai.bush
@@ -1045,17 +1069,19 @@ Developer:
 ContentRating:
   oars-1.1: {}
 Releases:
-- version: 0.1.0~dev16
-  unix-timestamp: 1797897600
+- version: 0.1.0~dev17
+  unix-timestamp: 1797984000
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev16_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev17_all.deb"
     checksum:
-      sha256: 7aa9bebbe954faf2f53117ad5559dcd70362c521ad2012e255a1409f171ee831
+      sha256: 45c9a7af18c153a9594739e0a46d4e7eb220e59ad0e7e508d636b5bd8f8f7d80
     size:
-      download: 84668
-      installed: 411648
+      download: 87512
+      installed: 421888
+- version: 0.1.0~dev16
+  unix-timestamp: 1797897600
 - version: 0.1.0~dev15
   unix-timestamp: 1797811200
 - version: 0.1.0~dev14
