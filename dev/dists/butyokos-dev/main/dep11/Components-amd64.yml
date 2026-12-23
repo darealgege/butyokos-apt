@@ -48,16 +48,19 @@ Provides:
   binaries:
   - butyok-calendar
 Releases:
-- version: 0.1.0~dev25
+- version: 0.1.0~dev26
+  unix-timestamp: 1797984000
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0~dev25_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0~dev26_all.deb"
     checksum:
-      sha256: 8b5f4ef3fdbbbbcaa58b0acf63b8e420162b0bf2de8a141e7f4b70ec15097b41
+      sha256: 619393a4f75b6a1603553080d7ec030fd4eb91b4de4ff478363fd3851e31f570
     size:
-      download: 53472
-      installed: 229376
+      download: 51336
+      installed: 210944
+- version: 0.1.0~dev25
+  unix-timestamp: 1797984000
 ---
 Type: desktop-application
 ID: hu.butyokai.Chat
@@ -232,17 +235,17 @@ Provides:
   binaries:
   - butyok-commander
 Releases:
-- version: 0.1.0~dev69
+- version: 0.1.0~dev71
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev69_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev71_amd64.deb"
     checksum:
-      sha256: 9639e4ac872bdbee1864a68df412f43f2251b6a51581945604c1b464da77dc40
+      sha256: 76c6372078f161366c54763aeb2b5aeb73ca89905236bf823e43b592e73a961e
     size:
-      download: 1413516
-      installed: 4287488
+      download: 1464338
+      installed: 4425728
 - version: 0.1.0~dev18
   unix-timestamp: 1797379200
 ---
@@ -586,16 +589,16 @@ Provides:
   binaries:
   - butyok-notes
 Releases:
-- version: 0.1.0~dev63+tray2+book1
+- version: 0.1.0~dev64+tray2+book1
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev63+tray2+book1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev64+tray2+book1_all.deb"
     checksum:
-      sha256: 763f34a66ecc67f80e60de0f1f621fc3e279b137b3e4bbf1d48e240c22ba954f
+      sha256: 9a5a6ba9411fa5cb4c27865ff49782e32d5a1e271ee3bbb529ba04355c757a92
     size:
-      download: 130216
-      installed: 604160
+      download: 127190
+      installed: 582656
 ---
 Type: desktop-application
 ID: hu.butyokai.Paint
@@ -705,17 +708,19 @@ Provides:
   binaries:
   - butyok-player
 Releases:
-- version: 0.1.0~dev22
+- version: 0.1.0~dev23
   unix-timestamp: 1797984000
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev22_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev23_all.deb"
     checksum:
-      sha256: a880f7e71c602832b7805f911d160140d42010f097dda535307e66bb8591cdcf
+      sha256: a4e1e7b840883516b3f75d53c2ed494ae7769382f9bfad3cc403f1696562df15
     size:
-      download: 183620
-      installed: 356352
+      download: 187892
+      installed: 338944
+- version: 0.1.0~dev22
+  unix-timestamp: 1797984000
 ---
 Type: desktop-application
 ID: hu.butyokai.Reader
@@ -987,9 +992,9 @@ Package: butyokos-companion
 ProjectLicense: LicenseRef-Proprietary
 Name:
   C: Bütyök Companion
+  hu: Bütyök Companion
 Summary:
   C: "Device pairing, account and workspace for BütyökOS"
-  en: "Device pairing, account, and workspace"
   hu: "Eszközpárosítás, fiók és munkaterület a BütyökOS-hez"
 Description:
   C: >-
@@ -999,6 +1004,15 @@ Description:
 Categories:
 - Network
 - Utility
+Keywords:
+  C:
+  - Pairing
+  - Account
+  - Workspace
+  hu:
+  - Párosítás
+  - Fiók
+  - Munkaterület
 Launchable:
   desktop-id:
   - hu.butyokai.companion.desktop
@@ -1021,16 +1035,16 @@ Developer:
 ContentRating:
   oars-1.1: {}
 Releases:
-- version: 27~dev3.16
+- version: 27~dev3.17
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.16_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.17_amd64.deb"
     checksum:
-      sha256: b4c8efa07f95925427438474630aee165e20ebeeeca7c348a6b8db6fba4d3cc2
+      sha256: 32da1ac2bc4be057c3ded17276aa3231006126f9c5cf1c8ecc85e991c1d2bbfb
     size:
-      download: 2038960
+      download: 2042344
       installed: 6393856
 ---
 Type: desktop-application
@@ -1080,17 +1094,20 @@ Developer:
 ContentRating:
   oars-1.1: {}
 Releases:
-- version: 0.1.0~dev17
-  unix-timestamp: 1797984000
+- version: 0.1.0~dev18
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev17_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev18_all.deb"
     checksum:
-      sha256: 45c9a7af18c153a9594739e0a46d4e7eb220e59ad0e7e508d636b5bd8f8f7d80
+      sha256: 9ca7a34bb64cc5a3d7e7a5b41e89a82080087c1a2130a5a7ea0e59af8cbd3308
     size:
-      download: 87512
-      installed: 421888
+      download: 89202
+      installed: 423936
+- version: "${VERSION}"
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev17
+  unix-timestamp: 1797984000
 - version: 0.1.0~dev16
   unix-timestamp: 1797897600
 - version: 0.1.0~dev15
