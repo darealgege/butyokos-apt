@@ -221,17 +221,17 @@ Provides:
   binaries:
   - butyok-commander
 Releases:
-- version: 0.1.0~dev66
+- version: 0.1.0~dev67
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev66_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev67_amd64.deb"
     checksum:
-      sha256: a08a431776ca72d2fc988131705a41c13768388541142186f8f64145bca63f1b
+      sha256: 5e1acc084e576770f6f8d23acd6020ec7b14f4a4f0ad17674437178bc7cc7ae1
     size:
-      download: 1369114
-      installed: 4158464
+      download: 1380322
+      installed: 4188160
 - version: 0.1.0~dev18
   unix-timestamp: 1797379200
 ---
@@ -986,16 +986,16 @@ Developer:
 ContentRating:
   oars-1.1: {}
 Releases:
-- version: 27~dev3.14
+- version: 27~dev3.16
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.14_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.16_amd64.deb"
     checksum:
-      sha256: 33a3cc949fd0326b41ce87309c1bf3cd3bbf8f0e03fd000a174de5c520e5f4a9
+      sha256: b4c8efa07f95925427438474630aee165e20ebeeeca7c348a6b8db6fba4d3cc2
     size:
-      download: 2032076
+      download: 2038960
       installed: 6393856
 ---
 Type: desktop-application
