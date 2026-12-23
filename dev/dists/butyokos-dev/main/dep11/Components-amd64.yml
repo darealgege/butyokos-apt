@@ -235,17 +235,17 @@ Provides:
   binaries:
   - butyok-commander
 Releases:
-- version: 0.1.0~dev71
+- version: 0.1.0~dev72
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev71_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev72_amd64.deb"
     checksum:
-      sha256: 76c6372078f161366c54763aeb2b5aeb73ca89905236bf823e43b592e73a961e
+      sha256: fa28f341b0dd777e23e3b7f1a971d39a763ca0d7b8435c2f18d8fc9c75757a68
     size:
-      download: 1464338
-      installed: 4425728
+      download: 1465362
+      installed: 4429824
 - version: 0.1.0~dev18
   unix-timestamp: 1797379200
 ---
@@ -762,18 +762,20 @@ Provides:
   binaries:
   - butyok-reader
 Releases:
-- version: 0.1.0~dev16
+- version: 0.1.0~dev17
   unix-timestamp: 1797984000
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev16_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev17_amd64.deb"
     checksum:
-      sha256: 742f8720fb689b43c30d977f8a14d03250e1b539a344ff3f65b46f0d6a3ebdf5
+      sha256: 0c97904f39c99fe9907d5a9e01657bfb76ce13953e43797453a18ce2fe90e80b
     size:
-      download: 82052
-      installed: 292864
+      download: 84064
+      installed: 293888
+- version: 0.1.0~dev16
+  unix-timestamp: 1797984000
 ---
 Type: desktop-application
 ID: hu.butyokai.TV
