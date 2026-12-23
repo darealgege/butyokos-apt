@@ -5699,3 +5699,20 @@ Description: ButyokOS desktop, application menu and status icons
  branding/test_kickoff_menu_icons.py fails on the dev39 payload
  (missing menu names) and passes on dev40. Payload otherwise
  identical to dev39.
+
+Package: butyokos-companion
+Version: 27~dev3.14
+Architecture: amd64
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Installed-Size: 6244
+Depends: python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, python3-pyqt6.qtqml, qml6-module-qtmultimedia, python3-pyqt6.qtwebengine, ffmpeg, dbus-user-session, butyokos-kernel-channel (= 0.1.0~dev6) | butyokos-kernel-channel (= 0.1.0~dev5) | butyokos-kernel-channel (= 0.1.0~dev4), butyokos-kernel-channel-dev-policy (>= 0.1.0~dev2), butyokos-dev-kernel-source (= 0.1.0~dev1), butyokos-unattended-ubuntu-security (= 0.1.0~dev1), butyokos-plasma-dark-theme (>= 0.1.0~dev1+pager1+size1+splash1+d01qa1), butyokos-icon-themes-appmarks-review (>= 1.0~dev3+laptop1), butyokos-plymouth-payload-dev (= 0.1.0~dev1), butyokos-ksplash-payload-dev (= 0.1.0~dev1), butyokos-plasma-splash-defaults (= 0.1.0~dev2), plasma-session-wayland (>= 4:6.6.7-0ubuntu0.1+butyokos3~tray1), kdialog, libglib2.0-bin, python3-cryptography, python3-pyfuse3, python3-trio, fuse3, findutils, butyokos-plasma-desktopthemes (>= 0.1.0~dev1), libjs-katex
+Filename: pool/main/b/butyokos-companion/butyokos-companion_27~dev3.14_amd64.deb
+Size: 2032076
+MD5sum: 5cc90a8d40f511c9c427843596c7bfb4
+SHA1: 3adf6dba5eabb934bd11e089ab6b0041e71c2095
+SHA256: 33a3cc949fd0326b41ce87309c1bf3cd3bbf8f0e03fd000a174de5c520e5f4a9
+Section: utils
+Priority: optional
+Description: BütyökOS Companion
+ The graphical Companion provides device pairing, account settings and
+ workspace access for BütyökOS.
