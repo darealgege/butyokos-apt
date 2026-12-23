@@ -7429,3 +7429,20 @@ Section: net
 Priority: optional
 Description: Bütyök Maps desktop launcher for the DEV service
  Opens the existing Bütyök Maps application in a dedicated Chromium app window.
+
+Package: butyokos-companion
+Version: 27~dev3.27
+Architecture: amd64
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Installed-Size: 6244
+Depends: butyokos-controls (>= 0.1.0~dev2), butyokos-device-key, python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, python3-pyqt6.qtqml, qml6-module-qtmultimedia, python3-pyqt6.qtwebengine, ffmpeg, dbus-user-session, butyokos-kernel-channel (= 0.1.0~dev6) | butyokos-kernel-channel (= 0.1.0~dev5) | butyokos-kernel-channel (= 0.1.0~dev4), butyokos-kernel-channel-dev-policy (>= 0.1.0~dev2), butyokos-dev-kernel-source (= 0.1.0~dev1), butyokos-unattended-ubuntu-security (= 0.1.0~dev1), butyokos-plasma-dark-theme (>= 0.1.0~dev1+pager1+size1+splash1+d01qa1), butyokos-icon-themes (>= 1.0~dev49), butyokos-plymouth-payload-dev (= 0.1.0~dev1), butyokos-ksplash-payload-dev (= 0.1.0~dev1), butyokos-plasma-splash-defaults (= 0.1.0~dev2), plasma-session-wayland (>= 4:6.6.7-0ubuntu0.1+butyokos3~tray1), kdialog, libglib2.0-bin, python3-cryptography, python3-pyfuse3, python3-trio, fuse3, findutils, butyokos-plasma-desktopthemes (>= 0.1.0~dev1), libjs-katex
+Filename: pool/main/b/butyokos-companion/butyokos-companion_27~dev3.27_amd64.deb
+Size: 2062276
+MD5sum: 6d18baa06cfcce0c5745b3ba24d42fd7
+SHA1: d7e8cf71a618df79711d15062cb85931e79fd9a6
+SHA256: 18f71a30c1ba5d387596144cd9593ab33ade546ee0f4dab0db53d6193fd54e38
+Section: utils
+Priority: optional
+Description: BütyökOS Companion
+ The graphical Companion provides device pairing, account settings and
+ workspace access for BütyökOS.
