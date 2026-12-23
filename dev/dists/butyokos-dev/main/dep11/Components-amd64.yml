@@ -22,7 +22,6 @@ Description:
 Categories:
 - Office
 - Calendar
-- Qt
 Launchable:
   desktop-id:
   - hu.butyokai.Calendar.desktop
@@ -48,17 +47,23 @@ Provides:
   binaries:
   - butyok-calendar
 Releases:
-- version: 0.1.0~dev26
+- version: 0.1.0~dev29
   unix-timestamp: 1797984000
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0~dev26_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0~dev29_all.deb"
     checksum:
-      sha256: 619393a4f75b6a1603553080d7ec030fd4eb91b4de4ff478363fd3851e31f570
+      sha256: 11ceaf24c0269df5116d28a6dd5a96f9b43804e29fa67bc0ff8b6b7e40307a8b
     size:
-      download: 51336
-      installed: 210944
+      download: 52530
+      installed: 216064
+- version: 0.1.0~dev28
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev27
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev26
+  unix-timestamp: 1797984000
 - version: 0.1.0~dev25
   unix-timestamp: 1797984000
 ---
@@ -555,6 +560,7 @@ Description:
     <p>Natív Bütyök Notes kliens: jegyzetek, vonalas és kockás füzetek rajzolással, valamint csak olvasható Post-it cetlik, a BütyökAI WebUI designjával.</p>
 Categories:
 - Office
+- TextEditor
 Keywords:
   C:
   - Notes
@@ -589,16 +595,17 @@ Provides:
   binaries:
   - butyok-notes
 Releases:
-- version: 0.1.0~dev64+tray2+book1
+- version: 0.1.0~dev65+tray2+book1+sugo1+appstream1
+  unix-timestamp: 1797984000
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev64+tray2+book1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev65+tray2+book1+sugo1+appstream1_all.deb"
     checksum:
-      sha256: 9a5a6ba9411fa5cb4c27865ff49782e32d5a1e271ee3bbb529ba04355c757a92
+      sha256: 5c7a9ebdd50f9039f6ad6356151ac62011c5b5ecc500ef9f904ba8ca95daba8e
     size:
-      download: 127190
-      installed: 582656
+      download: 127450
+      installed: 583680
 ---
 Type: desktop-application
 ID: hu.butyokai.Paint
@@ -606,6 +613,7 @@ Package: butyokos-paint-dev
 ProjectLicense: LicenseRef-Proprietary
 Name:
   C: Bütyök Paint
+  hu: Bütyök Paint
 Summary:
   C: Create and edit drawings with Bütyök Paint
   hu: Rajzok készítése és szerkesztése a Bütyök Paintben
@@ -654,16 +662,17 @@ Provides:
   binaries:
   - butyokos-paint
 Releases:
-- version: 0.1.0~dev7+appstream1+tema1+agent1
+- version: 0.1.0~dev7+appstream2+tema1+agent1
+  unix-timestamp: 1797984000
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-paint-dev/butyokos-paint-dev_0.1.0~dev7+appstream1+tema1+agent1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-paint-dev/butyokos-paint-dev_0.1.0~dev7+appstream2+tema1+agent1_all.deb"
     checksum:
-      sha256: 2a446453a7943f8704c5b4764f22eeed67bbc9e1378390735def38ea62ad2995
+      sha256: d20aa71ee951d4c39394a256083b7579ab107ab456d770541c7e7a6cea20a920
     size:
-      download: 9280
-      installed: 33792
+      download: 9794
+      installed: 34816
 ---
 Type: desktop-application
 ID: hu.butyokai.Player
@@ -708,17 +717,23 @@ Provides:
   binaries:
   - butyok-player
 Releases:
-- version: 0.1.0~dev23
+- version: 0.1.0~dev26
   unix-timestamp: 1797984000
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev23_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev26_all.deb"
     checksum:
-      sha256: a4e1e7b840883516b3f75d53c2ed494ae7769382f9bfad3cc403f1696562df15
+      sha256: b7213deee7db443bd390b5dbdc30e992e8b031e4ab092ac9002bc201d096818c
     size:
-      download: 187892
-      installed: 338944
+      download: 189566
+      installed: 345088
+- version: 0.1.0~dev25
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev24
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev23
+  unix-timestamp: 1797984000
 - version: 0.1.0~dev22
   unix-timestamp: 1797984000
 ---
@@ -783,6 +798,7 @@ Package: butyokos-tv-dev
 ProjectLicense: LicenseRef-Proprietary
 Name:
   C: Bütyök TV
+  hu: Bütyök TV
 Summary:
   C: "Watch live channels, the programme guide and recordings"
   hu: "Élő csatornák, műsorújság és felvételek"
@@ -830,16 +846,17 @@ Provides:
   binaries:
   - butyokos-tv
 Releases:
-- version: 0.1.0~dev8+appstream1+tema1+agent1
+- version: 0.1.0~dev8+appstream2+tema1+agent1
+  unix-timestamp: 1797984000
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-tv-dev/butyokos-tv-dev_0.1.0~dev8+appstream1+tema1+agent1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-tv-dev/butyokos-tv-dev_0.1.0~dev8+appstream2+tema1+agent1_all.deb"
     checksum:
-      sha256: 7dfdce7983638a6f50549282e601b1da87bbfd4c42709daf76c81f77b0a15245
+      sha256: b1116a9f4e9771245f9b6bf545f5665e54f667b198a4a53a60957acad9351eb3
     size:
-      download: 8878
-      installed: 32768
+      download: 9344
+      installed: 33792
 ---
 Type: desktop-application
 ID: hu.butyokai.browser.dev
@@ -910,6 +927,7 @@ ID: hu.butyokai.bush
 Package: butyokos-cli
 Name:
   C: Bütyök Shell
+  hu: Bütyök Shell
 Summary:
   C: AI terminal for BütyökOS
   hu: AI-terminál a BütyökOS-hez
@@ -953,16 +971,19 @@ Provides:
   binaries:
   - bush
 Releases:
-- version: 0.1.0~dev26.50+model11+osc7501+fetch1+prefs2+audit1+keepawake1+tema2+bushheal1+iconvar2+cascade2+kwallet1+chain1+ydotoolmask1+ydotooldlimit1+startmodel2
+- version: 0.1.0~dev26.50+model11+osc7501+fetch1+prefs2+audit1+keepawake1+tema2+bushheal1+iconvar2+cascade2+kwallet1+chain1+ydotoolmask1+ydotooldlimit1+startmodel2+keepawake2+trialguard3+sec1+keepawake3+appstream1+ford1
+  unix-timestamp: 1797984000
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.50+model11+osc7501+fetch1+prefs2+audit1+keepawake1+tema2+bushheal1+iconvar2+cascade2+kwallet1+chain1+ydotoolmask1+ydotooldlimit1+startmodel2_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.50+model11+osc7501+fetch1+prefs2+audit1+keepawake1+tema2+bushheal1+iconvar2+cascade2+kwallet1+chain1+ydotoolmask1+ydotooldlimit1+startmodel2+keepawake2+trialguard3+sec1+keepawake3+appstream1+ford1_all.deb"
     checksum:
-      sha256: e6dda69e4e7a2e338c7e7e43b91ae2e994dd0d32eb0ed0b2bd7fd6eaca285f41
+      sha256: 926fb5d351f3af829a357dbc71fe421e7af674d74afa23682e5c19ccd974f07c
     size:
-      download: 173882
-      installed: 659456
+      download: 178734
+      installed: 674816
+- version: 0.1.0~dev26.50+model11+osc7501+fetch1+prefs2+audit1+keepawake1+tema2+bushheal1+iconvar2+cascade2+kwallet1+chain1+ydotoolmask1+ydotooldlimit1+startmodel2+keepawake2+trialguard2+sec1+keepawake3
+  unix-timestamp: 1797984000
 ---
 Type: operating-system
 ID: hu.butyokai.butyokos
@@ -1054,8 +1075,8 @@ ID: hu.butyokai.remote
 Package: butyokos-remote-dev
 ProjectLicense: LicenseRef-Proprietary
 Name:
-  C: Bütyök Remote Desktop
-  hu: Bütyök távoli munkaasztal
+  C: Bütyök Remote Approval
+  hu: Bütyök távoli jóváhagyás
 Summary:
   C: Approval-gated remote desktop service for BütyökAI
   hu: Jóváhagyási kapuval védett távoli munkaasztal szolgáltatás a BütyökAI-hoz
@@ -1096,17 +1117,19 @@ Developer:
 ContentRating:
   oars-1.1: {}
 Releases:
-- version: 0.1.0~dev18
+- version: 0.1.0~dev21
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev18_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev21_all.deb"
     checksum:
-      sha256: 9ca7a34bb64cc5a3d7e7a5b41e89a82080087c1a2130a5a7ea0e59af8cbd3308
+      sha256: 160f9de6ef5dafb8184e1386641dd1bd3ca005adbfc5dafa638fd70453f46733
     size:
-      download: 89202
-      installed: 423936
+      download: 90218
+      installed: 429056
 - version: "${VERSION}"
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev18
   unix-timestamp: 1797984000
 - version: 0.1.0~dev17
   unix-timestamp: 1797984000
@@ -1135,7 +1158,7 @@ Summary:
   hu: "Gyors, natív Microsoft Teams csevegőkliens"
 Description:
   C: >-
-    <p>Bütyök Teams is the BütyökOS edition of Rusty Teams, a native Microsoft Teams client
+    <p>Bütyök Teams is the BütyökOS edition of a native Microsoft Teams client
       written in Rust. It signs in through a Teams web page in your own browser, never sees
       your password and keeps a local cache, so chats open instantly and stay readable offline.</p>
 Categories:
@@ -1173,16 +1196,16 @@ Provides:
   binaries:
   - butyok-teams
 Releases:
-- version: 0.11.0-1+tray1
+- version: 0.11.0-2+tray5
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-teams/butyokos-teams_0.11.0-1+tray1_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-teams/butyokos-teams_0.11.0-2+tray5_amd64.deb"
     checksum:
-      sha256: 4831d823a825ea2e3696520c94ac026442590129e1d186201231442be2638009
+      sha256: 744d806ce25b128c31a7c88bc24300399567f3a607576a4999c6498ca2a6bb85
     size:
-      download: 100187340
-      installed: 221097984
+      download: 101901364
+      installed: 221438976
 - version: 0.11.0
-  unix-timestamp: 1797724800
+  unix-timestamp: 1797984000
