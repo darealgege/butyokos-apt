@@ -7163,3 +7163,110 @@ Priority: optional
 Description: BütyökOS jogőr: felülírt fájl- és mappajogok jelzése
  Minden csomagművelet után és naponta összeveti a csomagfájlok jogait
  és tulajdonosát az elfogadott állapottal. Semmit nem ír át, csak jelez.
+
+Package: butyokos-browser-launcher-dev
+Version: 0.1.0~dev7+windows41+appstream1
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Installed-Size: 690
+Depends: python3, butyokos-window-placement-dev (>= 0.1.0~dev4+size1)
+Recommends: butyokos-plasma-appearance-dev (>= 0.1.0~dev1)
+Filename: pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows41+appstream1_all.deb
+Size: 476812
+MD5sum: 5f1ef8727cb3f412a9d23131f3cd95b4
+SHA1: e8fa585aca1f76814d5b7a455b5ab6a19fd706d0
+SHA256: 31372468a83d2a2e3825b9496473f8063a518ecf5ea2d6c59edec538599ed479
+Section: web
+Priority: optional
+Description: Butyok Browser launcher and native desktop identity
+ Preserves the existing signed Chromium runtime and user profile.
+
+Package: butyokos-calendar-dev
+Version: 0.1.0~dev36
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 351
+Depends: butyokos-controls (>= 0.1.0~dev5), butyokos-device-key, python3, python3-pyside6.qtwidgets, python3-pyside6.qtdbus, python3-pyside6.qtsvg, python3-dbus
+Filename: pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0~dev36_all.deb
+Size: 93298
+MD5sum: 38931b308c95eabfd1a054ed391a0eac
+SHA1: e5a3bf9b34c8be4c86baa935adfc2a8712d47b59
+SHA256: bb401ff816ad86ab4026ea4462ab966c6ae63e69d28d9fef764a7b372522bf67
+Section: office
+Priority: optional
+Description: Bütyök Naptár — natív Qt/Plasma naptárkliens
+ PySide6 alapú natív naptár: hónap/hét/nap/lista nézet, oldalsáv
+ mini-naptárral, kereséssel és szűrőkkel, eseményszerkesztés,
+ emlékeztetők, iCalendar tároló BütyökFS szinkronnal, CalDAV olvasás,
+ Éjkék felület sötét és világos témában, agent API jóváhagyási kapuval.
+
+Package: butyokos-controls
+Version: 0.1.0~dev5
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 50
+Depends: python3
+Recommends: python3-pyside6.qtwidgets | python3-pyqt6
+Filename: pool/main/b/butyokos-controls/butyokos-controls_0.1.0~dev5_all.deb
+Size: 13972
+MD5sum: fd104f87d16ded260c99d346f6c07417
+SHA1: 5a5adc6ab1d3e033c4dd45fc66c49f724cd941b4
+SHA256: 11d0ba5962c118b6a1d5d00ec7856e16cfbb95fce5de57e765a7b0ffad5152e7
+Section: libs
+Priority: optional
+Description: BütyökOS közös Éjkék vezérlőkészlet Python/Qt appokhoz
+ Egy integrált vezérlő minden állapotban, a legördülő nyila a
+ vezérlő része; 36 px célméret, élő globális téma-változat
+ követés. Fogyasztók: Player, Remote, Post-it (Notes), Notes,
+ Naptár.
+
+Package: butyokos-notes-dev
+Version: 0.1.0~dev70+tray2+book1+sugo1+appstream1
+Architecture: all
+Maintainer: Muse (BütyökOS dev)
+Installed-Size: 658
+Depends: butyokos-controls (>= 0.1.0~dev1), butyokos-device-key, butyokos-postit-widget (>= 0.1.0~dev16), python3, python3-pyside6.qtwidgets | python3-pyside6
+Filename: pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev70+tray2+book1+sugo1+appstream1_all.deb
+Size: 147278
+MD5sum: d4be51343432ccef93dd6e48963f2a3a
+SHA1: 8649978df89d8c41ed923b6d8f5a8c1796f20459
+SHA256: 6484874553f8aeb8b6cdd8299d01018f49fbbf22909ffe3f7a959e3bdabb7bfe
+Description: Natív Bütyök Notes kliens (DEV)
+
+Package: butyokos-player-dev
+Version: 0.1.0~dev32
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 416
+Depends: butyokos-controls (>= 0.1.0~dev5), butyokos-device-key, python3, python3-pyside6.qtwidgets, python3-pyside6.qtdbus, python3-mutagen, mpv, yt-dlp, ffmpeg
+Recommends: python3-mpv
+Filename: pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev32_all.deb
+Size: 208698
+MD5sum: 861bbce088f5f9a02bd329434e09fc9f
+SHA1: 45ad978f96628ffad95608442adb8b5a9d78723c
+SHA256: 10e9a837d60189d95c384940367e94878296acfbfb0235064c11531deb0ac6a1
+Section: sound
+Priority: optional
+Description: Bütyök Player — natív Qt/Plasma média lejátszó
+ PySide6 + libmpv/mpv alapú natív lejátszó: mini/kompakt/nagy mód,
+ skinrendszer (Éjkék alap + Winamp .wsz / XMMS skinek), világrádió,
+ YouTube/Videa online tartalmak, MPRIS és agent API.
+
+Package: butyokos-postit-widget
+Version: 0.1.0~dev33
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 183
+Depends: plasma-workspace (>= 6.0), butyokos-device-key, qdbus-qt6, python3
+Filename: pool/main/b/butyokos-postit-widget/butyokos-postit-widget_0.1.0~dev33_all.deb
+Size: 47890
+MD5sum: 760adeb2984fd628ace8b5746675e341
+SHA1: c697675c92d7e1060d6f240db4482e7b452cbe8d
+SHA256: f1504b357d48a1bddbd6bfd08086614c356bb384ff595444ec3aabca309df005
+Section: kde
+Priority: optional
+Description: Bütyök Post-it desktop widget for BütyökOS
+ Per-instance sticky notes on the Plasma desktop, synced with
+ Bütyök Notes through the shared local store and the BütyökAI
+ Post-it endpoint contract. Includes the sync service and the
+ butyok-postit-ctl control/agent interface.
