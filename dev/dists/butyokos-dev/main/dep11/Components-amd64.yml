@@ -22,6 +22,17 @@ Description:
 Categories:
 - Office
 - Calendar
+Keywords:
+  C:
+  - calendar
+  - events
+  - reminders
+  - schedule
+  hu:
+  - naptár
+  - események
+  - emlékeztető
+  - időpont
 Launchable:
   desktop-id:
   - hu.butyokai.Calendar.desktop
@@ -47,17 +58,69 @@ Provides:
   binaries:
   - butyok-calendar
 Releases:
-- version: 0.1.0~dev39
-  unix-timestamp: 1797984000
+- version: 0.1.0~dev73
+  unix-timestamp: 1798070400
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0~dev39_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0~dev73_all.deb"
     checksum:
-      sha256: 1d3488a93b8a5292dfd0ad35558e36dfae3b3202f11e938e8f4a63b51e8bee10
+      sha256: fbb64bab30d3fb1b9292cd8f8959d222cc4c6d37e338e6337a7b0023410f60cc
     size:
-      download: 97406
-      installed: 376832
+      download: 155082
+      installed: 676864
+- version: 0.1.0~dev72
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev69
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev68
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev67
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev66
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev65
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev64
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev63
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev62
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev61
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev60
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev59
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev58
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev57
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev56
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev55
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev54
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev53
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev52
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev51
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev44
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev43
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev42
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev41
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev40
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev39
+  unix-timestamp: 1797984000
 - version: 0.1.0~dev38
   unix-timestamp: 1797984000
 - version: 0.1.0~dev37
@@ -224,13 +287,17 @@ Categories:
 - FileManager
 Keywords:
   C:
-  - Files
-  - Folders
-  - Commander
+  - file manager
+  - files
+  - folders
+  - copy
+  - move
   hu:
-  - Fájlok
-  - Mappák
-  - Commander
+  - fájlkezelő
+  - fájlok
+  - mappák
+  - másolás
+  - áthelyezés
 Launchable:
   desktop-id:
   - hu.butyokai.CommanderCpp.desktop
@@ -256,17 +323,60 @@ Provides:
   binaries:
   - butyok-commander
 Releases:
-- version: 0.1.0~dev80
+- version: 0.1.0~dev101
+  unix-timestamp: 1798070400
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev80_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev101_amd64.deb"
     checksum:
-      sha256: 1c5137089e4173f46a86bc95bcd363ee43baa8762fb97b770b55b0910fd1345e
+      sha256: ae6a7c74e62e33c537c83a5f5c1faef9799fdfc0d069044a59cbcf9bb0a7f22d
     size:
-      download: 1544090
-      installed: 4698112
+      download: 1754452
+      installed: 5371904
+- version: 0.1.0~dev100
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev99
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev98
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev97
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev96
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev95
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev94
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev93
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev92
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev91
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev90
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev89
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev88
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev87
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev86
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev85
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev84
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev83
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev82
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev81
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev80
+  unix-timestamp: 1797984000
 - version: 0.1.0~dev76
   unix-timestamp: 1797984000
 - version: 0.1.0~dev73
@@ -517,15 +627,15 @@ Categories:
 - Geography
 Keywords:
   C:
-  - Maps
-  - Places
-  - Directions
-  - Transport
+  - maps
+  - places
+  - directions
+  - transport
   hu:
-  - Térkép
-  - Helyek
-  - Útvonal
-  - Közlekedés
+  - térkép
+  - helyek
+  - útvonal
+  - közlekedés
 Launchable:
   desktop-id:
   - hu.butyokai.Maps.desktop
@@ -551,17 +661,49 @@ Provides:
   binaries:
   - butyokos-maps
 Releases:
-- version: 0.1.0~dev8+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1+resil1+gpx1+a11y1+idle1
-  unix-timestamp: 1797984000
+- version: 0.1.0~dev22+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4+tema2+route1
+  unix-timestamp: 1798070400
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev8+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1+resil1+gpx1+a11y1+idle1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev22+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4+tema2+route1_all.deb"
     checksum:
-      sha256: e998c6e6e9dec7b0a04d43820ded83d8b69e093fc429afa497dd7278727d4d49
+      sha256: d79f0fa531c5f090860a62f17e52ee5b6ee8b44ffc0cad8db9d9c8ad531692da
     size:
-      download: 41368
-      installed: 172032
+      download: 77064
+      installed: 348160
+- version: 0.1.0~dev21+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4+tema2
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev20+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev19+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev18+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev17+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev16+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev15+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev15+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev15+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1+resil1+gpx1+a11y1+idle1+places1+measure1+offline2+idle2
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev15+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1+resil1+gpx1+a11y1+idle1+places1+measure1+offline2
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev14+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1+resil1+gpx1+a11y1+idle1+places1+measure1+offline2
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev13+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1+resil1+gpx1+a11y1+idle1+places1+measure1+offline2
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev12+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1+resil1+gpx1+a11y1+idle1+places1+measure1+offline2
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev11+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1+resil1+gpx1+a11y1+idle1+places1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev9+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1+resil1+gpx1+a11y1+idle1
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev8+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1+resil1+gpx1+a11y1+idle1
+  unix-timestamp: 1797984000
 - version: 0.1.0~dev7+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1+resil1+gpx1+a11y1+idle1
   unix-timestamp: 1797984000
 - version: 0.1.0~dev6+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1+resil1
@@ -623,17 +765,59 @@ Provides:
   binaries:
   - butyok-notes
 Releases:
-- version: 0.1.0~dev73+tray2+book1+sugo1+appstream1
-  unix-timestamp: 1797984000
+- version: 0.1.0~dev100+tray2+book1+sugo1+appstream1+megbizh1
+  unix-timestamp: 1798070400
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev73+tray2+book1+sugo1+appstream1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev100+tray2+book1+sugo1+appstream1+megbizh1_all.deb"
     checksum:
-      sha256: f1b257e0d5ce204b5b349fefcbf95fc8046974d3e5d2495e0d67848cfc0d766f
+      sha256: e72c894a7eae4898ae278b178a58d6e1e66c3b94865ce05cead4171a81256710
     size:
-      download: 151452
-      installed: 694272
+      download: 211872
+      installed: 1004544
+- version: 0.1.0~dev99+tray2+book1+sugo1+appstream1+megbizh1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev98+tray2+book1+sugo1+appstream1+megbizh1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev97+tray2+book1+sugo1+appstream1+megbizh1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev96+tray2+book1+sugo1+appstream1+megbizh1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev95+tray2+book1+sugo1+appstream1+megbizh1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev94+tray2+book1+sugo1+appstream1+megbizh1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev93+tray2+book1+sugo1+appstream1+megbizh1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev92+tray2+book1+sugo1+appstream1+megbizh1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev91+tray2+book1+sugo1+appstream1+megbizh1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev90+tray2+book1+sugo1+appstream1+megbizh1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev90+tray2+book1+sugo1+appstream1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev89+tray2+book1+sugo1+appstream1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev88+tray2+book1+sugo1+appstream1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev87+tray2+book1+sugo1+appstream1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev86+tray2+book1+sugo1+appstream1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev85+tray2+book1+sugo1+appstream1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev77+tray2+book1+sugo1+appstream1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev76+tray2+book1+sugo1+appstream1
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev75+tray2+book1+sugo1+appstream1
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev74+tray2+book1+sugo1+appstream1
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev73+tray2+book1+sugo1+appstream1
+  unix-timestamp: 1797984000
 - version: 0.1.0~dev72+tray2+book1+sugo1+appstream1
   unix-timestamp: 1797984000
 - version: 0.1.0~dev71+tray2+book1+sugo1+appstream1
@@ -670,15 +854,15 @@ Categories:
 - RasterGraphics
 Keywords:
   C:
-  - Paint
-  - Image
-  - Drawing
-  - Layers
+  - paint
+  - drawing
+  - pictures
+  - image editor
   hu:
-  - Paint
-  - Kép
-  - Rajz
-  - Rétegek
+  - rajz
+  - festés
+  - képek
+  - képszerkesztő
 Launchable:
   desktop-id:
   - hu.butyokai.Paint.desktop
@@ -704,17 +888,19 @@ Provides:
   binaries:
   - butyokos-paint
 Releases:
-- version: 0.1.0~dev7+appstream2+tema1+agent1
-  unix-timestamp: 1797984000
+- version: 0.1.0~dev8+appstream2+tema1+agent1
+  unix-timestamp: 1798070400
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-paint-dev/butyokos-paint-dev_0.1.0~dev7+appstream2+tema1+agent1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-paint-dev/butyokos-paint-dev_0.1.0~dev8+appstream2+tema1+agent1_all.deb"
     checksum:
-      sha256: d20aa71ee951d4c39394a256083b7579ab107ab456d770541c7e7a6cea20a920
+      sha256: cce7799a7a901fc632e3b045da3816f85658a6f5762891b15fc0b26067ff524b
     size:
-      download: 9794
-      installed: 34816
+      download: 10746
+      installed: 37888
+- version: 0.1.0~dev7+appstream2+tema1+agent1
+  unix-timestamp: 1797984000
 ---
 Type: desktop-application
 ID: hu.butyokai.Player
@@ -734,6 +920,19 @@ Description:
 Categories:
 - AudioVideo
 - Player
+Keywords:
+  C:
+  - music
+  - video
+  - player
+  - radio
+  - playlist
+  hu:
+  - zene
+  - videó
+  - lejátszó
+  - rádió
+  - lejátszási lista
 Launchable:
   desktop-id:
   - hu.butyokai.Player.desktop
@@ -759,17 +958,51 @@ Provides:
   binaries:
   - butyok-player
 Releases:
-- version: 0.1.0~dev34
-  unix-timestamp: 1797984000
+- version: 0.1.0~dev58
+  unix-timestamp: 1798070400
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev34_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev58_all.deb"
     checksum:
-      sha256: 50df171bf966ad33379924f5154d250efae955b09c30b344011808aa6d48bf6b
+      sha256: 897e011902e34cfabadfc5a2404995ebcd7dd29a6bd0386673d6250c55be13d3
     size:
-      download: 213848
-      installed: 453632
+      download: 254730
+      installed: 651264
+- version: 0.1.0~dev55
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev54
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev53
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev52
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev51
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev50
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev49
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev48
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev47
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev46
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev45
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev44
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev43
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev37
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev36
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev35
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev34
+  unix-timestamp: 1797984000
 - version: 0.1.0~dev33
   unix-timestamp: 1797984000
 - version: 0.1.0~dev32
@@ -811,6 +1044,19 @@ Description:
 Categories:
 - Office
 - Viewer
+Keywords:
+  C:
+  - reader
+  - PDF
+  - EPUB
+  - documents
+  - books
+  hu:
+  - olvasó
+  - PDF
+  - EPUB
+  - dokumentumok
+  - könyvek
 Launchable:
   desktop-id:
   - hu.butyokai.Reader.desktop
@@ -833,18 +1079,46 @@ Provides:
   binaries:
   - butyok-reader
 Releases:
-- version: 0.1.0~dev27
-  unix-timestamp: 1797984000
+- version: 0.1.0~dev50
+  unix-timestamp: 1798070400
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev27_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev50_amd64.deb"
     checksum:
-      sha256: 4dc7f85974186eb39115e59c4b96756fd3baf0345faf11595a9c4d5bbda48101
+      sha256: 2354f511acbbddc186d6637f88519e50e98e7aad3bdc0f5d257e4603b283af73
     size:
-      download: 138810
-      installed: 480256
+      download: 271820
+      installed: 886784
+- version: 0.1.0~dev45
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev44
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev43
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev42
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev41
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev40
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev39
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev38
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev37
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev36
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev35
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev29
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev28
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev27
+  unix-timestamp: 1797984000
 - version: 0.1.0~dev26
   unix-timestamp: 1797984000
 - version: 0.1.0~dev24
@@ -863,6 +1137,41 @@ Releases:
   unix-timestamp: 1797984000
 - version: 0.1.0~dev16
   unix-timestamp: 1797984000
+---
+Type: console-application
+ID: hu.butyokai.SettingsBackup
+Package: butyokos-settings-backup
+ProjectLicense: GPL-3.0-or-later
+Name:
+  C: Beállítások mentése
+  en: Settings Backup
+Summary:
+  C: "Saját appok beállításai egy fájlba, másik gépen betölthetően"
+  en: "Built-in app settings into one file, loadable on another machine"
+Keywords:
+  C:
+  - beállítás
+  - mentés
+  - visszaállítás
+  en:
+  - settings
+  - backup
+  - restore
+Provides:
+  binaries:
+  - butyokos-settings-backup
+Releases:
+- version: 0.1.0~dev1
+  unix-timestamp: 1798070400
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-settings-backup/butyokos-settings-backup_0.1.0~dev1_all.deb"
+    checksum:
+      sha256: c61e78103e308e3d772d5babf2620709a81f2cdcefd91174555e03db50a1444c
+    size:
+      download: 7956
+      installed: 20480
 ---
 Type: desktop-application
 ID: hu.butyokai.TV
@@ -930,6 +1239,43 @@ Releases:
       download: 9344
       installed: 33792
 ---
+Type: console-application
+ID: hu.butyokai.UpdateCheck
+Package: butyokos-update-check
+Name:
+  C: BütyökOS Update Check
+  hu: BütyökOS frissítés-ellenőrzés
+Summary:
+  C: "Read-only check after an update: half-finished packages, apps still running the old version, what to restart"
+  hu: "Csak olvasó ellenőrzés frissítés után: félbemaradt csomagok, régi verzióval futó appok, újraindítandók"
+Description:
+  C: >-
+    <p>butyokos-update-check reads the dpkg state and the running processes and reports, in Hungarian or English, which BütyökOS package was left half-installed, which app still runs the old version, and what needs restarting. It changes nothing.</p>
+  hu: >-
+    <p>A butyokos-update-check a dpkg állapotát és a futó folyamatokat olvassa, és magyarul vagy angolul megmondja, melyik BütyökOS-csomag maradt félbe, melyik app fut még régi verzióval, és mit kell újraindítani. Semmit nem változtat.</p>
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - butyokos-update-check
+Releases:
+- version: 0.1.0~dev1
+  unix-timestamp: 1797984000
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-update-check/butyokos-update-check_0.1.0~dev1_all.deb"
+    checksum:
+      sha256: 043d8c411a73195485e0eb05f0bc27f71cf00e6e7a095752934b679a77843aca
+    size:
+      download: 7388
+      installed: 20480
+---
 Type: desktop-application
 ID: hu.butyokai.browser.dev
 Package: butyokos-browser-launcher-dev
@@ -950,13 +1296,17 @@ Categories:
 - WebBrowser
 Keywords:
   C:
-  - Browser
-  - Web
-  - Internet
+  - browser
+  - web
+  - internet
+  - search
+  - video
   hu:
-  - Böngésző
-  - Web
-  - Internet
+  - böngésző
+  - web
+  - internet
+  - keresés
+  - videó
 Launchable:
   desktop-id:
   - hu.butyokai.browser.dev.desktop
@@ -982,17 +1332,19 @@ Provides:
   binaries:
   - butyok-browser
 Releases:
-- version: 0.1.0~dev7+windows41+appstream1
-  unix-timestamp: 1797984000
+- version: 0.1.0~dev7+windows42+appstream1
+  unix-timestamp: 1798070400
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows41+appstream1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows42+appstream1_all.deb"
     checksum:
-      sha256: 31372468a83d2a2e3825b9496473f8063a518ecf5ea2d6c59edec538599ed479
+      sha256: 08223ccae032d0dcd40f54fc9099b8774c147226c65c11e0d3e3d63fd3645111
     size:
-      download: 476812
-      installed: 706560
+      download: 477532
+      installed: 709632
+- version: 0.1.0~dev7+windows41+appstream1
+  unix-timestamp: 1797984000
 - version: 0.1.0~dev7+windows40+appstream1
   unix-timestamp: 1797984000
 - version: 0.1.0~dev7+windows37+appstream1
@@ -1049,17 +1401,39 @@ Provides:
   binaries:
   - bush
 Releases:
-- version: 0.1.0~dev26.55
-  unix-timestamp: 1797984000
+- version: 0.1.0~dev26.66
+  unix-timestamp: 1798070400
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.55_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.66_all.deb"
     checksum:
-      sha256: ca5d740153069ec16841f020bb868d87e2fa1e2ed94919653ade01ba7f838679
+      sha256: c2d8c686a2405c2ccc684cb74cc7b2574acbcfcc9220fb97acf5fdaa6a949366
     size:
-      download: 182034
-      installed: 684032
+      download: 197400
+      installed: 749568
+- version: 0.1.0~dev26.65
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev26.64
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev26.63
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev26.62
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev26.61
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev26.60
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev26.59
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev26.58
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev26.57
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev26.56
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev26.55
+  unix-timestamp: 1797984000
 - version: 0.1.0~dev26.54
   unix-timestamp: 1797984000
 - version: 0.1.0~dev26.52
@@ -1115,13 +1489,15 @@ Categories:
 - Utility
 Keywords:
   C:
-  - Pairing
-  - Account
-  - Workspace
+  - pairing
+  - account
+  - workspace
+  - device
   hu:
-  - Párosítás
-  - Fiók
-  - Munkaterület
+  - párosítás
+  - fiók
+  - munkaterület
+  - eszköz
 Launchable:
   desktop-id:
   - hu.butyokai.companion.desktop
@@ -1144,18 +1520,60 @@ Developer:
 ContentRating:
   oars-1.1: {}
 Releases:
-- version: 27~dev3.28
-  unix-timestamp: 1797984000
+- version: 27~dev3.50
+  unix-timestamp: 1798070400
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.28_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.50_amd64.deb"
     checksum:
-      sha256: 428b680d323f92de25cf24cb26225db4d230b993792fea4af0fdecea849cb6ca
+      sha256: df252ec60dc57b2d093c9691c41b1fcea1d098ad7f6150c22a2728d899b9134f
     size:
-      download: 2062580
+      download: 2928028
       installed: 6393856
+- version: 27~dev3.49
+  unix-timestamp: 1798070400
+- version: 27~dev3.48
+  unix-timestamp: 1798070400
+- version: 27~dev3.47
+  unix-timestamp: 1798070400
+- version: 27~dev3.46
+  unix-timestamp: 1798070400
+- version: 27~dev3.45
+  unix-timestamp: 1798070400
+- version: 27~dev3.44
+  unix-timestamp: 1798070400
+- version: 27~dev3.43
+  unix-timestamp: 1798070400
+- version: 27~dev3.42
+  unix-timestamp: 1798070400
+- version: 27~dev3.41
+  unix-timestamp: 1798070400
+- version: 27~dev3.40
+  unix-timestamp: 1798070400
+- version: 27~dev3.39
+  unix-timestamp: 1798070400
+- version: 27~dev3.38
+  unix-timestamp: 1798070400
+- version: 27~dev3.37
+  unix-timestamp: 1798070400
+- version: 27~dev3.36
+  unix-timestamp: 1798070400
+- version: 27~dev3.35
+  unix-timestamp: 1798070400
+- version: 27~dev3.34
+  unix-timestamp: 1798070400
+- version: 27~dev3.32
+  unix-timestamp: 1798070400
+- version: 27~dev3.31
+  unix-timestamp: 1798070400
+- version: 27~dev3.30
+  unix-timestamp: 1798070400
+- version: 27~dev3.29
+  unix-timestamp: 1798070400
+- version: 27~dev3.28
+  unix-timestamp: 1797984000
 - version: 27~dev3.27
   unix-timestamp: 1797984000
 - version: 27~dev3.26
@@ -1168,6 +1586,68 @@ Releases:
   unix-timestamp: 1797984000
 - version: 27~dev3.18
   unix-timestamp: 1797984000
+---
+Type: addon
+ID: hu.butyokai.postit
+Package: butyokos-postit-widget
+ProjectLicense: LicenseRef-Proprietary
+Name:
+  C: Bütyök Post-it
+  hu: Bütyök Post-it
+Summary:
+  C: "Sticky notes on the Plasma desktop, synced with Bütyök Notes"
+  hu: "Cetlik a Plasma asztalon, a Bütyök Jegyzetekkel szinkronban"
+Description:
+  C: >-
+    <p>Colourful sticky notes on the desktop with reminders, synced with Bütyök Notes. The widget has no animation of its own, so it follows the system reduced-motion setting through Plasma.</p>
+  hu: >-
+    <p>Színes cetlik az asztalon emlékeztetővel, a Bütyök Jegyzetekkel szinkronban. A widgetnek nincs saját animációja, így a rendszer csökkentett mozgás beállítását a Plasmán keresztül követi.</p>
+Categories:
+- Utility
+Keywords:
+  C:
+  - sticky notes
+  - post-it
+  - reminders
+  hu:
+  - cetli
+  - emlékeztető
+Icon:
+  cached:
+  - name: hu.butyokai.postit.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.postit.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.postit.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Releases:
+- version: 0.1.0~dev50
+  unix-timestamp: 1798070400
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-postit-widget/butyokos-postit-widget_0.1.0~dev50_all.deb"
+    checksum:
+      sha256: 2859e70ed34fd33f90acd467d595f7a989cf6b17cc8a9c216560b71dd460fb02
+    size:
+      download: 75716
+      installed: 324608
+- version: 0.1.0~dev49
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev48
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev47
+  unix-timestamp: 1798070400
 ---
 Type: desktop-application
 ID: hu.butyokai.remote
@@ -1216,17 +1696,37 @@ Developer:
 ContentRating:
   oars-1.1: {}
 Releases:
-- version: 0.1.0~dev28
-  unix-timestamp: 1797984000
+- version: 0.1.0~dev44
+  unix-timestamp: 1798070400
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev28_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev44_all.deb"
     checksum:
-      sha256: 37b4c72dbd316ede98b144a43fef423cbb0d6c04f71c89d978fd0bae21876daa
+      sha256: 0481934a3559b055dabc7430eefac21716b3195984d1823a1fc5efaf20df3e9f
     size:
-      download: 112102
-      installed: 532480
+      download: 126494
+      installed: 603136
+- version: 0.1.0~dev41
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev40
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev39
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev37
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev36
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev35
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev34
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev33
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev31
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev28
+  unix-timestamp: 1797984000
 - version: 0.1.0~dev22
   unix-timestamp: 1797984000
 - version: 0.1.0~dev20
