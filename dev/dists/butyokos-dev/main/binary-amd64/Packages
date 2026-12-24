@@ -8249,3 +8249,91 @@ Description: BütyökOS frissítés utáni ellenőrzés (csak olvas)
  Megmondja magyarul vagy angolul, melyik BütyökOS-csomag maradt
  félbe, melyik app fut még régi verzióval, és mit kell
  újraindítani. Semmit nem ír át és nem indít újra.
+
+Package: butyokos-cleaner
+Version: 0.1.0~dev2
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 47
+Depends: python3
+Filename: pool/main/b/butyokos-cleaner/butyokos-cleaner_0.1.0~dev2_all.deb
+Size: 14112
+MD5sum: 1cd0369072694783aa9ee875f519a21a
+SHA1: a3ff867fccc0a1f506c72bcc3963bda6fe66920b
+SHA256: a29a55a2d73fc108ad540bece305d99f2b0e38003212f4ab656fac275f81ae6e
+Section: admin
+Priority: optional
+Description: Takarító: felesleges fájlok listája / Cleaner: lists unneeded files
+ HU: Listázza a felesleges régi fájlokat; alapból semmit nem töröl. Kulcsszavak: takarítás;törlés;hely;régi fájl.
+ EN: Lists old files that are no longer needed; deletes nothing by default. Keywords: cleanup;delete;space;old files.
+ Receptekkel listáz: gyorsítótárak, Kuka, régi összeomlási
+ jelentések, naplók, APT-letöltések, letiltott snap-változatok.
+ Kernelt, /var/backups-ot és felhasználói fájlt soha nem jelöl;
+ törlés csak kifejezett kapcsolóval, tételes listával.
+ .
+ Recipe-based listing: caches, Trash, old crash reports, journals,
+ APT downloads and disabled snap revisions. It never touches
+ the kernel, backups
+ or your files, and deletes only when explicitly asked.
+ .
+ Keywords: cleanup, disk space, old packages, tidy up
+ Kulcsszavak: takarítás, lemezhely, régi csomagok, rendrakás, felszabadítás
+
+Package: butyokos-commander
+Version: 0.1.0~dev102
+Architecture: amd64
+Maintainer: BütyökAI <dev@butyokai.hu>
+Installed-Size: 5246
+Depends: kio6, kwallet6, libarchive13t64 (>= 3.2.1), libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libkf6archive6 (>= 6.13.0), libkf6baloo6 (>= 6.0.0), libkf6colorscheme6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6configwidgets6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6filemetadata3 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6iconthemes6 (>= 6.0.0), libkf6jobwidgets6 (>= 6.0.0), libkf6kiocore6 (>= 6.0.0), libkf6kiofilewidgets6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.17.0), libkf6parts6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6texteditor-bin (>= 6.0.0), libkf6texteditor6 (>= 6.0.0), libkf6wallet6 (>= 6.0.0), libkf6widgetsaddons6 (>= 6.0.0), libkf6xmlgui6 (>= 6.0.0), libpoppler-qt6-3t64 (>= 0.24.5), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.9.1), libqt6multimedia6 (>= 6.6.1), libqt6network6 (>= 6.7.2), libqt6webenginecore6 (>= 6.6.0), libqt6webenginecore6-bin (>= 6.6.0), libqt6webenginewidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 11), kate, okular, konsole, kio-extras, udisks2
+Recommends: calligrawords, calligrasheets, calligrastage, gwenview, svgpart, markdownpart, kpart6-kompare, kuiviewer, kgraphviewer, libreoffice-writer, libreoffice-calc, libreoffice-impress
+Conflicts: butyokos-commander-dev, butyokos-commander-local-dev
+Replaces: butyokos-commander-dev, butyokos-commander-local-dev
+Filename: pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev102_amd64.deb
+Size: 1755076
+MD5sum: 7bc5fb835bdf17e4f2559a34f6e1b4df
+SHA1: 3c88025dcd14bb37daed21beec6bb68c084686ff
+SHA256: 57ff9145babf288555548cafcecb4f719d93959f9c4bb7e81d63f4e1260e6bf6
+Section: kde
+Priority: optional
+Homepage: https://butyokai.hu
+Description: Bütyök Commander fájlkezelő / Bütyök Commander file manager
+ HU: Kétpaneles fájlkezelő: másolás, mozgatás, keresés és dokumentum-
+ előnézet egy ablakban. Kulcsszavak: fájl;mappa;másolás;keresés.
+ EN: Two-panel file manager: copy, move, search and document preview in one
+ window. Keywords: files;folders;copy;search.
+ A BütyökOS natív fájlkezelője: kétpaneles Commander és Explorer mód,
+ animált dokumentumpanel KParts partokkal (Kate, Okular, Calligra,
+ Konsole), BütyökFS és Google Drive források, lemezhasználat-nézet,
+ Baloo keresés.
+ .
+ The BütyökOS file manager with two panels: copy, move, rename
+ and delete files, look into documents and pictures in the
+ side panel, and see what fills the disk.
+ .
+ Keywords: file manager, files, folders, copy, move, rename, disk usage
+ Kulcsszavak: fájlkezelő, fájlok, mappák, másolás, áthelyezés, átnevezés, lemezhasználat
+
+Package: butyokos-companion
+Version: 27~dev3.52
+Architecture: amd64
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Installed-Size: 6244
+Depends: butyokos-controls (>= 0.1.0~dev2), butyokos-device-key, python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, python3-pyqt6.qtqml, qml6-module-qtmultimedia, python3-pyqt6.qtwebengine, ffmpeg, dbus-user-session, butyokos-kernel-channel (>= 0.1.0~dev4), butyokos-kernel-channel-dev-policy (>= 0.1.0~dev2), butyokos-dev-kernel-source (= 0.1.0~dev1), butyokos-unattended-ubuntu-security (= 0.1.0~dev1), butyokos-plasma-dark-theme (>= 0.1.0~dev1+pager1+size1+splash1+d01qa1), butyokos-icon-themes (>= 1.0~dev49), butyokos-plymouth-payload-dev (= 0.1.0~dev1), butyokos-ksplash-payload-dev (= 0.1.0~dev1), butyokos-plasma-splash-defaults (= 0.1.0~dev2), plasma-session-wayland (>= 4:6.6.7-0ubuntu0.1+butyokos3~tray1), kdialog, libglib2.0-bin, python3-cryptography, python3-pyfuse3, python3-trio, fuse3, findutils, butyokos-plasma-desktopthemes (>= 0.1.0~dev1), libjs-katex
+Recommends: butyokos-bfs-write-client (>= 0.1.0~dev7), butyokos-cleaner (>= 0.1.0~dev2)
+Filename: pool/main/b/butyokos-companion/butyokos-companion_27~dev3.52_amd64.deb
+Size: 2959052
+MD5sum: eb98ff4159925d359c615efd3c049d1d
+SHA1: 4aad7cbe66297a34bd294229da4664bf32673c2a
+SHA256: d82cf009cebca1afed219586c33ccbc3d5ddc3edd309d23da1a4b8ad74b79158
+Section: utils
+Priority: optional
+Description: BütyökOS Companion — pairing and account / párosítás és fiók
+ The graphical Companion provides device pairing, account settings and
+ workspace access for BütyökOS.
+ .
+ A Bütyök Companion: ezzel párosítod a gépet a BütyökAI
+ fiókoddal, itt vannak a fiókbeállítások és a munkaterület
+ elérése.
+ .
+ Keywords: pairing, account, workspace, device, settings, cleanup
+ Kulcsszavak: párosítás, fiók, munkaterület, eszköz, beállítások, takarítás

@@ -323,18 +323,20 @@ Provides:
   binaries:
   - butyok-commander
 Releases:
-- version: 0.1.0~dev101
+- version: 0.1.0~dev102
   unix-timestamp: 1798070400
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev101_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev102_amd64.deb"
     checksum:
-      sha256: ae6a7c74e62e33c537c83a5f5c1faef9799fdfc0d069044a59cbcf9bb0a7f22d
+      sha256: 57ff9145babf288555548cafcecb4f719d93959f9c4bb7e81d63f4e1260e6bf6
     size:
-      download: 1754452
+      download: 1755076
       installed: 5371904
+- version: 0.1.0~dev101
+  unix-timestamp: 1798070400
 - version: 0.1.0~dev100
   unix-timestamp: 1798070400
 - version: 0.1.0~dev99
@@ -1493,11 +1495,13 @@ Keywords:
   - account
   - workspace
   - device
+  - cleanup
   hu:
   - párosítás
   - fiók
   - munkaterület
   - eszköz
+  - takarítás
 Launchable:
   desktop-id:
   - hu.butyokai.companion.desktop
@@ -1520,18 +1524,22 @@ Developer:
 ContentRating:
   oars-1.1: {}
 Releases:
-- version: 27~dev3.50
+- version: 27~dev3.52
   unix-timestamp: 1798070400
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.50_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.52_amd64.deb"
     checksum:
-      sha256: df252ec60dc57b2d093c9691c41b1fcea1d098ad7f6150c22a2728d899b9134f
+      sha256: d82cf009cebca1afed219586c33ccbc3d5ddc3edd309d23da1a4b8ad74b79158
     size:
-      download: 2928028
+      download: 2959052
       installed: 6393856
+- version: 27~dev3.51
+  unix-timestamp: 1798070400
+- version: 27~dev3.50
+  unix-timestamp: 1798070400
 - version: 27~dev3.49
   unix-timestamp: 1798070400
 - version: 27~dev3.48
