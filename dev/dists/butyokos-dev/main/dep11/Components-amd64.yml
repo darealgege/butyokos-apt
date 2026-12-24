@@ -58,17 +58,19 @@ Provides:
   binaries:
   - butyok-calendar
 Releases:
-- version: 0.1.0~dev73
+- version: 0.1.0~dev74
   unix-timestamp: 1798070400
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0~dev73_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0~dev74_all.deb"
     checksum:
-      sha256: fbb64bab30d3fb1b9292cd8f8959d222cc4c6d37e338e6337a7b0023410f60cc
+      sha256: 13f45d535319bab4c989b5ced2529d18abb7067c6730ce6a6296df6d690743df
     size:
-      download: 155082
+      download: 155240
       installed: 676864
+- version: 0.1.0~dev73
+  unix-timestamp: 1798070400
 - version: 0.1.0~dev72
   unix-timestamp: 1798070400
 - version: 0.1.0~dev69
@@ -663,17 +665,19 @@ Provides:
   binaries:
   - butyokos-maps
 Releases:
-- version: 0.1.0~dev22+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4+tema2+route1
+- version: 0.1.0~dev23+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4+tema2+route1
   unix-timestamp: 1798070400
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev22+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4+tema2+route1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev23+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4+tema2+route1_all.deb"
     checksum:
-      sha256: d79f0fa531c5f090860a62f17e52ee5b6ee8b44ffc0cad8db9d9c8ad531692da
+      sha256: 4011711980273e56986e979e36fb0661df2c168cf3bc7c84d6310314f74fa3d5
     size:
-      download: 77064
+      download: 77264
       installed: 348160
+- version: 0.1.0~dev22+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4+tema2+route1
+  unix-timestamp: 1798070400
 - version: 0.1.0~dev21+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4+tema2
   unix-timestamp: 1798070400
 - version: 0.1.0~dev20+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4
@@ -767,17 +771,19 @@ Provides:
   binaries:
   - butyok-notes
 Releases:
-- version: 0.1.0~dev100+tray2+book1+sugo1+appstream1+megbizh1
+- version: 0.1.0~dev101+tray2+book1+sugo1+appstream1+megbizh1
   unix-timestamp: 1798070400
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev100+tray2+book1+sugo1+appstream1+megbizh1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev101+tray2+book1+sugo1+appstream1+megbizh1_all.deb"
     checksum:
-      sha256: e72c894a7eae4898ae278b178a58d6e1e66c3b94865ce05cead4171a81256710
+      sha256: 2d0d8589b3d3ac92be6f2f878948c7197758a73a6b25148b559c49e5c78f238f
     size:
-      download: 211872
-      installed: 1004544
+      download: 212306
+      installed: 1005568
+- version: 0.1.0~dev100+tray2+book1+sugo1+appstream1+megbizh1
+  unix-timestamp: 1798070400
 - version: 0.1.0~dev99+tray2+book1+sugo1+appstream1+megbizh1
   unix-timestamp: 1798070400
 - version: 0.1.0~dev98+tray2+book1+sugo1+appstream1+megbizh1
@@ -890,17 +896,19 @@ Provides:
   binaries:
   - butyokos-paint
 Releases:
-- version: 0.1.0~dev8+appstream2+tema1+agent1
+- version: 0.1.0~dev9+appstream2+tema1+agent1
   unix-timestamp: 1798070400
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-paint-dev/butyokos-paint-dev_0.1.0~dev8+appstream2+tema1+agent1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-paint-dev/butyokos-paint-dev_0.1.0~dev9+appstream2+tema1+agent1_all.deb"
     checksum:
-      sha256: cce7799a7a901fc632e3b045da3816f85658a6f5762891b15fc0b26067ff524b
+      sha256: ab76fc33ed427f9e5e3fe7c8b2fe113b0ec35be20aaf203afa9a4aab2ed04cf8
     size:
-      download: 10746
+      download: 10964
       installed: 37888
+- version: 0.1.0~dev8+appstream2+tema1+agent1
+  unix-timestamp: 1798070400
 - version: 0.1.0~dev7+appstream2+tema1+agent1
   unix-timestamp: 1797984000
 ---
@@ -960,17 +968,19 @@ Provides:
   binaries:
   - butyok-player
 Releases:
-- version: 0.1.0~dev58
+- version: 0.1.0~dev59
   unix-timestamp: 1798070400
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev58_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev59_all.deb"
     checksum:
-      sha256: 897e011902e34cfabadfc5a2404995ebcd7dd29a6bd0386673d6250c55be13d3
+      sha256: 50681d23b0cd4d968e8b5f57432344f528b50eb4796568cddfa83ff3be7d230c
     size:
-      download: 254730
-      installed: 651264
+      download: 255054
+      installed: 652288
+- version: 0.1.0~dev58
+  unix-timestamp: 1798070400
 - version: 0.1.0~dev55
   unix-timestamp: 1798070400
 - version: 0.1.0~dev54
@@ -1081,18 +1091,20 @@ Provides:
   binaries:
   - butyok-reader
 Releases:
-- version: 0.1.0~dev50
+- version: 0.1.0~dev51
   unix-timestamp: 1798070400
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev50_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev51_amd64.deb"
     checksum:
-      sha256: 2354f511acbbddc186d6637f88519e50e98e7aad3bdc0f5d257e4603b283af73
+      sha256: 3d6400616c7a0309b4aa79de9fd405069ddffccb6638f49ca911877318a20a68
     size:
-      download: 271820
-      installed: 886784
+      download: 271976
+      installed: 890880
+- version: 0.1.0~dev50
+  unix-timestamp: 1798070400
 - version: 0.1.0~dev45
   unix-timestamp: 1798070400
 - version: 0.1.0~dev44
@@ -1524,18 +1536,20 @@ Developer:
 ContentRating:
   oars-1.1: {}
 Releases:
-- version: 27~dev3.52
-  unix-timestamp: 1798070400
+- version: 27~dev3.53
+  unix-timestamp: 1798156800
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.52_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.53_amd64.deb"
     checksum:
-      sha256: d82cf009cebca1afed219586c33ccbc3d5ddc3edd309d23da1a4b8ad74b79158
+      sha256: bd7ae344d15355db7d37f73b5aba6e30dd1da598b0e3c9d43777207a78eba895
     size:
-      download: 2959052
+      download: 2960040
       installed: 6393856
+- version: 27~dev3.52
+  unix-timestamp: 1798070400
 - version: 27~dev3.51
   unix-timestamp: 1798070400
 - version: 27~dev3.50
@@ -1639,17 +1653,19 @@ Developer:
 ContentRating:
   oars-1.1: {}
 Releases:
-- version: 0.1.0~dev50
-  unix-timestamp: 1798070400
+- version: 0.1.0~dev51
+  unix-timestamp: 1798156800
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-postit-widget/butyokos-postit-widget_0.1.0~dev50_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-postit-widget/butyokos-postit-widget_0.1.0~dev51_all.deb"
     checksum:
-      sha256: 2859e70ed34fd33f90acd467d595f7a989cf6b17cc8a9c216560b71dd460fb02
+      sha256: c7376cdb7e0524d799205f0e2c0919e6f6fbf6941481247caadc5dcc5eeb0f6c
     size:
-      download: 75716
+      download: 75800
       installed: 324608
+- version: 0.1.0~dev50
+  unix-timestamp: 1798070400
 - version: 0.1.0~dev49
   unix-timestamp: 1798070400
 - version: 0.1.0~dev48
@@ -1704,16 +1720,16 @@ Developer:
 ContentRating:
   oars-1.1: {}
 Releases:
-- version: 0.1.0~dev44
+- version: 0.1.0~dev45
   unix-timestamp: 1798070400
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev44_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev45_all.deb"
     checksum:
-      sha256: 0481934a3559b055dabc7430eefac21716b3195984d1823a1fc5efaf20df3e9f
+      sha256: efa347b5c2d5dc6b94b90714b751bbb0af3bba1fd5d9b99f7332f57165fcf437
     size:
-      download: 126494
+      download: 126522
       installed: 603136
 - version: 0.1.0~dev41
   unix-timestamp: 1798070400

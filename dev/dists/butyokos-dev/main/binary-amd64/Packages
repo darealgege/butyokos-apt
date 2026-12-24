@@ -8337,3 +8337,240 @@ Description: BütyökOS Companion — pairing and account / párosítás és fi�
  .
  Keywords: pairing, account, workspace, device, settings, cleanup
  Kulcsszavak: párosítás, fiók, munkaterület, eszköz, beállítások, takarítás
+
+Package: butyokos-calendar-dev
+Version: 0.1.0~dev74
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 661
+Depends: butyokos-controls (>= 0.1.0~dev10), butyokos-device-key, python3, python3-pyside6.qtwidgets, python3-pyside6.qtdbus, python3-pyside6.qtprintsupport, python3-pyside6.qtsvg, python3-dbus
+Filename: pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0~dev74_all.deb
+Size: 155240
+MD5sum: 40104e53a49035409526a592c7e8baf0
+SHA1: 8d962d39ccf2f9df9d51412f5decc01a77ee2bba
+SHA256: 13f45d535319bab4c989b5ced2529d18abb7067c6730ce6a6296df6d690743df
+Section: office
+Priority: optional
+Description: Bütyök Naptár: események és emlékeztetők / Bütyök Calendar: events and reminders
+ HU: Naptár hónap, hét és nap nézettel, eseményekkel, emlékeztetőkkel és
+ kereséssel. Kulcsszavak: naptár;esemény;emlékeztető;időpont.
+ EN: Calendar with month, week and day views, events, reminders and search.
+ Keywords: calendar;event;reminder;appointment.
+ PySide6 alapú natív naptár: hónap/hét/nap/lista nézet, oldalsáv
+ mini-naptárral, kereséssel és szűrőkkel, eseményszerkesztés,
+ emlékeztetők, iCalendar tároló BütyökFS szinkronnal, CalDAV olvasás,
+ Éjkék felület sötét és világos témában, agent API jóváhagyási kapuval.
+ .
+ The BütyökOS calendar: month, week and day views, events,
+ reminders and search, synced with BütyökFS, in dark and
+ light themes.
+ .
+ Keywords: calendar, events, reminders, schedule, appointments, ICS
+ Kulcsszavak: naptár, események, emlékeztető, időpont, határidő, ICS
+
+Package: butyokos-companion
+Version: 27~dev3.53
+Architecture: amd64
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Installed-Size: 6244
+Depends: butyokos-controls (>= 0.1.0~dev2), butyokos-device-key, python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, python3-pyqt6.qtqml, qml6-module-qtmultimedia, python3-pyqt6.qtwebengine, ffmpeg, dbus-user-session, butyokos-kernel-channel (>= 0.1.0~dev4), butyokos-kernel-channel-dev-policy (>= 0.1.0~dev2), butyokos-dev-kernel-source (= 0.1.0~dev1), butyokos-unattended-ubuntu-security (= 0.1.0~dev1), butyokos-plasma-dark-theme (>= 0.1.0~dev1+pager1+size1+splash1+d01qa1), butyokos-icon-themes (>= 1.0~dev49), butyokos-plymouth-payload-dev (= 0.1.0~dev1), butyokos-ksplash-payload-dev (= 0.1.0~dev1), butyokos-plasma-splash-defaults (= 0.1.0~dev2), plasma-session-wayland (>= 4:6.6.7-0ubuntu0.1+butyokos3~tray1), kdialog, libglib2.0-bin, python3-cryptography, python3-pyfuse3, python3-trio, fuse3, findutils, butyokos-plasma-desktopthemes (>= 0.1.0~dev1), libjs-katex
+Recommends: butyokos-bfs-write-client (>= 0.1.0~dev7), butyokos-cleaner (>= 0.1.0~dev2)
+Filename: pool/main/b/butyokos-companion/butyokos-companion_27~dev3.53_amd64.deb
+Size: 2960040
+MD5sum: ec47553a0035624f2df5c07fe4661351
+SHA1: 2e17584b989961ac70d920ecac6ff4a5ba144be5
+SHA256: bd7ae344d15355db7d37f73b5aba6e30dd1da598b0e3c9d43777207a78eba895
+Section: utils
+Priority: optional
+Description: BütyökOS Companion — pairing and account / párosítás és fiók
+ The graphical Companion provides device pairing, account settings and
+ workspace access for BütyökOS.
+ .
+ A Bütyök Companion: ezzel párosítod a gépet a BütyökAI
+ fiókoddal, itt vannak a fiókbeállítások és a munkaterület
+ elérése.
+ .
+ Keywords: pairing, account, workspace, device, settings, cleanup
+ Kulcsszavak: párosítás, fiók, munkaterület, eszköz, beállítások, takarítás
+
+Package: butyokos-maps-dev
+Version: 0.1.0~dev23+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4+tema2+route1
+Architecture: all
+Maintainer: ButyokOS
+Installed-Size: 340
+Depends: xdg-utils
+Filename: pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev23+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4+tema2+route1_all.deb
+Size: 77264
+MD5sum: bc3261aa765796abaa05151d2d767257
+SHA1: 570cbf2096800c8e4cb4c063a929384c89ae323a
+SHA256: 4011711980273e56986e979e36fb0661df2c168cf3bc7c84d6310314f74fa3d5
+Section: net
+Priority: optional
+Description: Bütyök Maps desktop launcher for the DEV service
+ Opens the existing Bütyök Maps application in a dedicated Chromium app window.
+
+Package: butyokos-notes-dev
+Version: 0.1.0~dev101+tray2+book1+sugo1+appstream1+megbizh1
+Architecture: all
+Maintainer: Muse (BütyökOS dev)
+Installed-Size: 982
+Depends: butyokos-controls (>= 0.1.0~dev10), butyokos-device-key, butyokos-postit-widget (>= 0.1.0~dev16), python3, python3-pyside6.qtwidgets, python3-pyside6.qtdbus, python3-pyside6.qtprintsupport
+Filename: pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev101+tray2+book1+sugo1+appstream1+megbizh1_all.deb
+Size: 212306
+MD5sum: 5e5c31c07e036f1081bdf3d015ac7917
+SHA1: 769ba291ffb6736a5c4cb9f31e5f3374c594eba0
+SHA256: 2d0d8589b3d3ac92be6f2f878948c7197758a73a6b25148b559c49e5c78f238f
+Description: Bütyök Notes — notes and notebooks / jegyzetek és füzetek
+ Notes, notebooks and sticky notes for BütyökOS: write, tag
+ and search your notes, keep them in notebooks, and sync
+ through BütyökFS.
+ .
+ Jegyzetek, füzetek és Post-it cetlik a BütyökOS-hez: írj,
+ címkézz és keress a jegyzeteidben, tartsd őket füzetekben,
+ és szinkronizálj BütyökFS-en keresztül.
+ .
+ Keywords: notes, notebook, sticky notes, writing, search, tags
+ Kulcsszavak: jegyzetek, füzet, cetli, írás, keresés, címkék
+
+Package: butyokos-paint-dev
+Version: 0.1.0~dev9+appstream2+tema1+agent1
+Architecture: all
+Maintainer: ButyokOS
+Installed-Size: 37
+Depends: xdg-utils
+Filename: pool/main/b/butyokos-paint-dev/butyokos-paint-dev_0.1.0~dev9+appstream2+tema1+agent1_all.deb
+Size: 10964
+MD5sum: b75c4c1654f88213816ecdd224177c2b
+SHA1: 4c690b5c7d6e01edb33714319fbf0c5f1c097a61
+SHA256: ab76fc33ed427f9e5e3fe7c8b2fe113b0ec35be20aaf203afa9a4aab2ed04cf8
+Section: graphics
+Priority: optional
+Description: Bütyök Paint rajzoló indítója / Launcher for the Bütyök Paint drawing app
+ HU: A Bütyök Paint rajzolóprogramot indítja el saját ablakban. Kulcsszavak:
+ rajz;kép;festés;szerkesztés.
+ EN: Starts the Bütyök Paint drawing program in its own window. Keywords:
+ drawing;image;painting;editing.
+ Opens the Bütyök Paint web editor in a dedicated browser app window
+ when a supported Chromium browser is installed.
+ .
+ A Bütyök Paint rajzoló- és képszerkesztő felületét nyitja
+ meg saját ablakban, ha van támogatott Chromium böngésző.
+ .
+ Keywords: paint, drawing, pictures, image editor, layers
+ Kulcsszavak: rajz, festés, képek, képszerkesztő, rétegek
+
+Package: butyokos-player-dev
+Version: 0.1.0~dev59
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 637
+Depends: butyokos-controls (>= 0.1.0~dev8), butyokos-device-key, python3, python3-pyside6.qtwidgets, python3-pyside6.qtdbus, python3-mutagen, libglib2.0-bin, mpv, yt-dlp, ffmpeg
+Recommends: python3-mpv
+Filename: pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev59_all.deb
+Size: 255054
+MD5sum: 3fbef2932c1389ae8777708e9ad8b6df
+SHA1: c29dad95d858ec2e343fd7cb3a3b52129810c9c7
+SHA256: 50681d23b0cd4d968e8b5f57432344f528b50eb4796568cddfa83ff3be7d230c
+Section: sound
+Priority: optional
+Description: Bütyök Lejátszó: zene, videó, rádió / Bütyök Player: music, video and radio
+ HU: Zene és videó lejátszása, világrádió és online tartalmak egy
+ lejátszóban. Kulcsszavak: zene;videó;rádió;lejátszás.
+ EN: Plays music and video, world radio and online content in one player.
+ Keywords: music;video;radio;playback.
+ PySide6 + libmpv/mpv alapú natív lejátszó: mini/kompakt/nagy mód,
+ skinrendszer (Éjkék alap + Winamp .wsz / XMMS skinek), világrádió,
+ YouTube/Videa online tartalmak, MPRIS és agent API.
+ .
+ The BütyökOS media player for music and video: playlists,
+ world radio, online videos, skins and media keys, in dark
+ and light themes.
+ .
+ Keywords: music, video, player, radio, playlist, media
+ Kulcsszavak: zene, videó, lejátszó, rádió, lejátszási lista, média
+
+Package: butyokos-postit-widget
+Version: 0.1.0~dev51
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 317
+Depends: plasma-workspace (>= 6.0), butyokos-controls (>= 0.1.0~dev8), butyokos-device-key, qdbus-qt6, python3
+Filename: pool/main/b/butyokos-postit-widget/butyokos-postit-widget_0.1.0~dev51_all.deb
+Size: 75800
+MD5sum: 943874cf449f0985cd7ba6249d12b892
+SHA1: 87c92f776e2067e6867503a6216a1108197f9984
+SHA256: c7376cdb7e0524d799205f0e2c0919e6f6fbf6941481247caadc5dcc5eeb0f6c
+Section: kde
+Priority: optional
+Description: Post-it cetlik az asztalon / Sticky notes on the desktop
+ HU: Színes cetlik az asztalon, amik a Jegyzetekkel együtt mozognak.
+ Kulcsszavak: cetli;emlékeztető;asztal;jegyzet.
+ EN: Colourful sticky notes on the desktop that stay in sync with Notes.
+ Keywords: sticky note;reminder;desktop;note.
+ Per-instance sticky notes on the Plasma desktop, synced with
+ Bütyök Notes through the shared local store and the BütyökAI
+ Post-it endpoint contract. Includes the sync service and the
+ butyok-postit-ctl control/agent interface.
+ .
+ Post-it cetlik a Plasma asztalon, a Bütyök Notes-szal
+ szinkronban: minden cetli külön példány, emlékeztetővel.
+ .
+ Keywords: sticky notes, post-it, desktop widget, reminders
+ Kulcsszavak: cetli, post-it, asztali widget, emlékeztető
+
+Package: butyokos-reader-dev
+Version: 0.1.0~dev51
+Architecture: amd64
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 870
+Depends: libqt6core6t64, libqt6gui6, libqt6widgets6, libqt6dbus6, libkf6parts6, libkf6xmlgui6, libokular6core4, okular
+Filename: pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev51_amd64.deb
+Size: 271976
+MD5sum: 3d3ef9915214f32055c23b9a0a03df53
+SHA1: ebb22a05c9bae0c7370c5db2c46f5570aac7af05
+SHA256: 3d6400616c7a0309b4aa79de9fd405069ddffccb6638f49ca911877318a20a68
+Section: office
+Priority: optional
+Description: Bütyök Olvasó PDF-hez és dokumentumokhoz / Bütyök Reader for PDF and documents
+ HU: PDF és más dokumentumok olvasása, kereséssel és könyvjelzőkkel.
+ Kulcsszavak: olvasás;PDF;könyv;dokumentum.
+ EN: Reading PDF and other documents, with search and bookmarks. Keywords:
+ reading;PDF;book;document.
+ Qt6/KF6 natív olvasó az Okular KParts részre épülve: megnyitás,
+ lapozás, keresés, könyvjelzők, Éjkék téma sötétben és világosban,
+ D-Bus agent-felület (org.butyokai.Reader).
+ .
+ Read PDF, EPUB and office documents with bookmarks and
+ search, in the BütyökOS Éjkék look, dark and light.
+ .
+ Keywords: reader, PDF, EPUB, documents, books, bookmarks
+ Kulcsszavak: olvasó, PDF, EPUB, dokumentumok, könyvek, könyvjelző
+
+Package: butyokos-remote-dev
+Version: 0.1.0~dev45
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 589
+Depends: butyokos-controls (>= 0.1.0~dev10), butyokos-device-key, python3, python3-pyqt6
+Filename: pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev45_all.deb
+Size: 126522
+MD5sum: b9783986e4f7d7132446fb4584f69487
+SHA1: 3f838ee6270eb8b5ffbfe3283df60dda5e0ffb10
+SHA256: efa347b5c2d5dc6b94b90714b751bbb0af3bba1fd5d9b99f7332f57165fcf437
+Section: utils
+Priority: optional
+Description: Távoli segítség jóváhagyással / Remote help with approval
+ HU: Távoli munka ezen a gépen csak a felhasználó jóváhagyásával, naplózva.
+ Kulcsszavak: távoli;segítség;jóváhagyás;biztonság.
+ EN: Remote work on this machine only with the user approval, and logged.
+ Keywords: remote;help;approval;safety.
+ Device-side service for BütyökAI remote work: terminal channel and
+ structured app tools behind a local approval gate with saved rules
+ and a hash-chained audit log.
+ .
+ Ezen a gépen futó szolgáltatás a Bütyök távoli munkájához:
+ terminál és alkalmazásműveletek, mindig helyi jóváhagyással,
+ mentett szabályokkal és naplózva.
+ .
+ Keywords: remote, approval, help, terminal, audit log
+ Kulcsszavak: távoli, jóváhagyás, segítség, terminál, napló
