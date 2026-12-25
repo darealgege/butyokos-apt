@@ -375,8 +375,65 @@ def emit_releases(lines, releases):
                                      f"{artifact['size'][kind]}")
 
 
+PUBLIC_BASE = "https://darealgege.github.io/butyokos-apt/"
+
+
+def png_size(path):
+    """(width, height) from the PNG header, or None."""
+    with open(path, "rb") as f:
+        head = f.read(24)
+    if len(head) < 24 or head[:8] != b"\x89PNG\r\n\x1a\n":
+        return None
+    return (int.from_bytes(head[16:20], "big"),
+            int.from_bytes(head[20:24], "big"))
+
+
+def parse_screenshots(comp, root, package, warnings):
+    """[{default, caption, url, width, height}] from <screenshots>.
+
+    Only pictures published in this repository are listed, with their
+    real size: a link to a missing file would show an empty frame in
+    Discover.
+    """
+    shots = []
+    for elem in comp.findall("screenshots/screenshot"):
+        url = next((i.text.strip() for i in elem.findall("image")
+                    if i.text and i.get("type", "source") == "source"), "")
+        if not url:
+            continue
+        size = None
+        if url.startswith(PUBLIC_BASE):
+            path = (root / url[len(PUBLIC_BASE):]).resolve()
+            if path.is_relative_to(root) and path.is_file():
+                size = png_size(path)
+        if size is None:
+            warnings.append(f"{package}: screenshot not published: {url}")
+            continue
+        shots.append({"default": elem.get("type") == "default",
+                      "caption": localized(elem, "caption"),
+                      "url": url, "width": size[0], "height": size[1]})
+    if shots and not any(s["default"] for s in shots):
+        shots[0]["default"] = True
+    return shots
+
+
+def emit_screenshots(lines, shots):
+    if not shots:
+        return
+    lines.append("Screenshots:")
+    for shot in shots:
+        lines.append(f"- default: {'true' if shot['default'] else 'false'}")
+        emit_localized(lines, "caption", shot["caption"], "  ")
+        lines.append("  thumbnails: []")
+        lines.append("  source-image:")
+        lines.append(f"    url: {yq(shot['url'])}")
+        lines.append(f"    width: {shot['width']}")
+        lines.append(f"    height: {shot['height']}")
+        lines.append("    lang: C")
+
+
 def build_component(meta_xml, desktop, package, stanza, icon_dirs,
-                    warnings):
+                    warnings, root=None):
     """Return (yaml_doc_str, {size: png_bytes}, component_id)."""
     comp = ET.fromstring(meta_xml) if meta_xml else None
     if comp is not None:
@@ -518,6 +575,9 @@ def build_component(meta_xml, desktop, package, stanza, icon_dirs,
         lines.append("Provides:")
         lines.append("  binaries:")
         lines += [f"  - {yq(b)}" for b in binaries]
+    if comp is not None and root is not None:
+        emit_screenshots(lines, parse_screenshots(comp, root, package,
+                                                  warnings))
     emit_releases(lines, releases)
     return "\n".join(lines), pngs, cid
 
@@ -702,7 +762,7 @@ def main():
                         desktop = next(iter(desktops.values()))
                     doc, pngs, cid = build_component(
                         meta_xml, desktop, name, stanza,
-                        icon_dirs, warnings)
+                        icon_dirs, warnings, root)
                     docs.append((cid, doc))
                     for size, data in pngs.items():
                         icons[size][f"{cid}.png"] = data
