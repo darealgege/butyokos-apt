@@ -1453,6 +1453,14 @@ Keywords:
   - Bash
   - Konsole
   - AI
+  hu:
+  - bush
+  - BütyökOS
+  - Bash
+  - Konsole
+  - AI
+  - parancs
+  - terminál
 Launchable:
   desktop-id:
   - hu.butyokai.bush.desktop
@@ -1478,17 +1486,23 @@ Provides:
   binaries:
   - bush
 Releases:
-- version: 0.1.0~dev26.66
-  unix-timestamp: 1798070400
+- version: 0.1.0~dev26.69
+  unix-timestamp: 1798156800
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.66_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.69_all.deb"
     checksum:
-      sha256: c2d8c686a2405c2ccc684cb74cc7b2574acbcfcc9220fb97acf5fdaa6a949366
+      sha256: fb3d24b2ce68e2cd080000c399bcbf7fb5d6053fffe66ba042b9ba4b65b62ce5
     size:
-      download: 197400
-      installed: 749568
+      download: 213854
+      installed: 820224
+- version: 0.1.0~dev26.68
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev26.67
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev26.66
+  unix-timestamp: 1798070400
 - version: 0.1.0~dev26.65
   unix-timestamp: 1798070400
 - version: 0.1.0~dev26.64
