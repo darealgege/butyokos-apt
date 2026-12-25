@@ -8904,3 +8904,21 @@ Section: utils
 Priority: optional
 Description: ButyokOS terminal and interactive Bash companion (DEV)
  Terminal menu, local status and paired DEV chat for ButyokOS.
+
+Package: butyokos-cli
+Version: 0.1.0~dev26.70
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Installed-Size: 801
+Depends: butyokos-device-key, butyokos-cursors-holdko, butyokos-cursors-ejfel (>= 0.1.0~dev3), bash, python3, python3-cryptography, findutils, python3-dbus, butyokos-companion, butyokos-fastfetch, apt, sudo, procps, pulseaudio-utils, whisper.cpp, ydotool
+Recommends: bash-completion
+Suggests: konsole, whisper.cpp, ffmpeg, speech-dispatcher, python3-pil
+Filename: pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.70_all.deb
+Size: 214166
+MD5sum: a1b1b62a52b35c1366469f727ffc0769
+SHA1: c1aaa81592c6767bdf0721464c9df0d5d1e22b68
+SHA256: ca70e6c9553333caf2b19953b6c4567c307c7275899af245e5058749a899a243
+Section: utils
+Priority: optional
+Description: ButyokOS terminal and interactive Bash companion (DEV)
+ Terminal menu, local status and paired DEV chat for ButyokOS.

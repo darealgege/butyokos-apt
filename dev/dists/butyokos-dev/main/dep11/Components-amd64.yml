@@ -1486,17 +1486,19 @@ Provides:
   binaries:
   - bush
 Releases:
-- version: 0.1.0~dev26.69
+- version: 0.1.0~dev26.70
   unix-timestamp: 1798156800
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.69_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.70_all.deb"
     checksum:
-      sha256: fb3d24b2ce68e2cd080000c399bcbf7fb5d6053fffe66ba042b9ba4b65b62ce5
+      sha256: ca70e6c9553333caf2b19953b6c4567c307c7275899af245e5058749a899a243
     size:
-      download: 213854
+      download: 214166
       installed: 820224
+- version: 0.1.0~dev26.69
+  unix-timestamp: 1798156800
 - version: 0.1.0~dev26.68
   unix-timestamp: 1798156800
 - version: 0.1.0~dev26.67
