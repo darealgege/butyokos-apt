@@ -9062,3 +9062,633 @@ Description: Bütyök Súgó / Bütyök Help (DEV)
  EN: Searchable offline help for the BütyökOS applications, in Hungarian and
  English, with buttons that open the applications. Keywords:
  help;guide;manual;documentation;Bütyök.
+
+Package: butyokos-browser-launcher-dev
+Version: 0.1.0~dev7+windows44+appstream1
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Installed-Size: 694
+Depends: python3, butyokos-window-placement-dev (>= 0.1.0~dev4+size1)
+Filename: pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows44+appstream1_all.deb
+Size: 477772
+MD5sum: f3146e2b29c60dc396a527a7655b7f1d
+SHA1: 6f5915450321a415e1a5dd3fa2d07e9c1cfcbb14
+SHA256: 25f1fdd657fe32d868b8739233b071710b3437f5009b361f9613122c85bed075
+Section: web
+Priority: optional
+Description: Butyok Browser launcher and native desktop identity
+ Preserves the existing signed Chromium runtime and user profile.
+
+Package: butyokos-calendar-dev
+Version: 0.1.0~dev76
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 643
+Depends: butyokos-controls (>= 0.1.0~dev10), butyokos-device-key, python3, python3-pyside6.qtwidgets, python3-pyside6.qtdbus, python3-pyside6.qtprintsupport, python3-pyside6.qtsvg, python3-dbus
+Filename: pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0~dev76_all.deb
+Size: 146644
+MD5sum: fd968236a6fcb9039af7cf91ac67d35c
+SHA1: c0b4930197f7d962f9a1a495d909a4a9019c4eae
+SHA256: 4ffc93e69376bc441bd9c63d99e41f3e4a792d530b14566ec114f48fcceb0915
+Section: office
+Priority: optional
+Description: Bütyök Naptár: események és emlékeztetők / Bütyök Calendar: events and reminders
+ HU: Naptár hónap, hét és nap nézettel, eseményekkel, emlékeztetőkkel és
+ kereséssel. Kulcsszavak: naptár;esemény;emlékeztető;időpont.
+ EN: Calendar with month, week and day views, events, reminders and search.
+ Keywords: calendar;event;reminder;appointment.
+ PySide6 alapú natív naptár: hónap/hét/nap/lista nézet, oldalsáv
+ mini-naptárral, kereséssel és szűrőkkel, eseményszerkesztés,
+ emlékeztetők, iCalendar tároló BütyökFS szinkronnal, CalDAV olvasás,
+ Éjkék felület sötét és világos témában, agent API jóváhagyási kapuval.
+ .
+ The BütyökOS calendar: month, week and day views, events,
+ reminders and search, synced with BütyökFS, in dark and
+ light themes.
+ .
+ Keywords: calendar, events, reminders, schedule, appointments, ICS
+ Kulcsszavak: naptár, események, emlékeztető, időpont, határidő, ICS
+
+Package: butyokos-companion-dev-policy
+Version: 0.1.0~dev2
+Architecture: all
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Installed-Size: 4
+Filename: pool/main/b/butyokos-companion-dev-policy/butyokos-companion-dev-policy_0.1.0~dev2_all.deb
+Size: 1524
+MD5sum: c3cb7eb9ac5820ed5569c22437b19101
+SHA1: dd1a8c57badefc80b966f3c5e21f199a0d2884a2
+SHA256: 6bdc83a4c4ca10a7e6c9ca33a88f450a56ca75888d8db2f9c8783d3197fdf026
+Section: admin
+Priority: optional
+Description: Companion frissítése a DEV csatornáról / Companion updates from the DEV channel
+ HU: Engedi, hogy a Companion a aláírt DEV csatornáról frissüljön.
+ Kulcsszavak: frissítés;DEV;csatorna.
+ EN: Lets the Companion update from the signed DEV channel. Keywords:
+ update;DEV;channel.
+ Makes the already enabled signed ButyokOS DEV application archive eligible
+ for updates of the installed Companion at APT priority 100, and pins the
+ three DEV Plasma overrides (plasma-session-wayland, plasma-workspace,
+ plasma-workspace-data) at priority 600 so a clean Companion install
+ resolves them from DEV without a manual pin or -t flag (#1416).
+ .
+ Engedélyezi, hogy a telepített Companion az aláírt BütyökOS
+ DEV alkalmazásarchívumból kapjon frissítést, a szokásos
+ frissítési úton.
+ .
+ Keywords: updates, DEV archive, Companion, APT policy
+ Kulcsszavak: frissítés, DEV archívum, Companion, csomagkezelés
+
+Package: butyokos-companion
+Version: 27~dev3.58
+Architecture: amd64
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Installed-Size: 6244
+Depends: butyokos-controls (>= 0.1.0~dev2), butyokos-device-key, python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, python3-pyqt6.qtqml, qml6-module-qtmultimedia, python3-pyqt6.qtwebengine, ffmpeg, dbus-user-session, butyokos-kernel-channel (>= 0.1.0~dev4), butyokos-kernel-channel-dev-policy (>= 0.1.0~dev2), butyokos-dev-kernel-source (= 0.1.0~dev1), butyokos-unattended-ubuntu-security (= 0.1.0~dev1), butyokos-plasma-dark-theme (>= 0.1.0~dev1+pager1+size1+splash1+d01qa1), butyokos-icon-themes (>= 1.0~dev49), butyokos-plymouth-payload-dev (= 0.1.0~dev1), butyokos-ksplash-payload-dev (= 0.1.0~dev1), butyokos-plasma-splash-defaults (= 0.1.0~dev2), plasma-session-wayland (>= 4:6.6.7-0ubuntu0.1+butyokos3~tray1), kdialog, libglib2.0-bin, python3-cryptography, python3-pyfuse3, python3-trio, fuse3, findutils, butyokos-plasma-desktopthemes (>= 0.1.0~dev1), libjs-katex
+Recommends: butyokos-bfs-write-client (>= 0.1.0~dev7), butyokos-cleaner (>= 0.1.0~dev3), kde-spectacle, butyokos-welcome (>= 0.1.0~dev1)
+Filename: pool/main/b/butyokos-companion/butyokos-companion_27~dev3.58_amd64.deb
+Size: 3064004
+MD5sum: b40268edeafc5593e72e2d05f28b541b
+SHA1: 5ae08da10e1b0b9a9db7052a567ff8fa3ae4057f
+SHA256: 385c26f422b7f5bb3d61137ae1897148c417e773d6ecefaf5c5527f16adc211f
+Section: utils
+Priority: optional
+Description: BütyökOS Companion — pairing and account / párosítás és fiók
+ The graphical Companion provides device pairing, account settings and
+ workspace access for BütyökOS.
+ .
+ A Bütyök Companion: ezzel párosítod a gépet a BütyökAI
+ fiókoddal, itt vannak a fiókbeállítások és a munkaterület
+ elérése.
+ .
+ Keywords: pairing, account, workspace, device, settings, cleanup
+ Kulcsszavak: párosítás, fiók, munkaterület, eszköz, beállítások, takarítás
+
+Package: butyokos-dev-apt-policy
+Version: 0.1.0~dev6
+Architecture: all
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Installed-Size: 8
+Filename: pool/main/b/butyokos-dev-apt-policy/butyokos-dev-apt-policy_0.1.0~dev6_all.deb
+Size: 3208
+MD5sum: 694c01118fe1f9135e675208fad5f030
+SHA1: c25a6077298cefb3892176086994a77341cbf08c
+SHA256: 70c0b60cbc53c67ad3aeb04d72b7792e90f5fa7646ba6692f6000d431868b31e
+Section: admin
+Priority: optional
+Description: DEV frissítési csatorna bekapcsolása / Turns on the DEV update channel
+ HU: Bekapcsolja az aláírt BütyökOS DEV frissítési csatornát. Kulcsszavak:
+ frissítés;DEV;csatorna;csomag.
+ EN: Turns on the signed BütyökOS DEV update channel. Keywords:
+ update;DEV;channel;package.
+ Enables the signed public BütyökOS DEV application archive
+ (butyokos-dev) and makes its packages eligible for updates
+ at APT priority 100 (the three DEV Plasma overrides at 600,
+ #1416), so installed BütyökOS applications are
+ offered updates through the normal update channel. The
+ hand-placed trial pin that held the DEV release at priority 1
+ is moved aside on install when it is unambiguously that single
+ legacy entry.
+ .
+ Bekapcsolja az aláírt, nyilvános BütyökOS DEV
+ alkalmazásarchívumot, hogy a telepített BütyökOS appok a
+ szokásos frissítési úton kapjanak új verziót.
+ .
+ Keywords: updates, DEV archive, APT, app updates
+ Kulcsszavak: frissítés, DEV archívum, csomagkezelés, alkalmazásfrissítés
+
+Package: butyokos-help-dev
+Version: 0.1.0~dev3
+Architecture: amd64
+Maintainer: BütyökOS DEV <dev@butyokai.hu>
+Installed-Size: 1473
+Depends: libc6 (>= 2.34), libkf6colorscheme6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.10.2), libqt6gui6 (>= 6.9.1), libqt6printsupport6 (>= 6.1.2), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 5), kf6-breeze-icon-theme, qt6-image-formats-plugins
+Recommends: butyokos-chat-dev, butyokos-companion
+Filename: pool/main/b/butyokos-help-dev/butyokos-help-dev_0.1.0~dev3_amd64.deb
+Size: 919046
+MD5sum: 8c124e62dfdc650cc109fb60f4625c21
+SHA1: 37b290c13864c8ae32634c723d8e463acc13597b
+SHA256: 509f308f5b3c05d0e9f97cbcaf21e862ec49781d6fa8451843426a43c1a74b40
+Section: kde
+Priority: optional
+Homepage: https://butyokai.hu
+Description: Bütyök Súgó / Bütyök Help (DEV)
+ HU: Internet nélkül is működő, kereshető súgó a BütyökOS alkalmazásaihoz,
+ magyarul és angolul, az alkalmazások közvetlen megnyitásával.
+ Kulcsszavak: súgó;útmutató;kézikönyv;tudástár;Bütyök.
+ .
+ EN: Searchable offline help for the BütyökOS applications, in Hungarian and
+ English, with buttons that open the applications. Keywords:
+ help;guide;manual;documentation;Bütyök.
+
+Package: butyokos-icon-sync
+Version: 0.1.0~dev9+dualtheme18+jog1+eltav1+naplo1+helyisugo1
+Architecture: all
+Maintainer: BütyökOS DEV <dev@butyokai.hu>
+Installed-Size: 268
+Depends: python3 (>= 3.10), libgtk-3-bin | gtk-update-icon-cache
+Filename: pool/main/b/butyokos-icon-sync/butyokos-icon-sync_0.1.0~dev9+dualtheme18+jog1+eltav1+naplo1+helyisugo1_all.deb
+Size: 57150
+MD5sum: 27f8c75513aa4cf5694c3155b9868f09
+SHA1: 934d5b64a2ca71ee675ac36875b6d9c45f1b8892
+SHA256: 46f5ce9ef3a9cc4d7faff1d0097d182398810bc6fbfac8068a8da05b82787070
+Section: kde
+Priority: optional
+Description: Ikonok egységesítése sötét és világos témához / Matching icons for dark and light themes
+ HU: Minden alkalmazásikonból sötét és világos változatot készít, hogy
+ egységes legyen a felület. Kulcsszavak: ikon;sötét;világos;téma.
+ EN: Makes dark and light versions of every app icon so the desktop looks
+ unified. Keywords: icon;dark;light;theme.
+ Generates dark and light Éjkék variants for placed application
+ icons, recolours them into the active global-theme variant tree
+ (tray tiles included) when a BütyökOS variant is selected,
+ deframes factory tiled copies (tiles are tray-only),
+ normalizes taskbar glyphs to the 88% optical band, and migrates
+ proven-legacy per-user icon-sync units (service, timer, path)
+ to the packaged units. The postinst triggers the migration in
+ active user sessions so updates converge without a relogin.
+ .
+ Elkészíti minden elhelyezett alkalmazásikon sötét és világos
+ Éjkék változatát, a tálcára csempézve, a többi felületen a
+ saját formájában, hogy az ikonok mindenhol egységesek legyenek.
+ .
+ Keywords: icons, icon theme, dark, light, tray, uniform
+ Kulcsszavak: ikonok, ikontéma, sötét, világos, tálca, egységes
+
+Package: butyokos-icon-themes
+Version: 1.0~dev53
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Installed-Size: 19945
+Recommends: breeze-icon-theme
+Conflicts: butyokos-discover-icons (<< 1.0~dev2)
+Replaces: butyokos-discover-icons (<< 1.0~dev2), butyokos-cli (<< 0.1.0~dev26.27+model8+osc7501), butyokos-icon-themes-appmarks-review (<< 1.0~dev5), butyokos-plasma-menu-icons, butyokos-commander-dev (<< 0.1.0~dev47), butyokos-maps-dev (<< 0.1.0~dev6)
+Provides: butyokos-icon-themes-appmarks-review (= 1.0~dev5), butyokos-plasma-menu-icons (= 0.1.0~dev3)
+Filename: pool/main/b/butyokos-icon-themes/butyokos-icon-themes_1.0~dev53_all.deb
+Size: 1411856
+MD5sum: 37e1706a6d36775e9a4f47bd3e026831
+SHA1: fbf8b5d2dc0f5e8fa69784249fc13df646191d52
+SHA256: dc1fe4edd02bc231280419a5c39008e97790bf43bbe68e5e8b47f0da30749362
+Section: x11
+Priority: optional
+Description: ButyokOS desktop, application menu and status icons
+ Versioned light and dark theme artwork with Breeze fallback.
+ Installs to the system icon directories only; per-user theme copies
+ are refreshed by the session icon-sync mechanism, not by this package.
+ dev16 (2026-12-17 uniformity audit round 2): light variants for
+ hu.butyokai.bush / hu.butyokai.Paint / hu.butyokai.Notes (Light was
+ the dark drawing), proper hu.butyokai.Calendar light variant plus
+ fixed sizes in both themes, firefox light variant, new jockey
+ (Additional Drivers) and preferences-desktop-emoticons pairs,
+ hu.butyokai.Kanban / org.kubuntu.manage-software /
+ butyokos-software-center theme names (desktop entries pointed at
+ absolute icon paths), tiled butyokos-kickoff / start-here /
+ start-here-kde pair for the Kickoff button. Every new pair measures
+ >= 3:1 contrast.
+ dev15: light variants for Commander/CommanderCpp/Maps/TV (were dark
+ drawings in the Light theme), hu.butyokai.Chat and
+ hu.butyokai.companion theme names (desktop Icon= names previously
+ unresolved in the themes), butyokfs-mancs in both themes (was
+ hicolor-only), and the hu.butyokai.Commander / hu.butyokai.Maps /
+ kubuntu-manage-software files missing from the dev14 package.
+ dev18 (2026-12-17 packaging normalization): directory modes fixed
+ to 755 (dev15-dev17 shipped 750, masked by dpkg keeping existing
+ directory modes); Replaces added for the file overlaps that forced
+ --force-overwrite on install: butyokos-cli bush icons (cli drops
+ them in dev26.27), butyokos-icon-themes-appmarks-review app marks
+ (absorbed in dev15), butyokos-plasma-menu-icons preferences set
+ (normalized here, incl. the frameless preferences-system pair).
+ Icon content is identical to dev17.
+ dev19 (2026-12-17 System Settings icon fix): preferences-system
+ and systemsettings now share one frameless six-tooth gear glyph in
+ both themes and every fixed size plus scalable. The previous
+ systemsettings drawing was a disc with eight detached rays and
+ read as a sun at taskbar sizes; the previous preferences-system
+ sliders diverged from it. Packaging normalization from dev18 is
+ unchanged.
+ dev20 (2026-12-17 Kickoff profile picture): butyokos-kickoff
+ is now the Butyok profile picture itself (512x512 source,
+ fixed sizes 16-64 plus scalable, identical in both themes),
+ replacing the dev16 tiled-cat drawing under that name. Kickoff
+ 6.6.7 does not render an absolute-path icon= value after a shell
+ reload, so profiles must use the theme name; the shipped
+ butyokos-kickoff-migrate user service rewrites missing or
+ absolute-path Kickoff icon settings to butyokos-kickoff at login
+ and never overwrites a manual theme-name choice. The theme
+ index gains the 64x64/apps directory the new fixed size needs.
+ dev21 (2026-12-17 taskbar optical-size normalization):
+ deframed glyphs kept their plate-inner size and read visibly
+ smaller than integral-form neighbours on the taskbar (Discord
+ 65%, Browser 63%, ChatGPT 65%, Kanban 66% of canvas vs bush 97%
+ and Commander 86%). Eighteen glyphs (Discord family, Browser
+ family, ChatGPT, Kanban, jockey, emoticons, mancs, kdeconnect,
+ multimedia-player, system monitor, ark, spectacle, Dolphin) are
+ scaled to the 88% taskbar band by viewBox rewrite in both
+ themes and every fixed size; glyph shapes are unchanged. The
+ light Dolphin folder becomes the Commander-family mid-teal
+ #2e7f96 (4.21:1 on the light panel) instead of the dark
+ #146277. Kickoff is untouched.
+ dev27 (2026-12-18 Commander dev46 Replaces extension):
+ Replaces butyokos-commander-dev bound extended from
+ (<< 0.1.0~dev45) to (<< 0.1.0~dev47): commander-dev dev46
+ (PR #164) still ships the two hu.butyokai.Commander scalable
+ icons that icon-themes owns. The Dark file is byte-identical;
+ the dev46 Light-path file carries the dark drawing, so the
+ icon-themes light variant is canonical and wins on install.
+ Icon content is byte-identical to dev26; only the control
+ Replaces bound and this note change. Installing commander-dev
+ dev46 after icon-themes still conflicts (dev46 declares no
+ Replaces) — the Commander package should drop the two icon
+ files; icon-themes is the canonical icon source.
+ dev28 (2026-12-18 dark camera-off contrast refinement):
+ the dark camera-off state slash renders below the 3:1
+ non-text floor at tray size (2.68:1 against its tile in the
+ section-18 VM trial; the tile outline at 9.72:1 carries the
+ shape). The slash lightens one step (#ff9f9b -> #ffb0ab,
+ vector 7.21:1 against the #173746 tile) and widens
+ 1.8 -> 2.2 so the rendered core survives antialiasing over
+ its tile-coloured halo (band median 4.85:1 at 20 px,
+ 5.59:1 at 22 px). Halo, tile outline, camera glyph, all
+ other states and the light theme are byte-identical to
+ dev27. Carries the dev27 Replaces bound.
+ dev30 (2026-12-19 missing launcher app icons): the
+ desktop launcher audit found 26 application icon names with no
+ ButyokOS-Dark/Light file, falling back to the Breeze stock
+ inheritance (Calligra Words/Sheets/Stage/Karbon were the
+ user-visible case). dev30 adds them as Éjkék SVGs in the house
+ app-icon style (integral glyph form, no tile; dark rim #88E7EC,
+ light rim #102833, panel-side strokes theme-split after the
+ light-montage measurement): the Calligra quartet, theme
+ variants of hu.butyokai.Player/Reader, Gwenview, Haruna, mpv,
+ htop, character map, help, KMahjongg, KMenuEdit, KMines,
+ KPatience, KSudoku, log viewer, partition manager, start-here,
+ Skanpage, web link, browser symbolic, Synaptic, USB creator
+ and gVim. Generated by branding/extend-dev30-icons.py with
+ palette contrast guards; guard test
+ branding/test_launcher_icons.py resolves every launcher
+ application's Icon= against both themes. Payload otherwise
+ identical to dev29.
+ dev31 (2026-12-19 distributor logo): the synthesized
+ DEP-11 operating-system component (hu.butyokai.butyokos,
+ epic 65) references the stock icon distributor-logo-butyokos,
+ which existed in neither theme. dev31 adds it as an Éjkék
+ places icon in both themes (companion cat head outline in the
+ house app-icon palette, generated by
+ branding/extend-dev31-icons.py with palette contrast guards).
+ Guard test branding/test_launcher_icons.py also resolves the
+ distributor logo against both themes. Payload otherwise
+ identical to dev30.
+ dev32 (2026-12-19 light camera-off contrast refinement):
+ epic 19 follow-up measurement on the dev31 payload closed the
+ dark section-18 residual (the dev28 slash renders 4.85:1 at
+ 20 px, 5.59:1 at 22 px; the dev27 slash reproduces 2.98:1 as
+ negative control) and found the mirror defect in the light
+ theme: the light camera-off slash renders 2.63:1 at 20 px
+ against its #e0f3f5 tile, below the 3:1 non-text floor. The
+ slash darkens one step (#a6312b -> #96281f, vector 6.99:1
+ against the tile) and widens 1.8 -> 2.2 so the rendered core
+ survives antialiasing over its tile-coloured halo (band
+ median 4.38:1 at 20 px, 5.25:1 at 22 px). Halo, tile
+ outline, camera glyph, all other states and the dark theme
+ are byte-identical to dev31. Carries the dev31 distributor
+ logo and the dev27 Replaces bound.
+ dev38 (Commander icons): document-replace and folder-calculate in both themes.
+ dev40 (2026-12-20 Kickoff context-menu icons): the
+ Kickoff application context menu requests bookmark-new,
+ bookmark-remove, favorite, list-add, pin, kmenuedit and the
+ appstream handler icon plasmadiscover (Plasma 6.6.7 kicker
+ actionlist + kickoff tools.js). pin, bookmark-remove and
+ favorite existed in neither theme, so the Breeze inheritance
+ supplied stock drawings (user report 2026-12-20: no proper
+ BütyökOS icon for "Rögzítés a panelen"); kmenuedit and
+ plasmadiscover shipped only at scalable size. dev40 adds the
+ three missing names as Éjkék tile SVGs in both themes (the pin
+ glyph reuses the shipped window-pin pushpin) and completes the
+ fixed apps sizes for kmenuedit and plasmadiscover with their
+ scalable drawings, plain and -symbolic at every size. Generated
+ by branding/extend-dev40-kickoff-menu-icons.py; guard test
+ branding/test_kickoff_menu_icons.py fails on the dev39 payload
+ (missing menu names) and passes on dev40. Payload otherwise
+ identical to dev39.
+ dev49 (2026-12-23 retired add-on packages, #796): provides
+ butyokos-icon-themes-appmarks-review and butyokos-plasma-menu-icons,
+ which are no longer published separately, and carries their origin and
+ licence notes. Icon content is byte-identical to dev48.
+ dev50 (2026-12-24 media tray states): the tray's media player shows
+ the theme's own playing, paused and stopped icons instead of the
+ stock white ones; album cover, repeat-one and the shake pointer page
+ of System Settings added.
+ dev51 (2026-12-24 Plasma applet icons, #1159/6): Folder View
+ (org.kde.plasma.folder), Pager (org.kde.plasma.pager) and Plasma's
+ stock launcher name (start-here-kde) get Éjkék drawings in both
+ themes at every size, plain and -symbolic, instead of the stock
+ Breeze glyphs. The Start button picture (butyokos-kickoff) is
+ untouched. Generated by branding/extend-dev51-applet-icons.py;
+ guard branding/test_extend_dev51_applet_icons.py. Missing
+ System Settings, desktop effect, on-screen display and own-app menu
+ names are drawn too (#1143); a name the theme already ships keeps
+ its drawing.
+ dev52 (2026-12-24 variant applet icons, #1173/10-11): the
+ dev51 applet names (org.kde.plasma.folder, org.kde.plasma.pager,
+ start-here-kde, plain and -symbolic) are recoloured into all 14
+ palette variants, not only inherited from the base themes; guard
+ branding/test_variant_dev51_icons.py. New icon generators must skip
+ a name the theme already ships in any folder and write only into
+ index.theme-declared folders (branding/icon_generator_rules.py,
+ guard branding/test_extend_generators_guard.py).
+ dev53 (2026-12-25 Help card icons, owner screenshot):
+ the Bütyök Help home page showed empty black squares for Browser,
+ Takarító (Cleaner), Remote, Keresés (Search) and Rendszer (System).
+ Cleaner (hu.butyokai.cleaner) and Search (hu.butyokai.KRunner) get
+ their own Éjkék drawings, Remote (hu.butyokai.Remote) gets the full
+ dark/light family at every size instead of one dark scalable file,
+ and the Post-it sticky (butyok-postit) is redrawn in the Éjkék
+ family (teal paper, cat ears, amber pin) instead of the yellow
+ note. Generated by branding/extend-sugo-app-icons.py; the 14
+ palette variants come from generate_variant_icons.py
+ (theme-variants dev16). Guard: branding/test_sugo_app_icons.py.
+
+Package: butyokos-krunner-dev
+Version: 0.1.0~dev3
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 31
+Depends: python3, python3-dbus, python3-gi, butyokos-notes-dev (>= 0.1.0~dev94), butyokos-calendar-dev (>= 0.1.0~dev65), butyokos-postit-widget
+Filename: pool/main/b/butyokos-krunner-dev/butyokos-krunner-dev_0.1.0~dev3_all.deb
+Size: 10598
+MD5sum: 1dabc45d5cbcd75d3f35d63c7d0b78b0
+SHA1: 99ec783df080ebc2bd8e65f1bd88edca6abd1979
+SHA256: 2bc040416be43337975fb34b011b30dfd7c5d819b589699979f88cc27111d142
+Section: kde
+Priority: optional
+Description: Bütyök keresés a KRunnerben / Bütyök search in KRunner
+ HU: Helyi jegyzetek, naptári események és Post-it cetlik találatai
+ a Plasma keresőjében, Enterrel megnyitva. Csak helyi adat,
+ kikapcsolható. Kulcsszavak: keresés;krunner;jegyzet;esemény;cetli.
+ EN: Local notes, calendar events and sticky notes in the Plasma
+ search, opened with Enter. Local data only, can be switched off.
+ Keywords: search;krunner;note;event;sticky note.
+
+Package: butyokos-maps-dev
+Version: 0.1.0~dev25+size1+readability6+accuracy5+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4+tema2+route1
+Architecture: all
+Maintainer: ButyokOS
+Installed-Size: 344
+Depends: xdg-utils
+Filename: pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev25+size1+readability6+accuracy5+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4+tema2+route1_all.deb
+Size: 77776
+MD5sum: 71eca41dc2961393f386d37661588631
+SHA1: 74bff2491a29a87f3814d79d9ca595673a603400
+SHA256: d2b1fd41f40c62906670fb2f0b5692a1482b52d6ad7d8973028e147014a547cc
+Section: net
+Priority: optional
+Description: Bütyök Maps desktop launcher for the DEV service
+ Opens the existing Bütyök Maps application in a dedicated Chromium app window.
+
+Package: butyokos-notes-dev
+Version: 0.1.0~dev103+tray2+book1+sugo1+appstream1+megbizh1
+Architecture: all
+Maintainer: Muse (BütyökOS dev)
+Installed-Size: 983
+Depends: butyokos-controls (>= 0.1.0~dev10), butyokos-device-key, butyokos-postit-widget (>= 0.1.0~dev16), python3, python3-pyside6.qtwidgets, python3-pyside6.qtdbus, python3-pyside6.qtprintsupport
+Filename: pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev103+tray2+book1+sugo1+appstream1+megbizh1_all.deb
+Size: 212600
+MD5sum: 71150d507788d5418188e11840b833a7
+SHA1: 141937ae18db9ae78a0396608fd24411c4821c11
+SHA256: 7d801e736c737c2bda362761ae2a99f9a7f7cf61d3efdd329cb64d8618bcfb08
+Description: Bütyök Notes — notes and notebooks / jegyzetek és füzetek
+ Notes, notebooks and sticky notes for BütyökOS: write, tag
+ and search your notes, keep them in notebooks, and sync
+ through BütyökFS.
+ .
+ Jegyzetek, füzetek és Post-it cetlik a BütyökOS-hez: írj,
+ címkézz és keress a jegyzeteidben, tartsd őket füzetekben,
+ és szinkronizálj BütyökFS-en keresztül.
+ .
+ Keywords: notes, notebook, sticky notes, writing, search, tags
+ Kulcsszavak: jegyzetek, füzet, cetli, írás, keresés, címkék
+
+Package: butyokos-paint-dev
+Version: 0.1.0~dev11+appstream2+tema1+agent1
+Architecture: all
+Maintainer: ButyokOS
+Installed-Size: 48
+Depends: xdg-utils
+Filename: pool/main/b/butyokos-paint-dev/butyokos-paint-dev_0.1.0~dev11+appstream2+tema1+agent1_all.deb
+Size: 14208
+MD5sum: 5fc8bec5ffbe4d88ef1ae6875ecd997d
+SHA1: c3e3301fa51f5db174f70ffeaa2f0c396d5ce0cd
+SHA256: f792db8685d91449d230c675f9cdfc2f3f90adceca7bffc44db785e56d1c345d
+Section: graphics
+Priority: optional
+Description: Bütyök Paint rajzoló indítója / Launcher for the Bütyök Paint drawing app
+ HU: A Bütyök Paint rajzolóprogramot indítja el saját ablakban. Kulcsszavak:
+ rajz;kép;festés;szerkesztés.
+ EN: Starts the Bütyök Paint drawing program in its own window. Keywords:
+ drawing;image;painting;editing.
+ Opens the Bütyök Paint web editor in a dedicated browser app window
+ when a supported Chromium browser is installed.
+ .
+ A Bütyök Paint rajzoló- és képszerkesztő felületét nyitja
+ meg saját ablakban, ha van támogatott Chromium böngésző.
+ .
+ Keywords: paint, drawing, pictures, image editor, layers
+ Kulcsszavak: rajz, festés, képek, képszerkesztő, rétegek
+
+Package: butyokos-player-dev
+Version: 0.1.0~dev61
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 660
+Depends: butyokos-controls (>= 0.1.0~dev8), butyokos-device-key, python3, python3-pyside6.qtwidgets, python3-pyside6.qtdbus, python3-pyside6.qtnetwork, python3-mutagen, libglib2.0-bin, mpv, yt-dlp, ffmpeg
+Recommends: python3-mpv
+Filename: pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev61_all.deb
+Size: 260094
+MD5sum: 8c327cdb3d228189ae615bff8bbca603
+SHA1: 9a5877ca4944e858652a7aa6f69c598ca95bf4ce
+SHA256: 4aa6f649d184c146925099996e108e2afcde15133e88d7d7f95c2be20b4e1754
+Section: sound
+Priority: optional
+Description: Bütyök Lejátszó: zene, videó, rádió / Bütyök Player: music, video and radio
+ HU: Zene és videó lejátszása, világrádió és online tartalmak egy
+ lejátszóban. Kulcsszavak: zene;videó;rádió;lejátszás.
+ EN: Plays music and video, world radio and online content in one player.
+ Keywords: music;video;radio;playback.
+ PySide6 + libmpv/mpv alapú natív lejátszó: mini/kompakt/nagy mód,
+ skinrendszer (Éjkék alap + Winamp .wsz / XMMS skinek), világrádió,
+ YouTube/Videa online tartalmak, MPRIS és agent API.
+ .
+ The BütyökOS media player for music and video: playlists,
+ world radio, online videos, skins and media keys, in dark
+ and light themes.
+ .
+ Keywords: music, video, player, radio, playlist, media
+ Kulcsszavak: zene, videó, lejátszó, rádió, lejátszási lista, média
+
+Package: butyokos-postit-widget
+Version: 0.1.0~dev53
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 319
+Depends: plasma-workspace (>= 6.0), butyokos-controls (>= 0.1.0~dev8), butyokos-device-key, qdbus-qt6, python3
+Filename: pool/main/b/butyokos-postit-widget/butyokos-postit-widget_0.1.0~dev53_all.deb
+Size: 76154
+MD5sum: 1ae54394cbc98c9473af600445ad4e35
+SHA1: 9381b61e6064e7117c691c94f993c46d32ce486b
+SHA256: b893e041c6d0dac139e75d0f76036d413b47b01fad53718a12bf59a6ce1364f4
+Section: kde
+Priority: optional
+Description: Post-it cetlik az asztalon / Sticky notes on the desktop
+ HU: Színes cetlik az asztalon, amik a Jegyzetekkel együtt mozognak.
+ Kulcsszavak: cetli;emlékeztető;asztal;jegyzet.
+ EN: Colourful sticky notes on the desktop that stay in sync with Notes.
+ Keywords: sticky note;reminder;desktop;note.
+ Per-instance sticky notes on the Plasma desktop, synced with
+ Bütyök Notes through the shared local store and the BütyökAI
+ Post-it endpoint contract. Includes the sync service and the
+ butyok-postit-ctl control/agent interface.
+ .
+ Post-it cetlik a Plasma asztalon, a Bütyök Notes-szal
+ szinkronban: minden cetli külön példány, emlékeztetővel.
+ .
+ Keywords: sticky notes, post-it, desktop widget, reminders
+ Kulcsszavak: cetli, post-it, asztali widget, emlékeztető
+
+Package: butyokos-theme-variants
+Version: 0.1.0~dev17
+Architecture: all
+Maintainer: BütyökOS DEV <dev@butyokai.hu>
+Installed-Size: 48112
+Depends: plasma-workspace (>= 4:6.0), butyokos-plasma-desktopthemes (>= 0.1.0~dev6), butyokos-icon-themes
+Filename: pool/main/b/butyokos-theme-variants/butyokos-theme-variants_0.1.0~dev17_all.deb
+Size: 10450352
+MD5sum: c3958942513666bf8c46a59a3a1cf790
+SHA1: eada5c4c2e158bc111ed6771ec8fa1ba6b41e0b2
+SHA256: 03262cd7267e8d4142c8934c7202efa16ff70fc9c2de37a0b39b9b1a6d5ef6ed
+Section: kde
+Priority: optional
+Description: Éjkék színváltozatok: ikon, háttér, kurzor / Éjkék colour variants: icons, wallpaper, cursor
+ HU: Tizennégy színváltozat a témához illő ikonokkal és háttérképekkel.
+ Kulcsszavak: szín;téma;háttérkép;ikon.
+ EN: Fourteen colour variants with matching icons and wallpapers. Keywords:
+ colour;theme;wallpaper;icon.
+ Fourteen Éjkék theme variants beside BütyökOS Dark/Light: Mély, Tó,
+ Ibolya, Grafit, Éjfél, Fekete (true black) and Szürke (neutral
+ gray) dark; Hajnal, Menta, Homok, Porcelán, Levendula, Rózsa
+ (rose-magenta) and Fűz (willow green) light,
+ each on its own hue direction with restrained saturation. This
+ package ships a palette-matched icon theme inheriting the base
+ ButyokOS icon trees, a black-cat wallpaper graded into the palette
+ and a CatPaws cursor theme for every variant. The colour schemes,
+ Plasma desktop themes and global themes come from
+ butyokos-plasma-desktopthemes.
+
+Package: butyokos-tv-dev
+Version: 0.1.0~dev10+appstream2+tema1+agent1
+Architecture: all
+Maintainer: ButyokOS
+Installed-Size: 36
+Depends: xdg-utils
+Filename: pool/main/b/butyokos-tv-dev/butyokos-tv-dev_0.1.0~dev10+appstream2+tema1+agent1_all.deb
+Size: 10636
+MD5sum: e66cebb69d40e1b5184a6eac87b75128
+SHA1: 01d2605c93016810751a0baa3361ae3b946a3316
+SHA256: fa4f2343f8f25f5a25f667828eec971cff533930b4701c974a385b76c8af77da
+Section: video
+Priority: optional
+Description: Bütyök TV indítója / Launcher for Bütyök TV
+ HU: A Bütyök TV-t indítja el saját ablakban: élő csatornák és műsorújság.
+ Kulcsszavak: tévé;csatorna;műsor;élő.
+ EN: Starts Bütyök TV in its own window: live channels and programme guide.
+ Keywords: TV;channel;programme;live.
+ Opens the Bütyök TV player in a dedicated browser app window
+ when a supported Chromium browser is installed.
+ .
+ A Bütyök TV lejátszóját nyitja meg saját ablakban: élő
+ csatornák, műsorújság és felvételek, ha van támogatott
+ Chromium böngésző.
+ .
+ Keywords: TV, television, channels, programme guide, recordings
+ Kulcsszavak: TV, televízió, csatornák, műsorújság, felvételek
+
+Package: butyokos-welcome
+Version: 0.1.0~dev2
+Architecture: amd64
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Installed-Size: 2424
+Depends: plasma-welcome (>= 100:6.6.7+butyok1), kded6, plasma-workspace, systemsettings, python3, qml6-module-org-kde-desktop, qml6-module-org-kde-kirigami, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6colorscheme6 (>= 6.6), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6i18nqml6 (>= 6.24.0), libkf6kiogui6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.1.2), libqt6network6 (>= 6.3.0), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 5), qt6-base-private-abi (= 6.10.2), qt6-declarative-private-abi (= 6.10.2)
+Recommends: butyokos-theme-variants
+Breaks: plasma-welcome (<< 100:6.6.7+butyok1~)
+Filename: pool/main/b/butyokos-welcome/butyokos-welcome_0.1.0~dev2_amd64.deb
+Size: 1837622
+MD5sum: e8ad418fe6f89646d299faad9795998d
+SHA1: 2fdd1585480e72b5c0ce987cc99cd3c36d8fcfd8
+SHA256: 72036824781bff19b3676faa4e1854669a55edd4586ae6aee24b242b45bbd856
+Section: kde
+Priority: optional
+Description: Bütyök Welcome Center / Bütyök Üdvözlő központ
+ Tour and first-time setup of BütyökOS. Based on KDE Plasma Welcome, which it
+ replaces.
+ .
+ BütyökOS bemutató és első beállítás. A KDE Plasma Welcome alapján készült, és
+ annak a helyére lép.
+ .
+ Keywords: welcome, tour, setup, onboarding
+ Kulcsszavak: üdvözlő, bemutató, beállítás, varázsló
+
+Package: plasma-welcome
+Version: 100:6.6.7+butyok1
+Architecture: all
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Depends: butyokos-welcome (>= 0.1.0~dev2)
+Filename: pool/main/b/plasma-welcome/plasma-welcome_100:6.6.7+butyok1_all.deb
+Size: 1852
+MD5sum: db13e2a498d36ce4c0bd8dd535b97bab
+SHA1: f046fe473114cfe71254418f45c9e9665f4552a4
+SHA256: 1813a0a32b4b3aefb99aede0616886bbf4c2cb5da8a92077cb867c924190c9f5
+Section: oldlibs
+Priority: optional
+Description: transitional package to Bütyök Welcome Center / átmeneti csomag
+ BütyökOS replaces the stock welcome center with butyokos-welcome. This package
+ keeps the name satisfied for kubuntu-desktop and friends, and its version
+ keeps the stock package from coming back on upgrades.
