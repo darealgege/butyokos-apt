@@ -10,6 +10,7 @@ with size fill-in.
 Run: python3 tools/test_gen_dep11.py
 """
 import importlib.util
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -211,6 +212,38 @@ class OsComponentTests(unittest.TestCase):
         self.assertIn("Summary:", doc)
         self.assertIn("Kubuntu alapú rendszer", doc)
         self.assertIn("  stock: distributor-logo-butyokos", doc)
+
+
+class ScreenshotTests(unittest.TestCase):
+    XML = METAINFO.replace(b"</component>", b"""  <screenshots>
+    <screenshot type="default"><caption>Window</caption>
+      <caption xml:lang="hu">Ablak</caption>
+      <image type="source">https://darealgege.github.io/butyokos-apt/screenshots/a.png</image></screenshot>
+    <screenshot><image>https://darealgege.github.io/butyokos-apt/screenshots/none.png</image></screenshot>
+    <screenshot><image>https://darealgege.github.io/butyokos-apt/../a.png</image></screenshot>
+  </screenshots>
+</component>""")
+
+    def test_only_published_pictures_with_real_size(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d).resolve() / "repo"
+            (root / "screenshots").mkdir(parents=True)
+            png = (b"\x89PNG\r\n\x1a\n\0\0\0\rIHDR"
+                   + (1280).to_bytes(4, "big") + (720).to_bytes(4, "big"))
+            (root / "screenshots/a.png").write_bytes(png)
+            (root.parent / "a.png").write_bytes(png)
+            warnings = []
+            doc, _p, _c = gen.build_component(
+                self.XML, None, "sample", COMPANION_STANZA, [], warnings, root)
+        self.assertEqual(doc.count("source-image:"), 1)
+        self.assertIn("screenshots/a.png", doc)
+        self.assertIn("    width: 1280\n    height: 720", doc)
+        self.assertIn("    hu: Ablak", doc)
+        self.assertEqual(
+            sum("screenshot not published" in w for w in warnings), 2)
+
+    def test_no_section_without_pictures(self):
+        self.assertNotIn("Screenshots:", build(METAINFO, COMPANION_STANZA))
 
 
 if __name__ == "__main__":

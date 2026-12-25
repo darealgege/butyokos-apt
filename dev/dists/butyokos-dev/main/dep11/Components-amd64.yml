@@ -128,18 +128,31 @@ ContentRating:
 Provides:
   binaries:
   - butyok-calendar
+Screenshots:
+- default: true
+  caption:
+    C: Catalog image with invented data
+    hu: Katalóguskép kitalált adatokkal
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/calendar.png"
+    width: 1280
+    height: 720
+    lang: C
 Releases:
-- version: 0.1.0~dev77
+- version: 0.1.0~dev78
   unix-timestamp: 1798156800
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0~dev77_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0~dev78_all.deb"
     checksum:
-      sha256: e6eb39d9969fcd55580425c43a5075dd274052511c07aff23ff07c51955b7871
+      sha256: 350069d3f9b3d12638f4fc316a4a5c6627150ed21bb82884c2197e4d3f7f6789
     size:
-      download: 146922
+      download: 147144
       installed: 659456
+- version: 0.1.0~dev77
+  unix-timestamp: 1798156800
 - version: 0.1.0~dev76
   unix-timestamp: 1798156800
 - version: 0.1.0~dev75
@@ -527,18 +540,20 @@ Provides:
   binaries:
   - butyok-commander
 Releases:
-- version: 0.1.0~dev104
+- version: 0.1.0~dev105
   unix-timestamp: 1798156800
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev104_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev105_amd64.deb"
     checksum:
-      sha256: 827d76b3a0de362b76330d3754c279979fc7e96eebd2931dd2d64677bae94b7f
+      sha256: 50de78b3ed7c6fa3297cfdb0142fa102a63b45ca5d41e6112566cc0d5b0f2166
     size:
-      download: 1800016
-      installed: 5514240
+      download: 1801668
+      installed: 5519360
+- version: 0.1.0~dev104
+  unix-timestamp: 1798156800
 - version: 0.1.0~dev103
   unix-timestamp: 1798156800
 - version: 0.1.0~dev102
@@ -759,6 +774,7 @@ Description:
 Categories:
 - Qt
 - KDE
+- Utility
 - Documentation
 Keywords:
   C:
@@ -794,18 +810,20 @@ Provides:
   binaries:
   - butyokos-help
 Releases:
-- version: 0.1.0~dev5
+- version: 0.1.0~dev6
   unix-timestamp: 1798156800
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-help-dev/butyokos-help-dev_0.1.0~dev5_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-help-dev/butyokos-help-dev_0.1.0~dev6_amd64.deb"
     checksum:
-      sha256: 07bcf8f6b2bd3f8abc5066310d2cbcb37c048303158092851f9d052c4503f8df
+      sha256: 9652a156032fd98edf79c09df5a57e2a62589832a7665c033d46af815dae6584
     size:
-      download: 1201992
-      installed: 2714624
+      download: 1210296
+      installed: 2743296
+- version: 0.1.0~dev5
+  unix-timestamp: 1798156800
 - version: 0.1.0~dev4
   unix-timestamp: 1798156800
 - version: 0.1.0~dev3
@@ -947,17 +965,19 @@ Provides:
   binaries:
   - butyokos-maps
 Releases:
-- version: 0.1.0~dev26+size1+readability6+accuracy5+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4+tema2+route1+sugo1
+- version: 0.1.0~dev27+size1+readability6+accuracy5+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4+tema2+route1+sugo1
   unix-timestamp: 1798156800
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev26+size1+readability6+accuracy5+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4+tema2+route1+sugo1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev27+size1+readability6+accuracy5+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4+tema2+route1+sugo1_all.deb"
     checksum:
-      sha256: 58307bbfaa4c4db6e0b460d6ea16e9a747086ba97069d92b1e684d512cdb017c
+      sha256: d15b1fb94eea72d654b4fecfa9d76ffbcd5668c535d2b4339700e16c0da63014
     size:
-      download: 78820
-      installed: 358400
+      download: 78908
+      installed: 359424
+- version: 0.1.0~dev26+size1+readability6+accuracy5+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4+tema2+route1+sugo1
+  unix-timestamp: 1798156800
 - version: 0.1.0~dev25+size1+readability6+accuracy5+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4+tema2+route1
   unix-timestamp: 1798156800
 - version: 0.1.0~dev24+size1+readability6+accuracy5+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4+tema2+route1
@@ -1058,6 +1078,17 @@ ContentRating:
 Provides:
   binaries:
   - butyok-notes
+Screenshots:
+- default: true
+  caption:
+    C: Catalog image with invented data
+    hu: Katalóguskép kitalált adatokkal
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/notes.png"
+    width: 1280
+    height: 720
+    lang: C
 Releases:
 - version: 0.1.0~dev105+tray2+book1+sugo1+appstream1+megbizh1
   unix-timestamp: 1798156800
@@ -1193,17 +1224,19 @@ Provides:
   binaries:
   - butyokos-paint
 Releases:
-- version: 0.1.0~dev12+appstream2+tema1+agent1+sugo1
+- version: 0.1.0~dev13+appstream2+tema1+agent1+sugo1
   unix-timestamp: 1798156800
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-paint-dev/butyokos-paint-dev_0.1.0~dev12+appstream2+tema1+agent1+sugo1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-paint-dev/butyokos-paint-dev_0.1.0~dev13+appstream2+tema1+agent1+sugo1_all.deb"
     checksum:
-      sha256: 624c55dd4df8ca19dab5bfdb37a2d290899d50d313bfe295fa800179713bef29
+      sha256: 3e87e7ed53793d0ca844b0f6276d2bc455463ce538d347e3aab0bd65e9cef6ea
     size:
-      download: 18354
+      download: 18410
       installed: 61440
+- version: 0.1.0~dev12+appstream2+tema1+agent1+sugo1
+  unix-timestamp: 1798156800
 - version: 0.1.0~dev11+appstream2+tema1+agent1
   unix-timestamp: 1798156800
 - version: 0.1.0~dev10+appstream2+tema1+agent1
@@ -1271,6 +1304,17 @@ ContentRating:
 Provides:
   binaries:
   - butyok-player
+Screenshots:
+- default: true
+  caption:
+    C: Catalog image with invented data
+    hu: Katalóguskép kitalált adatokkal
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/player.png"
+    width: 1600
+    height: 900
+    lang: C
 Releases:
 - version: 0.1.0~dev63
   unix-timestamp: 1798156800
@@ -1581,17 +1625,19 @@ Provides:
   binaries:
   - butyokos-tv
 Releases:
-- version: 0.1.0~dev11+appstream2+tema1+agent1+sugo1
+- version: 0.1.0~dev12+appstream2+tema1+agent1+sugo1
   unix-timestamp: 1798156800
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-tv-dev/butyokos-tv-dev_0.1.0~dev11+appstream2+tema1+agent1+sugo1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-tv-dev/butyokos-tv-dev_0.1.0~dev12+appstream2+tema1+agent1+sugo1_all.deb"
     checksum:
-      sha256: 799b9ef6ee9afd8b384bfe931a9364b1b78c494b1f057b82817055f17df20319
+      sha256: 837939681ec9baab3821c74ef8763ca812e98ca98767eca64ed78b6c37de242f
     size:
-      download: 14942
+      download: 15056
       installed: 49152
+- version: 0.1.0~dev11+appstream2+tema1+agent1+sugo1
+  unix-timestamp: 1798156800
 - version: 0.1.0~dev10+appstream2+tema1+agent1
   unix-timestamp: 1798156800
 - version: 0.1.0~dev8+appstream2+tema1+agent1
@@ -1779,17 +1825,19 @@ Provides:
   binaries:
   - butyok-browser
 Releases:
-- version: 0.1.0~dev7+windows45+appstream1
+- version: 0.1.0~dev7+windows46+appstream1
   unix-timestamp: 1798156800
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows45+appstream1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows46+appstream1_all.deb"
     checksum:
-      sha256: ab033fd3a08e8775e4ff5af9dab6eb5ae90eb899ca24db155860a70f9a8eb29a
+      sha256: 25172be5b60ab7ac1fd9b04a416271f1419971b22b848f894d12ef060da4a04b
     size:
-      download: 478448
-      installed: 712704
+      download: 478916
+      installed: 713728
+- version: 0.1.0~dev7+windows45+appstream1
+  unix-timestamp: 1798156800
 - version: 0.1.0~dev7+windows44+appstream1
   unix-timestamp: 1798156800
 - version: 0.1.0~dev7+windows43+appstream1
@@ -1857,6 +1905,17 @@ ContentRating:
 Provides:
   binaries:
   - bush
+Screenshots:
+- default: true
+  caption:
+    C: Catalog image with invented data
+    hu: Katalóguskép kitalált adatokkal
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/bush.png"
+    width: 1280
+    height: 720
+    lang: C
 Releases:
 - version: 0.1.0~dev26.72
   unix-timestamp: 1798156800
@@ -2159,6 +2218,17 @@ Developer:
     C: BütyökOS
 ContentRating:
   oars-1.1: {}
+Screenshots:
+- default: true
+  caption:
+    C: Catalog image with invented data
+    hu: Katalóguskép kitalált adatokkal
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/postit.png"
+    width: 1280
+    height: 720
+    lang: C
 Releases:
 - version: 0.1.0~dev56
   unix-timestamp: 1798156800
@@ -2234,18 +2304,31 @@ Developer:
     C: BütyökAI
 ContentRating:
   oars-1.1: {}
+Screenshots:
+- default: true
+  caption:
+    C: Catalog image with invented data
+    hu: Katalóguskép kitalált adatokkal
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/remote.png"
+    width: 1600
+    height: 900
+    lang: C
 Releases:
-- version: 0.1.0~dev50
+- version: 0.1.0~dev51
   unix-timestamp: 1798156800
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev50_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev51_all.deb"
     checksum:
-      sha256: 979a831246a740f9a9352d39e7dbf9d896a997f64d576367cadbf57531caef74
+      sha256: c1a76ac9342e37e9ef93963e13dbd0931e8821d06b0e7ba0c6d1e57c077277a7
     size:
-      download: 128922
-      installed: 614400
+      download: 129304
+      installed: 615424
+- version: 0.1.0~dev50
+  unix-timestamp: 1798156800
 - version: 0.1.0~dev49
   unix-timestamp: 1798156800
 - version: 0.1.0~dev45

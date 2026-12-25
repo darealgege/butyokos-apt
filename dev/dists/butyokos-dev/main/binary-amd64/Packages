@@ -10475,3 +10475,207 @@ Description: Bütyök TV indítója / Launcher for Bütyök TV
  .
  Keywords: TV, television, channels, programme guide, recordings
  Kulcsszavak: TV, televízió, csatornák, műsorújság, felvételek
+
+Package: butyokos-browser-launcher-dev
+Version: 0.1.0~dev7+windows46+appstream1
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Installed-Size: 697
+Depends: butyokos-controls (>= 0.1.0~dev13), python3, butyokos-window-placement-dev (>= 0.1.0~dev4+size1)
+Filename: pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows46+appstream1_all.deb
+Size: 478916
+MD5sum: dc0aa44e4f061939a179588db9ffb3ed
+SHA1: 8443e98e51e51d84e1a90d9a27822058bbc0912c
+SHA256: 25172be5b60ab7ac1fd9b04a416271f1419971b22b848f894d12ef060da4a04b
+Section: web
+Priority: optional
+Description: Butyok Browser launcher and native desktop identity
+ Preserves the existing signed Chromium runtime and user profile.
+
+Package: butyokos-calendar-dev
+Version: 0.1.0~dev78
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 644
+Depends: butyokos-controls (>= 0.1.0~dev13), butyokos-device-key, python3, python3-pyside6.qtwidgets, python3-pyside6.qtdbus, python3-pyside6.qtprintsupport, python3-pyside6.qtsvg, python3-dbus
+Filename: pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0~dev78_all.deb
+Size: 147144
+MD5sum: 8c8f1aa2931912577732a611cf65ee2c
+SHA1: e55f8bec12c978cbfe9b57dba767b3d36e6b11df
+SHA256: 350069d3f9b3d12638f4fc316a4a5c6627150ed21bb82884c2197e4d3f7f6789
+Section: office
+Priority: optional
+Description: Bütyök Naptár: események és emlékeztetők / Bütyök Calendar: events and reminders
+ HU: Naptár hónap, hét és nap nézettel, eseményekkel, emlékeztetőkkel és
+ kereséssel. Kulcsszavak: naptár;esemény;emlékeztető;időpont.
+ EN: Calendar with month, week and day views, events, reminders and search.
+ Keywords: calendar;event;reminder;appointment.
+ PySide6 alapú natív naptár: hónap/hét/nap/lista nézet, oldalsáv
+ mini-naptárral, kereséssel és szűrőkkel, eseményszerkesztés,
+ emlékeztetők, iCalendar tároló BütyökFS szinkronnal, CalDAV olvasás,
+ Éjkék felület sötét és világos témában, agent API jóváhagyási kapuval.
+ .
+ The BütyökOS calendar: month, week and day views, events,
+ reminders and search, synced with BütyökFS, in dark and
+ light themes.
+ .
+ Keywords: calendar, events, reminders, schedule, appointments, ICS
+ Kulcsszavak: naptár, események, emlékeztető, időpont, határidő, ICS
+
+Package: butyokos-commander
+Version: 0.1.0~dev105
+Architecture: amd64
+Maintainer: BütyökAI <dev@butyokai.hu>
+Installed-Size: 5390
+Depends: kio6, kwallet6, libarchive13t64 (>= 3.2.1), libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libkf6archive6 (>= 6.13.0), libkf6baloo6 (>= 6.0.0), libkf6colorscheme6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6configwidgets6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6filemetadata3 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6iconthemes6 (>= 6.0.0), libkf6jobwidgets6 (>= 6.0.0), libkf6kiocore6 (>= 6.0.0), libkf6kiofilewidgets6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.17.0), libkf6parts6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6texteditor-bin (>= 6.0.0), libkf6texteditor6 (>= 6.0.0), libkf6wallet6 (>= 6.0.0), libkf6widgetsaddons6 (>= 6.0.0), libkf6xmlgui6 (>= 6.0.0), libpoppler-qt6-3t64 (>= 0.24.5), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.9.1), libqt6multimedia6 (>= 6.6.1), libqt6network6 (>= 6.7.2), libqt6webenginecore6 (>= 6.6.0), libqt6webenginecore6-bin (>= 6.6.0), libqt6webenginewidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 11), kate, okular, konsole, kio-extras, udisks2
+Recommends: calligrawords, calligrasheets, calligrastage, gwenview, svgpart, markdownpart, kpart6-kompare, kuiviewer, kgraphviewer, libreoffice-writer, libreoffice-calc, libreoffice-impress
+Conflicts: butyokos-commander-dev, butyokos-commander-local-dev
+Replaces: butyokos-commander-dev, butyokos-commander-local-dev
+Filename: pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev105_amd64.deb
+Size: 1801668
+MD5sum: 91702ff67b6514d36ac6e47e340d5304
+SHA1: c6a97802a831f955768f71f0b16e8c1dfbee7535
+SHA256: 50de78b3ed7c6fa3297cfdb0142fa102a63b45ca5d41e6112566cc0d5b0f2166
+Section: kde
+Priority: optional
+Homepage: https://butyokai.hu
+Description: Bütyök Commander fájlkezelő / Bütyök Commander file manager
+ HU: Kétpaneles fájlkezelő: másolás, mozgatás, keresés és dokumentum-
+ előnézet egy ablakban. Kulcsszavak: fájl;mappa;másolás;keresés.
+ EN: Two-panel file manager: copy, move, search and document preview in one
+ window. Keywords: files;folders;copy;search.
+ A BütyökOS natív fájlkezelője: kétpaneles Commander és Explorer mód,
+ animált dokumentumpanel KParts partokkal (Kate, Okular, Calligra,
+ Konsole), BütyökFS és Google Drive források, lemezhasználat-nézet,
+ Baloo keresés.
+ .
+ The BütyökOS file manager with two panels: copy, move, rename
+ and delete files, look into documents and pictures in the
+ side panel, and see what fills the disk.
+ .
+ Keywords: file manager, files, folders, copy, move, rename, disk usage
+ Kulcsszavak: fájlkezelő, fájlok, mappák, másolás, áthelyezés, átnevezés, lemezhasználat
+
+Package: butyokos-help-dev
+Version: 0.1.0~dev6
+Architecture: amd64
+Maintainer: BütyökOS DEV <dev@butyokai.hu>
+Installed-Size: 2679
+Depends: libc6 (>= 2.34), libkf6colorscheme6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.10.2), libqt6gui6 (>= 6.9.1), libqt6printsupport6 (>= 6.1.2), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 5), kf6-breeze-icon-theme, qt6-image-formats-plugins
+Recommends: butyokos-chat-dev, butyokos-companion
+Filename: pool/main/b/butyokos-help-dev/butyokos-help-dev_0.1.0~dev6_amd64.deb
+Size: 1210296
+MD5sum: b9733ea689ac8d8954b283c676348c68
+SHA1: 62a6275cca67d38ba958e2c3b25477bf495a2c51
+SHA256: 9652a156032fd98edf79c09df5a57e2a62589832a7665c033d46af815dae6584
+Section: kde
+Priority: optional
+Homepage: https://butyokai.hu
+Description: Bütyök Súgó / Bütyök Help (DEV)
+ HU: Internet nélkül is működő, kereshető súgó a BütyökOS alkalmazásaihoz,
+ magyarul és angolul, az alkalmazások közvetlen megnyitásával.
+ Kulcsszavak: súgó;útmutató;kézikönyv;tudástár;Bütyök.
+ .
+ EN: Searchable offline help for the BütyökOS applications, in Hungarian and
+ English, with buttons that open the applications.
+ Keywords: help;guide;manual;documentation;Bütyök.
+
+Package: butyokos-maps-dev
+Version: 0.1.0~dev27+size1+readability6+accuracy5+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4+tema2+route1+sugo1
+Architecture: all
+Maintainer: ButyokOS
+Installed-Size: 351
+Depends: butyokos-controls (>= 0.1.0~dev13), xdg-utils
+Filename: pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev27+size1+readability6+accuracy5+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4+tema2+route1+sugo1_all.deb
+Size: 78908
+MD5sum: 7a1ae00db614b3bc6f31dc6a26c9a008
+SHA1: b29bc28e378bddaabdb23bb4c32303401fd64be6
+SHA256: d15b1fb94eea72d654b4fecfa9d76ffbcd5668c535d2b4339700e16c0da63014
+Section: net
+Priority: optional
+Description: Bütyök Maps desktop launcher for the DEV service
+ Opens the existing Bütyök Maps application in a dedicated Chromium app window.
+
+Package: butyokos-paint-dev
+Version: 0.1.0~dev13+appstream2+tema1+agent1+sugo1
+Architecture: all
+Maintainer: ButyokOS
+Installed-Size: 60
+Depends: xdg-utils, python3, butyokos-controls (>= 0.1.0~dev13)
+Filename: pool/main/b/butyokos-paint-dev/butyokos-paint-dev_0.1.0~dev13+appstream2+tema1+agent1+sugo1_all.deb
+Size: 18410
+MD5sum: 8cb15650245f1338a56af9e34c2029aa
+SHA1: a51ade820c3290875b3d1567c975f7fef4a5ffb5
+SHA256: 3e87e7ed53793d0ca844b0f6276d2bc455463ce538d347e3aab0bd65e9cef6ea
+Section: graphics
+Priority: optional
+Description: Bütyök Paint rajzoló indítója / Launcher for the Bütyök Paint drawing app
+ HU: A Bütyök Paint rajzolóprogramot indítja el saját ablakban. Kulcsszavak:
+ rajz;kép;festés;szerkesztés.
+ EN: Starts the Bütyök Paint drawing program in its own window. Keywords:
+ drawing;image;painting;editing.
+ Opens the Bütyök Paint web editor in a dedicated browser app window
+ when a supported Chromium browser is installed.
+ .
+ A Bütyök Paint rajzoló- és képszerkesztő felületét nyitja
+ meg saját ablakban, ha van támogatott Chromium böngésző.
+ .
+ Keywords: paint, drawing, pictures, image editor, layers
+ Kulcsszavak: rajz, festés, képek, képszerkesztő, rétegek
+
+Package: butyokos-remote-dev
+Version: 0.1.0~dev51
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 601
+Depends: butyokos-controls (>= 0.1.0~dev13), butyokos-device-key, python3, python3-pyqt6
+Filename: pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev51_all.deb
+Size: 129304
+MD5sum: 83b9ad50d0c3741353b1651f7ad5dce0
+SHA1: f6dc138b1fa99942dc549c4a6f9e6b9ef15f0605
+SHA256: c1a76ac9342e37e9ef93963e13dbd0931e8821d06b0e7ba0c6d1e57c077277a7
+Section: utils
+Priority: optional
+Description: Távoli segítség jóváhagyással / Remote help with approval
+ HU: Távoli munka ezen a gépen csak a felhasználó jóváhagyásával, naplózva.
+ Kulcsszavak: távoli;segítség;jóváhagyás;biztonság.
+ EN: Remote work on this machine only with the user approval, and logged.
+ Keywords: remote;help;approval;safety.
+ Device-side service for BütyökAI remote work: terminal channel and
+ structured app tools behind a local approval gate with saved rules
+ and a hash-chained audit log.
+ .
+ Ezen a gépen futó szolgáltatás a Bütyök távoli munkájához:
+ terminál és alkalmazásműveletek, mindig helyi jóváhagyással,
+ mentett szabályokkal és naplózva.
+ .
+ Keywords: remote, approval, help, terminal, audit log
+ Kulcsszavak: távoli, jóváhagyás, segítség, terminál, napló
+
+Package: butyokos-tv-dev
+Version: 0.1.0~dev12+appstream2+tema1+agent1+sugo1
+Architecture: all
+Maintainer: ButyokOS
+Installed-Size: 48
+Depends: xdg-utils, python3, butyokos-controls (>= 0.1.0~dev13)
+Filename: pool/main/b/butyokos-tv-dev/butyokos-tv-dev_0.1.0~dev12+appstream2+tema1+agent1+sugo1_all.deb
+Size: 15056
+MD5sum: 4e87ba519084a387770a78db684b40ff
+SHA1: a0ca6fdf2983696ec7d7ff9c9e730486c56fd5fb
+SHA256: 837939681ec9baab3821c74ef8763ca812e98ca98767eca64ed78b6c37de242f
+Section: video
+Priority: optional
+Description: Bütyök TV indítója / Launcher for Bütyök TV
+ HU: A Bütyök TV-t indítja el saját ablakban: élő csatornák és műsorújság.
+ Kulcsszavak: tévé;csatorna;műsor;élő.
+ EN: Starts Bütyök TV in its own window: live channels and programme guide.
+ Keywords: TV;channel;programme;live.
+ Opens the Bütyök TV player in a dedicated browser app window
+ when a supported Chromium browser is installed.
+ .
+ A Bütyök TV lejátszóját nyitja meg saját ablakban: élő
+ csatornák, műsorújság és felvételek, ha van támogatott
+ Chromium böngésző.
+ .
+ Keywords: TV, television, channels, programme guide, recordings
+ Kulcsszavak: TV, televízió, csatornák, műsorújság, felvételek
