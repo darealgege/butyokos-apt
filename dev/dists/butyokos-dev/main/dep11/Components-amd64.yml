@@ -42,17 +42,19 @@ Provides:
   binaries:
   - butyokos-admin
 Releases:
-- version: 0.1.0~dev16
+- version: 0.1.0~dev17
   unix-timestamp: 1798156800
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-admin/butyokos-admin_0.1.0~dev16_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-admin/butyokos-admin_0.1.0~dev17_all.deb"
     checksum:
-      sha256: 3fe4091440996dd5ede253bf67f4c6b4476f7efae2191be4455030446603803c
+      sha256: de223d610dc2f17c2395dea3cad3830109de2a56d73761bdef55a59f27ab191f
     size:
-      download: 65754
-      installed: 266240
+      download: 67206
+      installed: 274432
+- version: 0.1.0~dev16
+  unix-timestamp: 1798156800
 ---
 Type: desktop-application
 ID: hu.butyokai.Calendar
@@ -1637,18 +1639,20 @@ Developer:
 ContentRating:
   oars-1.1: {}
 Releases:
-- version: 27~dev3.54
+- version: 27~dev3.55
   unix-timestamp: 1798156800
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.54_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.55_amd64.deb"
     checksum:
-      sha256: 0ab821e06b3af6ccdb69dc594bae4030c2e24bdee3e4c32e182825be86a9e516
+      sha256: e23b464c9c49e764fdec8da532f662429a74c944cb7097ba7847618dec0fb75d
     size:
-      download: 3004588
+      download: 3030720
       installed: 6393856
+- version: 27~dev3.54
+  unix-timestamp: 1798156800
 - version: 27~dev3.53
   unix-timestamp: 1798156800
 - version: 27~dev3.52

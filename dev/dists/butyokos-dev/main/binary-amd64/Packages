@@ -8835,3 +8835,54 @@ Description: Post-it cetlik az asztalon / Sticky notes on the desktop
  .
  Keywords: sticky notes, post-it, desktop widget, reminders
  Kulcsszavak: cetli, post-it, asztali widget, emlékeztető
+
+Package: butyokos-companion
+Version: 27~dev3.55
+Architecture: amd64
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Installed-Size: 6244
+Depends: butyokos-controls (>= 0.1.0~dev2), butyokos-device-key, python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, python3-pyqt6.qtqml, qml6-module-qtmultimedia, python3-pyqt6.qtwebengine, ffmpeg, dbus-user-session, butyokos-kernel-channel (>= 0.1.0~dev4), butyokos-kernel-channel-dev-policy (>= 0.1.0~dev2), butyokos-dev-kernel-source (= 0.1.0~dev1), butyokos-unattended-ubuntu-security (= 0.1.0~dev1), butyokos-plasma-dark-theme (>= 0.1.0~dev1+pager1+size1+splash1+d01qa1), butyokos-icon-themes (>= 1.0~dev49), butyokos-plymouth-payload-dev (= 0.1.0~dev1), butyokos-ksplash-payload-dev (= 0.1.0~dev1), butyokos-plasma-splash-defaults (= 0.1.0~dev2), plasma-session-wayland (>= 4:6.6.7-0ubuntu0.1+butyokos3~tray1), kdialog, libglib2.0-bin, python3-cryptography, python3-pyfuse3, python3-trio, fuse3, findutils, butyokos-plasma-desktopthemes (>= 0.1.0~dev1), libjs-katex
+Recommends: butyokos-bfs-write-client (>= 0.1.0~dev7), butyokos-cleaner (>= 0.1.0~dev3), kde-spectacle
+Filename: pool/main/b/butyokos-companion/butyokos-companion_27~dev3.55_amd64.deb
+Size: 3030720
+MD5sum: aa79bb8e9b0c6ccdfe186fb316c83b6e
+SHA1: d5a69c1f1243ef8af78f0f522c37640d67725b42
+SHA256: e23b464c9c49e764fdec8da532f662429a74c944cb7097ba7847618dec0fb75d
+Section: utils
+Priority: optional
+Description: BütyökOS Companion — pairing and account / párosítás és fiók
+ The graphical Companion provides device pairing, account settings and
+ workspace access for BütyökOS.
+ .
+ A Bütyök Companion: ezzel párosítod a gépet a BütyökAI
+ fiókoddal, itt vannak a fiókbeállítások és a munkaterület
+ elérése.
+ .
+ Keywords: pairing, account, workspace, device, settings, cleanup
+ Kulcsszavak: párosítás, fiók, munkaterület, eszköz, beállítások, takarítás
+
+Package: butyokos-admin
+Version: 0.1.0~dev17
+Architecture: all
+Maintainer: ButyokOS
+Installed-Size: 268
+Depends: butyokos-companion (>= 27~dev3.31), butyokos-controls (>= 0.1.0~dev2), python3 (>= 3.10), python3-pyqt6, python3-pyqt6.qtsvg
+Recommends: python3-pyqt6.qtwebengine
+Filename: pool/main/b/butyokos-admin/butyokos-admin_0.1.0~dev17_all.deb
+Size: 67206
+MD5sum: 0ac472a67f0ff06148de76cc60c24f5c
+SHA1: 8384701da647b9ec3311c956b70cc228ec4cb5c7
+SHA256: de223d610dc2f17c2395dea3cad3830109de2a56d73761bdef55a59f27ab191f
+Section: admin
+Priority: optional
+Description: BütyökAI administration in its own window / BütyökAI felügyelet külön ablakban
+ The BütyökAI admin pages as a desktop app, using this computer's existing
+ Companion pairing. The server decides on every request who may see or
+ change anything; the menu entry appears only for accounts it lets in.
+ .
+ A BütyökAI admin oldalai asztali alkalmazásként, a gép meglévő
+ Companion-párosításával. Minden kérésnél a szerver dönti el, ki mit
+ láthat vagy módosíthat; a menüpont csak a beengedett fiókoknál jelenik meg.
+ .
+ Keywords: admin, administration, services, users, control centre
+ Kulcsszavak: admin, felügyelet, szolgáltatások, felhasználók, irányítóközpont
