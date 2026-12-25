@@ -10842,3 +10842,238 @@ Description: Távoli segítség jóváhagyással / Remote help with approval
  .
  Keywords: remote, approval, help, terminal, audit log
  Kulcsszavak: távoli, jóváhagyás, segítség, terminál, napló
+
+Package: butyokos-icon-sync
+Version: 0.1.0~dev10
+Architecture: all
+Maintainer: BütyökOS DEV <dev@butyokai.hu>
+Installed-Size: 268
+Depends: python3 (>= 3.10), libgtk-3-bin | gtk-update-icon-cache
+Filename: pool/main/b/butyokos-icon-sync/butyokos-icon-sync_0.1.0~dev10_all.deb
+Size: 57710
+MD5sum: a8418401567f3f8aa06092e377867176
+SHA1: bee1f679aacb8b575d66d65f7ad7243f220b3eba
+SHA256: d3b1781eceb0ea4a3136a41e8d58f1844022a155451ea6e914fa1d856ebb209a
+Section: kde
+Priority: optional
+Description: Ikonok egységesítése sötét és világos témához / Matching icons for dark and light themes
+ HU: Minden alkalmazásikonból sötét és világos változatot készít, hogy
+ egységes legyen a felület. Kulcsszavak: ikon;sötét;világos;téma.
+ EN: Makes dark and light versions of every app icon so the desktop looks
+ unified. Keywords: icon;dark;light;theme.
+ Generates dark and light Éjkék variants for placed application
+ icons, recolours them into the active global-theme variant tree
+ (tray tiles included) when a BütyökOS variant is selected,
+ deframes factory tiled copies (tiles are tray-only),
+ normalizes taskbar glyphs to the 88% optical band, and migrates
+ proven-legacy per-user icon-sync units (service, timer, path)
+ to the packaged units. The postinst triggers the migration in
+ active user sessions so updates converge without a relogin.
+ .
+ Elkészíti minden elhelyezett alkalmazásikon sötét és világos
+ Éjkék változatát, a tálcára csempézve, a többi felületen a
+ saját formájában, hogy az ikonok mindenhol egységesek legyenek.
+ .
+ Keywords: icons, icon theme, dark, light, tray, uniform
+ Kulcsszavak: ikonok, ikontéma, sötét, világos, tálca, egységes
+
+Package: butyokos-icon-themes
+Version: 1.0~dev54
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Installed-Size: 19990
+Recommends: breeze-icon-theme
+Conflicts: butyokos-discover-icons (<< 1.0~dev2)
+Replaces: butyokos-discover-icons (<< 1.0~dev2), butyokos-cli (<< 0.1.0~dev26.27+model8+osc7501), butyokos-icon-themes-appmarks-review (<< 1.0~dev5), butyokos-plasma-menu-icons, butyokos-commander-dev (<< 0.1.0~dev47), butyokos-maps-dev (<< 0.1.0~dev6)
+Provides: butyokos-icon-themes-appmarks-review (= 1.0~dev5), butyokos-plasma-menu-icons (= 0.1.0~dev3)
+Filename: pool/main/b/butyokos-icon-themes/butyokos-icon-themes_1.0~dev54_all.deb
+Size: 1414310
+MD5sum: 30f5fccebaac13334f3d26eb50fa878f
+SHA1: 4fa2bca130066cca9e792626a47da7495f0f3be5
+SHA256: a70d56c079a157e5dbe10fdb1f341793ce4c39ec5333677a45e8282f66ead57c
+Section: x11
+Priority: optional
+Description: ButyokOS desktop, application menu and status icons
+ Versioned light and dark theme artwork with Breeze fallback.
+ Installs to the system icon directories only; per-user theme copies
+ are refreshed by the session icon-sync mechanism, not by this package.
+ dev16 (2026-12-17 uniformity audit round 2): light variants for
+ hu.butyokai.bush / hu.butyokai.Paint / hu.butyokai.Notes (Light was
+ the dark drawing), proper hu.butyokai.Calendar light variant plus
+ fixed sizes in both themes, firefox light variant, new jockey
+ (Additional Drivers) and preferences-desktop-emoticons pairs,
+ hu.butyokai.Kanban / org.kubuntu.manage-software /
+ butyokos-software-center theme names (desktop entries pointed at
+ absolute icon paths), tiled butyokos-kickoff / start-here /
+ start-here-kde pair for the Kickoff button. Every new pair measures
+ >= 3:1 contrast.
+ dev15: light variants for Commander/CommanderCpp/Maps/TV (were dark
+ drawings in the Light theme), hu.butyokai.Chat and
+ hu.butyokai.companion theme names (desktop Icon= names previously
+ unresolved in the themes), butyokfs-mancs in both themes (was
+ hicolor-only), and the hu.butyokai.Commander / hu.butyokai.Maps /
+ kubuntu-manage-software files missing from the dev14 package.
+ dev18 (2026-12-17 packaging normalization): directory modes fixed
+ to 755 (dev15-dev17 shipped 750, masked by dpkg keeping existing
+ directory modes); Replaces added for the file overlaps that forced
+ --force-overwrite on install: butyokos-cli bush icons (cli drops
+ them in dev26.27), butyokos-icon-themes-appmarks-review app marks
+ (absorbed in dev15), butyokos-plasma-menu-icons preferences set
+ (normalized here, incl. the frameless preferences-system pair).
+ Icon content is identical to dev17.
+ dev19 (2026-12-17 System Settings icon fix): preferences-system
+ and systemsettings now share one frameless six-tooth gear glyph in
+ both themes and every fixed size plus scalable. The previous
+ systemsettings drawing was a disc with eight detached rays and
+ read as a sun at taskbar sizes; the previous preferences-system
+ sliders diverged from it. Packaging normalization from dev18 is
+ unchanged.
+ dev20 (2026-12-17 Kickoff profile picture): butyokos-kickoff
+ is now the Butyok profile picture itself (512x512 source,
+ fixed sizes 16-64 plus scalable, identical in both themes),
+ replacing the dev16 tiled-cat drawing under that name. Kickoff
+ 6.6.7 does not render an absolute-path icon= value after a shell
+ reload, so profiles must use the theme name; the shipped
+ butyokos-kickoff-migrate user service rewrites missing or
+ absolute-path Kickoff icon settings to butyokos-kickoff at login
+ and never overwrites a manual theme-name choice. The theme
+ index gains the 64x64/apps directory the new fixed size needs.
+ dev21 (2026-12-17 taskbar optical-size normalization):
+ deframed glyphs kept their plate-inner size and read visibly
+ smaller than integral-form neighbours on the taskbar (Discord
+ 65%, Browser 63%, ChatGPT 65%, Kanban 66% of canvas vs bush 97%
+ and Commander 86%). Eighteen glyphs (Discord family, Browser
+ family, ChatGPT, Kanban, jockey, emoticons, mancs, kdeconnect,
+ multimedia-player, system monitor, ark, spectacle, Dolphin) are
+ scaled to the 88% taskbar band by viewBox rewrite in both
+ themes and every fixed size; glyph shapes are unchanged. The
+ light Dolphin folder becomes the Commander-family mid-teal
+ #2e7f96 (4.21:1 on the light panel) instead of the dark
+ #146277. Kickoff is untouched.
+ dev27 (2026-12-18 Commander dev46 Replaces extension):
+ Replaces butyokos-commander-dev bound extended from
+ (<< 0.1.0~dev45) to (<< 0.1.0~dev47): commander-dev dev46
+ (PR #164) still ships the two hu.butyokai.Commander scalable
+ icons that icon-themes owns. The Dark file is byte-identical;
+ the dev46 Light-path file carries the dark drawing, so the
+ icon-themes light variant is canonical and wins on install.
+ Icon content is byte-identical to dev26; only the control
+ Replaces bound and this note change. Installing commander-dev
+ dev46 after icon-themes still conflicts (dev46 declares no
+ Replaces) — the Commander package should drop the two icon
+ files; icon-themes is the canonical icon source.
+ dev28 (2026-12-18 dark camera-off contrast refinement):
+ the dark camera-off state slash renders below the 3:1
+ non-text floor at tray size (2.68:1 against its tile in the
+ section-18 VM trial; the tile outline at 9.72:1 carries the
+ shape). The slash lightens one step (#ff9f9b -> #ffb0ab,
+ vector 7.21:1 against the #173746 tile) and widens
+ 1.8 -> 2.2 so the rendered core survives antialiasing over
+ its tile-coloured halo (band median 4.85:1 at 20 px,
+ 5.59:1 at 22 px). Halo, tile outline, camera glyph, all
+ other states and the light theme are byte-identical to
+ dev27. Carries the dev27 Replaces bound.
+ dev30 (2026-12-19 missing launcher app icons): the
+ desktop launcher audit found 26 application icon names with no
+ ButyokOS-Dark/Light file, falling back to the Breeze stock
+ inheritance (Calligra Words/Sheets/Stage/Karbon were the
+ user-visible case). dev30 adds them as Éjkék SVGs in the house
+ app-icon style (integral glyph form, no tile; dark rim #88E7EC,
+ light rim #102833, panel-side strokes theme-split after the
+ light-montage measurement): the Calligra quartet, theme
+ variants of hu.butyokai.Player/Reader, Gwenview, Haruna, mpv,
+ htop, character map, help, KMahjongg, KMenuEdit, KMines,
+ KPatience, KSudoku, log viewer, partition manager, start-here,
+ Skanpage, web link, browser symbolic, Synaptic, USB creator
+ and gVim. Generated by branding/extend-dev30-icons.py with
+ palette contrast guards; guard test
+ branding/test_launcher_icons.py resolves every launcher
+ application's Icon= against both themes. Payload otherwise
+ identical to dev29.
+ dev31 (2026-12-19 distributor logo): the synthesized
+ DEP-11 operating-system component (hu.butyokai.butyokos,
+ epic 65) references the stock icon distributor-logo-butyokos,
+ which existed in neither theme. dev31 adds it as an Éjkék
+ places icon in both themes (companion cat head outline in the
+ house app-icon palette, generated by
+ branding/extend-dev31-icons.py with palette contrast guards).
+ Guard test branding/test_launcher_icons.py also resolves the
+ distributor logo against both themes. Payload otherwise
+ identical to dev30.
+ dev32 (2026-12-19 light camera-off contrast refinement):
+ epic 19 follow-up measurement on the dev31 payload closed the
+ dark section-18 residual (the dev28 slash renders 4.85:1 at
+ 20 px, 5.59:1 at 22 px; the dev27 slash reproduces 2.98:1 as
+ negative control) and found the mirror defect in the light
+ theme: the light camera-off slash renders 2.63:1 at 20 px
+ against its #e0f3f5 tile, below the 3:1 non-text floor. The
+ slash darkens one step (#a6312b -> #96281f, vector 6.99:1
+ against the tile) and widens 1.8 -> 2.2 so the rendered core
+ survives antialiasing over its tile-coloured halo (band
+ median 4.38:1 at 20 px, 5.25:1 at 22 px). Halo, tile
+ outline, camera glyph, all other states and the dark theme
+ are byte-identical to dev31. Carries the dev31 distributor
+ logo and the dev27 Replaces bound.
+ dev38 (Commander icons): document-replace and folder-calculate in both themes.
+ dev40 (2026-12-20 Kickoff context-menu icons): the
+ Kickoff application context menu requests bookmark-new,
+ bookmark-remove, favorite, list-add, pin, kmenuedit and the
+ appstream handler icon plasmadiscover (Plasma 6.6.7 kicker
+ actionlist + kickoff tools.js). pin, bookmark-remove and
+ favorite existed in neither theme, so the Breeze inheritance
+ supplied stock drawings (user report 2026-12-20: no proper
+ BütyökOS icon for "Rögzítés a panelen"); kmenuedit and
+ plasmadiscover shipped only at scalable size. dev40 adds the
+ three missing names as Éjkék tile SVGs in both themes (the pin
+ glyph reuses the shipped window-pin pushpin) and completes the
+ fixed apps sizes for kmenuedit and plasmadiscover with their
+ scalable drawings, plain and -symbolic at every size. Generated
+ by branding/extend-dev40-kickoff-menu-icons.py; guard test
+ branding/test_kickoff_menu_icons.py fails on the dev39 payload
+ (missing menu names) and passes on dev40. Payload otherwise
+ identical to dev39.
+ dev49 (2026-12-23 retired add-on packages, #796): provides
+ butyokos-icon-themes-appmarks-review and butyokos-plasma-menu-icons,
+ which are no longer published separately, and carries their origin and
+ licence notes. Icon content is byte-identical to dev48.
+ dev50 (2026-12-24 media tray states): the tray's media player shows
+ the theme's own playing, paused and stopped icons instead of the
+ stock white ones; album cover, repeat-one and the shake pointer page
+ of System Settings added.
+ dev51 (2026-12-24 Plasma applet icons, #1159/6): Folder View
+ (org.kde.plasma.folder), Pager (org.kde.plasma.pager) and Plasma's
+ stock launcher name (start-here-kde) get Éjkék drawings in both
+ themes at every size, plain and -symbolic, instead of the stock
+ Breeze glyphs. The Start button picture (butyokos-kickoff) is
+ untouched. Generated by branding/extend-dev51-applet-icons.py;
+ guard branding/test_extend_dev51_applet_icons.py. Missing
+ System Settings, desktop effect, on-screen display and own-app menu
+ names are drawn too (#1143); a name the theme already ships keeps
+ its drawing.
+ dev52 (2026-12-24 variant applet icons, #1173/10-11): the
+ dev51 applet names (org.kde.plasma.folder, org.kde.plasma.pager,
+ start-here-kde, plain and -symbolic) are recoloured into all 14
+ palette variants, not only inherited from the base themes; guard
+ branding/test_variant_dev51_icons.py. New icon generators must skip
+ a name the theme already ships in any folder and write only into
+ index.theme-declared folders (branding/icon_generator_rules.py,
+ guard branding/test_extend_generators_guard.py).
+ dev53 (2026-12-25 Help card icons, owner screenshot):
+ the Bütyök Help home page showed empty black squares for Browser,
+ Takarító (Cleaner), Remote, Keresés (Search) and Rendszer (System).
+ Cleaner (hu.butyokai.cleaner) and Search (hu.butyokai.KRunner) get
+ their own Éjkék drawings, Remote (hu.butyokai.Remote) gets the full
+ dark/light family at every size instead of one dark scalable file,
+ and the Post-it sticky (butyok-postit) is redrawn in the Éjkék
+ family (teal paper, cat ears, amber pin) instead of the yellow
+ note. Generated by branding/extend-sugo-app-icons.py; the 14
+ palette variants come from generate_variant_icons.py
+ (theme-variants dev16). Guard: branding/test_sugo_app_icons.py.
+ dev54 (2026-12-25 #1143, #1578 C/44: main dev53 után generator wiring, #1407 C1): the
+ Plasma/System Settings and own-app menu icon generators
+ (branding/extend-plasma-systemsettings-icons.py,
+ branding/extend-menu-icons-1143.py) now run inside this build on
+ the staged tree, so a forgotten manual run can no longer leave
+ stock white fallback icons; a name the theme already ships keeps
+ its drawing. Guard branding/test_1407_c1_icon_build_wiring.py;
+ evidence docs/jegy-zaras-1407-c1.hu.md.
