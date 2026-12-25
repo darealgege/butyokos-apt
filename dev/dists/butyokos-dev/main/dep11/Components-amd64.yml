@@ -263,6 +263,91 @@ Releases:
       download: 2884
 ---
 Type: desktop-application
+ID: hu.butyokai.Clips
+Package: butyokos-clips
+ProjectLicense: GPL-3.0-only
+Name:
+  C: Bütyök Clips
+  en: Bütyök Clips
+  hu: Bütyök Clips
+Summary:
+  C: "Video editor of BütyökOS, built on Kdenlive"
+  en: "Video editor of BütyökOS, built on Kdenlive"
+  hu: "A BütyökOS videoszerkesztője, Kdenlive-alapon"
+Description:
+  C: >-
+    <p>Bütyök Clips is the video editor of BütyökOS. It is built on
+    Kdenlive, the open source video editor by KDE, and opens and saves
+    .kdenlive project files unchanged, so projects move freely between
+    Bütyök Clips and Kdenlive.</p>
+    <p>Cutting, subtitling and exporting run locally. Automatic
+    subtitles use a local Whisper model: its download size is shown
+    first, the download starts only after your approval, shows
+    progress and can be cancelled.</p>
+  hu: >-
+    <p>A Bütyök Clips a BütyökOS videoszerkesztője. A
+    KDE nyílt forráskódú videoszerkesztőjére, a Kdenlive-ra épül, és a
+    .kdenlive projektfájlokat változatlan formátumban nyitja és menti,
+    így a projektek szabadon átjárnak a Bütyök Clips és a Kdenlive
+    között.</p>
+    <p>A vágás, a feliratozás és az exportálás helyben
+    fut. Az automatikus feliratozás helyi Whisper-modellt használ: a
+    letöltési méretet előbb megmutatja, a letöltés csak a
+    jóváhagyásod után indul, haladást jelez és megszakítható.</p>
+Categories:
+- AudioVideo
+- AudioVideoEditing
+Keywords:
+  C:
+  - video editor
+  - cutting
+  - subtitles
+  - export
+  hu:
+  - videoszerkesztő
+  - vágás
+  - felirat
+  - exportálás
+Launchable:
+  desktop-id:
+  - hu.butyokai.Clips.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.Clips.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.Clips.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.Clips.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+  vcs-browser: "https://github.com/darealgege/butyokos/tree/main/packaging/clips"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - butyokos-clips
+Releases:
+- version: 25.12.3~butyok1
+  unix-timestamp: 1798156800
+  artifacts:
+  - type: binary
+    platform: x86_64-linux-gnu
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-clips/butyokos-clips_25.12.3~butyok1_amd64.deb"
+    checksum:
+      sha256: dc426a65571b1b3b634f4095357b3b9a9b6bbd8c727410f3cd7d69bfbb77868b
+    size:
+      download: 17861012
+      installed: 92171264
+---
+Type: desktop-application
 ID: hu.butyokai.Commander
 Package: butyokos-commander-dev
 ProjectLicense: LicenseRef-Proprietary
@@ -647,18 +732,20 @@ Provides:
   binaries:
   - butyokos-help
 Releases:
-- version: 0.1.0~dev1
+- version: 0.1.0~dev2
   unix-timestamp: 1798156800
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-help-dev/butyokos-help-dev_0.1.0~dev1_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-help-dev/butyokos-help-dev_0.1.0~dev2_amd64.deb"
     checksum:
-      sha256: 016563ccb05166c895c8755e8021f2e3827c78c192f0ee1c9cdf1c061ef15412
+      sha256: 48bbb07606e434a67165aa98e1f030673b7b2918569f3d04080b6333b5a8038c
     size:
-      download: 839014
+      download: 840178
       installed: 1419264
+- version: 0.1.0~dev1
+  unix-timestamp: 1798156800
 ---
 Type: desktop-application
 ID: hu.butyokai.Kreta
