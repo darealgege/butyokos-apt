@@ -594,6 +594,73 @@ Releases:
       installed: 17698816
 ---
 Type: desktop-application
+ID: hu.butyokai.Help
+Package: butyokos-help-dev
+ProjectLicense: GPL-3.0-or-later
+Name:
+  C: Bütyök Help
+  en: Bütyök Help
+  hu: Bütyök Súgó
+Summary:
+  C: Offline help for the BütyökOS applications
+  hu: Internet nélküli súgó a BütyökOS alkalmazásaihoz
+Description:
+  C: >-
+    <p>Bütyök Help collects the guides of the BütyökOS applications in one window: searchable without internet, with a table of contents, history, printing, and buttons that open the application you are reading about. A question for Bütyök can be copied to the clipboard and taken to Bütyök Chat. Development preview.</p>
+  hu: >-
+    <p>A Bütyök Súgó egy ablakba gyűjti a BütyökOS alkalmazásainak leírásait: internet nélkül is kereshető, tartalomjegyzékkel, előzményekkel, nyomtatással, és gombokkal, amelyek megnyitják az éppen olvasott alkalmazást. A Bütyöknek szánt kérdés a vágólapra kerül, és a Bütyök Chatbe illeszthető. Fejlesztői előzetes.</p>
+Categories:
+- Qt
+- KDE
+- Documentation
+Keywords:
+  C:
+  - help
+  - manual
+  - documentation
+  hu:
+  - súgó
+  - kézikönyv
+  - tudástár
+Launchable:
+  desktop-id:
+  - hu.butyokai.Help.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.Help.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.Help.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.Help.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - butyokos-help
+Releases:
+- version: 0.1.0~dev1
+  unix-timestamp: 1798156800
+  artifacts:
+  - type: binary
+    platform: x86_64-linux-gnu
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-help-dev/butyokos-help-dev_0.1.0~dev1_amd64.deb"
+    checksum:
+      sha256: 016563ccb05166c895c8755e8021f2e3827c78c192f0ee1c9cdf1c061ef15412
+    size:
+      download: 839014
+      installed: 1419264
+---
+Type: desktop-application
 ID: hu.butyokai.Kreta
 Package: butyokos-kreta-dev
 ProjectLicense: GPL-3.0-or-later
