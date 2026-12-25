@@ -772,8 +772,6 @@ Description:
   hu: >-
     <p>A Bütyök Súgó egy ablakba gyűjti a BütyökOS alkalmazásainak leírásait: internet nélkül is kereshető, tartalomjegyzékkel, előzményekkel, nyomtatással, és gombokkal, amelyek megnyitják az éppen olvasott alkalmazást. A Bütyöknek szánt kérdés a vágólapra kerül, és a Bütyök Chatbe illeszthető. Fejlesztői előzetes.</p>
 Categories:
-- Qt
-- KDE
 - Utility
 - Documentation
 Keywords:
@@ -810,18 +808,20 @@ Provides:
   binaries:
   - butyokos-help
 Releases:
-- version: 0.1.0~dev6
+- version: 0.1.0~dev7
   unix-timestamp: 1798156800
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-help-dev/butyokos-help-dev_0.1.0~dev6_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-help-dev/butyokos-help-dev_0.1.0~dev7_amd64.deb"
     checksum:
-      sha256: 9652a156032fd98edf79c09df5a57e2a62589832a7665c033d46af815dae6584
+      sha256: b203c3bcadad901fa1dd06058821d9503b759d7191e7044384db9d23f6820ae4
     size:
-      download: 1210296
-      installed: 2743296
+      download: 1213848
+      installed: 2754560
+- version: 0.1.0~dev6
+  unix-timestamp: 1798156800
 - version: 0.1.0~dev5
   unix-timestamp: 1798156800
 - version: 0.1.0~dev4
@@ -1047,13 +1047,15 @@ Categories:
 - TextEditor
 Keywords:
   C:
-  - Notes
-  - Notebook
-  - Post-it
+  - notes
+  - notebook
+  - sticky notes
+  - diary
   hu:
-  - Jegyzetek
-  - Füzet
-  - Post-it
+  - jegyzetek
+  - füzet
+  - cetli
+  - napló
 Launchable:
   desktop-id:
   - hu.butyokai.Notes.desktop
@@ -1081,26 +1083,58 @@ Provides:
 Screenshots:
 - default: true
   caption:
-    C: Catalog image with invented data
-    hu: Katalóguskép kitalált adatokkal
+    C: "Bütyök Notes – dark theme, Hungarian interface, invented data"
+    hu: "Bütyök Jegyzetek – sötét téma, magyar felület, kitalált adatokkal"
   thumbnails: []
   source-image:
     url: "https://darealgege.github.io/butyokos-apt/screenshots/notes.png"
     width: 1280
     height: 720
     lang: C
+- default: false
+  caption:
+    C: "Bütyök Notes – light theme, Hungarian interface, invented data"
+    hu: "Bütyök Jegyzetek – világos téma, magyar felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/notes-hu-light.png"
+    width: 1280
+    height: 720
+    lang: C
+- default: false
+  caption:
+    C: "Bütyök Notes – dark theme, English interface, invented data"
+    hu: "Bütyök Jegyzetek – sötét téma, angol felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/notes-en-dark.png"
+    width: 1280
+    height: 720
+    lang: C
+- default: false
+  caption:
+    C: "Bütyök Notes – light theme, English interface, invented data"
+    hu: "Bütyök Jegyzetek – világos téma, angol felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/notes-en-light.png"
+    width: 1280
+    height: 720
+    lang: C
 Releases:
-- version: 0.1.0~dev105+tray2+book1+sugo1+appstream1+megbizh1
+- version: 0.1.0~dev106+tray2+book1+sugo1+appstream1+megbizh1
   unix-timestamp: 1798156800
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev105+tray2+book1+sugo1+appstream1+megbizh1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev106+tray2+book1+sugo1+appstream1+megbizh1_all.deb"
     checksum:
-      sha256: 0c03989fc4579b3bdb74f9abf20699f98c78ce470f36766a56589df528595b60
+      sha256: a9a3a2ad9fc8bdfe36c364a4f3fccbd4a75bc889bd72761f7d6993c832d42dca
     size:
-      download: 217546
-      installed: 1030144
+      download: 217812
+      installed: 1032192
+- version: 0.1.0~dev105+tray2+book1+sugo1+appstream1+megbizh1
+  unix-timestamp: 1798156800
 - version: 0.1.0~dev104+tray2+book1+sugo1+appstream1+megbizh1
   unix-timestamp: 1798156800
 - version: 0.1.0~dev103+tray2+book1+sugo1+appstream1+megbizh1
@@ -1307,26 +1341,58 @@ Provides:
 Screenshots:
 - default: true
   caption:
-    C: Catalog image with invented data
-    hu: Katalóguskép kitalált adatokkal
+    C: "Bütyök Player – dark theme, Hungarian interface, invented data"
+    hu: "Bütyök Lejátszó – sötét téma, magyar felület, kitalált adatokkal"
   thumbnails: []
   source-image:
     url: "https://darealgege.github.io/butyokos-apt/screenshots/player.png"
     width: 1600
     height: 900
     lang: C
+- default: false
+  caption:
+    C: "Bütyök Player – light theme, Hungarian interface, invented data"
+    hu: "Bütyök Lejátszó – világos téma, magyar felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/player-hu-light.png"
+    width: 1600
+    height: 900
+    lang: C
+- default: false
+  caption:
+    C: "Bütyök Player – dark theme, English interface, invented data"
+    hu: "Bütyök Lejátszó – sötét téma, angol felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/player-en-dark.png"
+    width: 1600
+    height: 900
+    lang: C
+- default: false
+  caption:
+    C: "Bütyök Player – light theme, English interface, invented data"
+    hu: "Bütyök Lejátszó – világos téma, angol felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/player-en-light.png"
+    width: 1600
+    height: 900
+    lang: C
 Releases:
-- version: 0.1.0~dev63
+- version: 0.1.0~dev64
   unix-timestamp: 1798156800
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev63_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev64_all.deb"
     checksum:
-      sha256: 51cfb519eeff6fc45d00edea20567d2775e1ab13db59668b98a255b7f379edcc
+      sha256: 0d63ab59cb3dbf02ca25a7e3367df0d5adbd65b46734cd2174415c2ac8b6534a
     size:
-      download: 260688
-      installed: 678912
+      download: 261020
+      installed: 680960
+- version: 0.1.0~dev63
+  unix-timestamp: 1798156800
 - version: 0.1.0~dev62
   unix-timestamp: 1798156800
 - version: 0.1.0~dev61
@@ -1401,8 +1467,8 @@ Name:
   en: Bütyök Reader
   hu: Bütyök Olvasó
 Summary:
-  C: Native document reader with an Okular part
-  hu: Natív olvasó kliens Okular résszel
+  C: Read PDFs and documents with bookmarks and search
+  hu: "PDF és dokumentum olvasása könyvjelzővel, kereséssel"
 Description:
   C: >-
     <p>Read PDFs and documents in a BütyökOS interface: paging, search, bookmarks, Éjkék theme in dark and light, and an agent surface for Bütyök.</p>
@@ -1446,18 +1512,20 @@ Provides:
   binaries:
   - butyok-reader
 Releases:
-- version: 0.1.0~dev55
+- version: 0.1.0~dev56
   unix-timestamp: 1798156800
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev55_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev56_amd64.deb"
     checksum:
-      sha256: bce057b4f55b8c87216c24a61299becbfe3f7d7364d26e18be42f2def987b9fa
+      sha256: bf523794641ca18283bee3e8a4516bda855a43e96afb7a1181337e6935fde49f
     size:
-      download: 373232
-      installed: 1242112
+      download: 373368
+      installed: 1243136
+- version: 0.1.0~dev55
+  unix-timestamp: 1798156800
 - version: 0.1.0~dev54
   unix-timestamp: 1798156800
 - version: 0.1.0~dev52
@@ -2200,6 +2268,7 @@ Keywords:
   hu:
   - cetli
   - emlékeztető
+  - jegyzet
 Icon:
   cached:
   - name: hu.butyokai.postit.png
@@ -2221,26 +2290,58 @@ ContentRating:
 Screenshots:
 - default: true
   caption:
-    C: Catalog image with invented data
-    hu: Katalóguskép kitalált adatokkal
+    C: "Bütyök Post-it – dark theme, Hungarian interface, invented data"
+    hu: "Bütyök Post-it – sötét téma, magyar felület, kitalált adatokkal"
   thumbnails: []
   source-image:
     url: "https://darealgege.github.io/butyokos-apt/screenshots/postit.png"
     width: 1280
     height: 720
     lang: C
+- default: false
+  caption:
+    C: "Bütyök Post-it – light theme, Hungarian interface, invented data"
+    hu: "Bütyök Post-it – világos téma, magyar felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/postit-hu-light.png"
+    width: 1280
+    height: 720
+    lang: C
+- default: false
+  caption:
+    C: "Bütyök Post-it – dark theme, English interface, invented data"
+    hu: "Bütyök Post-it – sötét téma, angol felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/postit-en-dark.png"
+    width: 1280
+    height: 720
+    lang: C
+- default: false
+  caption:
+    C: "Bütyök Post-it – light theme, English interface, invented data"
+    hu: "Bütyök Post-it – világos téma, angol felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/postit-en-light.png"
+    width: 1280
+    height: 720
+    lang: C
 Releases:
-- version: 0.1.0~dev56
+- version: 0.1.0~dev57
   unix-timestamp: 1798156800
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-postit-widget/butyokos-postit-widget_0.1.0~dev56_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-postit-widget/butyokos-postit-widget_0.1.0~dev57_all.deb"
     checksum:
-      sha256: be2bb04efd4b6c3c2b9c0fe485785708bf22ca012999d82b5053327522ec72ef
+      sha256: dd9502f82e7c672d6814dc0d939a8372ca189845ea1947867020b63c0e501efc
     size:
-      download: 78912
-      installed: 339968
+      download: 79138
+      installed: 342016
+- version: 0.1.0~dev56
+  unix-timestamp: 1798156800
 - version: 0.1.0~dev55
   unix-timestamp: 1798156800
 - version: 0.1.0~dev53
@@ -2280,9 +2381,13 @@ Keywords:
   C:
   - remote
   - approval
+  - pairing
+  - audit
   hu:
   - távoli
   - jóváhagyás
+  - párosítás
+  - auditnapló
 Launchable:
   desktop-id:
   - hu.butyokai.remote.desktop
@@ -2307,26 +2412,58 @@ ContentRating:
 Screenshots:
 - default: true
   caption:
-    C: Catalog image with invented data
-    hu: Katalóguskép kitalált adatokkal
+    C: "Bütyök Remote – dark theme, Hungarian interface, invented data"
+    hu: "Bütyök Remote – sötét téma, magyar felület, kitalált adatokkal"
   thumbnails: []
   source-image:
     url: "https://darealgege.github.io/butyokos-apt/screenshots/remote.png"
     width: 1600
     height: 900
     lang: C
+- default: false
+  caption:
+    C: "Bütyök Remote – light theme, Hungarian interface, invented data"
+    hu: "Bütyök Remote – világos téma, magyar felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/remote-hu-light.png"
+    width: 1600
+    height: 900
+    lang: C
+- default: false
+  caption:
+    C: "Bütyök Remote – dark theme, English interface, invented data"
+    hu: "Bütyök Remote – sötét téma, angol felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/remote-en-dark.png"
+    width: 1600
+    height: 900
+    lang: C
+- default: false
+  caption:
+    C: "Bütyök Remote – light theme, English interface, invented data"
+    hu: "Bütyök Remote – világos téma, angol felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/remote-en-light.png"
+    width: 1600
+    height: 900
+    lang: C
 Releases:
-- version: 0.1.0~dev51
+- version: 0.1.0~dev52
   unix-timestamp: 1798156800
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev51_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev52_all.deb"
     checksum:
-      sha256: c1a76ac9342e37e9ef93963e13dbd0931e8821d06b0e7ba0c6d1e57c077277a7
+      sha256: c4695685e099aa42995ca9354181ebeeee771ddbb22c808da3b48ca723207692
     size:
-      download: 129304
-      installed: 615424
+      download: 129626
+      installed: 617472
+- version: 0.1.0~dev51
+  unix-timestamp: 1798156800
 - version: 0.1.0~dev50
   unix-timestamp: 1798156800
 - version: 0.1.0~dev49
