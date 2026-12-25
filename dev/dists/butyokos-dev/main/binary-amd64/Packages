@@ -9015,3 +9015,50 @@ Description: Bütyök Súgó / Bütyök Help (DEV)
  EN: Searchable offline help for the BütyökOS applications, in Hungarian and
  English, with buttons that open the applications. Keywords:
  help;guide;manual;documentation;Bütyök.
+
+Package: butyokos-clips
+Version: 25.12.3~butyok1
+Architecture: amd64
+Maintainer: ButyokOS
+Installed-Size: 90011
+Depends: breeze, kf6-breeze-icon-theme, ffmpeg, gstreamer1.0-plugins-bad, kded6, kio6, melt, qml6-module-org-kde-desktop, qml6-module-qtqml, qml6-module-qtqml-models, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-window, libkf6purpose-bin, xdg-utils, kio6, libavcodec62 (>= 7:8.0.1), libavformat62 (>= 7:8.0.1), libavutil60 (>= 7:8.0.1), libc6 (>= 2.43), libgcc-s1 (>= 3.0), libkddockwidgets-qt6-3 (>= 2.2.5), libkf6archive6 (>= 6.0.0), libkf6bookmarks6 (>= 6.0.0), libkf6codecs6 (>= 6.0.0), libkf6colorscheme6 (>= 6.6), libkf6completion6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6configgui6 (>= 6.0.0), libkf6configwidgets6 (>= 6.3.0), libkf6coreaddons6 (>= 6.0.0), libkf6crash6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6filemetadata3 (>= 6.0.0), libkf6guiaddons6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6i18nqml6 (>= 6.24.0), libkf6iconthemes6 (>= 6.3.0), libkf6itemviews6 (>= 6.0.0), libkf6kiocore6 (>= 6.8.0), libkf6kiofilewidgets6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.0.0), libkf6newstuffcore6 (>= 6.0.0), libkf6newstuffwidgets6 (>= 6.0.0), libkf6notifications6 (>= 6.0.0), libkf6notifyconfig6 (>= 6.0.0), libkf6purpose-bin, libkf6purpose6 (>= 6.0.0), libkf6purposewidgets6 (>= 6.0.0), libkf6solid6 (>= 6.0.0), libkf6textwidgets6 (>= 6.0.0), libkf6widgetsaddons6 (>= 6.3.0), libkf6xmlgui6 (>= 6.0.0), libmlt++7 (>= 7.36.1), libmlt7 (>= 7.36.1), libopentimelineio0 (>= 0.18.1), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.9.1), libqt6multimedia6 (>= 6.9.2), libqt6multimediawidgets6 (>= 6.6.1), libqt6network6 (>= 6.1.2), libqt6networkauth6 (>= 6.6.1), libqt6opengl6 (>= 6.1.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6quickwidgets6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6svgwidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.7.2), libqt6xml6 (>= 6.6.0), libstdc++6 (>= 13.1), libswresample6 (>= 7:8.0.1), qt6-base-private-abi (= 6.10.2), qt6-declarative-private-abi (= 6.10.2), qt6-base-private-abi (= 6.10.2), qt6-declarative-private-abi (= 6.10.2)
+Recommends: frei0r-plugins, mediainfo, swh-plugins
+Filename: pool/main/b/butyokos-clips/butyokos-clips_25.12.3~butyok1_amd64.deb
+Size: 17861012
+MD5sum: 1d3aa6d09846cb52e5d9bb8331b23fd7
+SHA1: 9eab19dd5ff576d1c11a0e103615c2256b0d5aed
+SHA256: dc426a65571b1b3b634f4095357b3b9a9b6bbd8c727410f3cd7d69bfbb77868b
+Section: graphics
+Priority: optional
+Description: Bütyök Clips videóvágó / Bütyök Clips video editor
+ HU: A BütyökOS videoszerkesztője, a Kdenlive nyílt forráskódú
+ videóvágóra épülve. A gyári Kdenlive mellé telepíthető, külön
+ beállításokkal; a .kdenlive projekteket változatlan formátumban
+ kezeli.
+ EN: The video editor of BütyökOS, built on the open source Kdenlive
+ video editor. Installs next to stock Kdenlive with its own settings
+ and handles .kdenlive projects in their unchanged format.
+
+Package: butyokos-help-dev
+Version: 0.1.0~dev2
+Architecture: amd64
+Maintainer: BütyökOS DEV <dev@butyokai.hu>
+Installed-Size: 1386
+Depends: libc6 (>= 2.34), libkf6colorscheme6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.10.2), libqt6gui6 (>= 6.9.1), libqt6printsupport6 (>= 6.1.2), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 5), kf6-breeze-icon-theme, qt6-image-formats-plugins
+Recommends: butyokos-chat-dev, butyokos-companion
+Filename: pool/main/b/butyokos-help-dev/butyokos-help-dev_0.1.0~dev2_amd64.deb
+Size: 840178
+MD5sum: 046d708decacbdef9371a7d6896e0762
+SHA1: 55c18d279ad6460d94fb9510b94a352d85e2763a
+SHA256: 48bbb07606e434a67165aa98e1f030673b7b2918569f3d04080b6333b5a8038c
+Section: kde
+Priority: optional
+Homepage: https://butyokai.hu
+Description: Bütyök Súgó / Bütyök Help (DEV)
+ HU: Internet nélkül is működő, kereshető súgó a BütyökOS alkalmazásaihoz,
+ magyarul és angolul, az alkalmazások közvetlen megnyitásával.
+ Kulcsszavak: súgó;útmutató;kézikönyv;tudástár;Bütyök.
+ .
+ EN: Searchable offline help for the BütyökOS applications, in Hungarian and
+ English, with buttons that open the applications. Keywords:
+ help;guide;manual;documentation;Bütyök.
