@@ -273,29 +273,67 @@ Name:
   en: Bütyök Clips
   hu: Bütyök Clips
 Summary:
-  C: "Video editor of BütyökOS, built on Kdenlive"
+  C: Cut and finish your videos on BütyökOS
   en: "Video editor of BütyökOS, built on Kdenlive"
-  hu: "A BütyökOS videoszerkesztője, Kdenlive-alapon"
+  hu: Vágd és fejezd be a videóidat BütyökOS-on
 Description:
   C: >-
     <p>Bütyök Clips is the video editor of BütyökOS. It is built on
     Kdenlive, the open source video editor by KDE, and opens and saves
     .kdenlive project files unchanged, so projects move freely between
     Bütyök Clips and Kdenlive.</p>
+    <p>Picture, video, music and narration can be generated from the
+    BütyökAI account in the dockable Generate panel (View menu): the
+    server quotes the BT price first, and nothing starts without your
+    approval. Finished files join the project collection with an AI
+    mark.</p>
     <p>Cutting, subtitling and exporting run locally. Automatic
     subtitles use a local Whisper model: its download size is shown
     first, the download starts only after your approval, shows
     progress and can be cancelled.</p>
+    <p>Bütyök Clips is where you cut your videos on BütyökOS. Put
+    your clips on the timeline, trim the parts you do not need, add
+    titles and effects, and export the finished video. It follows
+    your BütyökOS colours, and it speaks Hungarian and English.</p>
+    <p>Everything happens on your own computer: cutting, subtitles
+    and export need no internet. If you ask for automatic subtitles,
+    the program first tells you how much it would download, and it
+    only starts when you say yes. You can stop the download at any
+    time.</p>
+    <p>Bütyök Clips is built on Kdenlive, the free video editor by
+    KDE. Your projects stay in the usual .kdenlive format, so a
+    project you start here opens in Kdenlive too, and the other way
+    round. Press F1 any time to open the Bütyök help article about
+    Clips.</p>
   hu: >-
     <p>A Bütyök Clips a BütyökOS videoszerkesztője. A
     KDE nyílt forráskódú videoszerkesztőjére, a Kdenlive-ra épül, és a
     .kdenlive projektfájlokat változatlan formátumban nyitja és menti,
     így a projektek szabadon átjárnak a Bütyök Clips és a Kdenlive
     között.</p>
+    <p>Kép, videó, zene és felolvasás a BütyökAI-fiókból
+    generálható a dokkolható Generálás panelen (Nézet menü): a BT-árat
+    előbb a szerver adja meg, jóváhagyásod nélkül semmi nem indul. A
+    kész fájl AI-jelöléssel a projektgyűjteménybe kerül.</p>
     <p>A vágás, a feliratozás és az exportálás helyben
     fut. Az automatikus feliratozás helyi Whisper-modellt használ: a
     letöltési méretet előbb megmutatja, a letöltés csak a
     jóváhagyásod után indul, haladást jelez és megszakítható.</p>
+    <p>A Bütyök Clipsben vágod a videóidat BütyökOS-on.
+    Tedd a klipjeidet az idővonalra, vágd ki a felesleges részeket,
+    tegyél rá feliratot és effekteket, majd exportáld a kész
+    videót. Követi a BütyökOS színeidet, és magyarul meg angolul is
+    tud.</p>
+    <p>Minden a saját gépeden történik: a vágáshoz, a
+    felirathoz és az exportáláshoz nem kell internet. Ha automatikus
+    feliratot kérsz, a program előbb megmondja, mennyit töltene le,
+    és csak akkor indul, ha igent mondasz. A letöltést bármikor
+    leállíthatod.</p>
+    <p>A Bütyök Clips a KDE ingyenes
+    videoszerkesztőjére, a Kdenlive-ra épül. A projektjeid a szokásos
+    .kdenlive formátumban maradnak, így amit itt kezdesz el, az
+    Kdenlive-ban is megnyílik, és fordítva. Az F1 billentyűvel
+    bármikor megnyithatod a Clipsről szóló Bütyök súgócikket.</p>
 Categories:
 - AudioVideo
 - AudioVideoEditing
@@ -336,18 +374,20 @@ Provides:
   binaries:
   - butyokos-clips
 Releases:
-- version: 25.12.3~butyok1
+- version: 25.12.3~butyok2
   unix-timestamp: 1798156800
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-clips/butyokos-clips_25.12.3~butyok1_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-clips/butyokos-clips_25.12.3~butyok2_amd64.deb"
     checksum:
-      sha256: dc426a65571b1b3b634f4095357b3b9a9b6bbd8c727410f3cd7d69bfbb77868b
+      sha256: 4c8af257b6f854197d257370da7c49bd58e437a847d61710ce82cdb432d18a28
     size:
-      download: 17861012
-      installed: 92171264
+      download: 18086242
+      installed: 92854272
+- version: 25.12.3~butyok1
+  unix-timestamp: 1798156800
 ---
 Type: desktop-application
 ID: hu.butyokai.Commander
@@ -734,18 +774,20 @@ Provides:
   binaries:
   - butyokos-help
 Releases:
-- version: 0.1.0~dev3
+- version: 0.1.0~dev4
   unix-timestamp: 1798156800
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-help-dev/butyokos-help-dev_0.1.0~dev3_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-help-dev/butyokos-help-dev_0.1.0~dev4_amd64.deb"
     checksum:
-      sha256: 509f308f5b3c05d0e9f97cbcaf21e862ec49781d6fa8451843426a43c1a74b40
+      sha256: 6aa4216e3734f7f8d0174a6bb8df34b488b37958d4d1b77733258cac2a5c93c2
     size:
-      download: 919046
-      installed: 1508352
+      download: 1185692
+      installed: 2639872
+- version: 0.1.0~dev3
+  unix-timestamp: 1798156800
 - version: 0.1.0~dev2
   unix-timestamp: 1798156800
 - version: 0.1.0~dev1
@@ -992,17 +1034,19 @@ Provides:
   binaries:
   - butyok-notes
 Releases:
-- version: 0.1.0~dev103+tray2+book1+sugo1+appstream1+megbizh1
+- version: 0.1.0~dev104+tray2+book1+sugo1+appstream1+megbizh1
   unix-timestamp: 1798156800
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev103+tray2+book1+sugo1+appstream1+megbizh1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev104+tray2+book1+sugo1+appstream1+megbizh1_all.deb"
     checksum:
-      sha256: 7d801e736c737c2bda362761ae2a99f9a7f7cf61d3efdd329cb64d8618bcfb08
+      sha256: 585c4c60ce930ddbc4c410b9e6a6ef329a9d6c5c61253dec765fa5626b540569
     size:
-      download: 212600
-      installed: 1006592
+      download: 217074
+      installed: 1029120
+- version: 0.1.0~dev103+tray2+book1+sugo1+appstream1+megbizh1
+  unix-timestamp: 1798156800
 - version: 0.1.0~dev102+tray2+book1+sugo1+appstream1+megbizh1
   unix-timestamp: 1798156800
 - version: 0.1.0~dev101+tray2+book1+sugo1+appstream1+megbizh1
@@ -1197,17 +1241,19 @@ Provides:
   binaries:
   - butyok-player
 Releases:
-- version: 0.1.0~dev61
+- version: 0.1.0~dev62
   unix-timestamp: 1798156800
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev61_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev62_all.deb"
     checksum:
-      sha256: 4aa6f649d184c146925099996e108e2afcde15133e88d7d7f95c2be20b4e1754
+      sha256: 254338ab0f3059f21af2c16a5e76fec78706d0b39bd77045bea17864c48e0b20
     size:
-      download: 260094
-      installed: 675840
+      download: 260252
+      installed: 676864
+- version: 0.1.0~dev61
+  unix-timestamp: 1798156800
 - version: 0.1.0~dev59
   unix-timestamp: 1798070400
 - version: 0.1.0~dev58
@@ -1322,18 +1368,22 @@ Provides:
   binaries:
   - butyok-reader
 Releases:
-- version: 0.1.0~dev51
-  unix-timestamp: 1798070400
+- version: 0.1.0~dev54
+  unix-timestamp: 1798156800
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev51_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev54_amd64.deb"
     checksum:
-      sha256: 3d6400616c7a0309b4aa79de9fd405069ddffccb6638f49ca911877318a20a68
+      sha256: 230a82fdac6a316818eb8cb10f605c07b6265c4171cb9e257807ee2a52af4705
     size:
-      download: 271976
-      installed: 890880
+      download: 368488
+      installed: 1222656
+- version: 0.1.0~dev52
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev51
+  unix-timestamp: 1798070400
 - version: 0.1.0~dev50
   unix-timestamp: 1798070400
 - version: 0.1.0~dev45
@@ -1402,21 +1452,36 @@ Keywords:
   - settings
   - backup
   - restore
+Icon:
+  cached:
+  - name: hu.butyokai.SettingsBackup.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.SettingsBackup.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.SettingsBackup.png
+    width: 128
+    height: 128
 Provides:
   binaries:
   - butyokos-settings-backup
 Releases:
-- version: 0.1.0~dev1
-  unix-timestamp: 1798070400
+- version: 0.1.0~dev3
+  unix-timestamp: 1798156800
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-settings-backup/butyokos-settings-backup_0.1.0~dev1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-settings-backup/butyokos-settings-backup_0.1.0~dev3_all.deb"
     checksum:
-      sha256: c61e78103e308e3d772d5babf2620709a81f2cdcefd91174555e03db50a1444c
+      sha256: 08f39fb1017e8626248e071f9e775026ef66ed54e9cf3fbe097ed5ece57e3cf9
     size:
-      download: 7956
-      installed: 20480
+      download: 8888
+      installed: 22528
+- version: 0.1.0~dev2
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev1
+  unix-timestamp: 1798070400
 ---
 Type: desktop-application
 ID: hu.butyokai.TV
@@ -1500,6 +1565,26 @@ Description:
     <p>butyokos-update-check reads the dpkg state and the running processes and reports, in Hungarian or English, which BütyökOS package was left half-installed, which app still runs the old version, and what needs restarting. It changes nothing.</p>
   hu: >-
     <p>A butyokos-update-check a dpkg állapotát és a futó folyamatokat olvassa, és magyarul vagy angolul megmondja, melyik BütyökOS-csomag maradt félbe, melyik app fut még régi verzióval, és mit kell újraindítani. Semmit nem változtat.</p>
+Keywords:
+  C:
+  - update check
+  - after update
+  - restart
+  hu:
+  - frissítés-ellenőrzés
+  - frissítés után
+  - újraindítás
+Icon:
+  cached:
+  - name: hu.butyokai.UpdateCheck.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.UpdateCheck.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.UpdateCheck.png
+    width: 128
+    height: 128
 Url:
   homepage: "https://butyokai.hu"
 Developer:
@@ -1511,17 +1596,19 @@ Provides:
   binaries:
   - butyokos-update-check
 Releases:
-- version: 0.1.0~dev1
-  unix-timestamp: 1797984000
+- version: 0.1.0~dev2
+  unix-timestamp: 1798156800
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-update-check/butyokos-update-check_0.1.0~dev1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-update-check/butyokos-update-check_0.1.0~dev2_all.deb"
     checksum:
-      sha256: 043d8c411a73195485e0eb05f0bc27f71cf00e6e7a095752934b679a77843aca
+      sha256: d8323031877e81fb56270e50d892f0712737179cf61775c5f20239a1457e14ec
     size:
-      download: 7388
-      installed: 20480
+      download: 8308
+      installed: 21504
+- version: 0.1.0~dev1
+  unix-timestamp: 1797984000
 ---
 Type: desktop-application
 ID: hu.butyokai.Welcome
@@ -1545,16 +1632,12 @@ Categories:
 Keywords:
   C:
   - welcome
-  - tour
-  - setup
   - first steps
-  - help
+  - setup
   hu:
   - üdvözlő
-  - bemutató
-  - beállítás
   - első lépések
-  - súgó
+  - beállítás
 Launchable:
   desktop-id:
   - hu.butyokai.Welcome.desktop
@@ -1577,18 +1660,20 @@ Developer:
 ContentRating:
   oars-1.1: {}
 Releases:
-- version: 0.1.0~dev2
+- version: 0.1.0~dev3
   unix-timestamp: 1798156800
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-welcome/butyokos-welcome_0.1.0~dev2_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-welcome/butyokos-welcome_0.1.0~dev3_amd64.deb"
     checksum:
-      sha256: 72036824781bff19b3676faa4e1854669a55edd4586ae6aee24b242b45bbd856
+      sha256: c49668aca626a72c18c0b7986b8ae7ecbdcd50f45c675dd0ec76ea18bd6d071c
     size:
-      download: 1837622
-      installed: 2482176
+      download: 1862444
+      installed: 2589696
+- version: 0.1.0~dev2
+  unix-timestamp: 1798156800
 - version: 0.1.0~dev1
   unix-timestamp: 1798156800
 ---
@@ -2027,17 +2112,19 @@ Developer:
 ContentRating:
   oars-1.1: {}
 Releases:
-- version: 0.1.0~dev53
+- version: 0.1.0~dev55
   unix-timestamp: 1798156800
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-postit-widget/butyokos-postit-widget_0.1.0~dev53_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-postit-widget/butyokos-postit-widget_0.1.0~dev55_all.deb"
     checksum:
-      sha256: b893e041c6d0dac139e75d0f76036d413b47b01fad53718a12bf59a6ce1364f4
+      sha256: 62508be306013d6827602134616886fe6ad12dabf3ddf9fd275b29b05b70d4ec
     size:
-      download: 76154
-      installed: 326656
+      download: 78192
+      installed: 335872
+- version: 0.1.0~dev53
+  unix-timestamp: 1798156800
 - version: 0.1.0~dev52
   unix-timestamp: 1798156800
 - version: 0.1.0~dev51
@@ -2098,17 +2185,19 @@ Developer:
 ContentRating:
   oars-1.1: {}
 Releases:
-- version: 0.1.0~dev45
-  unix-timestamp: 1798070400
+- version: 0.1.0~dev49
+  unix-timestamp: 1798156800
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev45_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev49_all.deb"
     checksum:
-      sha256: efa347b5c2d5dc6b94b90714b751bbb0af3bba1fd5d9b99f7332f57165fcf437
+      sha256: 47d0414df0dbb3f2cfddf0b70a3585d4bf7dcfd17981f72c8abbcc24dbf43b93
     size:
-      download: 126522
-      installed: 603136
+      download: 128138
+      installed: 610304
+- version: 0.1.0~dev45
+  unix-timestamp: 1798070400
 - version: 0.1.0~dev41
   unix-timestamp: 1798070400
 - version: 0.1.0~dev40
