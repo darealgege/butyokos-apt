@@ -42,17 +42,19 @@ Provides:
   binaries:
   - butyokos-admin
 Releases:
-- version: 0.1.0~dev17
+- version: 0.1.0~dev18
   unix-timestamp: 1798156800
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-admin/butyokos-admin_0.1.0~dev17_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-admin/butyokos-admin_0.1.0~dev18_all.deb"
     checksum:
-      sha256: de223d610dc2f17c2395dea3cad3830109de2a56d73761bdef55a59f27ab191f
+      sha256: d3e5aef6161a83143a0d6aab5d11948d1fa32d43cd48f1bcf6f529a97f3d87a7
     size:
-      download: 67206
-      installed: 274432
+      download: 67730
+      installed: 276480
+- version: 0.1.0~dev17
+  unix-timestamp: 1798156800
 - version: 0.1.0~dev16
   unix-timestamp: 1798156800
 ---
@@ -1657,18 +1659,20 @@ Developer:
 ContentRating:
   oars-1.1: {}
 Releases:
-- version: 27~dev3.55
+- version: 27~dev3.56
   unix-timestamp: 1798156800
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.55_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.56_amd64.deb"
     checksum:
-      sha256: e23b464c9c49e764fdec8da532f662429a74c944cb7097ba7847618dec0fb75d
+      sha256: 6a9e2fc46e62fbb72dd21d41e442e77dbf4fa4b948684d8cc6d22c09cfac0d32
     size:
-      download: 3030720
+      download: 3033444
       installed: 6393856
+- version: 27~dev3.55
+  unix-timestamp: 1798156800
 - version: 27~dev3.54
   unix-timestamp: 1798156800
 - version: 27~dev3.53
