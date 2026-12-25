@@ -9692,3 +9692,332 @@ Description: transitional package to Bütyök Welcome Center / átmeneti csomag
  BütyökOS replaces the stock welcome center with butyokos-welcome. This package
  keeps the name satisfied for kubuntu-desktop and friends, and its version
  keeps the stock package from coming back on upgrades.
+
+Package: butyokos-agent-surface
+Version: 0.1.0~dev18
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Depends: python3, qdbus-qt6
+Filename: pool/main/b/butyokos-agent-surface/butyokos-agent-surface_0.1.0~dev18_all.deb
+Size: 34038
+MD5sum: 63aa12381291982a66a9ca1f08ee22e4
+SHA1: 90f3411cd1b19335134bb691dd9c9019447a47b5
+SHA256: 55454bb6f1152b0ff3fc51f5c42412bea6fc801f9afb57fc6cfbde85d2ca7a47
+Description: One safe way for Bütyök to use every app / egységes, biztonságos felület
+ A shared, checked list of things Bütyök may do in each BütyökOS
+ app: reading is free, changing things needs approval, and
+ everything is written into a log.
+ .
+ Közös, ellenőrzött lista arról, mit tehet a Bütyök az egyes
+ BütyökOS alkalmazásokban: olvasni szabad, módosítani csak
+ jóváhagyással lehet, és minden naplóba kerül.
+ .
+ Keywords: agent, automation, approval, app control, safety
+ Kulcsszavak: ügynök, automatizálás, jóváhagyás, alkalmazásvezérlés, biztonság
+
+Package: butyokos-controls
+Version: 0.1.0~dev12
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 85
+Depends: python3
+Recommends: python3-pyside6.qtwidgets | python3-pyqt6
+Filename: pool/main/b/butyokos-controls/butyokos-controls_0.1.0~dev12_all.deb
+Size: 24972
+MD5sum: e5ef3556ea9a0cc7e5f2447de4936ecd
+SHA1: 2659bcf039c7ea3896d2f3ab968741b700967e8a
+SHA256: 8ce86d5e0217328f41bb0946af1703c3319da877be91c612bbc73bc21ff514fb
+Section: libs
+Priority: optional
+Description: Közös gombok és vezérlők a Bütyök appokhoz / Shared buttons and controls for Bütyök apps
+ HU: A Bütyök alkalmazások közös, egységes kinézetű gombjai, legördülői és
+ vezérlői. Kulcsszavak: gomb;legördülő;felület;téma.
+ EN: The shared, unified buttons, dropdowns and controls of the Bütyök
+ applications. Keywords: button;dropdown;interface;theme.
+ Egy integrált vezérlő minden állapotban, a legördülő nyila a
+ vezérlő része; 36 px célméret, élő globális téma-változat
+ követés. Fogyasztók: Player, Remote, Post-it (Notes), Notes,
+ Naptár.
+ .
+ The shared set of buttons, drop-downs and other controls that
+ BütyökOS apps are built from, so every app looks and behaves
+ the same in dark and light themes.
+ .
+ Keywords: controls, buttons, widgets, theme, shared library
+ Kulcsszavak: vezérlők, gombok, felületelemek, téma, közös készlet
+
+Package: butyokos-help-dev
+Version: 0.1.0~dev4
+Architecture: amd64
+Maintainer: BütyökOS DEV <dev@butyokai.hu>
+Installed-Size: 2578
+Depends: libc6 (>= 2.34), libkf6colorscheme6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.10.2), libqt6gui6 (>= 6.9.1), libqt6printsupport6 (>= 6.1.2), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 5), kf6-breeze-icon-theme, qt6-image-formats-plugins
+Recommends: butyokos-chat-dev, butyokos-companion
+Filename: pool/main/b/butyokos-help-dev/butyokos-help-dev_0.1.0~dev4_amd64.deb
+Size: 1185692
+MD5sum: f9f9b5102d321b8380836adb64aa7937
+SHA1: 58fb63d2eb172bf1ffdcb087cd413149bdb5a4f1
+SHA256: 6aa4216e3734f7f8d0174a6bb8df34b488b37958d4d1b77733258cac2a5c93c2
+Section: kde
+Priority: optional
+Homepage: https://butyokai.hu
+Description: Bütyök Súgó / Bütyök Help (DEV)
+ HU: Internet nélkül is működő, kereshető súgó a BütyökOS alkalmazásaihoz,
+ magyarul és angolul, az alkalmazások közvetlen megnyitásával.
+ Kulcsszavak: súgó;útmutató;kézikönyv;tudástár;Bütyök.
+ .
+ EN: Searchable offline help for the BütyökOS applications, in Hungarian and
+ English, with buttons that open the applications. Keywords:
+ help;guide;manual;documentation;Bütyök.
+
+Package: butyokos-krunner-dev
+Version: 0.1.0~dev4
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 31
+Depends: python3, python3-dbus, python3-gi, butyokos-notes-dev (>= 0.1.0~dev94), butyokos-calendar-dev (>= 0.1.0~dev65), butyokos-postit-widget, butyokos-controls (>= 0.1.0~dev12)
+Filename: pool/main/b/butyokos-krunner-dev/butyokos-krunner-dev_0.1.0~dev4_all.deb
+Size: 10858
+MD5sum: 1385a783b555cb60db453c04708613ed
+SHA1: 799acc1e01d022b08d9421fc3bc1b81e25ac337d
+SHA256: d4dee63e1eac5398d6d49c686c9bc02edeb6afac4159ab99134a7c2aaa4553f5
+Section: kde
+Priority: optional
+Description: Bütyök keresés a KRunnerben / Bütyök search in KRunner
+ HU: Helyi jegyzetek, naptári események és Post-it cetlik találatai
+ a Plasma keresőjében, Enterrel megnyitva. Csak helyi adat,
+ kikapcsolható. Kulcsszavak: keresés;krunner;jegyzet;esemény;cetli.
+ EN: Local notes, calendar events and sticky notes in the Plasma
+ search, opened with Enter. Local data only, can be switched off.
+ Keywords: search;krunner;note;event;sticky note.
+
+Package: butyokos-notes-dev
+Version: 0.1.0~dev104+tray2+book1+sugo1+appstream1+megbizh1
+Architecture: all
+Maintainer: Muse (BütyökOS dev)
+Installed-Size: 1005
+Depends: butyokos-controls (>= 0.1.0~dev12), butyokos-device-key, butyokos-postit-widget (>= 0.1.0~dev16), python3, python3-pyside6.qtwidgets, python3-pyside6.qtdbus, python3-pyside6.qtprintsupport
+Filename: pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev104+tray2+book1+sugo1+appstream1+megbizh1_all.deb
+Size: 217074
+MD5sum: 32e482a6c683f4be6eaa7cd53a6a0d48
+SHA1: 6dd85f5b34ed39c8574faa56c89b5c0b6cb59222
+SHA256: 585c4c60ce930ddbc4c410b9e6a6ef329a9d6c5c61253dec765fa5626b540569
+Description: Bütyök Notes — notes and notebooks / jegyzetek és füzetek
+ Notes, notebooks and sticky notes for BütyökOS: write, tag
+ and search your notes, keep them in notebooks, and sync
+ through BütyökFS.
+ .
+ Jegyzetek, füzetek és Post-it cetlik a BütyökOS-hez: írj,
+ címkézz és keress a jegyzeteidben, tartsd őket füzetekben,
+ és szinkronizálj BütyökFS-en keresztül.
+ .
+ Keywords: notes, notebook, sticky notes, writing, search, tags
+ Kulcsszavak: jegyzetek, füzet, cetli, írás, keresés, címkék
+
+Package: butyokos-player-dev
+Version: 0.1.0~dev62
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 661
+Depends: butyokos-controls (>= 0.1.0~dev12), butyokos-device-key, python3, python3-pyside6.qtwidgets, python3-pyside6.qtdbus, python3-pyside6.qtnetwork, python3-mutagen, libglib2.0-bin, mpv, yt-dlp, ffmpeg
+Recommends: python3-mpv
+Filename: pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev62_all.deb
+Size: 260252
+MD5sum: 85d57268e6ebcf9da9b078f5dce801d1
+SHA1: 5eff1fc54a0d5a7acf34c945ba1e2eb6ac2aaedc
+SHA256: 254338ab0f3059f21af2c16a5e76fec78706d0b39bd77045bea17864c48e0b20
+Section: sound
+Priority: optional
+Description: Bütyök Lejátszó: zene, videó, rádió / Bütyök Player: music, video and radio
+ HU: Zene és videó lejátszása, világrádió és online tartalmak egy
+ lejátszóban. Kulcsszavak: zene;videó;rádió;lejátszás.
+ EN: Plays music and video, world radio and online content in one player.
+ Keywords: music;video;radio;playback.
+ PySide6 + libmpv/mpv alapú natív lejátszó: mini/kompakt/nagy mód,
+ skinrendszer (Éjkék alap + Winamp .wsz / XMMS skinek), világrádió,
+ YouTube/Videa online tartalmak, MPRIS és agent API.
+ .
+ The BütyökOS media player for music and video: playlists,
+ world radio, online videos, skins and media keys, in dark
+ and light themes.
+ .
+ Keywords: music, video, player, radio, playlist, media
+ Kulcsszavak: zene, videó, lejátszó, rádió, lejátszási lista, média
+
+Package: butyokos-postit-widget
+Version: 0.1.0~dev55
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 328
+Depends: plasma-workspace (>= 6.0), butyokos-controls (>= 0.1.0~dev12), butyokos-device-key, qdbus-qt6, python3
+Filename: pool/main/b/butyokos-postit-widget/butyokos-postit-widget_0.1.0~dev55_all.deb
+Size: 78192
+MD5sum: fe0112927a0a3c6ada50aaad5f5b5dce
+SHA1: 2b23e46e56ab4eab8f6f30f9dd27f2c303696359
+SHA256: 62508be306013d6827602134616886fe6ad12dabf3ddf9fd275b29b05b70d4ec
+Section: kde
+Priority: optional
+Description: Post-it cetlik az asztalon / Sticky notes on the desktop
+ HU: Színes cetlik az asztalon, amik a Jegyzetekkel együtt mozognak.
+ Kulcsszavak: cetli;emlékeztető;asztal;jegyzet.
+ EN: Colourful sticky notes on the desktop that stay in sync with Notes.
+ Keywords: sticky note;reminder;desktop;note.
+ Per-instance sticky notes on the Plasma desktop, synced with
+ Bütyök Notes through the shared local store and the BütyökAI
+ Post-it endpoint contract. Includes the sync service and the
+ butyok-postit-ctl control/agent interface.
+ .
+ Post-it cetlik a Plasma asztalon, a Bütyök Notes-szal
+ szinkronban: minden cetli külön példány, emlékeztetővel.
+ .
+ Keywords: sticky notes, post-it, desktop widget, reminders
+ Kulcsszavak: cetli, post-it, asztali widget, emlékeztető
+
+Package: butyokos-reader-dev
+Version: 0.1.0~dev54
+Architecture: amd64
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 1194
+Depends: libqt6core6t64, libqt6gui6, libqt6widgets6, libqt6dbus6, libkf6parts6, libkf6xmlgui6, libokular6core4, okular
+Filename: pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev54_amd64.deb
+Size: 368488
+MD5sum: b78e21605433917c65da69ddf432de11
+SHA1: 3dc57f89b14779af9293683fc6d4b4e2e3b96daa
+SHA256: 230a82fdac6a316818eb8cb10f605c07b6265c4171cb9e257807ee2a52af4705
+Section: office
+Priority: optional
+Description: Bütyök Olvasó PDF-hez és dokumentumokhoz / Bütyök Reader for PDF and documents
+ HU: PDF és más dokumentumok olvasása, kereséssel és könyvjelzőkkel.
+ Kulcsszavak: olvasás;PDF;könyv;dokumentum.
+ EN: Reading PDF and other documents, with search and bookmarks. Keywords:
+ reading;PDF;book;document.
+ Qt6/KF6 natív olvasó az Okular KParts részre épülve: megnyitás,
+ lapozás, keresés, könyvjelzők, Éjkék téma sötétben és világosban,
+ D-Bus agent-felület (org.butyokai.Reader).
+ .
+ Read PDF, EPUB and office documents with bookmarks and
+ search, in the BütyökOS Éjkék look, dark and light.
+ .
+ Keywords: reader, PDF, EPUB, documents, books, bookmarks
+ Kulcsszavak: olvasó, PDF, EPUB, dokumentumok, könyvek, könyvjelző
+
+Package: butyokos-remote-dev
+Version: 0.1.0~dev49
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 596
+Depends: butyokos-controls (>= 0.1.0~dev12), butyokos-device-key, python3, python3-pyqt6
+Filename: pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev49_all.deb
+Size: 128138
+MD5sum: f45701c2e02b75c1a1fe6355ae702584
+SHA1: de5cb0ccf0005964bd610b0db8cbcf6010744a6b
+SHA256: 47d0414df0dbb3f2cfddf0b70a3585d4bf7dcfd17981f72c8abbcc24dbf43b93
+Section: utils
+Priority: optional
+Description: Távoli segítség jóváhagyással / Remote help with approval
+ HU: Távoli munka ezen a gépen csak a felhasználó jóváhagyásával, naplózva.
+ Kulcsszavak: távoli;segítség;jóváhagyás;biztonság.
+ EN: Remote work on this machine only with the user approval, and logged.
+ Keywords: remote;help;approval;safety.
+ Device-side service for BütyökAI remote work: terminal channel and
+ structured app tools behind a local approval gate with saved rules
+ and a hash-chained audit log.
+ .
+ Ezen a gépen futó szolgáltatás a Bütyök távoli munkájához:
+ terminál és alkalmazásműveletek, mindig helyi jóváhagyással,
+ mentett szabályokkal és naplózva.
+ .
+ Keywords: remote, approval, help, terminal, audit log
+ Kulcsszavak: távoli, jóváhagyás, segítség, terminál, napló
+
+Package: butyokos-settings-backup
+Version: 0.1.0~dev3
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 22
+Depends: python3
+Filename: pool/main/b/butyokos-settings-backup/butyokos-settings-backup_0.1.0~dev3_all.deb
+Size: 8888
+MD5sum: 377c8aca18acb13da9df33acb8386945
+SHA1: bd24b9ef4add59b158075ed3dc87eca6a3e72159
+SHA256: 08f39fb1017e8626248e071f9e775026ef66ed54e9cf3fbe097ed5ece57e3cf9
+Section: admin
+Priority: optional
+Description: Beállítások mentése és visszaállítása / Save and restore settings
+ HU: A saját BütyökOS appok beállításai egy fájlba, másik gépen betölthetően; token, jelszó, KRÉTA-adat és levéltartalom allowlist miatt nem kerülhet bele. Kulcsszavak: beállítás;mentés;visszaállítás.
+ EN: Settings of the built-in BütyökOS apps into one file, loadable on another machine; tokens, passwords, KRÉTA data and mail content cannot enter it (allowlist). Keywords: settings;backup;restore.
+
+Package: butyokos-update-check
+Version: 0.1.0~dev2
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 21
+Depends: python3
+Filename: pool/main/b/butyokos-update-check/butyokos-update-check_0.1.0~dev2_all.deb
+Size: 8308
+MD5sum: a585563d9d7f190e8b7c0efb8ff5daa3
+SHA1: 19ad8c0679e9214bfc36c553c969a13ccc0e2285
+SHA256: d8323031877e81fb56270e50d892f0712737179cf61775c5f20239a1457e14ec
+Section: admin
+Priority: optional
+Description: Frissítés utáni ellenőrzés / Check after an update
+ HU: Frissítés után megmondja, mi maradt félbe és mit kell újraindítani; semmit nem ír át. Kulcsszavak: frissítés;ellenőrzés;újraindítás.
+ EN: After an update it says what was left unfinished and what to restart; changes nothing. Keywords: update;check;restart.
+ Megmondja magyarul vagy angolul, melyik BütyökOS-csomag maradt
+ félbe, melyik app fut még régi verzióval, és mit kell
+ újraindítani. Semmit nem ír át és nem indít újra.
+ .
+ After an update it tells you, in Hungarian or English, which
+ BütyökOS package was left half-done, which app still runs an
+ old version, and what needs a restart. It changes nothing.
+ .
+ Keywords: update check, after update, restart, read-only
+ Kulcsszavak: frissítés-ellenőrzés, frissítés után, újraindítás, csak olvas
+
+Package: butyokos-welcome
+Version: 0.1.0~dev3
+Architecture: amd64
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Installed-Size: 2529
+Depends: plasma-welcome (>= 100:6.6.7+butyok1), kded6, plasma-workspace, systemsettings, python3, qml6-module-org-kde-desktop, qml6-module-org-kde-kirigami, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6colorscheme6 (>= 6.6), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6i18nqml6 (>= 6.24.0), libkf6kiogui6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.1.2), libqt6network6 (>= 6.3.0), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 5), qt6-base-private-abi (= 6.10.2), qt6-declarative-private-abi (= 6.10.2)
+Recommends: butyokos-theme-variants
+Breaks: plasma-welcome (<< 100:6.6.7+butyok1~)
+Filename: pool/main/b/butyokos-welcome/butyokos-welcome_0.1.0~dev3_amd64.deb
+Size: 1862444
+MD5sum: 70f77c6440a7ef67f784f55bfe0dbcac
+SHA1: 245b68397581bbb82837bc82b2a306d4befd325d
+SHA256: c49668aca626a72c18c0b7986b8ae7ecbdcd50f45c675dd0ec76ea18bd6d071c
+Section: kde
+Priority: optional
+Description: Bütyök Welcome Center / Bütyök Üdvözlő központ
+ Tour and first-time setup of BütyökOS. Based on KDE Plasma Welcome, which it
+ replaces.
+ .
+ BütyökOS bemutató és első beállítás. A KDE Plasma Welcome alapján készült, és
+ annak a helyére lép.
+ .
+ Keywords: welcome, tour, setup, onboarding
+ Kulcsszavak: üdvözlő, bemutató, beállítás, varázsló
+
+Package: butyokos-clips
+Version: 25.12.3~butyok2
+Architecture: amd64
+Maintainer: ButyokOS
+Installed-Size: 90678
+Depends: python3, python3-dbus, breeze, kf6-breeze-icon-theme, ffmpeg, gstreamer1.0-plugins-bad, kded6, kio6, melt, qml6-module-org-kde-desktop, qml6-module-qtqml, qml6-module-qtqml-models, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-window, libkf6purpose-bin, xdg-utils, kio6, libavcodec62 (>= 7:8.0.1), libavformat62 (>= 7:8.0.1), libavutil60 (>= 7:8.0.1), libc6 (>= 2.43), libgcc-s1 (>= 3.0), libkddockwidgets-qt6-3 (>= 2.2.5), libkf6archive6 (>= 6.0.0), libkf6bookmarks6 (>= 6.0.0), libkf6codecs6 (>= 6.0.0), libkf6colorscheme6 (>= 6.6), libkf6completion6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6configgui6 (>= 6.0.0), libkf6configwidgets6 (>= 6.3.0), libkf6coreaddons6 (>= 6.0.0), libkf6crash6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6filemetadata3 (>= 6.0.0), libkf6guiaddons6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6i18nqml6 (>= 6.24.0), libkf6iconthemes6 (>= 6.3.0), libkf6itemviews6 (>= 6.0.0), libkf6kiocore6 (>= 6.8.0), libkf6kiofilewidgets6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.0.0), libkf6newstuffcore6 (>= 6.0.0), libkf6newstuffwidgets6 (>= 6.0.0), libkf6notifications6 (>= 6.0.0), libkf6notifyconfig6 (>= 6.0.0), libkf6purpose-bin, libkf6purpose6 (>= 6.0.0), libkf6purposewidgets6 (>= 6.0.0), libkf6solid6 (>= 6.0.0), libkf6textwidgets6 (>= 6.0.0), libkf6widgetsaddons6 (>= 6.3.0), libkf6xmlgui6 (>= 6.0.0), libmlt++7 (>= 7.36.1), libmlt7 (>= 7.36.1), libopentimelineio0 (>= 0.18.1), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.9.1), libqt6multimedia6 (>= 6.9.2), libqt6multimediawidgets6 (>= 6.6.1), libqt6network6 (>= 6.1.2), libqt6networkauth6 (>= 6.6.1), libqt6opengl6 (>= 6.1.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6quickwidgets6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6svgwidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.7.2), libqt6xml6 (>= 6.6.0), libstdc++6 (>= 13.1), libswresample6 (>= 7:8.0.1), qt6-base-private-abi (= 6.10.2), qt6-declarative-private-abi (= 6.10.2), qt6-base-private-abi (= 6.10.2), qt6-declarative-private-abi (= 6.10.2)
+Recommends: frei0r-plugins, mediainfo, swh-plugins
+Filename: pool/main/b/butyokos-clips/butyokos-clips_25.12.3~butyok2_amd64.deb
+Size: 18086242
+MD5sum: 3ce4c7d3e9a46539ff44caeae9a08952
+SHA1: 393fe80ce0a81154f994bf80f20a2e2ebc70f005
+SHA256: 4c8af257b6f854197d257370da7c49bd58e437a847d61710ce82cdb432d18a28
+Section: graphics
+Priority: optional
+Description: Bütyök Clips videóvágó / Bütyök Clips video editor
+ HU: A BütyökOS videoszerkesztője, a Kdenlive nyílt forráskódú
+ videóvágóra épülve. A gyári Kdenlive mellé telepíthető, külön
+ beállításokkal; a .kdenlive projekteket változatlan formátumban
+ kezeli.
+ EN: The video editor of BütyökOS, built on the open source Kdenlive
+ video editor. Installs next to stock Kdenlive with its own settings
+ and handles .kdenlive projects in their unchanged format.
