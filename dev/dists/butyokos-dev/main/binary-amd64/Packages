@@ -8886,3 +8886,21 @@ Description: BütyökAI administration in its own window / BütyökAI felügyele
  .
  Keywords: admin, administration, services, users, control centre
  Kulcsszavak: admin, felügyelet, szolgáltatások, felhasználók, irányítóközpont
+
+Package: butyokos-cli
+Version: 0.1.0~dev26.69
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Installed-Size: 801
+Depends: butyokos-device-key, butyokos-cursors-holdko, butyokos-cursors-ejfel (>= 0.1.0~dev3), bash, python3, python3-cryptography, findutils, python3-dbus, butyokos-companion, butyokos-fastfetch, apt, sudo, procps, pulseaudio-utils, whisper.cpp, ydotool
+Recommends: bash-completion
+Suggests: konsole, whisper.cpp, ffmpeg, speech-dispatcher, python3-pil
+Filename: pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.69_all.deb
+Size: 213854
+MD5sum: 3a008f059ce99b9fffd03e75852286c3
+SHA1: d6c7d076b526d7714a2ba2694ab2ec9f007dac8c
+SHA256: fb3d24b2ce68e2cd080000c399bcbf7fb5d6053fffe66ba042b9ba4b65b62ce5
+Section: utils
+Priority: optional
+Description: ButyokOS terminal and interactive Bash companion (DEV)
+ Terminal menu, local status and paired DEV chat for ButyokOS.
