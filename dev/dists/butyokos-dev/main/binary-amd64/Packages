@@ -11419,3 +11419,26 @@ Description: BütyökOS Companion — pairing and account / párosítás és fi�
  .
  Keywords: pairing, account, workspace, device, settings, cleanup
  Kulcsszavak: párosítás, fiók, munkaterület, eszköz, beállítások, takarítás
+
+Package: butyokos-notes-dev
+Version: 0.1.0~dev107+tray2+book1+sugo1+appstream1+megbizh1
+Architecture: all
+Maintainer: Muse (BütyökOS dev)
+Installed-Size: 976
+Depends: butyokos-controls (>= 0.1.0~dev13), butyokos-device-key, butyokos-postit-widget (>= 0.1.0~dev16), python3, python3-pyside6.qtwidgets, python3-pyside6.qtdbus, python3-pyside6.qtprintsupport
+Filename: pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev107+tray2+book1+sugo1+appstream1+megbizh1_all.deb
+Size: 213494
+MD5sum: 55503e872ca102375379ba1f9da3c1e7
+SHA1: a8fb90f5e0ff8ed962d189d8a355b0514cf69c80
+SHA256: 811c5a90895016da6529dd4674920a836f1f96fcc47ee6f4ce17334ae1e03f1b
+Description: Bütyök Notes — notes and notebooks / jegyzetek és füzetek
+ Notes, notebooks and sticky notes for BütyökOS: write, tag
+ and search your notes, keep them in notebooks, and sync
+ through BütyökFS.
+ .
+ Jegyzetek, füzetek és Post-it cetlik a BütyökOS-hez: írj,
+ címkézz és keress a jegyzeteidben, tartsd őket füzetekben,
+ és szinkronizálj BütyökFS-en keresztül.
+ .
+ Keywords: notes, notebook, sticky notes, writing, search, tags
+ Kulcsszavak: jegyzetek, füzet, cetli, írás, keresés, címkék
