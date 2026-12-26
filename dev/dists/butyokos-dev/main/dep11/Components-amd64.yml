@@ -1785,19 +1785,19 @@ Summary:
 Description:
   C: >-
     <p>Shows what BütyökOS offers and walks a new user through language, look, accessibility, account pairing, workspace, notifications, sound, updates and privacy. Every step can be skipped and repeated later. Works offline. Based on KDE Plasma Welcome.</p>
-    <p>Keywords: welcome, tour, first steps, setup, onboarding</p>
   hu: >-
     <p>Megmutatja, mit tud a BütyökOS, és végigvezeti az új felhasználót a nyelven, a kinézeten, a kisegítő lehetőségeken, a párosításon, a munkaterületen, az értesítéseken, a hangon, a frissítéseken és az adatvédelmen. Minden lépés kihagyható és később megismételhető. Hálózat nélkül is működik. A KDE Plasma Welcome alapján készült.</p>
-    <p>Kulcsszavak: üdvözlő, bemutató, első lépések, beállítás, varázsló</p>
 Categories:
 - System
 Keywords:
   C:
   - welcome
+  - tour
   - first steps
   - setup
   hu:
   - üdvözlő
+  - bemutató
   - első lépések
   - beállítás
 Launchable:
@@ -1822,18 +1822,20 @@ Developer:
 ContentRating:
   oars-1.1: {}
 Releases:
-- version: 0.1.0~dev3
-  unix-timestamp: 1798156800
+- version: 0.1.0~dev4
+  unix-timestamp: 1798243200
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-welcome/butyokos-welcome_0.1.0~dev3_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-welcome/butyokos-welcome_0.1.0~dev4_amd64.deb"
     checksum:
-      sha256: c49668aca626a72c18c0b7986b8ae7ecbdcd50f45c675dd0ec76ea18bd6d071c
+      sha256: 9ca4c7479cf3cbf2266b550f9321b742bd87b4b571be780f7bff47df75d28c8f
     size:
-      download: 1862444
-      installed: 2589696
+      download: 1870910
+      installed: 2635776
+- version: 0.1.0~dev3
+  unix-timestamp: 1798156800
 - version: 0.1.0~dev2
   unix-timestamp: 1798156800
 - version: 0.1.0~dev1
