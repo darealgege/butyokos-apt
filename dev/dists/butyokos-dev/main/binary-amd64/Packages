@@ -11077,3 +11077,115 @@ Description: ButyokOS desktop, application menu and status icons
  stock white fallback icons; a name the theme already ships keeps
  its drawing. Guard branding/test_1407_c1_icon_build_wiring.py;
  evidence docs/jegy-zaras-1407-c1.hu.md.
+
+Package: butyokos-help-dev
+Version: 0.1.0~dev8
+Architecture: amd64
+Maintainer: BütyökOS DEV <dev@butyokai.hu>
+Installed-Size: 2696
+Depends: libc6 (>= 2.34), libkf6colorscheme6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.10.2), libqt6gui6 (>= 6.9.1), libqt6printsupport6 (>= 6.1.2), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 5), kf6-breeze-icon-theme, qt6-image-formats-plugins
+Recommends: butyokos-chat-dev, butyokos-companion
+Filename: pool/main/b/butyokos-help-dev/butyokos-help-dev_0.1.0~dev8_amd64.deb
+Size: 1215628
+MD5sum: 46f56547d583bc6bf7036780fd20aa40
+SHA1: 628d3cb8a02b708d2adc91885e9d6a77b763c214
+SHA256: fe4f39cb33df0916f150c037b938871d3faf11b70f392de68b76cb5aac1b47e7
+Section: kde
+Priority: optional
+Homepage: https://butyokai.hu
+Description: Bütyök Súgó / Bütyök Help (DEV)
+ HU: Internet nélkül is működő, kereshető súgó a BütyökOS alkalmazásaihoz,
+ magyarul és angolul, az alkalmazások közvetlen megnyitásával.
+ Kulcsszavak: súgó;útmutató;kézikönyv;tudástár;Bütyök.
+ .
+ EN: Searchable offline help for the BütyökOS applications, in Hungarian and
+ English, with buttons that open the applications.
+ Keywords: help;guide;manual;documentation;Bütyök.
+
+Package: butyokos-session-screens
+Version: 0.1.0~dev27
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 3263
+Depends: plasma-workspace (>= 6.6), sddm-theme-breeze
+Recommends: butyokos-icon-themes, butyokos-plasma-dark-theme
+Breaks: butyokos-theme-previews (<< 0.1.0~dev8)
+Replaces: butyokos-theme-previews (<< 0.1.0~dev8)
+Filename: pool/main/b/butyokos-session-screens/butyokos-session-screens_0.1.0~dev27_all.deb
+Size: 2592796
+MD5sum: a358e45cbbc73111dbd43b51c4034b76
+SHA1: 5e92c5e613d5951ea5a4f707e8b96f517341c0a5
+SHA256: b0a115490ca40e1bf22ccc6c8b2d6b9ba7ebacf35e60e9ac93869ab6006428e1
+Section: misc
+Priority: optional
+Description: Kijelentkező és zároló képernyő / Logout and lock screens
+ HU: A kijelentkezés, leállítás és képernyőzárolás BütyökOS-felülete, a
+ bejelentkező képernyő témáival. Kulcsszavak:
+ kijelentkezés;zárolás;leállítás;bejelentkezés.
+ EN: The BütyökOS screens for logging out, shutting down and locking, with
+ login screen themes. Keywords: logout;lock screen;shutdown;login.
+ Éjkék logout/shutdown confirmation dialog and lock screen for the
+ BütyökOS look-and-feel packages, following the active colour
+ scheme variant (all 16 BütyökOS schemes) at runtime through
+ Kirigami with measured text contrast, plus the lockscreen shell package
+ selected through a KWin user-unit drop-in and the BütyökOS SDDM
+ greeter themes (light and dark), with the active greeter theme
+ following the system default colour scheme. Both greeter themes
+ show the BütyökOS wallpaper as their background (moderately
+ blurred, with baked soft readability bands behind the clock,
+ delegate and action-row zones) and carry the BütyökOS profile
+ picture as the default user face; new accounts receive the
+ same face through /etc/skel (diverting the stock Kubuntu skel
+ face, restored on removal), and a user's own picture always
+ takes precedence. The package also ships the
+ BütyökOS Plasma wallpaper packages (dark and light) referenced
+ by the look-and-feel defaults. The lock screen implements the
+ full kscreenlocker greeter contract (including suspend actions),
+ and a per-user login migration removes stale local look-and-feel
+ copies that would shadow the system logout, lock screen and
+ theme previews (a path watch re-runs it when a local copy
+ reappears mid-session) and points the lock-screen wallpaper at the
+ scheme-following dynamic wallpaper package (with backup; only
+ BütyökOS's own entries are migrated, user settings otherwise
+ untouched). Removing the package restores the stock Plasma
+ screens.
+ .
+ Kijelentkezési és zárolási képernyő, valamint bejelentkezési
+ (SDDM) téma világosban és sötétben, a választott Éjkék
+ színváltozathoz igazodva, jól olvasható feliratokkal.
+ .
+ Keywords: logout, lock screen, login screen, SDDM, session
+ Kulcsszavak: kijelentkezés, zárolás, bejelentkezés, képernyőzár, munkamenet
+
+Package: butyokos-theme-previews
+Version: 0.1.0~dev8
+Architecture: all
+Maintainer: BütyökOS DEV <dev@butyokai.hu>
+Installed-Size: 2219
+Filename: pool/main/b/butyokos-theme-previews/butyokos-theme-previews_0.1.0~dev8_all.deb
+Size: 2118324
+MD5sum: b48fe00b1ebf5bd8de959c8a1b2276ef
+SHA1: 945bd8ff840b098bb5a8d99e0f221976e619a631
+SHA256: 2021173a24b17c35a25a409a4c6a6ef308683f4407b4e9d0f73572a50a4627c1
+Section: kde
+Priority: optional
+Description: Témaválasztó előnézeti képei / Preview pictures for the theme picker
+ HU: Valós képernyőképek a témaválasztóban, hogy látszódjon, hogyan néz ki a
+ téma. Kulcsszavak: téma;előnézet;kép.
+ EN: Real screenshots in the theme picker so you can see how a theme looks.
+ Keywords: theme;preview;picture.
+ A BütyökOS globális témák (BütyökOS, BütyökOS Dark, BütyökOS
+ Light, BütyökOS Splash DEV) előnézeti képei a Rendszerbeállítások
+ témaválasztójához, a tényleges asztali megjelenésről készült
+ képernyőképekkel, hogy a választó a valós felületet mutassa.
+ .
+ Csak előnézeti képeket tartalmaz: a zárolási és kijelentkezési
+ képernyő a butyokos-session-screens csomagé, alapértelmezett
+ kurzort ez a csomag nem ír át (#927/2).
+ .
+ Preview pictures of the BütyökOS global themes for the
+ System Settings theme picker, taken from the real desktop
+ look, so the picker shows what you will actually get.
+ .
+ Keywords: theme previews, pictures, theme picker, settings
+ Kulcsszavak: témaelőnézet, képek, témaválasztó, beállítások

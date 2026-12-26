@@ -808,18 +808,20 @@ Provides:
   binaries:
   - butyokos-help
 Releases:
-- version: 0.1.0~dev7
-  unix-timestamp: 1798156800
+- version: 0.1.0~dev8
+  unix-timestamp: 1798243200
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-help-dev/butyokos-help-dev_0.1.0~dev7_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-help-dev/butyokos-help-dev_0.1.0~dev8_amd64.deb"
     checksum:
-      sha256: b203c3bcadad901fa1dd06058821d9503b759d7191e7044384db9d23f6820ae4
+      sha256: fe4f39cb33df0916f150c037b938871d3faf11b70f392de68b76cb5aac1b47e7
     size:
-      download: 1213848
-      installed: 2754560
+      download: 1215628
+      installed: 2760704
+- version: 0.1.0~dev7
+  unix-timestamp: 1798156800
 - version: 0.1.0~dev6
   unix-timestamp: 1798156800
 - version: 0.1.0~dev5
