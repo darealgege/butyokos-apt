@@ -352,8 +352,8 @@ Description:
     így a projektek szabadon átjárnak a Bütyök Clips és a Kdenlive
     között.</p>
     <p>Kép, videó, zene és felolvasás a BütyökAI-fiókból
-    generálható a dokkolható Generálás panelen (Nézet menü): a BT-árat
-    előbb a szerver adja meg, jóváhagyásod nélkül semmi nem indul. A
+    generálható a dokkolható Generálás panelen (Nézet menü): a BT-ár
+    előre, a szervertől jön, jóváhagyásod nélkül semmi nem indul. A
     kész fájl AI-jelöléssel a projektgyűjteménybe kerül.</p>
     <p>A vágás, a feliratozás és az exportálás helyben
     fut. Az automatikus feliratozás helyi Whisper-modellt használ: a
@@ -414,18 +414,20 @@ Provides:
   binaries:
   - butyokos-clips
 Releases:
-- version: 25.12.3~butyok2
-  unix-timestamp: 1798156800
+- version: 26.12.0~butyok1
+  unix-timestamp: 1798243200
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-clips/butyokos-clips_25.12.3~butyok2_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-clips/butyokos-clips_26.12.0~butyok1_amd64.deb"
     checksum:
-      sha256: 4c8af257b6f854197d257370da7c49bd58e437a847d61710ce82cdb432d18a28
+      sha256: 08c31a2bfb6ddc1aa28c3c91b2d24dffcb3032c7219f7bfd2c03ff886d4e26a6
     size:
-      download: 18086242
-      installed: 92854272
+      download: 23606796
+      installed: 109515776
+- version: 25.12.3~butyok2
+  unix-timestamp: 1798156800
 - version: 25.12.3~butyok1
   unix-timestamp: 1798156800
 ---
