@@ -18,6 +18,9 @@ Description:
     <p>The BütyökAI admin pages as a desktop app, using this computer's Companion pairing. The server decides on every request who may see or change anything. Development preview.</p>
   hu: >-
     <p>A BütyökAI admin oldalai asztali alkalmazásként, a gép Companion-párosításával. Minden kérésnél a szerver dönti el, ki mit láthat vagy módosíthat. Fejlesztői előzetes.</p>
+Categories:
+- System
+- Settings
 Keywords:
   C:
   - admin
@@ -54,17 +57,19 @@ Provides:
   binaries:
   - butyokos-admin
 Releases:
-- version: 0.1.0~dev20
-  unix-timestamp: 1798156800
+- version: 0.1.0~dev21
+  unix-timestamp: 1798243200
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-admin/butyokos-admin_0.1.0~dev20_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-admin/butyokos-admin_0.1.0~dev21_all.deb"
     checksum:
-      sha256: 0122b859dfa273bc4d18b07c94e482519d045b29d15476850100a73335547e88
+      sha256: b4a845a754f033927dbb28ea8703f2d5935afb055718708d13cdfc0132984b71
     size:
-      download: 68720
-      installed: 279552
+      download: 69528
+      installed: 283648
+- version: 0.1.0~dev20
+  unix-timestamp: 1798156800
 - version: 0.1.0~dev19
   unix-timestamp: 1798156800
 - version: 0.1.0~dev18

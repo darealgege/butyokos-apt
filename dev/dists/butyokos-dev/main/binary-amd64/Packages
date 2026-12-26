@@ -11239,3 +11239,29 @@ Description: Bütyök Welcome Center / Bütyök Üdvözlő központ
  .
  Keywords: welcome, tour, setup, onboarding
  Kulcsszavak: üdvözlő, bemutató, beállítás, varázsló
+
+Package: butyokos-admin
+Version: 0.1.0~dev21
+Architecture: all
+Maintainer: ButyokOS
+Installed-Size: 277
+Depends: butyokos-companion (>= 27~dev3.31), butyokos-controls (>= 0.1.0~dev2), python3 (>= 3.10), python3-pyqt6, python3-pyqt6.qtsvg
+Recommends: python3-pyqt6.qtwebengine
+Filename: pool/main/b/butyokos-admin/butyokos-admin_0.1.0~dev21_all.deb
+Size: 69528
+MD5sum: 10393cc35f8643104e833020034660d4
+SHA1: 6726fcc203e6879f91e0fa714654f78f054f484d
+SHA256: b4a845a754f033927dbb28ea8703f2d5935afb055718708d13cdfc0132984b71
+Section: admin
+Priority: optional
+Description: BütyökAI administration in its own window / BütyökAI felügyelet külön ablakban
+ The BütyökAI admin pages as a desktop app, using this computer's existing
+ Companion pairing. The server decides on every request who may see or
+ change anything; the menu entry appears only for accounts it lets in.
+ .
+ A BütyökAI admin oldalai asztali alkalmazásként, a gép meglévő
+ Companion-párosításával. Minden kérésnél a szerver dönti el, ki mit
+ láthat vagy módosíthat; a menüpont csak a beengedett fiókoknál jelenik meg.
+ .
+ Keywords: admin, administration, services, users, control centre
+ Kulcsszavak: admin, felügyelet, szolgáltatások, felhasználók, irányítóközpont
