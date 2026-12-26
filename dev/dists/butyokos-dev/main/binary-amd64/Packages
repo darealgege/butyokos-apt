@@ -11467,3 +11467,130 @@ Description: BütyökOS Companion — pairing and account / párosítás és fi�
  .
  Keywords: pairing, account, workspace, device, settings, cleanup
  Kulcsszavak: párosítás, fiók, munkaterület, eszköz, beállítások, takarítás
+
+Package: butyokos-agent-surface
+Version: 0.1.0~dev19
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Depends: python3, qdbus-qt6
+Filename: pool/main/b/butyokos-agent-surface/butyokos-agent-surface_0.1.0~dev19_all.deb
+Size: 34706
+MD5sum: 14371c2948f68a2e8f1cf7113c42d8f1
+SHA1: 013922a92eaf42fcaff7c07bede3809405146aa9
+SHA256: 515cee6984c6808323913a312f71be0798d97f90acf082754733828d99c16e52
+Description: One safe way for Bütyök to use every app / egységes, biztonságos felület
+ A shared, checked list of things Bütyök may do in each BütyökOS
+ app: reading is free, changing things needs approval, and
+ everything is written into a log.
+ .
+ Közös, ellenőrzött lista arról, mit tehet a Bütyök az egyes
+ BütyökOS alkalmazásokban: olvasni szabad, módosítani csak
+ jóváhagyással lehet, és minden naplóba kerül.
+ .
+ Keywords: agent, automation, approval, app control, safety
+ Kulcsszavak: ügynök, automatizálás, jóváhagyás, alkalmazásvezérlés, biztonság
+
+Package: butyokos-clips
+Version: 26.12.0~butyok2
+Architecture: amd64
+Maintainer: ButyokOS
+Installed-Size: 107269
+Depends: python3, python3-dbus, breeze, kf6-breeze-icon-theme, ffmpeg, gstreamer1.0-plugins-bad, kded6, kio6, qml6-module-org-kde-desktop, qml6-module-qtqml, qml6-module-qtqml-models, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-window, libkf6purpose-bin, xdg-utils, kio6, libavcodec62 (>= 7:8.0.1), libavdevice62 (>= 7:8.0.1), libavfilter11 (>= 7:8.0.1), libavformat62 (>= 7:8.0.1), libavutil60 (>= 7:8.0.1), libc6 (>= 2.43), libebur128-1 (>= 1.2.0), libepoxy0 (>= 1.0), libexif12 (>= 0.6.21-1~), libfftw3-double3 (>= 3.3.10), libfontconfig1 (>= 2.12.6), libgcc-s1 (>= 3.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.76.0), libglx0, libgomp1 (>= 4.9), libjack-jackd2-0 (>= 1.9.10+20150825) | libjack-0.125, libkddockwidgets-qt6-3 (>= 2.2.5), libkf6archive6 (>= 6.0.0), libkf6bookmarks6 (>= 6.0.0), libkf6codecs6 (>= 6.0.0), libkf6colorscheme6 (>= 6.19.0), libkf6completion6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6configgui6 (>= 6.0.0), libkf6configwidgets6 (>= 6.3.0), libkf6coreaddons6 (>= 6.0.0), libkf6crash6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6filemetadata3 (>= 6.0.0), libkf6guiaddons6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6i18nqml6 (>= 6.24.0), libkf6iconthemes6 (>= 6.3.0), libkf6itemviews6 (>= 6.0.0), libkf6kiocore6 (>= 6.8.0), libkf6kiofilewidgets6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.0.0), libkf6newstuffcore6 (>= 6.0.0), libkf6newstuffwidgets6 (>= 6.0.0), libkf6notifications6 (>= 6.0.0), libkf6notifyconfig6 (>= 6.0.0), libkf6purpose-bin, libkf6purpose6 (>= 6.0.0), libkf6purposewidgets6 (>= 6.0.0), libkf6solid6 (>= 6.0.0), libkf6textwidgets6 (>= 6.0.0), libkf6widgetsaddons6 (>= 6.3.0), libkf6xmlgui6 (>= 6.0.0), libmovit8, libopencv-contrib410 (>= 4.10.0+dfsg), libopencv-core410 (>= 4.10.0+dfsg), libopencv-imgproc410 (>= 4.10.0+dfsg), libopencv-video410 (>= 4.10.0+dfsg), libopengl0, libopentimelineio0 (>= 0.18.1), libpango-1.0-0 (>= 1.18.0), libpangoft2-1.0-0 (>= 1.14.0), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.9.1), libqt6multimedia6 (>= 6.9.2), libqt6multimediawidgets6 (>= 6.6.1), libqt6network6 (>= 6.1.2), libqt6networkauth6 (>= 6.9.1), libqt6opengl6 (>= 6.1.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6quickwidgets6 (>= 6.9.1), libqt6svg6 (>= 6.6.0), libqt6svgwidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.7.2), libqt6xml6 (>= 6.6.0), librtaudio7 (>= 6.0.1~ds), librubberband3 (>= 4.0.0+dfsg), libsamplerate0 (>= 0.1.7), libsdl2-2.0-0 (>= 2.0.12), libsox-ng3 (>= 14.7.0.3), libstdc++6 (>= 14), libswresample6 (>= 7:8.0.1), libswscale9 (>= 7:8.0.1), libvidstab1.1, libvorbisfile3 (>= 1.1.2), libx11-6, libxml2-16 (>= 2.14.1), qt6-base-private-abi (= 6.10.2), qt6-declarative-private-abi (= 6.10.2), zlib1g (>= 1:1.1.4), qt6-base-private-abi (= 6.10.2), qt6-declarative-private-abi (= 6.10.2)
+Recommends: frei0r-plugins, mediainfo, swh-plugins
+Filename: pool/main/b/butyokos-clips/butyokos-clips_26.12.0~butyok2_amd64.deb
+Size: 23730498
+MD5sum: c798b7feb5c0c13eaf2082f151b7802c
+SHA1: a711abba75d06d6326f4bb6cd48fb77529a4eecb
+SHA256: 5832ae76b4db11a68892f8467dde36bf29ce86dd54f7764ca9ddf037b2dcf79a
+Section: graphics
+Priority: optional
+Description: Bütyök Clips videóvágó / Bütyök Clips video editor
+ HU: A BütyökOS videoszerkesztője, a Kdenlive nyílt forráskódú
+ videóvágóra épülve. A gyári Kdenlive mellé telepíthető, külön
+ beállításokkal; a .kdenlive projekteket változatlan formátumban
+ kezeli.
+ .
+ EN: The video editor of BütyökOS, built on the open source Kdenlive
+ video editor. Installs next to stock Kdenlive with its own settings
+ and handles .kdenlive projects in their unchanged format.
+ .
+ Keywords: video;editor;editing;clips;export
+ Kulcsszavak: videó;vágás;szerkesztés;klip;exportálás
+
+Package: butyokos-companion
+Version: 27~dev3.64
+Architecture: amd64
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Installed-Size: 6244
+Depends: butyokos-controls (>= 0.1.0~dev13), butyokos-device-key, python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, python3-pyqt6.qtqml, qml6-module-qtmultimedia, python3-pyqt6.qtwebengine, ffmpeg, dbus-user-session, butyokos-kernel-channel (>= 0.1.0~dev4), butyokos-kernel-channel-dev-policy (>= 0.1.0~dev2), butyokos-dev-kernel-source (= 0.1.0~dev1), butyokos-unattended-ubuntu-security (= 0.1.0~dev1), butyokos-plasma-dark-theme (>= 0.1.0~dev1+pager1+size1+splash1+d01qa1), butyokos-icon-themes (>= 1.0~dev49), butyokos-plymouth-payload-dev (= 0.1.0~dev1), butyokos-ksplash-payload-dev (= 0.1.0~dev1), butyokos-plasma-splash-defaults (= 0.1.0~dev2), plasma-session-wayland (>= 4:6.6.7-0ubuntu0.1+butyokos3~tray1), kdialog, libglib2.0-bin, python3-cryptography, python3-pyfuse3, python3-trio, fuse3, findutils, butyokos-plasma-desktopthemes (>= 0.1.0~dev1), libjs-katex
+Recommends: butyokos-bfs-write-client (>= 0.1.0~dev7), butyokos-cleaner (>= 0.1.0~dev3), kde-spectacle, butyokos-welcome (>= 0.1.0~dev1)
+Filename: pool/main/b/butyokos-companion/butyokos-companion_27~dev3.64_amd64.deb
+Size: 3073700
+MD5sum: 8735742cde64e2e293cafe3fd50f2023
+SHA1: c524bd9c31df0526a21efcede98fbc4dba4a2ebd
+SHA256: ce22a261cec6796d5d4add6a67948ea8cf137dabe9dd8bb83e10535c8f842b0a
+Section: utils
+Priority: optional
+Description: BütyökOS Companion — pairing and account / párosítás és fiók
+ The graphical Companion provides device pairing, account settings and
+ workspace access for BütyökOS.
+ .
+ A Bütyök Companion: ezzel párosítod a gépet a BütyökAI
+ fiókoddal, itt vannak a fiókbeállítások és a munkaterület
+ elérése.
+ .
+ Keywords: pairing, account, workspace, device, settings, cleanup
+ Kulcsszavak: párosítás, fiók, munkaterület, eszköz, beállítások, takarítás
+
+Package: butyokos-help-dev
+Version: 0.1.0~dev9
+Architecture: amd64
+Maintainer: BütyökOS DEV <dev@butyokai.hu>
+Installed-Size: 2716
+Depends: libc6 (>= 2.34), libkf6colorscheme6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.10.2), libqt6gui6 (>= 6.9.1), libqt6printsupport6 (>= 6.1.2), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 5), kf6-breeze-icon-theme, qt6-image-formats-plugins
+Recommends: butyokos-chat-dev, butyokos-companion
+Filename: pool/main/b/butyokos-help-dev/butyokos-help-dev_0.1.0~dev9_amd64.deb
+Size: 1220718
+MD5sum: c24da28462ca2e4430255f2bdbf78acd
+SHA1: 7b2fa095abe7279722229382c9bf82a3e343f081
+SHA256: 0fa88f52a69e338f5815ed933eea56e4678e83f36cc1ecfed926ba909ffd483e
+Section: kde
+Priority: optional
+Homepage: https://butyokai.hu
+Description: Bütyök Súgó / Bütyök Help (DEV)
+ HU: Internet nélkül is működő, kereshető súgó a BütyökOS alkalmazásaihoz,
+ magyarul és angolul, az alkalmazások közvetlen megnyitásával.
+ Kulcsszavak: súgó;útmutató;kézikönyv;tudástár;Bütyök.
+ .
+ EN: Searchable offline help for the BütyökOS applications, in Hungarian and
+ English, with buttons that open the applications.
+ Keywords: help;guide;manual;documentation;Bütyök.
+
+Package: butyokos-remote-dev
+Version: 0.1.0~dev53
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 604
+Depends: butyokos-controls (>= 0.1.0~dev13), butyokos-device-key, python3, python3-pyqt6
+Filename: pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev53_all.deb
+Size: 129700
+MD5sum: 9340bf956f561f6846c3faadd74ecbe3
+SHA1: 07dcca1350aa1d4efd7511d5b4975d8537a5ca9c
+SHA256: 1d8aeda3bacc06b083e72e99dd86dfa22125490f98a6b37019cfcdddcfca0213
+Section: utils
+Priority: optional
+Description: Távoli segítség jóváhagyással / Remote help with approval
+ HU: Távoli munka ezen a gépen csak a felhasználó jóváhagyásával, naplózva.
+ Kulcsszavak: távoli;segítség;jóváhagyás;biztonság.
+ EN: Remote work on this machine only with the user approval, and logged.
+ Keywords: remote;help;approval;safety.
+ Device-side service for BütyökAI remote work: terminal channel and
+ structured app tools behind a local approval gate with saved rules
+ and a hash-chained audit log.
+ .
+ Ezen a gépen futó szolgáltatás a Bütyök távoli munkájához:
+ terminál és alkalmazásműveletek, mindig helyi jóváhagyással,
+ mentett szabályokkal és naplózva.
+ .
+ Keywords: remote, approval, help, terminal, audit log
+ Kulcsszavak: távoli, jóváhagyás, segítség, terminál, napló
