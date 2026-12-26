@@ -57,17 +57,19 @@ Provides:
   binaries:
   - butyokos-admin
 Releases:
-- version: 0.1.0~dev21
+- version: 0.1.0~dev22
   unix-timestamp: 1798243200
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-admin/butyokos-admin_0.1.0~dev21_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-admin/butyokos-admin_0.1.0~dev22_all.deb"
     checksum:
-      sha256: b4a845a754f033927dbb28ea8703f2d5935afb055718708d13cdfc0132984b71
+      sha256: cf275f7702829c26cd671d5300c13678d92ffc913b2c0e6f3cb9cdde8a08db3b
     size:
-      download: 69528
-      installed: 283648
+      download: 71002
+      installed: 288768
+- version: 0.1.0~dev21
+  unix-timestamp: 1798243200
 - version: 0.1.0~dev20
   unix-timestamp: 1798156800
 - version: 0.1.0~dev19

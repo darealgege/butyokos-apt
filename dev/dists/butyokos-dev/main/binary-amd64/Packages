@@ -11265,3 +11265,29 @@ Description: BütyökAI administration in its own window / BütyökAI felügyele
  .
  Keywords: admin, administration, services, users, control centre
  Kulcsszavak: admin, felügyelet, szolgáltatások, felhasználók, irányítóközpont
+
+Package: butyokos-admin
+Version: 0.1.0~dev22
+Architecture: all
+Maintainer: ButyokOS
+Installed-Size: 282
+Depends: butyokos-companion (>= 27~dev3.31), butyokos-controls (>= 0.1.0~dev2), python3 (>= 3.10), python3-pyqt6, python3-pyqt6.qtsvg
+Recommends: python3-pyqt6.qtwebengine
+Filename: pool/main/b/butyokos-admin/butyokos-admin_0.1.0~dev22_all.deb
+Size: 71002
+MD5sum: 31d6c0153ff95e21a3273e3fec728a72
+SHA1: 08b857fbaf537ee0cd35aad3920aebdf52ccd640
+SHA256: cf275f7702829c26cd671d5300c13678d92ffc913b2c0e6f3cb9cdde8a08db3b
+Section: admin
+Priority: optional
+Description: BütyökAI administration in its own window / BütyökAI felügyelet külön ablakban
+ The BütyökAI admin pages as a desktop app, using this computer's existing
+ Companion pairing. The server decides on every request who may see or
+ change anything; the menu entry appears only for accounts it lets in.
+ .
+ A BütyökAI admin oldalai asztali alkalmazásként, a gép meglévő
+ Companion-párosításával. Minden kérésnél a szerver dönti el, ki mit
+ láthat vagy módosíthat; a menüpont csak a beengedett fiókoknál jelenik meg.
+ .
+ Keywords: admin, administration, services, users, control centre
+ Kulcsszavak: admin, felügyelet, szolgáltatások, felhasználók, irányítóközpont
