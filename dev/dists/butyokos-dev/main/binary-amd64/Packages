@@ -11711,3 +11711,46 @@ Description: BütyökOS Companion — pairing and account / párosítás és fi�
  .
  Keywords: pairing, account, workspace, device, settings, cleanup
  Kulcsszavak: párosítás, fiók, munkaterület, eszköz, beállítások, takarítás
+
+Package: butyokos-welcome
+Version: 0.1.0~dev6
+Architecture: amd64
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Installed-Size: 3262
+Depends: plasma-welcome (>= 100:6.6.7+butyok1), kded6, plasma-workspace, systemsettings, python3, qml6-module-org-kde-desktop, qml6-module-org-kde-kirigami, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6colorscheme6 (>= 6.6), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6i18nqml6 (>= 6.24.0), libkf6kiogui6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.1.2), libqt6network6 (>= 6.3.0), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 5), qt6-base-private-abi (= 6.10.2), qt6-declarative-private-abi (= 6.10.2)
+Recommends: butyokos-theme-variants
+Breaks: plasma-welcome (<< 100:6.6.7+butyok1~)
+Filename: pool/main/b/butyokos-welcome/butyokos-welcome_0.1.0~dev6_amd64.deb
+Size: 2448710
+MD5sum: 2d4cd15ac8de90edcc3075f4d467e88f
+SHA1: 476d527346e0b839fa5a07f31fd8d4b11892a28c
+SHA256: d37a857dd7a82096483b6ae7b0a53aad259e469522d87a21c9d188682bf53a55
+Section: kde
+Priority: optional
+Description: Bütyök Welcome Center / Bütyök Üdvözlő központ
+ Tour and first-time setup of BütyökOS. Based on KDE Plasma Welcome, which it
+ replaces.
+ .
+ BütyökOS bemutató és első beállítás. A KDE Plasma Welcome alapján készült, és
+ annak a helyére lép.
+ .
+ Keywords: welcome, tour, setup, onboarding
+ Kulcsszavak: üdvözlő, bemutató, beállítás, varázsló
+
+Package: butyokos-cli
+Version: 0.1.0~dev26.74
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Installed-Size: 802
+Depends: butyokos-device-key, butyokos-cursors-holdko, butyokos-cursors-ejfel (>= 0.1.0~dev3), bash, python3, python3-cryptography, findutils, python3-dbus, butyokos-companion, butyokos-fastfetch, apt, sudo, procps, pulseaudio-utils, whisper.cpp, ydotool
+Recommends: bash-completion
+Suggests: konsole, whisper.cpp, ffmpeg, speech-dispatcher, python3-pil
+Filename: pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.74_all.deb
+Size: 213806
+MD5sum: 263c6b7dd2ab886ce1d601e778023e51
+SHA1: 65dd0daa7e35247ad44db5927a64cd891b80b313
+SHA256: 5d424dde087346604dfb777555f94b8d591abfe562d05e320ec66402239d8283
+Section: utils
+Priority: optional
+Description: ButyokOS terminal and interactive Bash companion (DEV)
+ Terminal menu, local status and paired DEV chat for ButyokOS.
