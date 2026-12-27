@@ -11891,3 +11891,49 @@ Description: Bütyök Súgó / Bütyök Help (DEV)
  EN: Searchable offline help for the BütyökOS applications, in Hungarian and
  English, with buttons that open the applications.
  Keywords: help;guide;manual;documentation;Bütyök.
+
+Package: butyokos-teams
+Version: 0.12.0-1+butyok1
+Architecture: amd64
+Maintainer: BütyökOS <darealgege@users.noreply.github.com>
+Installed-Size: 236068
+Depends: libc6 (>= 2.43), libgcc-s1, libstdc++6, libglib2.0-0, libasound2, libfontconfig1, libfreetype6, libxcb1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libvulkan1 | libegl1, libpulse0
+Recommends: mesa-vulkan-drivers, libegl1, libwayland-egl1, libpipewire-0.3-0, libva2, libva-drm2, libdrm2, libgbm1, libxcomposite1, libxdamage1, libxext6, libxfixes3, libxrandr2, xdg-desktop-portal, libmpv2
+Suggests: chromium | google-chrome-stable | microsoft-edge-stable | firefox | firefox-esr
+Conflicts: teams, rusty-teams
+Filename: pool/main/b/butyokos-teams/butyokos-teams_0.12.0-1+butyok1_amd64.deb
+Size: 94372976
+MD5sum: 6801c5e48fbc91be576405ca0350d737
+SHA1: 1d925838455b6342c4d26428d3107f15af40cc8e
+SHA256: 71ae3d51f1cdd7ceba9b2677978fbd782ba6bc35af19b6ae74231289854261c6
+Section: net
+Priority: optional
+Homepage: https://github.com/darealgege/butyok-teams
+Description: A fast, native Microsoft Teams chat client.
+ Chats, channels, meetings and calls with video and screen sharing, desktop
+ notifications and a tray icon. Signs in through a Teams web page in a
+ Chromium- or Firefox-based browser and never sees the password.
+
+Package: butyokos-help-dev
+Version: 0.1.0~dev11
+Architecture: amd64
+Maintainer: BütyökOS DEV <dev@butyokai.hu>
+Installed-Size: 2729
+Depends: libc6 (>= 2.34), libkf6colorscheme6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.10.2), libqt6gui6 (>= 6.9.1), libqt6printsupport6 (>= 6.1.2), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 5), kf6-breeze-icon-theme, qt6-image-formats-plugins
+Recommends: butyokos-chat-dev, butyokos-companion
+Filename: pool/main/b/butyokos-help-dev/butyokos-help-dev_0.1.0~dev11_amd64.deb
+Size: 1225082
+MD5sum: 5ae5747e937d779ed2449be3b17748a7
+SHA1: c3a8a4e8e50b08273158a6b41c5a934085d63c9a
+SHA256: 6399ca158a3cd70ca3e87d3ddff9b18bd2f7268f327e1ee049fd55a35bd3a454
+Section: kde
+Priority: optional
+Homepage: https://butyokai.hu
+Description: Bütyök Súgó / Bütyök Help (DEV)
+ HU: Internet nélkül is működő, kereshető súgó a BütyökOS alkalmazásaihoz,
+ magyarul és angolul, az alkalmazások közvetlen megnyitásával.
+ Kulcsszavak: súgó;útmutató;kézikönyv;tudástár;Bütyök.
+ .
+ EN: Searchable offline help for the BütyökOS applications, in Hungarian and
+ English, with buttons that open the applications.
+ Keywords: help;guide;manual;documentation;Bütyök.
