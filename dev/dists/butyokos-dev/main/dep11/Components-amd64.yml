@@ -829,18 +829,20 @@ Provides:
   binaries:
   - butyokos-help
 Releases:
-- version: 0.1.0~dev10
+- version: 0.1.0~dev11
   unix-timestamp: 1798329600
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-help-dev/butyokos-help-dev_0.1.0~dev10_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-help-dev/butyokos-help-dev_0.1.0~dev11_amd64.deb"
     checksum:
-      sha256: 9fbfa2dc3db50fef0026c4c10e16f5e7556b2b6285f816f618ed1be4e1ce3cf3
+      sha256: 6399ca158a3cd70ca3e87d3ddff9b18bd2f7268f327e1ee049fd55a35bd3a454
     size:
-      download: 1224118
-      installed: 2791424
+      download: 1225082
+      installed: 2794496
+- version: 0.1.0~dev10
+  unix-timestamp: 1798329600
 - version: 0.1.0~dev9
   unix-timestamp: 1798329600
 - version: 0.1.0~dev8
@@ -2622,6 +2624,10 @@ Keywords:
   - Teams
   - Chat
   - Microsoft
+  hu:
+  - Teams
+  - Csevegés
+  - Microsoft
 Launchable:
   desktop-id:
   - hu.butyokai.teams.desktop
@@ -2648,16 +2654,16 @@ Provides:
   binaries:
   - butyok-teams
 Releases:
-- version: 0.11.0-2+tray5
+- version: 0.12.0-1+butyok1
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-teams/butyokos-teams_0.11.0-2+tray5_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-teams/butyokos-teams_0.12.0-1+butyok1_amd64.deb"
     checksum:
-      sha256: 744d806ce25b128c31a7c88bc24300399567f3a607576a4999c6498ca2a6bb85
+      sha256: 71ae3d51f1cdd7ceba9b2677978fbd782ba6bc35af19b6ae74231289854261c6
     size:
-      download: 101901364
-      installed: 221438976
-- version: 0.11.0
-  unix-timestamp: 1797984000
+      download: 94372976
+      installed: 241733632
+- version: 0.12.0
+  unix-timestamp: 1798329600
