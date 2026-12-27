@@ -414,18 +414,20 @@ Provides:
   binaries:
   - butyokos-clips
 Releases:
-- version: 26.12.0~butyok4
+- version: 26.12.0~butyok5
   unix-timestamp: 1798329600
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-clips/butyokos-clips_26.12.0~butyok4_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-clips/butyokos-clips_26.12.0~butyok5_amd64.deb"
     checksum:
-      sha256: c2a7caa59135bbaf282c51512895dca8c883ae2c54ac7cf99af522c93b8d1430
+      sha256: 72e3f13dab94c3c805d2d43d440e8b97ffb2140770be7de4e3edb3b508e2df4f
     size:
-      download: 23742056
-      installed: 110136320
+      download: 23833718
+      installed: 110419968
+- version: 26.12.0~butyok4
+  unix-timestamp: 1798329600
 - version: 26.12.0~butyok3
   unix-timestamp: 1798329600
 - version: 26.12.0~butyok2
@@ -827,18 +829,20 @@ Provides:
   binaries:
   - butyokos-help
 Releases:
-- version: 0.1.0~dev9
+- version: 0.1.0~dev10
   unix-timestamp: 1798329600
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-help-dev/butyokos-help-dev_0.1.0~dev9_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-help-dev/butyokos-help-dev_0.1.0~dev10_amd64.deb"
     checksum:
-      sha256: 0fa88f52a69e338f5815ed933eea56e4678e83f36cc1ecfed926ba909ffd483e
+      sha256: 9fbfa2dc3db50fef0026c4c10e16f5e7556b2b6285f816f618ed1be4e1ce3cf3
     size:
-      download: 1220718
-      installed: 2781184
+      download: 1224118
+      installed: 2791424
+- version: 0.1.0~dev9
+  unix-timestamp: 1798329600
 - version: 0.1.0~dev8
   unix-timestamp: 1798243200
 - version: 0.1.0~dev7
