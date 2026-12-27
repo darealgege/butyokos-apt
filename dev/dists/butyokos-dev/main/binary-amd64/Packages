@@ -11937,3 +11937,25 @@ Description: Bütyök Súgó / Bütyök Help (DEV)
  EN: Searchable offline help for the BütyökOS applications, in Hungarian and
  English, with buttons that open the applications.
  Keywords: help;guide;manual;documentation;Bütyök.
+
+Package: butyokos-teams
+Version: 0.12.0-1+butyok2
+Architecture: amd64
+Maintainer: BütyökOS <darealgege@users.noreply.github.com>
+Installed-Size: 236251
+Depends: libc6 (>= 2.43), libgcc-s1, libstdc++6, libglib2.0-0, libasound2, libfontconfig1, libfreetype6, libxcb1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libvulkan1 | libegl1, libpulse0
+Recommends: mesa-vulkan-drivers, libegl1, libwayland-egl1, libpipewire-0.3-0, libva2, libva-drm2, libdrm2, libgbm1, libxcomposite1, libxdamage1, libxext6, libxfixes3, libxrandr2, xdg-desktop-portal, libmpv2
+Suggests: chromium | google-chrome-stable | microsoft-edge-stable | firefox | firefox-esr
+Conflicts: teams, rusty-teams
+Filename: pool/main/b/butyokos-teams/butyokos-teams_0.12.0-1+butyok2_amd64.deb
+Size: 94509802
+MD5sum: cd1a3440f6664f71159c494205d0215d
+SHA1: 749ecf69a4a36c118a1289aa4ad97e2fd9169753
+SHA256: 9c4ba1bf155e814a3c6015a149b501367dda44386b04808170d9c96549fe8b1e
+Section: net
+Priority: optional
+Homepage: https://github.com/darealgege/butyok-teams
+Description: A fast, native Microsoft Teams chat client.
+ Chats, channels, meetings and calls with video and screen sharing, desktop
+ notifications and a tray icon. Signs in through a Teams web page in a
+ Chromium- or Firefox-based browser and never sees the password.
