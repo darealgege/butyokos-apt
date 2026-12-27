@@ -414,18 +414,20 @@ Provides:
   binaries:
   - butyokos-clips
 Releases:
-- version: 26.12.0~butyok3
+- version: 26.12.0~butyok4
   unix-timestamp: 1798329600
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-clips/butyokos-clips_26.12.0~butyok3_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-clips/butyokos-clips_26.12.0~butyok4_amd64.deb"
     checksum:
-      sha256: 8ef3631104dca56066615828e397b6e5de453c7b1dce0c8b093e3bddb22b39ad
+      sha256: c2a7caa59135bbaf282c51512895dca8c883ae2c54ac7cf99af522c93b8d1430
     size:
-      download: 23728962
-      installed: 109853696
+      download: 23742056
+      installed: 110136320
+- version: 26.12.0~butyok3
+  unix-timestamp: 1798329600
 - version: 26.12.0~butyok2
   unix-timestamp: 1798329600
 - version: 26.12.0~butyok1
