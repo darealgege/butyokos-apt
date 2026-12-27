@@ -11594,3 +11594,25 @@ Description: Távoli segítség jóváhagyással / Remote help with approval
  .
  Keywords: remote, approval, help, terminal, audit log
  Kulcsszavak: távoli, jóváhagyás, segítség, terminál, napló
+
+Package: butyokos-bfs-write-client
+Version: 0.1.0~dev8
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Depends: python3, python3-pyfuse3, python3-trio, fuse3
+Filename: pool/main/b/butyokos-bfs-write-client/butyokos-bfs-write-client_0.1.0~dev8_all.deb
+Size: 34996
+MD5sum: a8d1285afe31adc661c8fa5146dc61e2
+SHA1: 1d29a94d5e11c1c492208321bffc50e934c462ad
+SHA256: 3734049019c3374e2de2d46cf6f45f4a7aea9a84e8c4e6cf7186c211cfaf7217
+Description: BütyökFS cloud folder on this machine / BütyökFS felhős mappa ezen a gépen
+ Shows the BütyökFS cloud workspace as a normal folder on this
+ machine. Writing is off by default and only turns on when the
+ owner allows it.
+ .
+ A BütyökFS felhős munkaterületet rendes mappaként mutatja ezen
+ a gépen. Az írás alapból ki van kapcsolva, csak a tulajdonos
+ engedélyével kapcsol be.
+ .
+ Keywords: BütyökFS, cloud storage, folder, files, sync
+ Kulcsszavak: BütyökFS, felhős tárhely, mappa, fájlok, szinkron
