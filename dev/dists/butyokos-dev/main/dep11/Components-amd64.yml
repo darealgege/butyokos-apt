@@ -1999,26 +1999,58 @@ Provides:
 Screenshots:
 - default: true
   caption:
-    C: Catalog image with invented data
-    hu: Katalóguskép kitalált adatokkal
+    C: "bush – dark theme, Hungarian interface, invented data"
+    hu: "bush – sötét téma, magyar felület, kitalált adatokkal"
   thumbnails: []
   source-image:
     url: "https://darealgege.github.io/butyokos-apt/screenshots/bush.png"
     width: 1280
     height: 720
     lang: C
+- default: false
+  caption:
+    C: "bush – light theme, Hungarian interface, invented data"
+    hu: "bush – világos téma, magyar felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/bush-hu-light.png"
+    width: 1280
+    height: 720
+    lang: C
+- default: false
+  caption:
+    C: "bush – dark theme, English interface, invented data"
+    hu: "bush – sötét téma, angol felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/bush-en-dark.png"
+    width: 1280
+    height: 720
+    lang: C
+- default: false
+  caption:
+    C: "bush – light theme, English interface, invented data"
+    hu: "bush – világos téma, angol felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/bush-en-light.png"
+    width: 1280
+    height: 720
+    lang: C
 Releases:
-- version: 0.1.0~dev26.72
-  unix-timestamp: 1798156800
+- version: 0.1.0~dev26.73
+  unix-timestamp: 1798329600
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.72_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.73_all.deb"
     checksum:
-      sha256: 03ebdc59ee6d11bc5537e4246e7accd32844163f7aad2445890f4da3eb084504
+      sha256: ca8fad1e0ef90aba8b57fe8acbe2616e37b87b0cf5869f4c1f31a6708016391f
     size:
-      download: 213062
-      installed: 817152
+      download: 213554
+      installed: 820224
+- version: 0.1.0~dev26.72
+  unix-timestamp: 1798156800
 - version: 0.1.0~dev26.71
   unix-timestamp: 1798156800
 - version: 0.1.0~dev26.70
@@ -2181,18 +2213,20 @@ Developer:
 ContentRating:
   oars-1.1: {}
 Releases:
-- version: 27~dev3.64
+- version: 27~dev3.65
   unix-timestamp: 1798329600
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.64_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.65_amd64.deb"
     checksum:
-      sha256: ce22a261cec6796d5d4add6a67948ea8cf137dabe9dd8bb83e10535c8f842b0a
+      sha256: c04d8a9068d5ca1dfc0d9c0326590b17e07d3999e6dd0bc44d235c80371f3f6c
     size:
-      download: 3073700
+      download: 3074716
       installed: 6393856
+- version: 27~dev3.64
+  unix-timestamp: 1798329600
 - version: 27~dev3.63
   unix-timestamp: 1798329600
 - version: 27~dev3.62
