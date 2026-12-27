@@ -503,8 +503,8 @@ Name:
   C: Bütyök Commander
   hu: Bütyök Commander
 Summary:
-  C: Two-panel file manager with embedded KParts document panel
-  hu: Kétpaneles fájlkezelő beágyazott KParts dokumentumpanellel
+  C: "Manage your files in two panels, edit documents in place"
+  hu: "Fájljaid két panelben, dokumentum helyben szerkesztve"
 Description:
   C: >-
     <p>Bütyök Commander is the native file manager of BütyökOS. It combines a
@@ -555,18 +555,20 @@ Provides:
   binaries:
   - butyok-commander
 Releases:
-- version: 0.1.0~dev105
-  unix-timestamp: 1798156800
+- version: 0.1.0~dev106
+  unix-timestamp: 1798329600
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev105_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev106_amd64.deb"
     checksum:
-      sha256: 50de78b3ed7c6fa3297cfdb0142fa102a63b45ca5d41e6112566cc0d5b0f2166
+      sha256: dfe386a9300df2178466768b264738bed28fd3a29ff96154e4b6a4c2286ce46d
     size:
-      download: 1801668
-      installed: 5519360
+      download: 1803276
+      installed: 5524480
+- version: 0.1.0~dev105
+  unix-timestamp: 1798156800
 - version: 0.1.0~dev104
   unix-timestamp: 1798156800
 - version: 0.1.0~dev103
