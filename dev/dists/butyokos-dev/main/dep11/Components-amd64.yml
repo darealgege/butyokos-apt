@@ -1999,15 +1999,18 @@ ID: hu.butyokai.bush
 Package: butyokos-cli
 Name:
   C: Bütyök Shell
+  en: Bütyök Shell
   hu: Bütyök Shell
 Summary:
-  C: AI terminal for BütyökOS
-  hu: AI-terminál a BütyökOS-hez
+  C: Terminal where you can also just ask Bütyök
+  hu: "Terminál, ahol Bütyököt is megkérdezheted"
 Description:
   C: >-
-    <p>Run shell commands locally or ask Bütyök: bush runs input as a command first and passes it to the AI only when it cannot, with model selection, approval-gated machine actions and an agent API.</p>
+    <p>Use bush like an ordinary terminal: your usual commands run directly. And when you do not know where a setting is or which command you need, just describe what you want — Bütyök finds the step for you.</p>
+    <p>Actions that change your machine ask for your approval first, so nothing happens behind your back. Slash commands such as /help and /status, and choosing which model answers, are built in.</p>
   hu: >-
-    <p>Parancsok helyben és beszélgetés Bütyökkel: a bush a bemenetet először parancsként futtatja, és csak akkor adja át az AI-nak, ha nem tudja; modellválasztóval, jóváhagyás-kapus gépműveletekkel és agent API-val.</p>
+    <p>Használd a bush-t úgy, mint egy szokásos terminált: a megszokott parancsaid közvetlenül futnak. Ha pedig nem tudod, hol keresd a beállítást, vagy melyik parancs kell, csak írd le, mit szeretnél — Bütyök megkeresi neked a lépést.</p>
+    <p>A gépet módosító műveletekhez előbb a jóváhagyásodat kéri, így semmi sem történik a hátad mögött. A perjelparancsok, például a /help és a /status, és a válaszoló modell kiválasztása beépítve elérhető.</p>
 Categories:
 - System
 - TerminalEmulator
@@ -2017,11 +2020,19 @@ Keywords:
   - shell
   - command
   - assistant
+  - AI
+  - ask
+  - help
+  - packages
   hu:
   - terminál
   - parancssor
   - parancs
   - asszisztens
+  - AI
+  - kérdezés
+  - segítség
+  - csomag
 Launchable:
   desktop-id:
   - hu.butyokai.bush.desktop
@@ -2088,17 +2099,19 @@ Screenshots:
     height: 720
     lang: C
 Releases:
-- version: 0.1.0~dev26.75
+- version: 0.1.0~dev26.76
   unix-timestamp: 1798416000
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.75_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.76_all.deb"
     checksum:
-      sha256: 7098ba4d6eaa116f2fbb8f682a1a5dfbb22c6cf569a555cec4a7ad6ab536a3de
+      sha256: 7a1a0cbf7b753b57678ebee5720f4ac4736e171902afe064fd475019678717e8
     size:
-      download: 217578
-      installed: 837632
+      download: 219248
+      installed: 843776
+- version: 0.1.0~dev26.75
+  unix-timestamp: 1798416000
 - version: 0.1.0~dev26.74
   unix-timestamp: 1798329600
 - version: 0.1.0~dev26.73
