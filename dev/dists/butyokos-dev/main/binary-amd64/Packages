@@ -12170,3 +12170,59 @@ Description: Bütyök Clips videóvágó / Bütyök Clips video editor
  .
  Keywords: video;editor;editing;clips;export
  Kulcsszavak: videó;vágás;szerkesztés;klip;exportálás
+
+Package: butyokos-commander
+Version: 0.1.0~dev108
+Architecture: amd64
+Maintainer: BütyökAI <dev@butyokai.hu>
+Installed-Size: 5521
+Depends: kio6, kwallet6, libarchive13t64 (>= 3.2.1), libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libkf6archive6 (>= 6.13.0), libkf6baloo6 (>= 6.0.0), libkf6colorscheme6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6configwidgets6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6filemetadata3 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6iconthemes6 (>= 6.0.0), libkf6jobwidgets6 (>= 6.0.0), libkf6kiocore6 (>= 6.0.0), libkf6kiofilewidgets6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.17.0), libkf6parts6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6texteditor-bin (>= 6.0.0), libkf6texteditor6 (>= 6.0.0), libkf6wallet6 (>= 6.0.0), libkf6widgetsaddons6 (>= 6.0.0), libkf6xmlgui6 (>= 6.0.0), libpoppler-qt6-3t64 (>= 0.24.5), libqpdf30 (>> 12.3.2~), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.9.1), libqt6multimedia6 (>= 6.6.1), libqt6multimediawidgets6 (>= 6.6.1), libqt6network6 (>= 6.7.2), libqt6webenginecore6 (>= 6.6.0), libqt6webenginecore6-bin (>= 6.6.0), libqt6webenginewidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 13.1), kate, okular, konsole, kio-extras, udisks2
+Recommends: ffmpegthumbs, calligrawords, calligrasheets, calligrastage, gwenview, svgpart, markdownpart, kpart6-kompare, kuiviewer, kgraphviewer, libreoffice-writer, libreoffice-calc, libreoffice-impress
+Conflicts: butyokos-commander-dev, butyokos-commander-local-dev
+Replaces: butyokos-commander-dev, butyokos-commander-local-dev
+Filename: pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev108_amd64.deb
+Size: 1845472
+MD5sum: 28fe3bc1b8429f6da0db2d287836db42
+SHA1: 574f1728afe7b9c3343caf88164a1ed1dd77b7dd
+SHA256: f4992460df7d4b44efcbfd4b968930efbd06e13a480f718dedb82ecd6c7c5266
+Section: kde
+Priority: optional
+Homepage: https://butyokai.hu
+Description: Bütyök Commander fájlkezelő / Bütyök Commander file manager
+ HU: Kétpaneles fájlkezelő: másolás, mozgatás, keresés és dokumentum-
+ előnézet egy ablakban. Kulcsszavak: fájl;mappa;másolás;keresés.
+ EN: Two-panel file manager: copy, move, search and document preview in one
+ window. Keywords: files;folders;copy;search.
+ A BütyökOS natív fájlkezelője: kétpaneles Commander és Explorer mód,
+ animált dokumentumpanel KParts partokkal (Kate, Okular, Calligra,
+ Konsole), BütyökFS és Google Drive források, lemezhasználat-nézet,
+ Baloo keresés.
+ .
+ The BütyökOS file manager with two panels: copy, move, rename
+ and delete files, look into documents and pictures in the
+ side panel, and see what fills the disk.
+ .
+ Keywords: file manager, files, folders, copy, move, rename, disk usage
+ Kulcsszavak: fájlkezelő, fájlok, mappák, másolás, áthelyezés, átnevezés, lemezhasználat
+
+Package: butyokos-bfs-write-client
+Version: 0.1.0~dev9
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Depends: python3, python3-pyfuse3, python3-trio, fuse3
+Filename: pool/main/b/butyokos-bfs-write-client/butyokos-bfs-write-client_0.1.0~dev9_all.deb
+Size: 35272
+MD5sum: 2d0d807a4777c0ccbc9ddab0f145cca9
+SHA1: 28deb3e0d723b5de6e3be51082feec8941638c63
+SHA256: 3fd3318b7e606cffae33a04aeabf68060f9ed219cb41fef4e3f317ab4c72c99d
+Description: BütyökFS cloud folder on this machine / BütyökFS felhős mappa ezen a gépen
+ Shows the BütyökFS cloud workspace as a normal folder on this
+ machine. Writing is off by default and only turns on when the
+ owner allows it.
+ .
+ A BütyökFS felhős munkaterületet rendes mappaként mutatja ezen
+ a gépen. Az írás alapból ki van kapcsolva, csak a tulajdonos
+ engedélyével kapcsol be.
+ .
+ Keywords: BütyökFS, cloud storage, folder, files, sync
+ Kulcsszavak: BütyökFS, felhős tárhely, mappa, fájlok, szinkron
