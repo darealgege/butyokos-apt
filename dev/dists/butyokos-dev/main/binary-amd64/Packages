@@ -12260,3 +12260,69 @@ Description: Bütyök Commander fájlkezelő / Bütyök Commander file manager
  .
  Keywords: file manager, files, folders, copy, move, rename, disk usage
  Kulcsszavak: fájlkezelő, fájlok, mappák, másolás, áthelyezés, átnevezés, lemezhasználat
+
+Package: butyokos-agent-surface
+Version: 0.1.0~dev20
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Depends: python3, qdbus-qt6
+Filename: pool/main/b/butyokos-agent-surface/butyokos-agent-surface_0.1.0~dev20_all.deb
+Size: 36400
+MD5sum: fd3a8ef2904fc2a710cf5d982022237a
+SHA1: bc8c325674ee54980ac587d5283032c5adeb1f3d
+SHA256: 4b84d3192fc58a1220469d789fb83ed6cd72a6c053ba1a425053eacf6c046e74
+Description: One safe way for Bütyök to use every app / egységes, biztonságos felület
+ A shared, checked list of things Bütyök may do in each BütyökOS
+ app: reading is free, changing things needs approval, and
+ everything is written into a log.
+ .
+ Közös, ellenőrzött lista arról, mit tehet a Bütyök az egyes
+ BütyökOS alkalmazásokban: olvasni szabad, módosítani csak
+ jóváhagyással lehet, és minden naplóba kerül.
+ .
+ Keywords: agent, automation, approval, app control, safety
+ Kulcsszavak: ügynök, automatizálás, jóváhagyás, alkalmazásvezérlés, biztonság
+
+Package: butyokos-browser-launcher-dev
+Version: 0.1.0~dev7+windows47+appstream1
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Installed-Size: 699
+Depends: butyokos-controls (>= 0.1.0~dev13), python3, butyokos-window-placement-dev (>= 0.1.0~dev4+size1)
+Filename: pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows47+appstream1_all.deb
+Size: 479512
+MD5sum: b12b5e3ecbd84b8c462aca9b31beda6d
+SHA1: 33c803e851763eefad21bdea1047e9e2267ea825
+SHA256: ec1e56a338062a2c31ef1b951769b900ef4436f8b84a24b04668d4da83654ea2
+Section: web
+Priority: optional
+Description: Butyok Browser launcher and native desktop identity
+ Preserves the existing signed Chromium runtime and user profile.
+
+Package: butyokos-tv-dev
+Version: 0.1.0~dev13+appstream2+tema1+agent2+sugo1
+Architecture: all
+Maintainer: ButyokOS
+Installed-Size: 58
+Depends: xdg-utils, python3, butyokos-controls (>= 0.1.0~dev13)
+Filename: pool/main/b/butyokos-tv-dev/butyokos-tv-dev_0.1.0~dev13+appstream2+tema1+agent2+sugo1_all.deb
+Size: 17906
+MD5sum: 3c6f2794871425faa35e7bd6a2334a4f
+SHA1: ea4365eacef50d97640a6e457db5973e75ba6634
+SHA256: 642bbab3b8d71e63116ad7aa6708906ceb9579a5a80a8a27467579be6e1a1b4d
+Section: video
+Priority: optional
+Description: Bütyök TV indítója / Launcher for Bütyök TV
+ HU: A Bütyök TV-t indítja el saját ablakban: élő csatornák és műsorújság.
+ Kulcsszavak: tévé;csatorna;műsor;élő.
+ EN: Starts Bütyök TV in its own window: live channels and programme guide.
+ Keywords: TV;channel;programme;live.
+ Opens the Bütyök TV player in a dedicated browser app window
+ when a supported Chromium browser is installed.
+ .
+ A Bütyök TV lejátszóját nyitja meg saját ablakban: élő
+ csatornák, műsorújság és felvételek, ha van támogatott
+ Chromium böngésző.
+ .
+ Keywords: TV, television, channels, programme guide, recordings
+ Kulcsszavak: TV, televízió, csatornák, műsorújság, felvételek

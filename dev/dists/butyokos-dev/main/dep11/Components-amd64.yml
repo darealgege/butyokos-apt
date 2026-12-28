@@ -1732,17 +1732,19 @@ Provides:
   binaries:
   - butyokos-tv
 Releases:
-- version: 0.1.0~dev12+appstream2+tema1+agent1+sugo1
-  unix-timestamp: 1798156800
+- version: 0.1.0~dev13+appstream2+tema1+agent2+sugo1
+  unix-timestamp: 1798416000
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-tv-dev/butyokos-tv-dev_0.1.0~dev12+appstream2+tema1+agent1+sugo1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-tv-dev/butyokos-tv-dev_0.1.0~dev13+appstream2+tema1+agent2+sugo1_all.deb"
     checksum:
-      sha256: 837939681ec9baab3821c74ef8763ca812e98ca98767eca64ed78b6c37de242f
+      sha256: 642bbab3b8d71e63116ad7aa6708906ceb9579a5a80a8a27467579be6e1a1b4d
     size:
-      download: 15056
-      installed: 49152
+      download: 17906
+      installed: 59392
+- version: 0.1.0~dev12+appstream2+tema1+agent1+sugo1
+  unix-timestamp: 1798156800
 - version: 0.1.0~dev11+appstream2+tema1+agent1+sugo1
   unix-timestamp: 1798156800
 - version: 0.1.0~dev10+appstream2+tema1+agent1
@@ -1938,17 +1940,19 @@ Provides:
   binaries:
   - butyok-browser
 Releases:
-- version: 0.1.0~dev7+windows46+appstream1
-  unix-timestamp: 1798156800
+- version: 0.1.0~dev7+windows47+appstream1
+  unix-timestamp: 1798416000
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows46+appstream1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows47+appstream1_all.deb"
     checksum:
-      sha256: 25172be5b60ab7ac1fd9b04a416271f1419971b22b848f894d12ef060da4a04b
+      sha256: ec1e56a338062a2c31ef1b951769b900ef4436f8b84a24b04668d4da83654ea2
     size:
-      download: 478916
-      installed: 713728
+      download: 479512
+      installed: 715776
+- version: 0.1.0~dev7+windows46+appstream1
+  unix-timestamp: 1798156800
 - version: 0.1.0~dev7+windows45+appstream1
   unix-timestamp: 1798156800
 - version: 0.1.0~dev7+windows44+appstream1
