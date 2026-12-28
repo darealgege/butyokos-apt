@@ -13219,3 +13219,21 @@ Description: Bütyök Clips videóvágó / Bütyök Clips video editor
  .
  Keywords: video;editor;editing;clips;export
  Kulcsszavak: videó;vágás;szerkesztés;klip;exportálás
+
+Package: butyokos-cli
+Version: 0.1.0~dev26.76
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Installed-Size: 824
+Depends: butyokos-device-key, butyokos-cursors-holdko, butyokos-cursors-ejfel (>= 0.1.0~dev3), bash, python3, python3-cryptography, findutils, python3-dbus, butyokos-companion, butyokos-fastfetch, apt, sudo, procps, pulseaudio-utils, whisper.cpp, ydotool
+Recommends: bash-completion
+Suggests: konsole, whisper.cpp, ffmpeg, speech-dispatcher, python3-pil
+Filename: pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.76_all.deb
+Size: 219248
+MD5sum: cfdc875a5bb0a936f0db31a670ec59d5
+SHA1: 60f930096641699566b20e7826559e2ba5abfb3f
+SHA256: 7a1a0cbf7b753b57678ebee5720f4ac4736e171902afe064fd475019678717e8
+Section: utils
+Priority: optional
+Description: ButyokOS terminal and interactive Bash companion (DEV)
+ Terminal menu, local status and paired DEV chat for ButyokOS.
