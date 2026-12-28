@@ -12438,3 +12438,58 @@ Description: Bütyök Clips videóvágó / Bütyök Clips video editor
  .
  Keywords: video;editor;editing;clips;export
  Kulcsszavak: videó;vágás;szerkesztés;klip;exportálás
+
+Package: butyokos-session-screens
+Version: 0.1.0~dev28
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 4047
+Depends: plasma-workspace (>= 6.6), sddm-theme-breeze
+Recommends: butyokos-icon-themes, butyokos-plasma-dark-theme
+Breaks: butyokos-theme-previews (<< 0.1.0~dev8)
+Replaces: butyokos-theme-previews (<< 0.1.0~dev8)
+Filename: pool/main/b/butyokos-session-screens/butyokos-session-screens_0.1.0~dev28_all.deb
+Size: 2594232
+MD5sum: 43a1e0ec0f6ad2031be92cf4e413a0c8
+SHA1: 3040ddcd22422bb7fb1d5d1cfac2de562386f540
+SHA256: 56f41e0db4ed84aaac75b7d73c03fb29a7a5133e8d09b1039718dc972b8c4945
+Section: misc
+Priority: optional
+Description: Kijelentkező és zároló képernyő / Logout and lock screens
+ HU: A kijelentkezés, leállítás és képernyőzárolás BütyökOS-felülete, a
+ bejelentkező képernyő témáival. Kulcsszavak:
+ kijelentkezés;zárolás;leállítás;bejelentkezés.
+ EN: The BütyökOS screens for logging out, shutting down and locking, with
+ login screen themes. Keywords: logout;lock screen;shutdown;login.
+ Éjkék logout/shutdown confirmation dialog and lock screen for the
+ BütyökOS look-and-feel packages, following the active colour
+ scheme variant (all 16 BütyökOS schemes) at runtime through
+ Kirigami with measured text contrast, plus the lockscreen shell package
+ selected through a KWin user-unit drop-in and the BütyökOS SDDM
+ greeter themes (light and dark), with the active greeter theme
+ following the system default colour scheme. Both greeter themes
+ show the BütyökOS wallpaper as their background (moderately
+ blurred, with baked soft readability bands behind the clock,
+ delegate and action-row zones) and carry the BütyökOS profile
+ picture as the default user face; new accounts receive the
+ same face through /etc/skel (diverting the stock Kubuntu skel
+ face, restored on removal), and a user's own picture always
+ takes precedence. The package also ships the
+ BütyökOS Plasma wallpaper packages (dark and light) referenced
+ by the look-and-feel defaults. The lock screen implements the
+ full kscreenlocker greeter contract (including suspend actions),
+ and a per-user login migration removes stale local look-and-feel
+ copies that would shadow the system logout, lock screen and
+ theme previews (a path watch re-runs it when a local copy
+ reappears mid-session) and points the lock-screen wallpaper at the
+ scheme-following dynamic wallpaper package (with backup; only
+ BütyökOS's own entries are migrated, user settings otherwise
+ untouched). Removing the package restores the stock Plasma
+ screens.
+ .
+ Kijelentkezési és zárolási képernyő, valamint bejelentkezési
+ (SDDM) téma világosban és sötétben, a választott Éjkék
+ színváltozathoz igazodva, jól olvasható feliratokkal.
+ .
+ Keywords: logout, lock screen, login screen, SDDM, session
+ Kulcsszavak: kijelentkezés, zárolás, bejelentkezés, képernyőzár, munkamenet
