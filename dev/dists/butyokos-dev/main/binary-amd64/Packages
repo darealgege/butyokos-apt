@@ -13103,3 +13103,34 @@ Description: Bütyök Lejátszó: zene, videó, rádió / Bütyök Player: music
  .
  Keywords: music, video, player, radio, playlist, media
  Kulcsszavak: zene, videó, lejátszó, rádió, lejátszási lista, média
+
+Package: butyokos-player-dev
+Version: 0.1.0~dev69
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 1114
+Depends: butyokos-controls (>= 0.1.0~dev13), butyokos-device-key, python3, python3-pyside6.qtwidgets, python3-pyside6.qtdbus, python3-pyside6.qtnetwork, python3-mutagen, libglib2.0-bin, libxcb-cursor0, mpv, butyokos-yt-dlp | yt-dlp, nodejs, ffmpeg, pulseaudio-utils
+Recommends: butyokos-yt-dlp, python3-mpv, python3-secretstorage
+Filename: pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev69_all.deb
+Size: 359652
+MD5sum: 03be693bee49ca1d3106f57adc0c7467
+SHA1: 5115f7d77915bf12ba9f587ea98e94a60a4054c5
+SHA256: 5418813d21efadde2398d6e4aa524a39343e1bb89fd16b9dbfd46d5b9c6e11cf
+Section: sound
+Priority: optional
+Description: Bütyök Lejátszó: zene, videó, rádió / Bütyök Player: music, video and radio
+ HU: Zene és videó lejátszása, világrádió és online tartalmak egy
+ lejátszóban. Kulcsszavak: zene;videó;rádió;lejátszás.
+ EN: Plays music and video, world radio and online content in one player.
+ Keywords: music;video;radio;playback.
+ PySide6 + libmpv/mpv alapú natív lejátszó: mini/kompakt/nagy mód,
+ Winamp mód .wsz felületcsomagokkal, skinek (Éjkék alap), világrádió,
+ YouTube, YouTube Music, Videa és más online tartalmak, Spotify
+ Connect vezérlés (alapból ki), MPRIS és agent API.
+ .
+ The BütyökOS media player for music and video: playlists,
+ world radio, online videos, skins and media keys, in dark
+ and light themes.
+ .
+ Keywords: music, video, player, radio, playlist, media
+ Kulcsszavak: zene, videó, lejátszó, rádió, lejátszási lista, média
