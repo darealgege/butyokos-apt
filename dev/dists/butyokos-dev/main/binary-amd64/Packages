@@ -12411,3 +12411,30 @@ Description: Bütyök Lejátszó: zene, videó, rádió / Bütyök Player: music
  .
  Keywords: music, video, player, radio, playlist, media
  Kulcsszavak: zene, videó, lejátszó, rádió, lejátszási lista, média
+
+Package: butyokos-clips
+Version: 26.12.0~butyok8
+Architecture: amd64
+Maintainer: ButyokOS
+Installed-Size: 109634
+Depends: python3, python3-dbus, breeze, kf6-breeze-icon-theme, ffmpeg, gstreamer1.0-plugins-bad, kded6, kio6, qml6-module-org-kde-desktop, qml6-module-qtqml, qml6-module-qtqml-models, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-window, libkf6purpose-bin, xdg-utils, kio6, libavcodec62 (>= 7:8.0.1), libavdevice62 (>= 7:8.0.1), libavfilter11 (>= 7:8.0.1), libavformat62 (>= 7:8.0.1), libavutil60 (>= 7:8.0.1), libc6 (>= 2.43), libebur128-1 (>= 1.2.0), libepoxy0 (>= 1.0), libexif12 (>= 0.6.21-1~), libfftw3-double3 (>= 3.3.10), libfontconfig1 (>= 2.12.6), libgcc-s1 (>= 3.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.76.0), libglx0, libgomp1 (>= 4.9), libjack-jackd2-0 (>= 1.9.10+20150825) | libjack-0.125, libkddockwidgets-qt6-3 (>= 2.2.5), libkf6archive6 (>= 6.0.0), libkf6bookmarks6 (>= 6.0.0), libkf6codecs6 (>= 6.0.0), libkf6colorscheme6 (>= 6.19.0), libkf6completion6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6configgui6 (>= 6.0.0), libkf6configwidgets6 (>= 6.3.0), libkf6coreaddons6 (>= 6.0.0), libkf6crash6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6filemetadata3 (>= 6.0.0), libkf6guiaddons6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6i18nqml6 (>= 6.24.0), libkf6iconthemes6 (>= 6.3.0), libkf6itemviews6 (>= 6.0.0), libkf6kiocore6 (>= 6.8.0), libkf6kiofilewidgets6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.0.0), libkf6newstuffcore6 (>= 6.0.0), libkf6newstuffwidgets6 (>= 6.0.0), libkf6notifications6 (>= 6.0.0), libkf6notifyconfig6 (>= 6.0.0), libkf6purpose-bin, libkf6purpose6 (>= 6.0.0), libkf6purposewidgets6 (>= 6.0.0), libkf6solid6 (>= 6.0.0), libkf6textwidgets6 (>= 6.0.0), libkf6widgetsaddons6 (>= 6.3.0), libkf6xmlgui6 (>= 6.0.0), libmovit8, libopencv-contrib410 (>= 4.10.0+dfsg), libopencv-core410 (>= 4.10.0+dfsg), libopencv-imgproc410 (>= 4.10.0+dfsg), libopencv-video410 (>= 4.10.0+dfsg), libopengl0, libopentimelineio0 (>= 0.18.1), libpango-1.0-0 (>= 1.18.0), libpangoft2-1.0-0 (>= 1.14.0), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.9.1), libqt6multimedia6 (>= 6.9.2), libqt6multimediawidgets6 (>= 6.6.1), libqt6network6 (>= 6.1.2), libqt6networkauth6 (>= 6.9.1), libqt6opengl6 (>= 6.1.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6quickwidgets6 (>= 6.9.1), libqt6svg6 (>= 6.6.0), libqt6svgwidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.7.2), libqt6xml6 (>= 6.6.0), librtaudio7 (>= 6.0.1~ds), librubberband3 (>= 4.0.0+dfsg), libsamplerate0 (>= 0.1.7), libsdl2-2.0-0 (>= 2.0.12), libsox-ng3 (>= 14.7.0.3), libstdc++6 (>= 14), libswresample6 (>= 7:8.0.1), libswscale9 (>= 7:8.0.1), libvidstab1.1, libvorbisfile3 (>= 1.1.2), libx11-6, libxml2-16 (>= 2.14.1), qt6-base-private-abi (= 6.10.2), qt6-declarative-private-abi (= 6.10.2), zlib1g (>= 1:1.1.4), qt6-base-private-abi (= 6.10.2), qt6-declarative-private-abi (= 6.10.2)
+Recommends: frei0r-plugins, mediainfo, swh-plugins
+Filename: pool/main/b/butyokos-clips/butyokos-clips_26.12.0~butyok8_amd64.deb
+Size: 24123794
+MD5sum: ad74692ea010f68110c1eff84df7a887
+SHA1: 49e08bfb42d4cfefda52fe791e07db4c8c32e778
+SHA256: 7e98f47a0c009042c38ecdcce2a17e5d515c0966770f440225639d6d1326d344
+Section: graphics
+Priority: optional
+Description: Bütyök Clips videóvágó / Bütyök Clips video editor
+ HU: A BütyökOS videoszerkesztője, a Kdenlive nyílt forráskódú
+ videóvágóra épülve. A gyári Kdenlive mellé telepíthető, külön
+ beállításokkal; a .kdenlive projekteket változatlan formátumban
+ kezeli.
+ .
+ EN: The video editor of BütyökOS, built on the open source Kdenlive
+ video editor. Installs next to stock Kdenlive with its own settings
+ and handles .kdenlive projects in their unchanged format.
+ .
+ Keywords: video;editor;editing;clips;export
+ Kulcsszavak: videó;vágás;szerkesztés;klip;exportálás
