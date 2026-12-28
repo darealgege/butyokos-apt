@@ -414,18 +414,22 @@ Provides:
   binaries:
   - butyokos-clips
 Releases:
-- version: 26.12.0~butyok8
+- version: 26.12.0~butyok10
   unix-timestamp: 1798416000
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-clips/butyokos-clips_26.12.0~butyok8_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-clips/butyokos-clips_26.12.0~butyok10_amd64.deb"
     checksum:
-      sha256: 7e98f47a0c009042c38ecdcce2a17e5d515c0966770f440225639d6d1326d344
+      sha256: ff260a8c13a4da33066462a6e1ece6d1553ab7eb2be03f50db14cd187bee11ec
     size:
-      download: 24123794
-      installed: 112265216
+      download: 24439988
+      installed: 113297408
+- version: 26.12.0~butyok9
+  unix-timestamp: 1798416000
+- version: 26.12.0~butyok8
+  unix-timestamp: 1798416000
 - version: 26.12.0~butyok7
   unix-timestamp: 1798416000
 - version: 26.12.0~butyok6
@@ -2074,17 +2078,19 @@ Screenshots:
     height: 720
     lang: C
 Releases:
-- version: 0.1.0~dev26.74
-  unix-timestamp: 1798329600
+- version: 0.1.0~dev26.75
+  unix-timestamp: 1798416000
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.74_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.75_all.deb"
     checksum:
-      sha256: 5d424dde087346604dfb777555f94b8d591abfe562d05e320ec66402239d8283
+      sha256: 7098ba4d6eaa116f2fbb8f682a1a5dfbb22c6cf569a555cec4a7ad6ab536a3de
     size:
-      download: 213806
-      installed: 821248
+      download: 217578
+      installed: 837632
+- version: 0.1.0~dev26.74
+  unix-timestamp: 1798329600
 - version: 0.1.0~dev26.73
   unix-timestamp: 1798329600
 - version: 0.1.0~dev26.72
