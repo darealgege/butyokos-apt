@@ -12353,3 +12353,61 @@ Description: Bütyök Clips videóvágó / Bütyök Clips video editor
  .
  Keywords: video;editor;editing;clips;export
  Kulcsszavak: videó;vágás;szerkesztés;klip;exportálás
+
+Package: butyokos-yt-dlp
+Version: 2026.12.12-1+butyok2
+Architecture: all
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Installed-Size: 3010
+Depends: python3 (>= 3.10)
+Recommends: nodejs, ffmpeg
+Filename: pool/main/b/butyokos-yt-dlp/butyokos-yt-dlp_2026.12.12-1+butyok2_all.deb
+Size: 2927062
+MD5sum: 8a8d207705028bb2469100edf92eb244
+SHA1: 8c1f9c284b436814543a3b5db64b8c9a5edb1abf
+SHA256: b159fa6b2b99520be155da559c589653914292e9e7b103769080d5a37a4922c9
+Section: video
+Priority: optional
+Homepage: https://github.com/yt-dlp/yt-dlp
+Description: Current yt-dlp for Bütyök Player / Friss yt-dlp a Bütyök Playerhez
+ Online video sites change often and an older yt-dlp stops working. This
+ package carries the official release for Bütyök Player and is updated with
+ BütyökOS. It does not replace the yt-dlp command of the system.
+ .
+ Az online videóoldalak gyakran változnak, és a régebbi yt-dlp nem működik
+ velük. Ez a csomag a hivatalos kiadást adja a Bütyök Playernek, és a
+ BütyökOS-szel együtt frissül. A rendszer yt-dlp parancsát nem cseréli le.
+ .
+ Keywords: video, online, YouTube, Videa, player
+ Kulcsszavak: videó, online, YouTube, Videa, lejátszó
+
+Package: butyokos-player-dev
+Version: 0.1.0~dev65
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 834
+Depends: butyokos-controls (>= 0.1.0~dev13), butyokos-device-key, python3, python3-pyside6.qtwidgets, python3-pyside6.qtdbus, python3-pyside6.qtnetwork, python3-mutagen, libglib2.0-bin, mpv, butyokos-yt-dlp | yt-dlp, nodejs, ffmpeg
+Recommends: butyokos-yt-dlp, python3-mpv, python3-secretstorage
+Filename: pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev65_all.deb
+Size: 299630
+MD5sum: 0091773e11fef250421b72faa26ef685
+SHA1: eea41eb94116c2a09994781ae7d421f06de5b1f8
+SHA256: 588a17a0fbe8431b7360bbf23e440165008dbdd7aa9e99c4c382856e16a30a7b
+Section: sound
+Priority: optional
+Description: Bütyök Lejátszó: zene, videó, rádió / Bütyök Player: music, video and radio
+ HU: Zene és videó lejátszása, világrádió és online tartalmak egy
+ lejátszóban. Kulcsszavak: zene;videó;rádió;lejátszás.
+ EN: Plays music and video, world radio and online content in one player.
+ Keywords: music;video;radio;playback.
+ PySide6 + libmpv/mpv alapú natív lejátszó: mini/kompakt/nagy mód,
+ Winamp mód .wsz felületcsomagokkal, skinek (Éjkék alap), világrádió,
+ YouTube, YouTube Music, Videa és más online tartalmak, Spotify
+ Connect vezérlés (alapból ki), MPRIS és agent API.
+ .
+ The BütyökOS media player for music and video: playlists,
+ world radio, online videos, skins and media keys, in dark
+ and light themes.
+ .
+ Keywords: music, video, player, radio, playlist, media
+ Kulcsszavak: zene, videó, lejátszó, rádió, lejátszási lista, média
