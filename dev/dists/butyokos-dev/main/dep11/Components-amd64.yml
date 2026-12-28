@@ -2101,17 +2101,18 @@ Screenshots:
     height: 720
     lang: C
 Releases:
-- version: 0.1.0~dev26.76
-  unix-timestamp: 1798416000
+- version: 0.1.0~dev26.77
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.76_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.77_all.deb"
     checksum:
-      sha256: 7a1a0cbf7b753b57678ebee5720f4ac4736e171902afe064fd475019678717e8
+      sha256: e308af63f2f79556bf732385a0bfafb2a327f97f7c223a505b846d5bf9065156
     size:
-      download: 219248
-      installed: 843776
+      download: 222672
+      installed: 855040
+- version: 0.1.0~dev26.76
+  unix-timestamp: 1798416000
 - version: 0.1.0~dev26.75
   unix-timestamp: 1798416000
 - version: 0.1.0~dev26.74
