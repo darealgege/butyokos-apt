@@ -1429,17 +1429,19 @@ Screenshots:
     height: 900
     lang: C
 Releases:
-- version: 0.1.0~dev69
+- version: 0.1.0~dev70
   unix-timestamp: 1798416000
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev69_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev70_all.deb"
     checksum:
-      sha256: 5418813d21efadde2398d6e4aa524a39343e1bb89fd16b9dbfd46d5b9c6e11cf
+      sha256: d7c6c6a515bc5ba0db0be58773d423270ea12c937a838498432193630bdb50ea
     size:
-      download: 359652
-      installed: 1140736
+      download: 366248
+      installed: 1172480
+- version: 0.1.0~dev69
+  unix-timestamp: 1798416000
 - version: 0.1.0~dev68
   unix-timestamp: 1798416000
 - version: 0.1.0~dev67
