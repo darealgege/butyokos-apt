@@ -7,16 +7,16 @@ Suite: butyokos-dev
 Codename: butyokos-dev
 Architectures: amd64
 Components: main
-Date: Mon, 28 Dec 2026 22:20:46 UTC
-Valid-Until: Mon, 18 Jan 2027 22:20:46 UTC
+Date: Mon, 28 Dec 2026 23:01:57 UTC
+Valid-Until: Mon, 18 Jan 2027 23:01:57 UTC
 Acquire-By-Hash: yes
 NotAutomatic: yes
 ButAutomaticUpgrades: yes
 MD5Sum:
- c00867d500c6d7d87bbba3029dd06ffe           763810 main/binary-amd64/Packages
- 0f2669a95c70695bfdd7df0bebf3291d           156936 main/binary-amd64/Packages.gz
- a1cca9a31dc2abccf0519fe2e23913f4            81201 main/dep11/Components-amd64.yml
- dc0a4d1dae906e53acea878a90f15bc0            15079 main/dep11/Components-amd64.yml.gz
+ 62a6406e1c7583435d7f3756c73f5192           767814 main/binary-amd64/Packages
+ f7c09ab49426dc95b0283e13ec51a9d7           157084 main/binary-amd64/Packages.gz
+ c2b1017afab8b7b819c4e7b04a0a4c8d            81258 main/dep11/Components-amd64.yml
+ 9eb7405775a6736d65f8cc704746cc02            15091 main/dep11/Components-amd64.yml.gz
  951ae009c2ca2510087e7d4cbe2532f5           235520 main/dep11/icons-128x128.tar
  acecb17edbe849e32b27f2d8e2ee8657           205773 main/dep11/icons-128x128.tar.gz
  7eb6fa273a237130d7fdefc0d0916400            92160 main/dep11/icons-48x48.tar
@@ -24,10 +24,10 @@ MD5Sum:
  d58804af7f91ad7d2d18e053d3deddf8           112640 main/dep11/icons-64x64.tar
  dbd22dac4268b64ab1b3689309ab4ff8            81701 main/dep11/icons-64x64.tar.gz
 SHA1:
- eef5be4614aa7f1deec0dc07f459898dd421144c           763810 main/binary-amd64/Packages
- 6074dd41777fb58c4a92d517922ed2bbfd10e193           156936 main/binary-amd64/Packages.gz
- dc30d5e9e18fc9d74a2a35526666e2ec494711ae            81201 main/dep11/Components-amd64.yml
- 0c5891f5bbcbfb5161351edd4d10deefed31786f            15079 main/dep11/Components-amd64.yml.gz
+ be1f21ba742d9208e4013ccec39f4302897635cb           767814 main/binary-amd64/Packages
+ a3e74da818115aa4197585df95a06c690fe80375           157084 main/binary-amd64/Packages.gz
+ 2a002f9a60919b5ded9b72e9021181c8afc2b3dd            81258 main/dep11/Components-amd64.yml
+ 21236a821cb4df9769e0b426fce2858ddba12e62            15091 main/dep11/Components-amd64.yml.gz
  371547bc08d0585ca3e6caea0da90c76409e5d6c           235520 main/dep11/icons-128x128.tar
  fbe74ab927c2095537d46bffaf60e5569d4e6db4           205773 main/dep11/icons-128x128.tar.gz
  83e35b6ba1feb9c619b5f101c0d63a1ba7ec23b6            92160 main/dep11/icons-48x48.tar
@@ -35,10 +35,10 @@ SHA1:
  c8f31587202a0644ddf8044435b991e20a313f13           112640 main/dep11/icons-64x64.tar
  e1ad7cecf7161e98137d71338ff8c5dfee8e6ce0            81701 main/dep11/icons-64x64.tar.gz
 SHA256:
- 6187f8fea84512f5604a953af8f0dd1d964f5416c43e8c2fd2b7ec92d1a16993           763810 main/binary-amd64/Packages
- 3d579e888e33aa2085174e55e38a0cb08c55b63c81c623479770ae151699d6a0           156936 main/binary-amd64/Packages.gz
- 5ceeda25be9e76fe2f29024cd41b7884c4c1113c83af456526db7559db21738d            81201 main/dep11/Components-amd64.yml
- d25ee6f8e46e0fb80f09565eab06f07a2513c521a286f39fe42bca7f8a7f285b            15079 main/dep11/Components-amd64.yml.gz
+ f091a98dd772d7e03e0a375522fdfeb4a534764dbc72ec0e3cf2a2d2f6cbde3f           767814 main/binary-amd64/Packages
+ 706f46657fae9eb5f4b3896e73eae6a1b1608e842fcf2fcdd1da51891dd8e642           157084 main/binary-amd64/Packages.gz
+ 120f701e530eea4303f39b36eca795fd376ebd21cda4d93e3a005b3647fabbfc            81258 main/dep11/Components-amd64.yml
+ 2450e831ba25db54b3833485a869b07100a673c269cf809a2f7d9086d13a8648            15091 main/dep11/Components-amd64.yml.gz
  a56fd5842cecc40d8c40105d3d1569ffb0a36c8c5ab264f7cc92568572679522           235520 main/dep11/icons-128x128.tar
  52b9c80aa5359024d18f70dc0df1fdeb29c2247a0d446662c5efcc7518972ef2           205773 main/dep11/icons-128x128.tar.gz
  e373e4ca6392ed37fb806460a3ebf326c50672f174557873cc022fe456303407            92160 main/dep11/icons-48x48.tar
@@ -47,8 +47,8 @@ SHA256:
  fbea6fdddfcc829883360e908aa59863ac767ca43ab74c6aabcee55fae96ced4            81701 main/dep11/icons-64x64.tar.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRNPkFoa6KLT0xd1GCOP/jpJvC2IAUCazLg0QAKCRCOP/jpJvC2
-IPJaAQDrklaJct59H2Orq+2wO+geNcK2b5L74QQjKLEGwKuhOAD/ZxPDzsuLrt2y
-0J22Ez8TGMZ8pb0VXHirv/VyWccIUgM=
-=NcQY
+iHUEARYKAB0WIQRNPkFoa6KLT0xd1GCOP/jpJvC2IAUCazLqgwAKCRCOP/jpJvC2
+IMMeAP9stRbyqI21gUzqJbwyoJiJrVbjGwP1nBEhWttYbCtcGAD9HrgqFPhahjQL
+9b3nKIOV1Y5+QPH1ExsLnrP5imAY7Q0=
+=rEL5
 -----END PGP SIGNATURE-----
