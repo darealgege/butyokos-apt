@@ -13499,3 +13499,106 @@ Description: BütyökOS Companion — pairing and account / párosítás és fi�
  .
  Keywords: pairing, account, workspace, device, settings, cleanup
  Kulcsszavak: párosítás, fiók, munkaterület, eszköz, beállítások, takarítás
+
+Package: butyokos-agent-surface
+Version: 0.1.0~dev22
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Depends: python3, qdbus-qt6
+Filename: pool/main/b/butyokos-agent-surface/butyokos-agent-surface_0.1.0~dev22_all.deb
+Size: 39440
+MD5sum: 5b9fa4f70020b081e402962e2a961026
+SHA1: 58d13df031a4972ecb1a57d7b83700f21e7a926e
+SHA256: beb8481a75707564cac4d2d0ea53dfc52746f6b07018118e73d4b80535a17daf
+Description: One safe way for Bütyök to use every app / egységes, biztonságos felület
+ A shared, checked list of things Bütyök may do in each BütyökOS
+ app: reading is free, changing things needs approval, and
+ everything is written into a log.
+ .
+ Közös, ellenőrzött lista arról, mit tehet a Bütyök az egyes
+ BütyökOS alkalmazásokban: olvasni szabad, módosítani csak
+ jóváhagyással lehet, és minden naplóba kerül.
+ .
+ Keywords: agent, automation, approval, app control, safety
+ Kulcsszavak: ügynök, automatizálás, jóváhagyás, alkalmazásvezérlés, biztonság
+
+Package: butyokos-calendar-dev
+Version: 0.1.0~dev79
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 650
+Depends: butyokos-controls (>= 0.1.0~dev13), butyokos-device-key, python3, python3-pyside6.qtwidgets, python3-pyside6.qtdbus, python3-pyside6.qtprintsupport, python3-pyside6.qtsvg, python3-dbus
+Filename: pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0~dev79_all.deb
+Size: 148600
+MD5sum: 2bcfd74b11b8be145e80e6b35b87e0bf
+SHA1: 1d8f3f6b7e23d15900a1901e224fc533b3371ee6
+SHA256: 27fee03d8eee1528a75b792b7010b5c05d66051b6c7dd93e7b2f2016847f6594
+Section: office
+Priority: optional
+Description: Bütyök Naptár: események és emlékeztetők / Bütyök Calendar: events and reminders
+ HU: Naptár hónap, hét és nap nézettel, eseményekkel, emlékeztetőkkel és
+ kereséssel. Kulcsszavak: naptár;esemény;emlékeztető;időpont.
+ EN: Calendar with month, week and day views, events, reminders and search.
+ Keywords: calendar;event;reminder;appointment.
+ PySide6 alapú natív naptár: hónap/hét/nap/lista nézet, oldalsáv
+ mini-naptárral, kereséssel és szűrőkkel, eseményszerkesztés,
+ emlékeztetők, iCalendar tároló BütyökFS szinkronnal, CalDAV olvasás,
+ Éjkék felület sötét és világos témában, agent API jóváhagyási kapuval.
+ .
+ The BütyökOS calendar: month, week and day views, events,
+ reminders and search, synced with BütyökFS, in dark and
+ light themes.
+ .
+ Keywords: calendar, events, reminders, schedule, appointments, ICS
+ Kulcsszavak: naptár, események, emlékeztető, időpont, határidő, ICS
+
+Package: butyokos-notes-dev
+Version: 0.1.0~dev108
+Architecture: all
+Maintainer: Muse (BütyökOS dev)
+Installed-Size: 1000
+Depends: butyokos-controls (>= 0.1.0~dev13), butyokos-device-key, butyokos-postit-widget (>= 0.1.0~dev16), python3, python3-pyside6.qtwidgets, python3-pyside6.qtdbus, python3-pyside6.qtprintsupport
+Filename: pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev108_all.deb
+Size: 218648
+MD5sum: 0af4aa6edabd002b3abb166e5bb7c9e9
+SHA1: 89e6abd1af70722cbce4a5e5b623e9cc4f2594ca
+SHA256: 977f43eeb49ceda71e7d61a56ad2c838b572eb3a67c9a08ed09ad60383aeeb9d
+Description: Bütyök Notes — notes and notebooks / jegyzetek és füzetek
+ Notes, notebooks and sticky notes for BütyökOS: write, tag
+ and search your notes, keep them in notebooks, and sync
+ through BütyökFS.
+ .
+ Jegyzetek, füzetek és Post-it cetlik a BütyökOS-hez: írj,
+ címkézz és keress a jegyzeteidben, tartsd őket füzetekben,
+ és szinkronizálj BütyökFS-en keresztül.
+ .
+ Keywords: notes, notebook, sticky notes, writing, search, tags
+ Kulcsszavak: jegyzetek, füzet, cetli, írás, keresés, címkék
+
+Package: butyokos-reader-dev
+Version: 0.1.0~dev57
+Architecture: amd64
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 1216
+Depends: libqt6core6t64, libqt6gui6, libqt6widgets6, libqt6dbus6, libkf6parts6, libkf6xmlgui6, libokular6core4, okular
+Filename: pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev57_amd64.deb
+Size: 374388
+MD5sum: d4ece1d43f71395f12595622f81229be
+SHA1: 80930d6288b49170890f234adcca5aa5c4d22ad9
+SHA256: 45628bcfba2c8496b0d784cfe00498199eb9dc808db453fbff2631a4d14214a3
+Section: office
+Priority: optional
+Description: Bütyök Olvasó PDF-hez és dokumentumokhoz / Bütyök Reader for PDF and documents
+ HU: PDF és más dokumentumok olvasása, kereséssel és könyvjelzőkkel.
+ Kulcsszavak: olvasás;PDF;könyv;dokumentum.
+ EN: Reading PDF and other documents, with search and bookmarks. Keywords:
+ reading;PDF;book;document.
+ Qt6/KF6 natív olvasó az Okular KParts részre épülve: megnyitás,
+ lapozás, keresés, könyvjelzők, Éjkék téma sötétben és világosban,
+ D-Bus agent-felület (org.butyokai.Reader).
+ .
+ Read PDF, EPUB and office documents with bookmarks and
+ search, in the BütyökOS Éjkék look, dark and light.
+ .
+ Keywords: reader, PDF, EPUB, documents, books, bookmarks
+ Kulcsszavak: olvasó, PDF, EPUB, dokumentumok, könyvek, könyvjelző
