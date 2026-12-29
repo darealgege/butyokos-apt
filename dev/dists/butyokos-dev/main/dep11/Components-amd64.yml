@@ -92,13 +92,15 @@ Name:
   en: Bütyök Calendar
   hu: Bütyök Naptár
 Summary:
-  C: "BütyökAI calendar, native Linux client"
-  hu: "BütyökAI naptár, natív Linux kliens"
+  C: "Your events and reminders, synced with BütyökAI"
+  hu: "Eseményeid és emlékeztetőid, BütyökAI-szinkronnal"
 Description:
   C: >-
-    <p>Native Bütyök calendar: month, week and day views, event editing, reminders and BütyökFS sync with an Éjkék interface in dark and light themes.</p>
+    <p>Keep your days in one place: events, reminders and recurring appointments, so you do not have to remember what is when. Switch between month, week, work week, day and list views, search by title, place or description, and get a reminder before an event starts.</p>
+    <p>Events you enter here are yours to edit, even without a network. When this computer is paired, events from your account — for example your Google events — arrive here too; those are read-only in this app.</p>
   hu: >-
-    <p>Natív Bütyök naptár: hónap-, hét- és napnézet, eseményszerkesztés, emlékeztetők és BütyökFS szinkron Éjkék felülettel, sötét és világos témában.</p>
+    <p>A napjaid egy helyen: események, emlékeztetők és ismétlődő alkalmak, hogy ne fejben kelljen tartanod, mi mikor van. Hónap-, hét-, munkahét-, nap- és listanézet között válthatsz, cím, helyszín vagy leírás alapján kereshetsz, és az esemény előtt emlékeztetőt kapsz.</p>
+    <p>Az itt felvett eseményeket hálózat nélkül is szerkesztheted. Ha a gép párosítva van, a fiókod eseményei — például a Google-eseményeid — ide is megérkeznek; azok ebben az alkalmazásban csak olvashatók.</p>
 Categories:
 - Office
 - Calendar
@@ -108,11 +110,15 @@ Keywords:
   - events
   - reminders
   - schedule
+  - recurring
+  - search
   hu:
   - naptár
   - események
   - emlékeztető
   - időpont
+  - ismétlődő
+  - keresés
 Launchable:
   desktop-id:
   - hu.butyokai.Calendar.desktop
@@ -140,26 +146,58 @@ Provides:
 Screenshots:
 - default: true
   caption:
-    C: Catalog image with invented data
-    hu: Katalóguskép kitalált adatokkal
+    C: "Bütyök Calendar – dark theme, Hungarian interface, invented data"
+    hu: "Bütyök Naptár – sötét téma, magyar felület, kitalált adatokkal"
   thumbnails: []
   source-image:
     url: "https://darealgege.github.io/butyokos-apt/screenshots/calendar.png"
     width: 1280
     height: 720
     lang: C
+- default: false
+  caption:
+    C: "Bütyök Calendar – light theme, Hungarian interface, invented data"
+    hu: "Bütyök Naptár – világos téma, magyar felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/calendar-hu-light.png"
+    width: 1280
+    height: 720
+    lang: C
+- default: false
+  caption:
+    C: "Bütyök Calendar – dark theme, English interface, invented data"
+    hu: "Bütyök Naptár – sötét téma, angol felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/calendar-en-dark.png"
+    width: 1280
+    height: 720
+    lang: C
+- default: false
+  caption:
+    C: "Bütyök Calendar – light theme, English interface, invented data"
+    hu: "Bütyök Naptár – világos téma, angol felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/calendar-en-light.png"
+    width: 1280
+    height: 720
+    lang: C
 Releases:
-- version: 0.1.0~dev78
-  unix-timestamp: 1798156800
+- version: 0.1.0~dev79
+  unix-timestamp: 1798502400
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0~dev78_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0~dev79_all.deb"
     checksum:
-      sha256: 350069d3f9b3d12638f4fc316a4a5c6627150ed21bb82884c2197e4d3f7f6789
+      sha256: 27fee03d8eee1528a75b792b7010b5c05d66051b6c7dd93e7b2f2016847f6594
     size:
-      download: 147144
-      installed: 659456
+      download: 148600
+      installed: 665600
+- version: 0.1.0~dev78
+  unix-timestamp: 1798156800
 - version: 0.1.0~dev77
   unix-timestamp: 1798156800
 - version: 0.1.0~dev76
@@ -1100,9 +1138,11 @@ Summary:
   hu: "Jegyzetek, füzetek és Post-it cetlik a BütyökOS-hez"
 Description:
   C: >-
-    <p>Native Bütyök Notes client: notes, lined and squared notebooks with drawing, and read-only Post-its, matching the BütyökAI WebUI design.</p>
+    <p>Write it down here instead of keeping it in your head: quick notes, a diary, meeting notes and to-do lists. Search finds a note even without accents, tags and links keep related notes together, and templates start the recurring ones for you.</p>
+    <p>Lined and squared notebooks take typed text and pen drawing page by page, and your Post-it notes sit on one board. Earlier versions of a note can be compared and restored, and all your notes can be exported to a single backup file and brought back without overwriting anything.</p>
   hu: >-
-    <p>Natív Bütyök Notes kliens: jegyzetek, vonalas és kockás füzetek rajzolással, valamint csak olvasható Post-it cetlik, a BütyökAI WebUI designjával.</p>
+    <p>Írd le itt, ahelyett hogy fejben tartanád: gyors jegyzet, napló, értekezlet-jegyzet és teendőlista. A keresés ékezet nélkül is talál, a címkék és hivatkozások összetartják az összetartozó jegyzeteket, a sablonok pedig elindítják helyetted az ismétlődőket.</p>
+    <p>A vonalas és kockás füzetekbe oldalanként gépelhetsz és tollal is írhatsz, a Post-it cetlijeid egy táblán vannak. Egy jegyzet korábbi változatai összehasonlíthatók és visszaállíthatók, az összes jegyzeted pedig egyetlen biztonsági fájlba vihető ki, és felülírás nélkül tölthető vissza.</p>
 Categories:
 - Office
 - TextEditor
@@ -1112,11 +1152,17 @@ Keywords:
   - notebook
   - sticky notes
   - diary
+  - search
+  - tags
+  - templates
   hu:
   - jegyzetek
   - füzet
   - cetli
   - napló
+  - keresés
+  - címkék
+  - sablonok
 Launchable:
   desktop-id:
   - hu.butyokai.Notes.desktop
@@ -1183,17 +1229,19 @@ Screenshots:
     height: 720
     lang: C
 Releases:
-- version: 0.1.0~dev107+tray2+book1+sugo1+appstream1+megbizh1
-  unix-timestamp: 1798243200
+- version: 0.1.0~dev108
+  unix-timestamp: 1798502400
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev107+tray2+book1+sugo1+appstream1+megbizh1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev108_all.deb"
     checksum:
-      sha256: 811c5a90895016da6529dd4674920a836f1f96fcc47ee6f4ce17334ae1e03f1b
+      sha256: 977f43eeb49ceda71e7d61a56ad2c838b572eb3a67c9a08ed09ad60383aeeb9d
     size:
-      download: 213494
-      installed: 999424
+      download: 218648
+      installed: 1024000
+- version: 0.1.0~dev107+tray2+book1+sugo1+appstream1+megbizh1
+  unix-timestamp: 1798243200
 - version: 0.1.0~dev106+tray2+book1+sugo1+appstream1+megbizh1
   unix-timestamp: 1798156800
 - version: 0.1.0~dev105+tray2+book1+sugo1+appstream1+megbizh1
@@ -1542,13 +1590,15 @@ Name:
   en: Bütyök Reader
   hu: Bütyök Olvasó
 Summary:
-  C: Read PDFs and documents with bookmarks and search
-  hu: "PDF és dokumentum olvasása könyvjelzővel, kereséssel"
+  C: "Read PDFs and e-books, pick up where you left off"
+  hu: "PDF és e-könyv olvasása, folytatás ott, ahol abbahagytad"
 Description:
   C: >-
-    <p>Read PDFs and documents in a BütyökOS interface: paging, search, bookmarks, Éjkék theme in dark and light, and an agent surface for Bütyök.</p>
+    <p>Open a PDF, e-book or document (PDF, EPUB, DjVu, ODT, DOCX, XPS or CBZ) and just read: Bütyök Reader remembers your page and zoom for every document, so you continue exactly where you stopped. Search inside the document, jump with the table of contents, and read one page, two pages side by side, or in continuous scroll.</p>
+    <p>Mark what matters with bookmarks, highlights and notes, then export them as text or Markdown, or hand them over to Notes. Printing and saving as PDF are built in, and the library view helps you find your books again.</p>
   hu: >-
-    <p>PDF és dokumentumok olvasása BütyökOS felületen: lapozás, keresés, könyvjelzők, Éjkék téma sötétben és világosban, agent-felület Bütyök számára.</p>
+    <p>Nyiss meg egy PDF-et, e-könyvet vagy dokumentumot (PDF, EPUB, DjVu, ODT, DOCX, XPS vagy CBZ), és csak olvass: a Bütyök Olvasó minden dokumentumnál megjegyzi, hol tartottál és mekkora nagyítással, így pontosan ott folytatod, ahol abbahagytad. Keress a szövegben, ugorj a tartalomjegyzékkel, és olvass egy oldalt, két oldalt egymás mellett vagy folyamatos görgetéssel.</p>
+    <p>Jelöld meg, ami fontos: könyvjelző, kiemelés és megjegyzés készíthető, ezek szövegként vagy Markdownként kivihetők, illetve átadhatók a Jegyzeteknek. Nyomtatni és PDF-be menteni is tudsz, a könyvtárnézet pedig segít újra megtalálni a könyveidet.</p>
 Categories:
 - Office
 - Viewer
@@ -1559,12 +1609,22 @@ Keywords:
   - EPUB
   - documents
   - books
+  - e-book
+  - bookmarks
+  - highlights
+  - DjVu
+  - CBZ
   hu:
   - olvasó
   - PDF
   - EPUB
   - dokumentumok
   - könyvek
+  - e-könyv
+  - könyvjelző
+  - kiemelés
+  - megjegyzés
+  - DjVu
 Launchable:
   desktop-id:
   - hu.butyokai.Reader.desktop
@@ -1587,18 +1647,20 @@ Provides:
   binaries:
   - butyok-reader
 Releases:
-- version: 0.1.0~dev56
-  unix-timestamp: 1798156800
+- version: 0.1.0~dev57
+  unix-timestamp: 1798502400
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev56_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev57_amd64.deb"
     checksum:
-      sha256: bf523794641ca18283bee3e8a4516bda855a43e96afb7a1181337e6935fde49f
+      sha256: 45628bcfba2c8496b0d784cfe00498199eb9dc808db453fbff2631a4d14214a3
     size:
-      download: 373368
-      installed: 1243136
+      download: 374388
+      installed: 1245184
+- version: 0.1.0~dev56
+  unix-timestamp: 1798156800
 - version: 0.1.0~dev55
   unix-timestamp: 1798156800
 - version: 0.1.0~dev54
