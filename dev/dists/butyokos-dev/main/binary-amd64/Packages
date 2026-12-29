@@ -13376,3 +13376,56 @@ Description: Lets Bütyök develop programs on this computer / fejlesztés ezen 
  .
  Keywords: development, source code, project, build, codex, claude
  Kulcsszavak: fejlesztés, forráskód, projekt, építés, programozás
+
+Package: butyokos-help-dev
+Version: 0.1.0~dev12
+Architecture: amd64
+Maintainer: BütyökOS DEV <dev@butyokai.hu>
+Installed-Size: 3094
+Depends: libc6 (>= 2.34), libkf6colorscheme6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.10.2), libqt6gui6 (>= 6.9.1), libqt6printsupport6 (>= 6.1.2), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 5), kf6-breeze-icon-theme, qt6-image-formats-plugins
+Recommends: butyokos-chat-dev, butyokos-companion
+Filename: pool/main/b/butyokos-help-dev/butyokos-help-dev_0.1.0~dev12_amd64.deb
+Size: 1324042
+MD5sum: 5bc487d09dd4a0fdf94a975759bd2a91
+SHA1: 70fbcef1839415e7bf8f2e7e4254d4b8bace8d3c
+SHA256: 391dcda35de0453e15b8eaf64aaf5a30e47b809fa560ca10981051dc6834f626
+Section: kde
+Priority: optional
+Homepage: https://butyokai.hu
+Description: Bütyök Súgó / Bütyök Help (DEV)
+ HU: Internet nélkül is működő, kereshető súgó a BütyökOS alkalmazásaihoz,
+ magyarul és angolul, az alkalmazások közvetlen megnyitásával.
+ Kulcsszavak: súgó;útmutató;kézikönyv;tudástár;Bütyök.
+ .
+ EN: Searchable offline help for the BütyökOS applications, in Hungarian and
+ English, with buttons that open the applications.
+ Keywords: help;guide;manual;documentation;Bütyök.
+
+Package: butyokos-projects
+Version: 0.1.0~dev2
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Depends: python3 (>= 3.12), git, bubblewrap, kdialog, xdg-user-dirs, systemd
+Recommends: butyokos-agent-surface (>= 0.1.0~dev21), socat, make
+Suggests: build-essential, cmake
+Filename: pool/main/b/butyokos-projects/butyokos-projects_0.1.0~dev2_all.deb
+Size: 22534
+MD5sum: 93cd975cb811a3611fbd97e3f0218be1
+SHA1: bac375a1d01b0c9a61065b0125cb676228cfb12b
+SHA256: 289397def31bcd98a8ec65d5409cbea04f1c2d4d93e364dd183745419c7dbb5c
+Description: Lets Bütyök develop programs on this computer / fejlesztés ezen a gépen
+ Bütyök finds a source by the words you use, looks at what is in it,
+ makes a project folder and works in it: reads, edits, builds, saves and
+ undoes. The Codex or Claude installed here can do the work too, after you
+ allow it for that project. Builds run closed off, without network. There
+ is no window: ask in bush or in Chat, also from another paired computer.
+ .
+ A Bütyök a saját szavaid alapján megkeresi egy program forrását, megnézi,
+ mi van benne, projektmappát készít, és abban dolgozik: olvas, szerkeszt,
+ épít, ment és visszavon. A gépre telepített Codex vagy Claude is dolgozhat
+ rajta, ha az adott projekthez engedélyezed. Az építés elzárva, hálózat
+ nélkül fut. Ablaka nincs: a bushban vagy a Chatben kérheted, másik
+ párosított gépről is.
+ .
+ Keywords: development, source code, project, build, codex, claude
+ Kulcsszavak: fejlesztés, forráskód, projekt, építés, programozás
