@@ -13325,3 +13325,54 @@ Description: BütyökOS Companion — pairing and account / párosítás és fi�
  .
  Keywords: pairing, account, workspace, device, settings, cleanup
  Kulcsszavak: párosítás, fiók, munkaterület, eszköz, beállítások, takarítás
+
+Package: butyokos-agent-surface
+Version: 0.1.0~dev21
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Depends: python3, qdbus-qt6
+Filename: pool/main/b/butyokos-agent-surface/butyokos-agent-surface_0.1.0~dev21_all.deb
+Size: 36988
+MD5sum: 27cea1b9a117e522979d8843c3f35f4f
+SHA1: 1638ad1377737ace50283592fba4edd33748c4b7
+SHA256: 37e872ac4dc68327900b850b55ed04c8fc3f2408dbbea1e198fa8c6af4631f36
+Description: One safe way for Bütyök to use every app / egységes, biztonságos felület
+ A shared, checked list of things Bütyök may do in each BütyökOS
+ app: reading is free, changing things needs approval, and
+ everything is written into a log.
+ .
+ Közös, ellenőrzött lista arról, mit tehet a Bütyök az egyes
+ BütyökOS alkalmazásokban: olvasni szabad, módosítani csak
+ jóváhagyással lehet, és minden naplóba kerül.
+ .
+ Keywords: agent, automation, approval, app control, safety
+ Kulcsszavak: ügynök, automatizálás, jóváhagyás, alkalmazásvezérlés, biztonság
+
+Package: butyokos-projects
+Version: 0.1.0~dev1
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Depends: python3 (>= 3.12), git, bubblewrap, kdialog, xdg-user-dirs, systemd
+Recommends: butyokos-agent-surface (>= 0.1.0~dev21), socat, make
+Suggests: build-essential, cmake
+Filename: pool/main/b/butyokos-projects/butyokos-projects_0.1.0~dev1_all.deb
+Size: 22482
+MD5sum: e3e957108c82c5f9e89454fc0df275f2
+SHA1: bb2985d31627895706599358014bf5cfc342bea3
+SHA256: 0116f677c061976813f3b5d99d7b433de56575421705834fe9d993f743dd6a08
+Description: Lets Bütyök develop programs on this computer / fejlesztés ezen a gépen
+ Bütyök finds a source by the words you use, looks at what is in it,
+ makes a project folder and works in it: reads, edits, builds, saves and
+ undoes. The Codex or Claude installed here can do the work too, after you
+ allow it for that project. Builds run closed off, without network. There
+ is no window: ask in bush or in Chat, also from another paired computer.
+ .
+ A Bütyök a saját szavaid alapján megkeresi egy program forrását, megnézi,
+ mi van benne, projektmappát készít, és abban dolgozik: olvas, szerkeszt,
+ épít, ment és visszavon. A gépre telepített Codex vagy Claude is dolgozhat
+ rajta, ha az adott projekthez engedélyezed. Az építés elzárva, hálózat
+ nélkül fut. Ablaka nincs: a bushban vagy a Chatben kérheted, másik
+ párosított gépről is.
+ .
+ Keywords: development, source code, project, build, codex, claude
+ Kulcsszavak: fejlesztés, forráskód, projekt, építés, programozás
