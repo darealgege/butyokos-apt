@@ -327,6 +327,9 @@ Description:
     server quotes the BT price first, and nothing starts without your
     approval. Finished files join the project collection with an AI
     mark.</p>
+    <p>In the Series panel you keep recurring characters and places
+    once, then build episodes shot by shot; generated shots join the
+    timeline with the same approval and price-quote rules.</p>
     <p>Cutting, subtitling and exporting run locally. Automatic
     subtitles use a local Whisper model: its download size is shown
     first, the download starts only after your approval, shows
@@ -355,6 +358,10 @@ Description:
     generálható a dokkolható Generálás panelen (Nézet menü): a BT-ár
     előre, a szervertől jön, jóváhagyásod nélkül semmi nem indul. A
     kész fájl AI-jelöléssel a projektgyűjteménybe kerül.</p>
+    <p>A Sorozat panelen az állandó szereplőket és
+    helyszíneket egyszer veszed fel, utána epizódokat építesz
+    snittről snittre; a generált snittek ugyanazzal a jóváhagyási és
+    árajánlati szabállyal kerülnek az idővonalra.</p>
     <p>A vágás, a feliratozás és az exportálás helyben
     fut. Az automatikus feliratozás helyi Whisper-modellt használ: a
     letöltési méretet előbb megmutatja, a letöltés csak a
@@ -414,18 +421,20 @@ Provides:
   binaries:
   - butyokos-clips
 Releases:
-- version: 26.12.0~butyok13
+- version: 26.12.0~butyok14
   unix-timestamp: 1798502400
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-clips/butyokos-clips_26.12.0~butyok13_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-clips/butyokos-clips_26.12.0~butyok14_amd64.deb"
     checksum:
-      sha256: 238bf1b165af6b051b87b3b7e36741db97d46469e1ad9411b95c6aa45a0a2b97
+      sha256: 0e1e33ad167b8b6d848567552e2cc1ee43f5e56a6ce3352d0cb259b6a61eca05
     size:
-      download: 24721562
-      installed: 114243584
+      download: 24720448
+      installed: 114244608
+- version: 26.12.0~butyok13
+  unix-timestamp: 1798502400
 - version: 26.12.0~butyok12
   unix-timestamp: 1798416000
 - version: 26.12.0~butyok11
