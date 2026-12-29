@@ -13602,3 +13602,44 @@ Description: Bütyök Olvasó PDF-hez és dokumentumokhoz / Bütyök Reader for 
  .
  Keywords: reader, PDF, EPUB, documents, books, bookmarks
  Kulcsszavak: olvasó, PDF, EPUB, dokumentumok, könyvek, könyvjelző
+
+Package: butyokos-agent-surface
+Version: 0.1.0~dev23
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Depends: python3, python3-gi, gir1.2-glib-2.0, qdbus-qt6
+Recommends: gir1.2-atspi-2.0, at-spi2-core, bubblewrap, man-db, wireplumber, libglib2.0-bin
+Filename: pool/main/b/butyokos-agent-surface/butyokos-agent-surface_0.1.0~dev23_all.deb
+Size: 55074
+MD5sum: eea46064f1aff774f331bbc7a3140cde
+SHA1: b6f73e8ba953d20413657ff025f55ff69dfcea3e
+SHA256: 0fc17880d08aab7635b3fab3eed6a444fa32c0b259831d39fbd79501fb2d870f
+Description: One safe way for Bütyök to use every app / egységes, biztonságos felület
+ A shared, checked list of things Bütyök may do in each BütyökOS
+ app: reading is free, changing things needs approval, and
+ everything is written into a log.
+ .
+ Közös, ellenőrzött lista arról, mit tehet a Bütyök az egyes
+ BütyökOS alkalmazásokban: olvasni szabad, módosítani csak
+ jóváhagyással lehet, és minden naplóba kerül.
+ .
+ Keywords: agent, automation, approval, app control, safety
+ Kulcsszavak: ügynök, automatizálás, jóváhagyás, alkalmazásvezérlés, biztonság
+
+Package: butyokos-cli
+Version: 0.1.0~dev26.80
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Installed-Size: 846
+Depends: butyokos-device-key, butyokos-cursors-holdko, butyokos-cursors-ejfel (>= 0.1.0~dev3), bash, python3, python3-cryptography, findutils, python3-dbus, butyokos-companion, butyokos-fastfetch, apt, sudo, procps, pulseaudio-utils, whisper.cpp, ydotool
+Recommends: bash-completion, butyokos-projects
+Suggests: konsole, whisper.cpp, ffmpeg, speech-dispatcher, python3-pil
+Filename: pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.80_all.deb
+Size: 225534
+MD5sum: 3f3a5afc815512592b9c9a1524423438
+SHA1: db9076a8e6089a4c9508484ae415b56c1e702d23
+SHA256: d5c7e395a08b592348bd336658603e62bbda73ad4e7143083e2776dfe5733fd4
+Section: utils
+Priority: optional
+Description: ButyokOS terminal and interactive Bash companion (DEV)
+ Terminal menu, local status and paired DEV chat for ButyokOS.
