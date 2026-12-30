@@ -1,0 +1,2872 @@
+---
+File: DEP-11
+Version: '1.0'
+Origin: ButyokOS
+---
+Type: desktop-application
+ID: hu.butyokai.Admin
+Package: butyokos-admin
+ProjectLicense: GPL-3.0-or-later
+Name:
+  C: Bütyök Admin
+  hu: Bütyök Admin
+Summary:
+  C: BütyökAI administration in its own window
+  hu: BütyökAI felügyelet külön ablakban
+Description:
+  C: >-
+    <p>The BütyökAI admin pages as a desktop app, using this computer's Companion pairing. The server decides on every request who may see or change anything. Development preview.</p>
+  hu: >-
+    <p>A BütyökAI admin oldalai asztali alkalmazásként, a gép Companion-párosításával. Minden kérésnél a szerver dönti el, ki mit láthat vagy módosíthat. Fejlesztői előzetes.</p>
+Categories:
+- System
+- Settings
+Keywords:
+  C:
+  - admin
+  - administration
+  - accounts
+  - storage
+  hu:
+  - admin
+  - adminisztráció
+  - fiókok
+  - tárhely
+Launchable:
+  desktop-id:
+  - hu.butyokai.Admin.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.Admin.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.Admin.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.Admin.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - butyokos-admin
+Releases:
+- version: 0.1.0~dev23
+  unix-timestamp: 1798243200
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-admin/butyokos-admin_0.1.0~dev23_all.deb"
+    checksum:
+      sha256: f985307d6c1ae59bba621d83ff8c5c5847f468f2c66246540f36f782df877887
+    size:
+      download: 71144
+      installed: 289792
+- version: 0.1.0~dev22
+  unix-timestamp: 1798243200
+- version: 0.1.0~dev21
+  unix-timestamp: 1798243200
+- version: 0.1.0~dev20
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev19
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev18
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev17
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev16
+  unix-timestamp: 1798156800
+---
+Type: desktop-application
+ID: hu.butyokai.Calendar
+Package: butyokos-calendar-dev
+ProjectLicense: LicenseRef-Proprietary
+Name:
+  C: Bütyök Calendar
+  en: Bütyök Calendar
+  hu: Bütyök Naptár
+Summary:
+  C: "Your events and reminders, synced with BütyökAI"
+  hu: "Eseményeid és emlékeztetőid, BütyökAI-szinkronnal"
+Description:
+  C: >-
+    <p>Keep your days in one place: events, reminders and recurring appointments, so you do not have to remember what is when. Switch between month, week, work week, day and list views, search by title, place or description, and get a reminder before an event starts.</p>
+    <p>Events you enter here are yours to edit, even without a network. When this computer is paired, events from your account — for example your Google events — arrive here too; those are read-only in this app.</p>
+  hu: >-
+    <p>A napjaid egy helyen: események, emlékeztetők és ismétlődő alkalmak, hogy ne fejben kelljen tartanod, mi mikor van. Hónap-, hét-, munkahét-, nap- és listanézet között válthatsz, cím, helyszín vagy leírás alapján kereshetsz, és az esemény előtt emlékeztetőt kapsz.</p>
+    <p>Az itt felvett eseményeket hálózat nélkül is szerkesztheted. Ha a gép párosítva van, a fiókod eseményei — például a Google-eseményeid — ide is megérkeznek; azok ebben az alkalmazásban csak olvashatók.</p>
+Categories:
+- Office
+- Calendar
+Keywords:
+  C:
+  - calendar
+  - events
+  - reminders
+  - schedule
+  - recurring
+  - search
+  hu:
+  - naptár
+  - események
+  - emlékeztető
+  - időpont
+  - ismétlődő
+  - keresés
+Launchable:
+  desktop-id:
+  - hu.butyokai.Calendar.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.Calendar.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.Calendar.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.Calendar.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - butyok-calendar
+Screenshots:
+- default: true
+  caption:
+    C: "Bütyök Calendar – dark theme, Hungarian interface, invented data"
+    hu: "Bütyök Naptár – sötét téma, magyar felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/calendar.png"
+    width: 1280
+    height: 720
+    lang: C
+- default: false
+  caption:
+    C: "Bütyök Calendar – light theme, Hungarian interface, invented data"
+    hu: "Bütyök Naptár – világos téma, magyar felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/calendar-hu-light.png"
+    width: 1280
+    height: 720
+    lang: C
+- default: false
+  caption:
+    C: "Bütyök Calendar – dark theme, English interface, invented data"
+    hu: "Bütyök Naptár – sötét téma, angol felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/calendar-en-dark.png"
+    width: 1280
+    height: 720
+    lang: C
+- default: false
+  caption:
+    C: "Bütyök Calendar – light theme, English interface, invented data"
+    hu: "Bütyök Naptár – világos téma, angol felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/calendar-en-light.png"
+    width: 1280
+    height: 720
+    lang: C
+Releases:
+- version: 0.1.0~dev79
+  unix-timestamp: 1798502400
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0~dev79_all.deb"
+    checksum:
+      sha256: 27fee03d8eee1528a75b792b7010b5c05d66051b6c7dd93e7b2f2016847f6594
+    size:
+      download: 148600
+      installed: 665600
+- version: 0.1.0~dev78
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev77
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev76
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev75
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev74
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev73
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev72
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev69
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev68
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev67
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev66
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev65
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev64
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev63
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev62
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev61
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev60
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev59
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev58
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev57
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev56
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev55
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev54
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev53
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev52
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev51
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev44
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev43
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev42
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev41
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev40
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev39
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev38
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev37
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev36
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev35
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev34
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev33
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev32
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev31
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev30
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev28
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev27
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev26
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev25
+  unix-timestamp: 1797984000
+---
+Type: desktop-application
+ID: hu.butyokai.Chat
+Package: butyokos-chat-dev
+ProjectLicense: LicenseRef-Proprietary
+Name:
+  C: Bütyök Chat
+  en: Bütyök Chat
+Summary:
+  C: Native Linux client for BütyökAI chat
+  hu: BütyökAI csevegés natív Linux kliens
+Description:
+  C: >-
+    <p>Native Bütyök chat window with attachments and an agent API with approval gating.</p>
+  hu: >-
+    <p>Natív Bütyök csevegőablak csatolmányokkal és jóváhagyás-kapus agent API-val.</p>
+Categories:
+- Network
+- Chat
+- InstantMessaging
+Launchable:
+  desktop-id:
+  - hu.butyokai.Chat.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.Chat.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.Chat.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.Chat.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - butyokos-chat
+Releases:
+- version: 0.1.0~dev15
+  artifacts:
+  - type: binary
+    platform: x86_64-linux-gnu
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-chat-dev/butyokos-chat-dev_0.1.0~dev15_amd64.deb"
+    checksum:
+      sha256: 19a3ede8eefca3de9144afda509d6a3e51a107249a14c1b16eecfe11dc9b3793
+    size:
+      download: 2884
+---
+Type: desktop-application
+ID: hu.butyokai.Clips
+Package: butyokos-clips
+ProjectLicense: GPL-3.0-only
+Name:
+  C: Bütyök Clips
+  en: Bütyök Clips
+  hu: Bütyök Clips
+Summary:
+  C: Cut and finish your videos on BütyökOS
+  en: "Video editor of BütyökOS, built on Kdenlive"
+  hu: Vágd és fejezd be a videóidat BütyökOS-on
+Description:
+  C: >-
+    <p>Bütyök Clips is the video editor of BütyökOS. It is built on
+    Kdenlive, the open source video editor by KDE, and opens and saves
+    .kdenlive project files unchanged, so projects move freely between
+    Bütyök Clips and Kdenlive.</p>
+    <p>Picture, video, music and narration can be generated from the
+    BütyökAI account in the dockable Generate panel (View menu): the
+    server quotes the BT price first, and nothing starts without your
+    approval. Finished files join the project collection with an AI
+    mark.</p>
+    <p>In the Series panel you keep recurring characters and places
+    once, then build episodes shot by shot; generated shots join the
+    timeline with the same approval and price-quote rules.</p>
+    <p>Cutting, subtitling and exporting run locally. Automatic
+    subtitles use a local Whisper model: its download size is shown
+    first, the download starts only after your approval, shows
+    progress and can be cancelled.</p>
+    <p>Bütyök Clips is where you cut your videos on BütyökOS. Put
+    your clips on the timeline, trim the parts you do not need, add
+    titles and effects, and export the finished video. It follows
+    your BütyökOS colours, and it speaks Hungarian and English.</p>
+    <p>Everything happens on your own computer: cutting, subtitles
+    and export need no internet. If you ask for automatic subtitles,
+    the program first tells you how much it would download, and it
+    only starts when you say yes. You can stop the download at any
+    time.</p>
+    <p>Bütyök Clips is built on Kdenlive, the free video editor by
+    KDE. Your projects stay in the usual .kdenlive format, so a
+    project you start here opens in Kdenlive too, and the other way
+    round. Press F1 any time to open the Bütyök help article about
+    Clips.</p>
+  hu: >-
+    <p>A Bütyök Clips a BütyökOS videoszerkesztője. A
+    KDE nyílt forráskódú videoszerkesztőjére, a Kdenlive-ra épül, és a
+    .kdenlive projektfájlokat változatlan formátumban nyitja és menti,
+    így a projektek szabadon átjárnak a Bütyök Clips és a Kdenlive
+    között.</p>
+    <p>Kép, videó, zene és felolvasás a BütyökAI-fiókból
+    generálható a dokkolható Generálás panelen (Nézet menü): a BT-ár
+    előre, a szervertől jön, jóváhagyásod nélkül semmi nem indul. A
+    kész fájl AI-jelöléssel a projektgyűjteménybe kerül.</p>
+    <p>A Sorozat panelen az állandó szereplőket és
+    helyszíneket egyszer veszed fel, utána epizódokat építesz
+    snittről snittre; a generált snittek ugyanazzal a jóváhagyási és
+    árajánlati szabállyal kerülnek az idővonalra.</p>
+    <p>A vágás, a feliratozás és az exportálás helyben
+    fut. Az automatikus feliratozás helyi Whisper-modellt használ: a
+    letöltési méretet előbb megmutatja, a letöltés csak a
+    jóváhagyásod után indul, haladást jelez és megszakítható.</p>
+    <p>A Bütyök Clipsben vágod a videóidat BütyökOS-on.
+    Tedd a klipjeidet az idővonalra, vágd ki a felesleges részeket,
+    tegyél rá feliratot és effekteket, majd exportáld a kész
+    videót. Követi a BütyökOS színeidet, és magyarul meg angolul is
+    tud.</p>
+    <p>Minden a saját gépeden történik: a vágáshoz, a
+    felirathoz és az exportáláshoz nem kell internet. Ha automatikus
+    feliratot kérsz, a program előbb megmondja, mennyit töltene le,
+    és csak akkor indul, ha igent mondasz. A letöltést bármikor
+    leállíthatod.</p>
+    <p>A Bütyök Clips a KDE ingyenes
+    videoszerkesztőjére, a Kdenlive-ra épül. A projektjeid a szokásos
+    .kdenlive formátumban maradnak, így amit itt kezdesz el, az
+    Kdenlive-ban is megnyílik, és fordítva. Az F1 billentyűvel
+    bármikor megnyithatod a Clipsről szóló Bütyök súgócikket.</p>
+Categories:
+- AudioVideo
+- AudioVideoEditing
+Keywords:
+  C:
+  - video editor
+  - cutting
+  - subtitles
+  - export
+  hu:
+  - videoszerkesztő
+  - vágás
+  - felirat
+  - exportálás
+Launchable:
+  desktop-id:
+  - hu.butyokai.Clips.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.Clips.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.Clips.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.Clips.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+  vcs-browser: "https://github.com/darealgege/butyokos/tree/main/packaging/clips"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - butyokos-clips
+Releases:
+- version: 26.12.0~butyok31
+  artifacts:
+  - type: binary
+    platform: x86_64-linux-gnu
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-clips/butyokos-clips_26.12.0~butyok31_amd64.deb"
+    checksum:
+      sha256: cc5a073af300131b3006658b5cf375fd4ff628bc1fe944ae39a5c39194f518f0
+    size:
+      download: 25322586
+      installed: 115705856
+- version: 26.12.0~butyok30
+  unix-timestamp: 1798502400
+- version: 26.12.0~butyok29
+  unix-timestamp: 1798502400
+- version: 26.12.0~butyok28
+  unix-timestamp: 1798502400
+- version: 26.12.0~butyok27
+  unix-timestamp: 1798502400
+- version: 26.12.0~butyok26
+  unix-timestamp: 1798502400
+- version: 26.12.0~butyok25
+  unix-timestamp: 1798502400
+- version: 26.12.0~butyok24
+  unix-timestamp: 1798502400
+- version: 26.12.0~butyok23
+  unix-timestamp: 1798502400
+- version: 26.12.0~butyok22
+  unix-timestamp: 1798502400
+- version: 26.12.0~butyok21
+  unix-timestamp: 1798502400
+- version: 26.12.0~butyok20
+  unix-timestamp: 1798502400
+- version: 26.12.0~butyok19
+  unix-timestamp: 1798502400
+- version: 26.12.0~butyok18
+  unix-timestamp: 1798502400
+- version: 26.12.0~butyok17
+  unix-timestamp: 1798502400
+- version: 26.12.0~butyok16
+  unix-timestamp: 1798502400
+- version: 26.12.0~butyok14
+  unix-timestamp: 1798502400
+- version: 26.12.0~butyok13
+  unix-timestamp: 1798502400
+- version: 26.12.0~butyok12
+  unix-timestamp: 1798416000
+- version: 26.12.0~butyok11
+  unix-timestamp: 1798416000
+- version: 26.12.0~butyok10
+  unix-timestamp: 1798416000
+- version: 26.12.0~butyok9
+  unix-timestamp: 1798416000
+- version: 26.12.0~butyok8
+  unix-timestamp: 1798416000
+- version: 26.12.0~butyok7
+  unix-timestamp: 1798416000
+- version: 26.12.0~butyok6
+  unix-timestamp: 1798416000
+- version: 26.12.0~butyok5
+  unix-timestamp: 1798329600
+- version: 26.12.0~butyok4
+  unix-timestamp: 1798329600
+- version: 26.12.0~butyok3
+  unix-timestamp: 1798329600
+- version: 26.12.0~butyok2
+  unix-timestamp: 1798329600
+- version: 26.12.0~butyok1
+  unix-timestamp: 1798243200
+- version: 25.12.3~butyok2
+  unix-timestamp: 1798156800
+- version: 25.12.3~butyok1
+  unix-timestamp: 1798156800
+---
+Type: desktop-application
+ID: hu.butyokai.Commander
+Package: butyokos-commander-dev
+ProjectLicense: LicenseRef-Proprietary
+Name:
+  C: Bütyök Commander
+Summary:
+  C: Two-pane file manager for BütyökOS
+  hu: Kétpaneles fájlkezelő a BütyökOS-hez
+Description:
+  C: >-
+    <p>Two-pane file manager with tabs, archives in place, an embedded bush terminal, disk-usage views and an agent API with approval gating.</p>
+  hu: >-
+    <p>Kétpaneles fájlkezelő fülekkel, helyben kezelt archívumokkal, beágyazott bush terminállal, lemezhasználat-nézetekkel és jóváhagyás-kapus agent API-val.</p>
+Categories:
+- System
+- FileManager
+- Utility
+Keywords:
+  C:
+  - File
+  - Folder
+  - Drive
+  - BütyökFS
+Launchable:
+  desktop-id:
+  - hu.butyokai.Commander.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.Commander.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.Commander.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.Commander.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - butyokos-commander-dev
+Releases:
+- version: 0.1.0~dev56
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander-dev/butyokos-commander-dev_0.1.0~dev56_all.deb"
+    checksum:
+      sha256: 01fbac56929c15c94a6f17ac672a7b023967c909906a80123ddf03d0589da227
+    size:
+      download: 214234
+      installed: 1059840
+---
+Type: desktop-application
+ID: hu.butyokai.CommanderCpp
+Package: butyokos-commander
+ProjectLicense: GPL-3.0-or-later
+Name:
+  C: Bütyök Commander
+  hu: Bütyök Commander
+Summary:
+  C: "Manage your files in two panels, edit documents in place"
+  hu: "Fájljaid két panelben, dokumentum helyben szerkesztve"
+Description:
+  C: >-
+    <p>Bütyök Commander is the native file manager of BütyökOS. It combines a
+    classic two-panel commander with a Konqueror-style embedded document
+    panel: open a text file, PDF or office document and edit it in place,
+    without a separate application window.</p>
+  hu: >-
+    <p>A Bütyök Commander a BütyökOS natív fájlkezelője: klasszikus kétpaneles commander beágyazott dokumentumpanellel, ahol szöveg, PDF vagy irodai dokumentum külön ablak nélkül, helyben szerkeszthető.</p>
+Categories:
+- System
+- FileTools
+- FileManager
+Keywords:
+  C:
+  - file manager
+  - files
+  - folders
+  - copy
+  - move
+  hu:
+  - fájlkezelő
+  - fájlok
+  - mappák
+  - másolás
+  - áthelyezés
+Launchable:
+  desktop-id:
+  - hu.butyokai.CommanderCpp.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.CommanderCpp.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.CommanderCpp.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.CommanderCpp.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - butyok-commander
+Releases:
+- version: 0.1.0~dev109
+  unix-timestamp: 1798416000
+  artifacts:
+  - type: binary
+    platform: x86_64-linux-gnu
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev109_amd64.deb"
+    checksum:
+      sha256: fe196980744e73c4da9ef7bcf87d06925526c87f76165460bf512ef99f29afe5
+    size:
+      download: 1845620
+      installed: 5654528
+- version: 0.1.0~dev108
+  unix-timestamp: 1798416000
+- version: 0.1.0~dev107
+  unix-timestamp: 1798416000
+- version: 0.1.0~dev106
+  unix-timestamp: 1798329600
+- version: 0.1.0~dev105
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev104
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev103
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev102
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev101
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev100
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev99
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev98
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev97
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev96
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev95
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev94
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev93
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev92
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev91
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev90
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev89
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev88
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev87
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev86
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev85
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev84
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev83
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev82
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev81
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev80
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev76
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev73
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev18
+  unix-timestamp: 1797379200
+---
+Type: desktop-application
+ID: hu.butyokai.CommanderLocal
+Package: butyokos-commander-local-dev
+ProjectLicense: LicenseRef-Proprietary
+Name:
+  C: Bütyök Commander
+  hu: Bütyök Commander
+Summary:
+  C: Two-pane file manager for local files
+  hu: Kétpaneles fájlkezelő helyi fájlokhoz
+Description:
+  C: >-
+    <p>Bütyök Commander (local) is a two-pane file manager for local files on BütyökOS.</p>
+  hu: >-
+    <p>A Bütyök Commander (helyi) kétpaneles fájlkezelő helyi fájlokhoz a BütyökOS-en.</p>
+Categories:
+- System
+- FileTools
+- FileManager
+Keywords:
+  C:
+  - File
+  - Folder
+  - Drive
+Launchable:
+  desktop-id:
+  - hu.butyokai.CommanderLocal.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.CommanderLocal.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.CommanderLocal.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.CommanderLocal.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - butyokos-commander-local-dev
+Releases:
+- version: 0.1.0~dev4
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander-local-dev/butyokos-commander-local-dev_0.1.0~dev4_all.deb"
+    checksum:
+      sha256: 01dbdfa29db1b7efa7ba3434b4ce2389537cbe272d4f6bce773847bd6ac2cc10
+    size:
+      download: 27048
+      installed: 111616
+---
+Type: generic
+ID: hu.butyokai.Cursors.Ejfel
+Package: butyokos-cursors-ejfel
+Name:
+  C: BütyökOS kurzor – Éjfél
+Summary:
+  C: Light and dark paw cursors for Plasma
+  hu: Világos és sötét mancsos kurzorok a Plasmához
+Description:
+  C: >-
+    <p>Choose either variant in System Settings under Cursors. Installing an update keeps your current selection.</p>
+  hu: >-
+    <p>A két változat a Rendszerbeállítások Kurzorok lapján választható ki. A frissítés megőrzi a korábbi választást.</p>
+Categories:
+- Settings
+Icon:
+  cached:
+  - name: hu.butyokai.Cursors.Ejfel.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.Cursors.Ejfel.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.Cursors.Ejfel.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu/"
+Developer:
+  name:
+    C: BütyökOS
+Releases:
+- version: 0.1.0~dev3+prefs1
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cursors-ejfel/butyokos-cursors-ejfel_0.1.0~dev3+prefs1_all.deb"
+    checksum:
+      sha256: aa9298106d56df285561b3fc064f047754bc3b7c15c60783fe3f1064fcf4004f
+    size:
+      download: 834744
+      installed: 17739776
+---
+Type: generic
+ID: hu.butyokai.Cursors.Holdko
+Package: butyokos-cursors-holdko
+Name:
+  C: BütyökOS kurzor – Holdkő
+Summary:
+  C: Light and dark paw cursors for Plasma
+  hu: Világos és sötét mancsos kurzorok a Plasmához
+Description:
+  C: >-
+    <p>Choose either variant in System Settings under Cursors. Installing an update keeps your current selection.</p>
+  hu: >-
+    <p>A két változat a Rendszerbeállítások Kurzorok lapján választható ki. A frissítés megőrzi a korábbi választást.</p>
+Categories:
+- Settings
+Icon:
+  cached:
+  - name: hu.butyokai.Cursors.Holdko.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.Cursors.Holdko.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.Cursors.Holdko.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu/"
+Developer:
+  name:
+    C: BütyökOS
+Releases:
+- version: 0.1.0~dev1
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cursors-holdko/butyokos-cursors-holdko_0.1.0~dev1_all.deb"
+    checksum:
+      sha256: ad39bb0c0760f96f6421e5220df48f640816c51f8ca07e67a7c3f79ccd8b4824
+    size:
+      download: 769200
+      installed: 17698816
+---
+Type: desktop-application
+ID: hu.butyokai.Help
+Package: butyokos-help-dev
+ProjectLicense: GPL-3.0-or-later
+Name:
+  C: Bütyök Help
+  en: Bütyök Help
+  hu: Bütyök Súgó
+Summary:
+  C: Offline help for the BütyökOS applications
+  hu: Internet nélküli súgó a BütyökOS alkalmazásaihoz
+Description:
+  C: >-
+    <p>Bütyök Help collects the guides of the BütyökOS applications in one window: searchable without internet, with a table of contents, history, printing, and buttons that open the application you are reading about. A question for Bütyök can be copied to the clipboard and taken to Bütyök Chat. Development preview.</p>
+  hu: >-
+    <p>A Bütyök Súgó egy ablakba gyűjti a BütyökOS alkalmazásainak leírásait: internet nélkül is kereshető, tartalomjegyzékkel, előzményekkel, nyomtatással, és gombokkal, amelyek megnyitják az éppen olvasott alkalmazást. A Bütyöknek szánt kérdés a vágólapra kerül, és a Bütyök Chatbe illeszthető. Fejlesztői előzetes.</p>
+Categories:
+- Utility
+- Documentation
+Keywords:
+  C:
+  - help
+  - manual
+  - documentation
+  hu:
+  - súgó
+  - kézikönyv
+  - tudástár
+Launchable:
+  desktop-id:
+  - hu.butyokai.Help.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.Help.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.Help.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.Help.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - butyokos-help
+Releases:
+- version: 0.1.0~dev12
+  artifacts:
+  - type: binary
+    platform: x86_64-linux-gnu
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-help-dev/butyokos-help-dev_0.1.0~dev12_amd64.deb"
+    checksum:
+      sha256: 391dcda35de0453e15b8eaf64aaf5a30e47b809fa560ca10981051dc6834f626
+    size:
+      download: 1324042
+      installed: 3168256
+- version: 0.1.0~dev11
+  unix-timestamp: 1798329600
+- version: 0.1.0~dev10
+  unix-timestamp: 1798329600
+- version: 0.1.0~dev9
+  unix-timestamp: 1798329600
+- version: 0.1.0~dev8
+  unix-timestamp: 1798243200
+- version: 0.1.0~dev7
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev6
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev5
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev4
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev3
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev2
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev1
+  unix-timestamp: 1798156800
+---
+Type: desktop-application
+ID: hu.butyokai.Kreta
+Package: butyokos-kreta-dev
+ProjectLicense: GPL-3.0-or-later
+Name:
+  C: Bütyök Kréta
+  en: Bütyök Kréta
+Summary:
+  C: Read-only school diary for your linked account
+  hu: Csak olvasó iskolai napló az összekapcsolt fiókhoz
+Description:
+  C: >-
+    <p>Bütyök Kréta shows the timetable, grades, absences, homework and school messages as paper sheets on a calm background that follows the Plasma colour scheme. The school connection stays in your BütyökAI account; the app never asks for the school password. Development preview.</p>
+  hu: >-
+    <p>A Bütyök Kréta az órarendet, a jegyeket, a mulasztásokat, a házi feladatot és az iskolai üzeneteket mutatja papírlapokon, a Plasma színsémáját követő nyugodt háttéren. Az iskolai kapcsolat a BütyökAI-fiókban marad; az alkalmazás sosem kér KRÉTA-jelszót. Fejlesztői előzetes.</p>
+Categories:
+- Qt
+- KDE
+- Education
+Keywords:
+  C:
+  - school
+  - diary
+  - timetable
+  - grades
+  hu:
+  - iskola
+  - napló
+  - órarend
+  - jegy
+  - hiányzás
+  - ellenőrző
+Launchable:
+  desktop-id:
+  - hu.butyokai.Kreta.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.Kreta.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.Kreta.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.Kreta.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - butyok-kreta
+Releases:
+- version: 0.1.0~dev18
+  artifacts:
+  - type: binary
+    platform: x86_64-linux-gnu
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-kreta-dev/butyokos-kreta-dev_0.1.0~dev18_amd64.deb"
+    checksum:
+      sha256: fb11ed477ec6ccaa723f735503f31d1dbfdcc222923011e0acd1df6d49810837
+    size:
+      download: 6850766
+      installed: 9785344
+- version: 0.1.0~dev4
+  unix-timestamp: 1797897600
+- version: 0.1.0~dev3
+  unix-timestamp: 1797897600
+- version: 0.1.0~dev2
+  unix-timestamp: 1797897600
+- version: 0.1.0~dev1
+  unix-timestamp: 1797897600
+---
+Type: desktop-application
+ID: hu.butyokai.Maps
+Package: butyokos-maps-dev
+ProjectLicense: LicenseRef-Proprietary
+Name:
+  C: Bütyök Maps
+  en: Bütyök Maps
+  hu: Bütyök Térkép
+Summary:
+  C: "Find places, plan routes and view live transport"
+  hu: "Helykeresés, útvonaltervezés és élő közlekedés"
+Description:
+  C: >-
+    <p>Bütyök Maps helps find places, plan routes and follow live public transport information on BütyökOS.</p>
+  hu: >-
+    <p>A Bütyök Maps helykeresést, útvonaltervezést és élő közösségi közlekedési információkat kínál a BütyökOS-en.</p>
+Categories:
+- Network
+- Geography
+Keywords:
+  C:
+  - maps
+  - places
+  - directions
+  - transport
+  hu:
+  - térkép
+  - helyek
+  - útvonal
+  - közlekedés
+Launchable:
+  desktop-id:
+  - hu.butyokai.Maps.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.Maps.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.Maps.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.Maps.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - butyokos-maps
+Releases:
+- version: 0.1.0~dev27+size1+readability6+accuracy5+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4+tema2+route1+sugo1
+  unix-timestamp: 1798156800
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev27+size1+readability6+accuracy5+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4+tema2+route1+sugo1_all.deb"
+    checksum:
+      sha256: d15b1fb94eea72d654b4fecfa9d76ffbcd5668c535d2b4339700e16c0da63014
+    size:
+      download: 78908
+      installed: 359424
+- version: 0.1.0~dev26+size1+readability6+accuracy5+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4+tema2+route1+sugo1
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev25+size1+readability6+accuracy5+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4+tema2+route1
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev24+size1+readability6+accuracy5+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4+tema2+route1
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev23+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4+tema2+route1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev22+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4+tema2+route1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev21+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4+tema2
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev20+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev19+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev18+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev17+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev16+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev15+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev15+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev15+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1+resil1+gpx1+a11y1+idle1+places1+measure1+offline2+idle2
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev15+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1+resil1+gpx1+a11y1+idle1+places1+measure1+offline2
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev14+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1+resil1+gpx1+a11y1+idle1+places1+measure1+offline2
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev13+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1+resil1+gpx1+a11y1+idle1+places1+measure1+offline2
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev12+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1+resil1+gpx1+a11y1+idle1+places1+measure1+offline2
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev11+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1+resil1+gpx1+a11y1+idle1+places1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev9+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1+resil1+gpx1+a11y1+idle1
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev8+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1+resil1+gpx1+a11y1+idle1
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev7+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1+resil1+gpx1+a11y1+idle1
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev6+size1+readability6+accuracy4+appstream3+menu1+postit1+tema1+agent1+sand1+offline1+resil1
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev6+size1+readability5+accuracy3+appstream3+menu1+postit1+tema1+agent1+resil1
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev5+size1+readability5+accuracy3+appstream3+menu1+postit1+tema1+agent1
+  unix-timestamp: 1797984000
+---
+Type: desktop-application
+ID: hu.butyokai.Notes
+Package: butyokos-notes-dev
+ProjectLicense: LicenseRef-Proprietary
+Name:
+  C: Bütyök Notes
+  hu: Bütyök Jegyzetek
+Summary:
+  C: "Notes, notebooks and Post-its for BütyökOS"
+  hu: "Jegyzetek, füzetek és Post-it cetlik a BütyökOS-hez"
+Description:
+  C: >-
+    <p>Write it down here instead of keeping it in your head: quick notes, a diary, meeting notes and to-do lists. Search finds a note even without accents, tags and links keep related notes together, and templates start the recurring ones for you.</p>
+    <p>Lined and squared notebooks take typed text and pen drawing page by page, and your Post-it notes sit on one board. Earlier versions of a note can be compared and restored, and all your notes can be exported to a single backup file and brought back without overwriting anything.</p>
+  hu: >-
+    <p>Írd le itt, ahelyett hogy fejben tartanád: gyors jegyzet, napló, értekezlet-jegyzet és teendőlista. A keresés ékezet nélkül is talál, a címkék és hivatkozások összetartják az összetartozó jegyzeteket, a sablonok pedig elindítják helyetted az ismétlődőket.</p>
+    <p>A vonalas és kockás füzetekbe oldalanként gépelhetsz és tollal is írhatsz, a Post-it cetlijeid egy táblán vannak. Egy jegyzet korábbi változatai összehasonlíthatók és visszaállíthatók, az összes jegyzeted pedig egyetlen biztonsági fájlba vihető ki, és felülírás nélkül tölthető vissza.</p>
+Categories:
+- Office
+- TextEditor
+Keywords:
+  C:
+  - notes
+  - notebook
+  - sticky notes
+  - diary
+  - search
+  - tags
+  - templates
+  hu:
+  - jegyzetek
+  - füzet
+  - cetli
+  - napló
+  - keresés
+  - címkék
+  - sablonok
+Launchable:
+  desktop-id:
+  - hu.butyokai.Notes.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.Notes.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.Notes.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.Notes.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - butyok-notes
+Screenshots:
+- default: true
+  caption:
+    C: "Bütyök Notes – dark theme, Hungarian interface, invented data"
+    hu: "Bütyök Jegyzetek – sötét téma, magyar felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/notes.png"
+    width: 1280
+    height: 720
+    lang: C
+- default: false
+  caption:
+    C: "Bütyök Notes – light theme, Hungarian interface, invented data"
+    hu: "Bütyök Jegyzetek – világos téma, magyar felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/notes-hu-light.png"
+    width: 1280
+    height: 720
+    lang: C
+- default: false
+  caption:
+    C: "Bütyök Notes – dark theme, English interface, invented data"
+    hu: "Bütyök Jegyzetek – sötét téma, angol felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/notes-en-dark.png"
+    width: 1280
+    height: 720
+    lang: C
+- default: false
+  caption:
+    C: "Bütyök Notes – light theme, English interface, invented data"
+    hu: "Bütyök Jegyzetek – világos téma, angol felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/notes-en-light.png"
+    width: 1280
+    height: 720
+    lang: C
+Releases:
+- version: 0.1.0~dev108
+  unix-timestamp: 1798502400
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev108_all.deb"
+    checksum:
+      sha256: 977f43eeb49ceda71e7d61a56ad2c838b572eb3a67c9a08ed09ad60383aeeb9d
+    size:
+      download: 218648
+      installed: 1024000
+- version: 0.1.0~dev107+tray2+book1+sugo1+appstream1+megbizh1
+  unix-timestamp: 1798243200
+- version: 0.1.0~dev106+tray2+book1+sugo1+appstream1+megbizh1
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev105+tray2+book1+sugo1+appstream1+megbizh1
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev104+tray2+book1+sugo1+appstream1+megbizh1
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev103+tray2+book1+sugo1+appstream1+megbizh1
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev102+tray2+book1+sugo1+appstream1+megbizh1
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev101+tray2+book1+sugo1+appstream1+megbizh1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev100+tray2+book1+sugo1+appstream1+megbizh1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev99+tray2+book1+sugo1+appstream1+megbizh1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev98+tray2+book1+sugo1+appstream1+megbizh1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev97+tray2+book1+sugo1+appstream1+megbizh1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev96+tray2+book1+sugo1+appstream1+megbizh1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev95+tray2+book1+sugo1+appstream1+megbizh1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev94+tray2+book1+sugo1+appstream1+megbizh1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev93+tray2+book1+sugo1+appstream1+megbizh1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev92+tray2+book1+sugo1+appstream1+megbizh1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev91+tray2+book1+sugo1+appstream1+megbizh1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev90+tray2+book1+sugo1+appstream1+megbizh1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev90+tray2+book1+sugo1+appstream1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev89+tray2+book1+sugo1+appstream1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev88+tray2+book1+sugo1+appstream1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev87+tray2+book1+sugo1+appstream1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev86+tray2+book1+sugo1+appstream1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev85+tray2+book1+sugo1+appstream1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev77+tray2+book1+sugo1+appstream1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev76+tray2+book1+sugo1+appstream1
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev75+tray2+book1+sugo1+appstream1
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev74+tray2+book1+sugo1+appstream1
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev73+tray2+book1+sugo1+appstream1
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev72+tray2+book1+sugo1+appstream1
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev71+tray2+book1+sugo1+appstream1
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev70+tray2+book1+sugo1+appstream1
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev69+tray2+book1+sugo1+appstream1
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev68+tray2+book1+sugo1+appstream1
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev66+tray2+book1+sugo1+appstream1
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev65+tray2+book1+sugo1+appstream1
+  unix-timestamp: 1797984000
+---
+Type: desktop-application
+ID: hu.butyokai.Paint
+Package: butyokos-paint-dev
+ProjectLicense: LicenseRef-Proprietary
+Name:
+  C: Bütyök Paint
+  en: Bütyök Paint
+  hu: Bütyök Paint
+Summary:
+  C: Create and edit drawings with Bütyök Paint
+  hu: Rajzok készítése és szerkesztése a Bütyök Paintben
+Description:
+  C: >-
+    <p>Bütyök Paint is a drawing and image-editing application with layers for BütyökOS.</p>
+  hu: >-
+    <p>A Bütyök Paint réteges rajzoló és képszerkesztő alkalmazás a BütyökOS-hez.</p>
+Categories:
+- Graphics
+- 2DGraphics
+- RasterGraphics
+Keywords:
+  C:
+  - paint
+  - drawing
+  - pictures
+  - image editor
+  hu:
+  - rajz
+  - festés
+  - képek
+  - képszerkesztő
+Launchable:
+  desktop-id:
+  - hu.butyokai.Paint.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.Paint.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.Paint.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.Paint.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - butyokos-paint
+Releases:
+- version: 0.1.0~dev13+appstream2+tema1+agent1+sugo1
+  unix-timestamp: 1798156800
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-paint-dev/butyokos-paint-dev_0.1.0~dev13+appstream2+tema1+agent1+sugo1_all.deb"
+    checksum:
+      sha256: 3e87e7ed53793d0ca844b0f6276d2bc455463ce538d347e3aab0bd65e9cef6ea
+    size:
+      download: 18410
+      installed: 61440
+- version: 0.1.0~dev12+appstream2+tema1+agent1+sugo1
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev11+appstream2+tema1+agent1
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev10+appstream2+tema1+agent1
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev9+appstream2+tema1+agent1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev8+appstream2+tema1+agent1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev7+appstream2+tema1+agent1
+  unix-timestamp: 1797984000
+---
+Type: desktop-application
+ID: hu.butyokai.Player
+Package: butyokos-player-dev
+ProjectLicense: LicenseRef-Proprietary
+Name:
+  C: Bütyök Player
+  en: Bütyök Player
+  hu: Bütyök Lejátszó
+Summary:
+  C: Native Bütyök media player
+  hu: Natív Bütyök média lejátszó
+Description:
+  C: >-
+    <p>Native Qt/Plasma media player with Éjkék skins, world radio, YouTube and Videa support, and an agent API with approval gating.</p>
+  hu: >-
+    <p>Natív Qt/Plasma médialejátszó Éjkék skinekkel, világ-rádióval, YouTube- és Videa-támogatással, jóváhagyás-kapus agent API-val.</p>
+Categories:
+- AudioVideo
+- Player
+Keywords:
+  C:
+  - music
+  - video
+  - player
+  - radio
+  - playlist
+  hu:
+  - zene
+  - videó
+  - lejátszó
+  - rádió
+  - lejátszási lista
+Launchable:
+  desktop-id:
+  - hu.butyokai.Player.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.Player.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.Player.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.Player.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - butyok-player
+Screenshots:
+- default: true
+  caption:
+    C: "Bütyök Player – dark theme, Hungarian interface, invented data"
+    hu: "Bütyök Lejátszó – sötét téma, magyar felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/player.png"
+    width: 1600
+    height: 900
+    lang: C
+- default: false
+  caption:
+    C: "Bütyök Player – light theme, Hungarian interface, invented data"
+    hu: "Bütyök Lejátszó – világos téma, magyar felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/player-hu-light.png"
+    width: 1600
+    height: 900
+    lang: C
+- default: false
+  caption:
+    C: "Bütyök Player – dark theme, English interface, invented data"
+    hu: "Bütyök Lejátszó – sötét téma, angol felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/player-en-dark.png"
+    width: 1600
+    height: 900
+    lang: C
+- default: false
+  caption:
+    C: "Bütyök Player – light theme, English interface, invented data"
+    hu: "Bütyök Lejátszó – világos téma, angol felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/player-en-light.png"
+    width: 1600
+    height: 900
+    lang: C
+Releases:
+- version: 0.1.0~dev70
+  unix-timestamp: 1798416000
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev70_all.deb"
+    checksum:
+      sha256: d7c6c6a515bc5ba0db0be58773d423270ea12c937a838498432193630bdb50ea
+    size:
+      download: 366248
+      installed: 1172480
+- version: 0.1.0~dev69
+  unix-timestamp: 1798416000
+- version: 0.1.0~dev68
+  unix-timestamp: 1798416000
+- version: 0.1.0~dev67
+  unix-timestamp: 1798416000
+- version: 0.1.0~dev66
+  unix-timestamp: 1798416000
+- version: 0.1.0~dev65
+  unix-timestamp: 1798416000
+- version: 0.1.0~dev64
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev63
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev62
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev61
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev59
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev58
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev55
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev54
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev53
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev52
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev51
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev50
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev49
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev48
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev47
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev46
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev45
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev44
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev43
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev37
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev36
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev35
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev34
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev33
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev32
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev31
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev30
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev29
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev27
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev26
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev25
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev24
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev23
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev22
+  unix-timestamp: 1797984000
+---
+Type: desktop-application
+ID: hu.butyokai.Reader
+Package: butyokos-reader-dev
+ProjectLicense: GPL-2.0-or-later
+Name:
+  C: Bütyök Reader
+  en: Bütyök Reader
+  hu: Bütyök Olvasó
+Summary:
+  C: "Read PDFs and e-books, pick up where you left off"
+  hu: "PDF és e-könyv olvasása, folytatás ott, ahol abbahagytad"
+Description:
+  C: >-
+    <p>Open a PDF, e-book or document (PDF, EPUB, DjVu, ODT, DOCX, XPS or CBZ) and just read: Bütyök Reader remembers your page and zoom for every document, so you continue exactly where you stopped. Search inside the document, jump with the table of contents, and read one page, two pages side by side, or in continuous scroll.</p>
+    <p>Mark what matters with bookmarks, highlights and notes, then export them as text or Markdown, or hand them over to Notes. Printing and saving as PDF are built in, and the library view helps you find your books again.</p>
+  hu: >-
+    <p>Nyiss meg egy PDF-et, e-könyvet vagy dokumentumot (PDF, EPUB, DjVu, ODT, DOCX, XPS vagy CBZ), és csak olvass: a Bütyök Olvasó minden dokumentumnál megjegyzi, hol tartottál és mekkora nagyítással, így pontosan ott folytatod, ahol abbahagytad. Keress a szövegben, ugorj a tartalomjegyzékkel, és olvass egy oldalt, két oldalt egymás mellett vagy folyamatos görgetéssel.</p>
+    <p>Jelöld meg, ami fontos: könyvjelző, kiemelés és megjegyzés készíthető, ezek szövegként vagy Markdownként kivihetők, illetve átadhatók a Jegyzeteknek. Nyomtatni és PDF-be menteni is tudsz, a könyvtárnézet pedig segít újra megtalálni a könyveidet.</p>
+Categories:
+- Office
+- Viewer
+Keywords:
+  C:
+  - reader
+  - PDF
+  - EPUB
+  - documents
+  - books
+  - e-book
+  - bookmarks
+  - highlights
+  - DjVu
+  - CBZ
+  hu:
+  - olvasó
+  - PDF
+  - EPUB
+  - dokumentumok
+  - könyvek
+  - e-könyv
+  - könyvjelző
+  - kiemelés
+  - megjegyzés
+  - DjVu
+Launchable:
+  desktop-id:
+  - hu.butyokai.Reader.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.Reader.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.Reader.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.Reader.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - butyok-reader
+Releases:
+- version: 0.1.0~dev57
+  unix-timestamp: 1798502400
+  artifacts:
+  - type: binary
+    platform: x86_64-linux-gnu
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev57_amd64.deb"
+    checksum:
+      sha256: 45628bcfba2c8496b0d784cfe00498199eb9dc808db453fbff2631a4d14214a3
+    size:
+      download: 374388
+      installed: 1245184
+- version: 0.1.0~dev56
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev55
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev54
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev52
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev51
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev50
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev45
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev44
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev43
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev42
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev41
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev40
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev39
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev38
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev37
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev36
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev35
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev29
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev28
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev27
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev26
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev24
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev23
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev22
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev21
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev19
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev18
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev17
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev16
+  unix-timestamp: 1797984000
+---
+Type: console-application
+ID: hu.butyokai.SettingsBackup
+Package: butyokos-settings-backup
+ProjectLicense: GPL-3.0-or-later
+Name:
+  C: Settings Backup
+  hu: Beállítások mentése
+Summary:
+  C: "Built-in app settings into one file, loadable on another machine"
+  hu: "Saját appok beállításai egy fájlba, másik gépen betölthetően"
+Description:
+  C: >-
+    <p>Saves the settings of the built-in Bütyök apps into one file that you can load on another machine. Secret-like keys stop the export, and importing merges with your current settings.</p>
+  hu: >-
+    <p>A beépített Bütyök alkalmazások beállításait egy fájlba menti, amit másik gépen betölthetsz. A titok-jellegű kulcs megállítja az exportot, a betöltés pedig összefésül a jelenlegi beállításaiddal.</p>
+Keywords:
+  C:
+  - settings
+  - backup
+  - restore
+  hu:
+  - beállítás
+  - mentés
+  - visszaállítás
+Icon:
+  cached:
+  - name: hu.butyokai.SettingsBackup.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.SettingsBackup.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.SettingsBackup.png
+    width: 128
+    height: 128
+Provides:
+  binaries:
+  - butyokos-settings-backup
+Releases:
+- version: 0.1.0~dev4
+  unix-timestamp: 1798156800
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-settings-backup/butyokos-settings-backup_0.1.0~dev4_all.deb"
+    checksum:
+      sha256: d10c75edaa610234e21a4f0a9b1a35f85864fc2f76de65a00207e44d582ea040
+    size:
+      download: 9092
+      installed: 23552
+- version: 0.1.0~dev3
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev2
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev1
+  unix-timestamp: 1798070400
+---
+Type: desktop-application
+ID: hu.butyokai.TV
+Package: butyokos-tv-dev
+ProjectLicense: LicenseRef-Proprietary
+Name:
+  C: Bütyök TV
+  en: Bütyök TV
+  hu: Bütyök TV
+Summary:
+  C: "Watch live channels, the programme guide and recordings"
+  hu: "Élő csatornák, műsorújság és felvételek"
+Description:
+  C: >-
+    <p>Bütyök TV plays live television channels with an electronic programme guide and recordings on BütyökOS.</p>
+  hu: >-
+    <p>A Bütyök TV élő televíziós csatornákat játszik le elektronikus műsorújsággal és felvételekkel a BütyökOS-en.</p>
+Categories:
+- AudioVideo
+- Video
+Keywords:
+  C:
+  - TV
+  - television
+  - channels
+  - programme guide
+  hu:
+  - TV
+  - televízió
+  - csatornák
+  - műsorújság
+Launchable:
+  desktop-id:
+  - hu.butyokai.TV.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.TV.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.TV.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.TV.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - butyokos-tv
+Releases:
+- version: 0.1.0~dev13+appstream2+tema1+agent2+sugo1
+  unix-timestamp: 1798416000
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-tv-dev/butyokos-tv-dev_0.1.0~dev13+appstream2+tema1+agent2+sugo1_all.deb"
+    checksum:
+      sha256: 642bbab3b8d71e63116ad7aa6708906ceb9579a5a80a8a27467579be6e1a1b4d
+    size:
+      download: 17906
+      installed: 59392
+- version: 0.1.0~dev12+appstream2+tema1+agent1+sugo1
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev11+appstream2+tema1+agent1+sugo1
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev10+appstream2+tema1+agent1
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev8+appstream2+tema1+agent1
+  unix-timestamp: 1797984000
+---
+Type: console-application
+ID: hu.butyokai.UpdateCheck
+Package: butyokos-update-check
+Name:
+  C: BütyökOS Update Check
+  hu: BütyökOS frissítés-ellenőrzés
+Summary:
+  C: "Read-only check after an update: half-finished packages, apps still running the old version, what to restart"
+  hu: "Csak olvasó ellenőrzés frissítés után: félbemaradt csomagok, régi verzióval futó appok, újraindítandók"
+Description:
+  C: >-
+    <p>butyokos-update-check reads the dpkg state and the running processes and reports, in Hungarian or English, which BütyökOS package was left half-installed, which app still runs the old version, and what needs restarting. It changes nothing.</p>
+  hu: >-
+    <p>A butyokos-update-check a dpkg állapotát és a futó folyamatokat olvassa, és magyarul vagy angolul megmondja, melyik BütyökOS-csomag maradt félbe, melyik app fut még régi verzióval, és mit kell újraindítani. Semmit nem változtat.</p>
+Keywords:
+  C:
+  - update check
+  - after update
+  - restart
+  hu:
+  - frissítés-ellenőrzés
+  - frissítés után
+  - újraindítás
+Icon:
+  cached:
+  - name: hu.butyokai.UpdateCheck.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.UpdateCheck.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.UpdateCheck.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - butyokos-update-check
+Releases:
+- version: 0.1.0~dev2
+  unix-timestamp: 1798156800
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-update-check/butyokos-update-check_0.1.0~dev2_all.deb"
+    checksum:
+      sha256: d8323031877e81fb56270e50d892f0712737179cf61775c5f20239a1457e14ec
+    size:
+      download: 8308
+      installed: 21504
+- version: 0.1.0~dev1
+  unix-timestamp: 1797984000
+---
+Type: desktop-application
+ID: hu.butyokai.Welcome
+Package: butyokos-welcome
+ProjectLicense: GPL-2.0-only OR GPL-3.0-only
+Name:
+  C: Bütyök Welcome Center
+  hu: Bütyök Üdvözlő központ
+Summary:
+  C: Tour and first-time setup of BütyökOS
+  hu: BütyökOS bemutató és első beállítás
+Description:
+  C: >-
+    <p>Shows what BütyökOS offers and walks a new user through language, look, accessibility, account pairing, workspace, notifications, sound, updates and privacy. Every step can be skipped and repeated later. Works offline. Based on KDE Plasma Welcome.</p>
+  hu: >-
+    <p>Megmutatja, mit tud a BütyökOS, és végigvezeti az új felhasználót a nyelven, a kinézeten, a kisegítő lehetőségeken, a párosításon, a munkaterületen, az értesítéseken, a hangon, a frissítéseken és az adatvédelmen. Minden lépés kihagyható és később megismételhető. Hálózat nélkül is működik. A KDE Plasma Welcome alapján készült.</p>
+Categories:
+- System
+Keywords:
+  C:
+  - welcome
+  - tour
+  - first steps
+  - setup
+  hu:
+  - üdvözlő
+  - bemutató
+  - első lépések
+  - beállítás
+Launchable:
+  desktop-id:
+  - hu.butyokai.Welcome.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.Welcome.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.Welcome.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.Welcome.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu/"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Releases:
+- version: 0.1.0~dev6
+  unix-timestamp: 1798329600
+  artifacts:
+  - type: binary
+    platform: x86_64-linux-gnu
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-welcome/butyokos-welcome_0.1.0~dev6_amd64.deb"
+    checksum:
+      sha256: d37a857dd7a82096483b6ae7b0a53aad259e469522d87a21c9d188682bf53a55
+    size:
+      download: 2448710
+      installed: 3340288
+- version: 0.1.0~dev5
+  unix-timestamp: 1798243200
+- version: 0.1.0~dev4
+  unix-timestamp: 1798243200
+- version: 0.1.0~dev3
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev2
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev1
+  unix-timestamp: 1798156800
+---
+Type: desktop-application
+ID: hu.butyokai.browser.dev
+Package: butyokos-browser-launcher-dev
+ProjectLicense: LicenseRef-Proprietary
+Name:
+  C: Bütyök Browser
+  hu: Bütyök Browser
+Summary:
+  C: BütyökOS web browser with AI mode
+  hu: BütyökOS webböngésző AI móddal
+Description:
+  C: >-
+    <p>The BütyökOS web browser: Éjkék dark and light themes, a personalised new-tab page and an AI mode tied into BütyökAI.</p>
+  hu: >-
+    <p>A BütyökOS webböngészője: Éjkék sötét és világos téma, személyre szabott új lap oldal és a BütyökAI-hoz kötött AI mód.</p>
+Categories:
+- Network
+- WebBrowser
+Keywords:
+  C:
+  - browser
+  - web
+  - internet
+  - search
+  - video
+  hu:
+  - böngésző
+  - web
+  - internet
+  - keresés
+  - videó
+Launchable:
+  desktop-id:
+  - hu.butyokai.browser.dev.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.browser.dev.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.browser.dev.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.browser.dev.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - butyok-browser
+Releases:
+- version: 0.1.0~dev7+windows47+appstream1
+  unix-timestamp: 1798416000
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows47+appstream1_all.deb"
+    checksum:
+      sha256: ec1e56a338062a2c31ef1b951769b900ef4436f8b84a24b04668d4da83654ea2
+    size:
+      download: 479512
+      installed: 715776
+- version: 0.1.0~dev7+windows46+appstream1
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev7+windows45+appstream1
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev7+windows44+appstream1
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev7+windows43+appstream1
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev7+windows42+appstream1
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev7+windows41+appstream1
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev7+windows40+appstream1
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev7+windows37+appstream1
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev7+windows36+appstream1
+  unix-timestamp: 1797984000
+---
+Type: desktop-application
+ID: hu.butyokai.bush
+Package: butyokos-cli
+Name:
+  C: Bütyök Shell
+  en: Bütyök Shell
+  hu: Bütyök Shell
+Summary:
+  C: Terminal where you can also just ask Bütyök
+  hu: "Terminál, ahol Bütyököt is megkérdezheted"
+Description:
+  C: >-
+    <p>Use bush like an ordinary terminal: your usual commands run directly. And when you do not know where a setting is or which command you need, just describe what you want — Bütyök finds the step for you.</p>
+    <p>Actions that change your machine ask for your approval first, so nothing happens behind your back. Slash commands such as /help and /status, and choosing which model answers, are built in.</p>
+  hu: >-
+    <p>Használd a bush-t úgy, mint egy szokásos terminált: a megszokott parancsaid közvetlenül futnak. Ha pedig nem tudod, hol keresd a beállítást, vagy melyik parancs kell, csak írd le, mit szeretnél — Bütyök megkeresi neked a lépést.</p>
+    <p>A gépet módosító műveletekhez előbb a jóváhagyásodat kéri, így semmi sem történik a hátad mögött. A perjelparancsok, például a /help és a /status, és a válaszoló modell kiválasztása beépítve elérhető.</p>
+Categories:
+- System
+- TerminalEmulator
+Keywords:
+  C:
+  - terminal
+  - shell
+  - command
+  - assistant
+  - AI
+  - ask
+  - help
+  - packages
+  hu:
+  - terminál
+  - parancssor
+  - parancs
+  - asszisztens
+  - AI
+  - kérdezés
+  - segítség
+  - csomag
+Launchable:
+  desktop-id:
+  - hu.butyokai.bush.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.bush.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.bush.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.bush.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - bush
+Screenshots:
+- default: true
+  caption:
+    C: "bush – dark theme, Hungarian interface, invented data"
+    hu: "bush – sötét téma, magyar felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/bush.png"
+    width: 1280
+    height: 720
+    lang: C
+- default: false
+  caption:
+    C: "bush – light theme, Hungarian interface, invented data"
+    hu: "bush – világos téma, magyar felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/bush-hu-light.png"
+    width: 1280
+    height: 720
+    lang: C
+- default: false
+  caption:
+    C: "bush – dark theme, English interface, invented data"
+    hu: "bush – sötét téma, angol felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/bush-en-dark.png"
+    width: 1280
+    height: 720
+    lang: C
+- default: false
+  caption:
+    C: "bush – light theme, English interface, invented data"
+    hu: "bush – világos téma, angol felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/bush-en-light.png"
+    width: 1280
+    height: 720
+    lang: C
+Releases:
+- version: 0.1.0~dev26.89
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.89_all.deb"
+    checksum:
+      sha256: 49d31c374624f6c83bc20d2ed825c6c2badb29e67678cebebdbddce4d7ee1a0b
+    size:
+      download: 234342
+      installed: 901120
+- version: 0.1.0~dev26.88
+  unix-timestamp: 1798502400
+- version: 0.1.0~dev26.87
+  unix-timestamp: 1798502400
+- version: 0.1.0~dev26.86
+  unix-timestamp: 1798502400
+- version: 0.1.0~dev26.85
+  unix-timestamp: 1798502400
+- version: 0.1.0~dev26.84
+  unix-timestamp: 1798502400
+- version: 0.1.0~dev26.83
+  unix-timestamp: 1798502400
+- version: 0.1.0~dev26.82
+  unix-timestamp: 1798502400
+- version: 0.1.0~dev26.81
+  unix-timestamp: 1798502400
+- version: 0.1.0~dev26.80
+  unix-timestamp: 1798502400
+- version: 0.1.0~dev26.76
+  unix-timestamp: 1798416000
+- version: 0.1.0~dev26.75
+  unix-timestamp: 1798416000
+- version: 0.1.0~dev26.74
+  unix-timestamp: 1798329600
+- version: 0.1.0~dev26.73
+  unix-timestamp: 1798329600
+- version: 0.1.0~dev26.72
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev26.71
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev26.70
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev26.69
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev26.68
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev26.67
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev26.66
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev26.65
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev26.64
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev26.63
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev26.62
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev26.61
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev26.60
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev26.59
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev26.58
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev26.57
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev26.56
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev26.55
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev26.54
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev26.52
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev26.50+model11+osc7501+fetch1+prefs2+audit1+keepawake1+tema2+bushheal1+iconvar2+cascade2+kwallet1+chain1+ydotoolmask1+ydotooldlimit1+startmodel2+keepawake2+trialguard3+sec1+keepawake3+appstream1+ford1+trialscrub1
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev26.50+model11+osc7501+fetch1+prefs2+audit1+keepawake1+tema2+bushheal1+iconvar2+cascade2+kwallet1+chain1+ydotoolmask1+ydotooldlimit1+startmodel2+keepawake2+trialguard3+sec1+keepawake3+appstream1+ford1
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev26.50+model11+osc7501+fetch1+prefs2+audit1+keepawake1+tema2+bushheal1+iconvar2+cascade2+kwallet1+chain1+ydotoolmask1+ydotooldlimit1+startmodel2+keepawake2+trialguard2+sec1+keepawake3
+  unix-timestamp: 1797984000
+---
+Type: operating-system
+ID: hu.butyokai.butyokos
+Name:
+  C: BütyökOS
+Summary:
+  C: Kubuntu-based system with an Éjkék interface and native BütyökAI integration
+  hu: Kubuntu alapú rendszer Éjkék felülettel és natív BütyökAI integrációval
+Description:
+  C: >-
+    <p>BütyökOS is a Kubuntu-based operating system with its own KDE Plasma look (Éjkék design) and native BütyökAI integration. System components and applications are delivered as signed APT updates.</p>
+  hu: >-
+    <p>A BütyökOS Kubuntu alapú operációs rendszer saját KDE Plasma megjelenéssel (Éjkék design) és natív BütyökAI integrációval. A rendszerkomponensek és alkalmazások aláírt APT-frissítésként érkeznek.</p>
+Icon:
+  stock: distributor-logo-butyokos
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+Releases:
+- version: 26.04
+  date: 2026-12-19
+  type: stable
+---
+Type: console-application
+ID: hu.butyokai.cleaner
+Package: butyokos-cleaner
+ProjectLicense: LicenseRef-Proprietary
+Name:
+  C: Bütyök Cleaner
+  hu: Bütyök Takarító
+Summary:
+  C: Free up space safely with whitelist recipes
+  hu: "Hely felszabadítása biztonságosan, fehérlistás receptekkel"
+Description:
+  C: >-
+    <p>Lists what can be cleaned (caches, Trash on request, old crash reports, journals, APT downloads, disabled snap revisions) and deletes nothing by default. System items go through a polkit helper that accepts a fixed recipe only, never a path, and re-checks everything before deleting. Kernels, backups and your documents are never marked.</p>
+  hu: >-
+    <p>Listázza, mi takarítható (gyorsítótárak, Kuka csak kérésre, régi összeomlási jelentések, naplók, APT-letöltések, letiltott snap-változatok), és alapból semmit nem töröl. A rendszertételek polkit-segéden át mennek, amely csak fix receptet fogad, útvonalat soha, és törlés előtt mindent újraellenőriz. Kernelt, mentést és felhasználói dokumentumot soha nem jelöl.</p>
+Keywords:
+  C:
+  - cleanup
+  - disk space
+  hu:
+  - takarítás
+  - lemezhely
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+Releases:
+- version: 0.1.0~dev3
+  unix-timestamp: 1798156800
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cleaner/butyokos-cleaner_0.1.0~dev3_all.deb"
+    checksum:
+      sha256: 5c42d303c3ca3645b0e1d576ab526658a2cada173cbc1f253abbae44558e3f99
+    size:
+      download: 16388
+      installed: 57344
+---
+Type: desktop-application
+ID: hu.butyokai.companion
+Package: butyokos-companion
+ProjectLicense: LicenseRef-Proprietary
+Name:
+  C: Bütyök Companion
+  en: Bütyök Companion
+  hu: Bütyök Companion
+Summary:
+  C: "Pair this device, see your workspace and updates"
+  hu: "Párosítsd az eszközt, lásd a munkaterületet és a frissítést"
+Description:
+  C: >-
+    <p>Bütyök Companion connects this computer to your BütyökAI account. Pair the device once, and your Bütyök workspace appears as a folder you can open from any program; you can also see how much storage you have left and ask for more.</p>
+    <p>It also tells you when a BütyökOS update is ready and starts it with one click, shows the state of this machine, and asks for your approval before anything risky happens on it. The cleanup page helps you free up space on the computer.</p>
+  hu: >-
+    <p>A Bütyök Companion összeköti ezt a gépet a BütyökAI-fiókoddal. Egyszer párosítod az eszközt, és a Bütyök munkaterületed mappaként jelenik meg, bármely programból megnyithatod; azt is látod, mennyi tárhelyed maradt, és kérhetsz többet.</p>
+    <p>Szól akkor is, ha BütyökOS-frissítés érhető el, és egy kattintással elindítja; mutatja a gép állapotát, és jóváhagyást kér, mielőtt bármi kockázatos történne rajta. A takarítás oldal segít helyet felszabadítani a gépen.</p>
+Categories:
+- Network
+- Utility
+Keywords:
+  C:
+  - pairing
+  - account
+  - workspace
+  - device
+  - cleanup
+  - updates
+  - storage
+  - approvals
+  hu:
+  - párosítás
+  - fiók
+  - munkaterület
+  - eszköz
+  - takarítás
+  - frissítés
+  - tárhely
+  - jóváhagyás
+Launchable:
+  desktop-id:
+  - hu.butyokai.companion.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.companion.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.companion.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.companion.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Releases:
+- version: 27~dev3.85
+  artifacts:
+  - type: binary
+    platform: x86_64-linux-gnu
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.85_amd64.deb"
+    checksum:
+      sha256: 8a08f6b63f0effa19c5d3024c1985e8a415ff12ed5fb289386dec1555b7551c3
+    size:
+      download: 3131508
+      installed: 6393856
+- version: 27~dev3.76
+  unix-timestamp: 1798502400
+- version: 27~dev3.75
+  unix-timestamp: 1798502400
+- version: 27~dev3.74
+  unix-timestamp: 1798502400
+- version: 27~dev3.73
+  unix-timestamp: 1798416000
+- version: 27~dev3.72
+  unix-timestamp: 1798329600
+- version: 27~dev3.71
+  unix-timestamp: 1798329600
+- version: 27~dev3.70
+  unix-timestamp: 1798329600
+- version: 27~dev3.69
+  unix-timestamp: 1798329600
+- version: 27~dev3.68
+  unix-timestamp: 1798329600
+- version: 27~dev3.67
+  unix-timestamp: 1798329600
+- version: 27~dev3.66
+  unix-timestamp: 1798329600
+- version: 27~dev3.65
+  unix-timestamp: 1798329600
+- version: 27~dev3.64
+  unix-timestamp: 1798329600
+- version: 27~dev3.63
+  unix-timestamp: 1798329600
+- version: 27~dev3.62
+  unix-timestamp: 1798243200
+- version: 27~dev3.61
+  unix-timestamp: 1798243200
+- version: 27~dev3.60
+  unix-timestamp: 1798243200
+- version: 27~dev3.59
+  unix-timestamp: 1798156800
+- version: 27~dev3.58
+  unix-timestamp: 1798156800
+- version: 27~dev3.57
+  unix-timestamp: 1798156800
+- version: 27~dev3.56
+  unix-timestamp: 1798156800
+- version: 27~dev3.55
+  unix-timestamp: 1798156800
+- version: 27~dev3.54
+  unix-timestamp: 1798156800
+- version: 27~dev3.53
+  unix-timestamp: 1798156800
+- version: 27~dev3.52
+  unix-timestamp: 1798070400
+- version: 27~dev3.51
+  unix-timestamp: 1798070400
+- version: 27~dev3.50
+  unix-timestamp: 1798070400
+- version: 27~dev3.49
+  unix-timestamp: 1798070400
+- version: 27~dev3.48
+  unix-timestamp: 1798070400
+- version: 27~dev3.47
+  unix-timestamp: 1798070400
+- version: 27~dev3.46
+  unix-timestamp: 1798070400
+- version: 27~dev3.45
+  unix-timestamp: 1798070400
+- version: 27~dev3.44
+  unix-timestamp: 1798070400
+- version: 27~dev3.43
+  unix-timestamp: 1798070400
+- version: 27~dev3.42
+  unix-timestamp: 1798070400
+- version: 27~dev3.41
+  unix-timestamp: 1798070400
+- version: 27~dev3.40
+  unix-timestamp: 1798070400
+- version: 27~dev3.39
+  unix-timestamp: 1798070400
+- version: 27~dev3.38
+  unix-timestamp: 1798070400
+- version: 27~dev3.37
+  unix-timestamp: 1798070400
+- version: 27~dev3.36
+  unix-timestamp: 1798070400
+- version: 27~dev3.35
+  unix-timestamp: 1798070400
+- version: 27~dev3.34
+  unix-timestamp: 1798070400
+- version: 27~dev3.32
+  unix-timestamp: 1798070400
+- version: 27~dev3.31
+  unix-timestamp: 1798070400
+- version: 27~dev3.30
+  unix-timestamp: 1798070400
+- version: 27~dev3.29
+  unix-timestamp: 1798070400
+- version: 27~dev3.28
+  unix-timestamp: 1797984000
+- version: 27~dev3.27
+  unix-timestamp: 1797984000
+- version: 27~dev3.26
+  unix-timestamp: 1797984000
+- version: 27~dev3.25
+  unix-timestamp: 1797984000
+- version: 27~dev3.24
+  unix-timestamp: 1797984000
+- version: 27~dev3.21
+  unix-timestamp: 1797984000
+- version: 27~dev3.18
+  unix-timestamp: 1797984000
+---
+Type: addon
+ID: hu.butyokai.postit
+Package: butyokos-postit-widget
+ProjectLicense: LicenseRef-Proprietary
+Name:
+  C: Bütyök Post-it
+  hu: Bütyök Post-it
+Summary:
+  C: "Sticky notes on the Plasma desktop, synced with Bütyök Notes"
+  hu: "Cetlik a Plasma asztalon, a Bütyök Jegyzetekkel szinkronban"
+Description:
+  C: >-
+    <p>Colourful sticky notes on the desktop with reminders, synced with Bütyök Notes. The widget has no animation of its own, so it follows the system reduced-motion setting through Plasma.</p>
+  hu: >-
+    <p>Színes cetlik az asztalon emlékeztetővel, a Bütyök Jegyzetekkel szinkronban. A widgetnek nincs saját animációja, így a rendszer csökkentett mozgás beállítását a Plasmán keresztül követi.</p>
+Categories:
+- Utility
+Keywords:
+  C:
+  - sticky notes
+  - post-it
+  - reminders
+  hu:
+  - cetli
+  - emlékeztető
+  - jegyzet
+Icon:
+  cached:
+  - name: hu.butyokai.postit.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.postit.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.postit.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökOS
+ContentRating:
+  oars-1.1: {}
+Screenshots:
+- default: true
+  caption:
+    C: "Bütyök Post-it – dark theme, Hungarian interface, invented data"
+    hu: "Bütyök Post-it – sötét téma, magyar felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/postit.png"
+    width: 1280
+    height: 720
+    lang: C
+- default: false
+  caption:
+    C: "Bütyök Post-it – light theme, Hungarian interface, invented data"
+    hu: "Bütyök Post-it – világos téma, magyar felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/postit-hu-light.png"
+    width: 1280
+    height: 720
+    lang: C
+- default: false
+  caption:
+    C: "Bütyök Post-it – dark theme, English interface, invented data"
+    hu: "Bütyök Post-it – sötét téma, angol felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/postit-en-dark.png"
+    width: 1280
+    height: 720
+    lang: C
+- default: false
+  caption:
+    C: "Bütyök Post-it – light theme, English interface, invented data"
+    hu: "Bütyök Post-it – világos téma, angol felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/postit-en-light.png"
+    width: 1280
+    height: 720
+    lang: C
+Releases:
+- version: 0.1.0~dev57
+  unix-timestamp: 1798156800
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-postit-widget/butyokos-postit-widget_0.1.0~dev57_all.deb"
+    checksum:
+      sha256: dd9502f82e7c672d6814dc0d939a8372ca189845ea1947867020b63c0e501efc
+    size:
+      download: 79138
+      installed: 342016
+- version: 0.1.0~dev56
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev55
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev53
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev52
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev51
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev50
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev49
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev48
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev47
+  unix-timestamp: 1798070400
+---
+Type: desktop-application
+ID: hu.butyokai.remote
+Package: butyokos-remote-dev
+ProjectLicense: LicenseRef-Proprietary
+Name:
+  C: Bütyök Remote Approval
+  hu: Bütyök távoli jóváhagyás
+Summary:
+  C: Approval-gated remote desktop service for BütyökAI
+  hu: Jóváhagyási kapuval védett távoli munkaasztal szolgáltatás a BütyökAI-hoz
+Description:
+  C: >-
+    <p>Device-side service that lets BütyökAI work on this machine through a terminal channel and structured app tools, always behind a local approval gate with a tamper-evident audit log.</p>
+  hu: >-
+    <p>Gépoldali szolgáltatás, amellyel a BütyökAI terminál-csatornán és strukturált eszközökön dolgozhat ezen a gépen, mindig helyi jóváhagyási kapu és hamisításbiztos auditnapló mögött.</p>
+Categories:
+- System
+- Security
+Keywords:
+  C:
+  - remote
+  - approval
+  - pairing
+  - audit
+  hu:
+  - távoli
+  - jóváhagyás
+  - párosítás
+  - auditnapló
+Launchable:
+  desktop-id:
+  - hu.butyokai.remote.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.remote.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.remote.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.remote.png
+    width: 128
+    height: 128
+Url:
+  homepage: "https://butyokai.hu"
+Developer:
+  name:
+    C: BütyökAI
+ContentRating:
+  oars-1.1: {}
+Screenshots:
+- default: true
+  caption:
+    C: "Bütyök Remote – dark theme, Hungarian interface, invented data"
+    hu: "Bütyök Remote – sötét téma, magyar felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/remote.png"
+    width: 1600
+    height: 900
+    lang: C
+- default: false
+  caption:
+    C: "Bütyök Remote – light theme, Hungarian interface, invented data"
+    hu: "Bütyök Remote – világos téma, magyar felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/remote-hu-light.png"
+    width: 1600
+    height: 900
+    lang: C
+- default: false
+  caption:
+    C: "Bütyök Remote – dark theme, English interface, invented data"
+    hu: "Bütyök Remote – sötét téma, angol felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/remote-en-dark.png"
+    width: 1600
+    height: 900
+    lang: C
+- default: false
+  caption:
+    C: "Bütyök Remote – light theme, English interface, invented data"
+    hu: "Bütyök Remote – világos téma, angol felület, kitalált adatokkal"
+  thumbnails: []
+  source-image:
+    url: "https://darealgege.github.io/butyokos-apt/screenshots/remote-en-light.png"
+    width: 1600
+    height: 900
+    lang: C
+Releases:
+- version: 0.1.0~dev53
+  unix-timestamp: 1798329600
+  artifacts:
+  - type: binary
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev53_all.deb"
+    checksum:
+      sha256: 1d8aeda3bacc06b083e72e99dd86dfa22125490f98a6b37019cfcdddcfca0213
+    size:
+      download: 129700
+      installed: 618496
+- version: 0.1.0~dev52
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev51
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev50
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev49
+  unix-timestamp: 1798156800
+- version: 0.1.0~dev45
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev41
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev40
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev39
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev37
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev36
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev35
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev34
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev33
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev31
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev28
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev22
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev20
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev18
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev17
+  unix-timestamp: 1797984000
+- version: 0.1.0~dev16
+  unix-timestamp: 1797897600
+- version: 0.1.0~dev15
+  unix-timestamp: 1797811200
+- version: 0.1.0~dev14
+  unix-timestamp: 1797811200
+- version: 0.1.0~dev13
+  unix-timestamp: 1797811200
+- version: 0.1.0~dev10
+  unix-timestamp: 1797638400
+- version: 0.1.0~dev3
+  unix-timestamp: 1797379200
+---
+Type: desktop-application
+ID: hu.butyokai.teams
+Package: butyokos-teams
+ProjectLicense: MIT
+Name:
+  C: Bütyök Teams
+  hu: Bütyök Teams
+Summary:
+  C: "A fast, native Microsoft Teams chat client"
+  hu: "Gyors, natív Microsoft Teams csevegőkliens"
+Description:
+  C: >-
+    <p>Bütyök Teams is the BütyökOS edition of a native Microsoft Teams client
+      written in Rust. It signs in through a Teams web page in your own browser, never sees
+      your password and keeps a local cache, so chats open instantly and stay readable offline.</p>
+Categories:
+- Network
+- InstantMessaging
+- Chat
+Keywords:
+  C:
+  - Teams
+  - Chat
+  - Microsoft
+  hu:
+  - Teams
+  - Csevegés
+  - Microsoft
+Launchable:
+  desktop-id:
+  - hu.butyokai.teams.desktop
+Icon:
+  cached:
+  - name: hu.butyokai.teams.png
+    width: 48
+    height: 48
+  - name: hu.butyokai.teams.png
+    width: 64
+    height: 64
+  - name: hu.butyokai.teams.png
+    width: 128
+    height: 128
+Url:
+  bugtracker: "https://github.com/darealgege/butyok-teams/issues"
+  homepage: "https://github.com/darealgege/butyok-teams"
+Developer:
+  name:
+    C: BütyökOS (darealgege)
+ContentRating:
+  oars-1.1: {}
+Provides:
+  binaries:
+  - butyok-teams
+Releases:
+- version: 0.12.0-1+butyok2
+  artifacts:
+  - type: binary
+    platform: x86_64-linux-gnu
+    locations:
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-teams/butyokos-teams_0.12.0-1+butyok2_amd64.deb"
+    checksum:
+      sha256: 9c4ba1bf155e814a3c6015a149b501367dda44386b04808170d9c96549fe8b1e
+    size:
+      download: 94509802
+      installed: 241921024
+- version: 0.12.0
+  unix-timestamp: 1798329600
