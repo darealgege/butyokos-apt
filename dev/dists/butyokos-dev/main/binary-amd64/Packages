@@ -13816,3 +13816,83 @@ MD5sum: 995438324e8f10c1e9537c891616b3af
 SHA1: 43fa78fcb680b52c3f726f2d4670c4545141a5d1
 SHA256: a6f956196e9f72f9bb73f8f19e3d3571f947933d09e520e8c2911774781e0924
 
+Package: butyokos-companion
+Priority: optional
+Section: utils
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Architecture: amd64
+Depends: butyokos-controls (>= 0.1.0~dev13), butyokos-device-key, python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, python3-pyqt6.qtqml, qml6-module-qtmultimedia, python3-pyqt6.qtwebengine, ffmpeg, dbus-user-session, butyokos-kernel-channel (>= 0.1.0~dev4), butyokos-kernel-channel-dev-policy (>= 0.1.0~dev2), butyokos-dev-kernel-source (= 0.1.0~dev1), butyokos-unattended-ubuntu-security (= 0.1.0~dev1), butyokos-plasma-dark-theme (>= 0.1.0~dev1+pager1+size1+splash1+d01qa1), butyokos-icon-themes (>= 1.0~dev49), butyokos-plymouth-payload-dev (= 0.1.0~dev1), butyokos-ksplash-payload-dev (= 0.1.0~dev1), butyokos-plasma-splash-defaults (= 0.1.0~dev2), plasma-session-wayland (>= 4:6.6.7-0ubuntu0.1+butyokos3~tray1), kdialog, libglib2.0-bin, python3-cryptography, python3-pyfuse3, python3-trio, fuse3, findutils, butyokos-plasma-desktopthemes (>= 0.1.0~dev1), libjs-katex
+Recommends: butyokos-bfs-write-client (>= 0.1.0~dev7), butyokos-cleaner (>= 0.1.0~dev3), kde-spectacle, butyokos-welcome (>= 0.1.0~dev1)
+Version: 27~dev3.85
+Installed-Size: 6244
+Description: BütyökOS Companion — pairing and account / párosítás és fiók
+ The graphical Companion provides device pairing, account settings and
+ workspace access for BütyökOS.
+ .
+ A Bütyök Companion: ezzel párosítod a gépet a BütyökAI
+ fiókoddal, itt vannak a fiókbeállítások és a munkaterület
+ elérése.
+ .
+ Keywords: pairing, account, workspace, device, settings, cleanup
+ Kulcsszavak: párosítás, fiók, munkaterület, eszköz, beállítások, takarítás
+Filename: pool/main/b/butyokos-companion/butyokos-companion_27~dev3.85_amd64.deb
+Size: 3131508
+MD5sum: c5d6e74b79662a3f5cf715fd5fb8db37
+SHA1: 4188413f68de1e668191e12ef9e8a44489784ff5
+SHA256: 8a08f6b63f0effa19c5d3024c1985e8a415ff12ed5fb289386dec1555b7551c3
+
+Package: butyokos-session-screens
+Version: 0.1.0~dev29
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Depends: plasma-workspace (>= 6.6), sddm-theme-breeze
+Recommends: butyokos-icon-themes, butyokos-plasma-dark-theme
+Replaces: butyokos-theme-previews (<< 0.1.0~dev8)
+Breaks: butyokos-theme-previews (<< 0.1.0~dev8)
+Section: misc
+Priority: optional
+Installed-Size: 4193
+Description: Kijelentkező és zároló képernyő / Logout and lock screens
+ HU: A kijelentkezés, leállítás és képernyőzárolás BütyökOS-felülete, a
+ bejelentkező képernyő témáival. Kulcsszavak:
+ kijelentkezés;zárolás;leállítás;bejelentkezés.
+ EN: The BütyökOS screens for logging out, shutting down and locking, with
+ login screen themes. Keywords: logout;lock screen;shutdown;login.
+ Éjkék logout/shutdown confirmation dialog and lock screen for the
+ BütyökOS look-and-feel packages, following the active colour
+ scheme variant (all 16 BütyökOS schemes) at runtime through
+ Kirigami with measured text contrast, plus the lockscreen shell package
+ selected through a KWin user-unit drop-in and the BütyökOS SDDM
+ greeter themes (light and dark), with the active greeter theme
+ following the system default colour scheme. Both greeter themes
+ show the BütyökOS wallpaper as their background (moderately
+ blurred, with baked soft readability bands behind the clock,
+ delegate and action-row zones) and carry the BütyökOS profile
+ picture as the default user face; new accounts receive the
+ same face through /etc/skel (diverting the stock Kubuntu skel
+ face, restored on removal), and a user's own picture always
+ takes precedence. The package also ships the
+ BütyökOS Plasma wallpaper packages (dark and light) referenced
+ by the look-and-feel defaults. The lock screen implements the
+ full kscreenlocker greeter contract (including suspend actions),
+ and a per-user login migration removes stale local look-and-feel
+ copies that would shadow the system logout, lock screen and
+ theme previews (a path watch re-runs it when a local copy
+ reappears mid-session) and points the lock-screen wallpaper at the
+ scheme-following dynamic wallpaper package (with backup; only
+ BütyökOS's own entries are migrated, user settings otherwise
+ untouched). Removing the package restores the stock Plasma
+ screens.
+ .
+ Kijelentkezési és zárolási képernyő, valamint bejelentkezési
+ (SDDM) téma világosban és sötétben, a választott Éjkék
+ színváltozathoz igazodva, jól olvasható feliratokkal.
+ .
+ Keywords: logout, lock screen, login screen, SDDM, session
+ Kulcsszavak: kijelentkezés, zárolás, bejelentkezés, képernyőzár, munkamenet
+Filename: pool/main/b/butyokos-session-screens/butyokos-session-screens_0.1.0~dev29_all.deb
+Size: 3296662
+MD5sum: 55cb63f937b09de50c98be70716edcdb
+SHA1: 0d2676be2bce0c6dfb4eaf3a58d412f527db92e8
+SHA256: 53775cf1e296d89113274c21bce0d662a8d4d15365ccab921ba33a0726f6ccf4
+
