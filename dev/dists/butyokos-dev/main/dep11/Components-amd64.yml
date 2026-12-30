@@ -459,17 +459,25 @@ Provides:
   binaries:
   - butyokos-clips
 Releases:
-- version: 26.12.0~butyok27
+- version: 26.12.0~butyok31
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-clips/butyokos-clips_26.12.0~butyok27_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-clips/butyokos-clips_26.12.0~butyok31_amd64.deb"
     checksum:
-      sha256: b00c7a6fe5d82798d89d63ce4c4485acef27f45e9e680aedcbbb04a873ed4935
+      sha256: cc5a073af300131b3006658b5cf375fd4ff628bc1fe944ae39a5c39194f518f0
     size:
-      download: 25209916
-      installed: 115403776
+      download: 25322586
+      installed: 115705856
+- version: 26.12.0~butyok30
+  unix-timestamp: 1798502400
+- version: 26.12.0~butyok29
+  unix-timestamp: 1798502400
+- version: 26.12.0~butyok28
+  unix-timestamp: 1798502400
+- version: 26.12.0~butyok27
+  unix-timestamp: 1798502400
 - version: 26.12.0~butyok26
   unix-timestamp: 1798502400
 - version: 26.12.0~butyok25
@@ -2390,18 +2398,19 @@ Developer:
 ContentRating:
   oars-1.1: {}
 Releases:
-- version: 27~dev3.76
-  unix-timestamp: 1798502400
+- version: 27~dev3.84
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.76_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.84_amd64.deb"
     checksum:
-      sha256: 12b1b050aec17f893344ad0d5568368d526122b99bfd4f12ff4ad655b59a9624
+      sha256: a6f956196e9f72f9bb73f8f19e3d3571f947933d09e520e8c2911774781e0924
     size:
-      download: 3119544
+      download: 3159996
       installed: 6393856
+- version: 27~dev3.76
+  unix-timestamp: 1798502400
 - version: 27~dev3.75
   unix-timestamp: 1798502400
 - version: 27~dev3.74
