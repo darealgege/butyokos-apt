@@ -14088,3 +14088,31 @@ Description: Éjkék asztali témák / Éjkék desktop themes
  .
  Keywords: theme, desktop theme, dark, light, colours, Éjkék
  Kulcsszavak: téma, asztali téma, sötét, világos, színek, Éjkék
+
+Package: butyokos-reader-dev
+Version: 0.1.0~dev60
+Architecture: amd64
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 2339
+Depends: libqt6core6t64, libqt6gui6, libqt6widgets6, libqt6dbus6, libqt6svg6, libkf6parts6, libkf6xmlgui6, libokular6core4, libpoppler-qt6-3t64, okular
+Filename: pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev60_amd64.deb
+Size: 659774
+MD5sum: d1605bc696f147616ac88f6cb56e20be
+SHA1: c9a20a3d3818e86eda85288aa6c1cf948e6cbccc
+SHA256: dee111f7328ce1ab450c6b025597ef873228ddbddb30a0d318ba12a459b01c0e
+Section: office
+Priority: optional
+Description: Bütyök Olvasó PDF-hez és dokumentumokhoz / Bütyök Reader for PDF and documents
+ HU: PDF és más dokumentumok olvasása, kereséssel és könyvjelzőkkel.
+ Kulcsszavak: olvasás;PDF;könyv;dokumentum.
+ EN: Reading PDF and other documents, with search and bookmarks. Keywords:
+ reading;PDF;book;document.
+ Qt6/KF6 natív olvasó az Okular KParts részre épülve: megnyitás,
+ lapozás, keresés, könyvjelzők, Éjkék téma sötétben és világosban,
+ D-Bus agent-felület (org.butyokai.Reader).
+ .
+ Read PDF, EPUB and office documents with bookmarks and
+ search, in the BütyökOS Éjkék look, dark and light.
+ .
+ Keywords: reader, PDF, EPUB, documents, books, bookmarks
+ Kulcsszavak: olvasó, PDF, EPUB, dokumentumok, könyvek, könyvjelző
