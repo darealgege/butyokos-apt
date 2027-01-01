@@ -14325,3 +14325,25 @@ Description: Bütyök Kréta — natív, csak olvasó iskolai napló nézet (DEV
  Órarend, jegyek, mulasztások, házi feladat és e-Ügyintézés füzetlapos,
  a Plasma színsémáit követő felületen. A KRÉTA-kapcsolat a BütyökAI-fiókban
  marad; az alkalmazás nem kér KRÉTA-jelszót. Fejlesztői előzetes.
+
+Package: butyokos-teams
+Version: 0.13.0-1+butyok1
+Architecture: amd64
+Maintainer: BütyökOS <darealgege@users.noreply.github.com>
+Installed-Size: 260676
+Depends: libc6 (>= 2.43), libgcc-s1, libstdc++6, libglib2.0-0, libasound2, libfontconfig1, libfreetype6, libxcb1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libvulkan1 | libegl1, libpulse0
+Recommends: mesa-vulkan-drivers, libegl1, libwayland-egl1, libpipewire-0.3-0, libva2, libva-drm2, libdrm2, libgbm1, libxcomposite1, libxdamage1, libxext6, libxfixes3, libxrandr2, xdg-desktop-portal, libmpv2
+Suggests: chromium | google-chrome-stable | microsoft-edge-stable | firefox | firefox-esr
+Conflicts: teams, rusty-teams
+Filename: pool/main/b/butyokos-teams/butyokos-teams_0.13.0-1+butyok1_amd64.deb
+Size: 94076368
+MD5sum: 5507927f6aaa50fd83f5f23b8221b674
+SHA1: f93dbccfb47cc0cd820ef6b40a976b67b4084452
+SHA256: 8cb8d231cafb30722f2b58d35d327791c26be7bf1133c4f70fe45496020f9d70
+Section: net
+Priority: optional
+Homepage: https://github.com/darealgege/butyok-teams
+Description: A fast, native Microsoft Teams chat client.
+ Chats, channels, meetings and calls with video and screen sharing, desktop
+ notifications and a tray icon. Signs in through a Teams web page in a
+ Chromium- or Firefox-based browser and never sees the password.
