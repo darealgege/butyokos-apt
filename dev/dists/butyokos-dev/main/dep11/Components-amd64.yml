@@ -1434,12 +1434,12 @@ Name:
   hu: Bütyök Lejátszó
 Summary:
   C: Native Bütyök media player
-  hu: Natív Bütyök média lejátszó
+  hu: Natív Bütyök médialejátszó
 Description:
   C: >-
-    <p>Native Qt/Plasma media player with Éjkék skins, world radio, YouTube and Videa support, and an agent API with approval gating.</p>
+    <p>Native Qt/Plasma media player with Éjkék skins and the classic Bütyök Amp look, world radio and online sources (YouTube, YouTube Music, Videa, Dailymotion, SoundCloud), podcasts, subtitles, and an agent API with approval gating.</p>
   hu: >-
-    <p>Natív Qt/Plasma médialejátszó Éjkék skinekkel, világ-rádióval, YouTube- és Videa-támogatással, jóváhagyás-kapus agent API-val.</p>
+    <p>Natív Qt/Plasma médialejátszó Éjkék skinekkel és klasszikus Bütyök Amp kinézettel, világrádióval és online forrásokkal (YouTube, YouTube Music, Videa, Dailymotion, SoundCloud), podcastokkal, feliratokkal, jóváhagyás-kapus agent API-val.</p>
 Categories:
 - AudioVideo
 - Player
@@ -1522,17 +1522,19 @@ Screenshots:
     height: 900
     lang: C
 Releases:
-- version: 0.1.0~dev70
-  unix-timestamp: 1798416000
+- version: 0.1.0~dev72
+  unix-timestamp: 1798761600
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev70_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev72_all.deb"
     checksum:
-      sha256: d7c6c6a515bc5ba0db0be58773d423270ea12c937a838498432193630bdb50ea
+      sha256: 77e4af9c7118079f6c9b1a6fc1c2587d74e0769653177494e4ed46c10baffdef
     size:
-      download: 366248
-      installed: 1172480
+      download: 371088
+      installed: 1193984
+- version: 0.1.0~dev70
+  unix-timestamp: 1798416000
 - version: 0.1.0~dev69
   unix-timestamp: 1798416000
 - version: 0.1.0~dev68
