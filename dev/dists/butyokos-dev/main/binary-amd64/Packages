@@ -14031,3 +14031,60 @@ Description: Bütyök Olvasó PDF-hez és dokumentumokhoz / Bütyök Reader for 
  .
  Keywords: reader, PDF, EPUB, documents, books, bookmarks
  Kulcsszavak: olvasó, PDF, EPUB, dokumentumok, könyvek, könyvjelző
+
+Package: butyokos-menu-opacity
+Version: 0.1.0~dev2
+Architecture: all
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Installed-Size: 5
+Depends: kwin-wayland (>= 4:6.0)
+Filename: pool/main/b/butyokos-menu-opacity/butyokos-menu-opacity_0.1.0~dev2_all.deb
+Size: 3694
+MD5sum: 550e021ebe6c6f009b3f2a2927e2db7b
+SHA1: d485fd56033d324d9a0836dc089bb77e61dd536d
+SHA256: b8dc0791db59272b4399e379218916cbba056eb7aef818f49535f8ee58798166
+Section: kde
+Priority: optional
+Homepage: https://butyokai.hu
+Description: Áttetsző menük és tálca / See-through menus and panel
+ HU: A menük, a start menü és a tálca enyhén áttetszők (95%), sötét és
+ világos témában is. Kikapcsolható a Rendszerbeállítások Asztali effektek
+ lapján. Kulcsszavak: menü;tálca;start menü;áttetsző;átlátszó.
+ EN: Menus, the start menu and the panel are slightly see-through (95 %) in
+ dark and light themes. Can be turned off under Desktop Effects in System
+ Settings. Keywords: menu;panel;start menu;transparency;opacity.
+
+Package: butyokos-plasma-desktopthemes
+Version: 0.1.0~dev9
+Architecture: all
+Maintainer: BütyökOS DEV <dev@butyokai.hu>
+Installed-Size: 9832
+Depends: plasma-workspace (>= 4:6.0), butyokos-menu-opacity
+Breaks: butyokos-theme-variants (<< 0.1.0~dev8)
+Replaces: butyokos-plasma-appearance-dev (<< 0.1.0~dev3), butyokos-plasma-profile-defaults (<< 0.1.0~dev4), butyokos-theme-variants (<< 0.1.0~dev8)
+Filename: pool/main/b/butyokos-plasma-desktopthemes/butyokos-plasma-desktopthemes_0.1.0~dev9_all.deb
+Size: 8475570
+MD5sum: 44baa4d63801d9bcda2a29ff2d298f2f
+SHA1: 565b32754a0282d0657778ef5d7c18ce44034505
+SHA256: f50ee523f13a6f9cd28f750d941422ab77fa49972254d9e4a8abbe893adab9ca
+Section: kde
+Priority: optional
+Description: Éjkék asztali témák / Éjkék desktop themes
+ HU: A BütyökOS sötét és világos asztali témái, a színváltozatokkal együtt.
+ Kulcsszavak: téma;sötét;világos;szín.
+ EN: The dark and light BütyökOS desktop themes, together with the colour
+ variants. Keywords: theme;dark;light;colour.
+ butyokos-light and butyokos-dark Plasma desktop themes: Éjkék
+ dialog/widget backgrounds plus a colors file mirroring the matching
+ BütyökOS colour scheme, so Plasma theme colours and scheme text
+ always pair readably (notifications, KRunner, Alt+Tab). Ships the
+ 14 Éjkék theme variants (global themes, colour schemes, desktop
+ themes) and the app token files under /usr/share/butyokos/tokens
+ that BütyökOS apps read to follow the selected variant.
+ .
+ A BütyökOS világos és sötét Éjkék asztali témái mind a 14
+ színváltozattal, hogy az értesítések, a kereső és az ablakváltó
+ mindig jól olvasható legyen.
+ .
+ Keywords: theme, desktop theme, dark, light, colours, Éjkék
+ Kulcsszavak: téma, asztali téma, sötét, világos, színek, Éjkék
