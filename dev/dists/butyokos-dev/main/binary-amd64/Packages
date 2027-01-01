@@ -14494,3 +14494,19 @@ Description: A fast, native Microsoft Teams chat client.
  Chats, channels, meetings and calls with video and screen sharing, desktop
  notifications and a tray icon. Signs in through a Teams web page in a
  Chromium- or Firefox-based browser and never sees the password.
+
+Package: butyokos-browser-launcher-dev
+Version: 0.1.0~dev7+windows48+appstream1
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Installed-Size: 742
+Depends: butyokos-controls (>= 0.1.0~dev13), python3, butyokos-window-placement-dev (>= 0.1.0~dev4+size1)
+Filename: pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows48+appstream1_all.deb
+Size: 492872
+MD5sum: de5ad774e19f597ede909b1d4660ab6c
+SHA1: 00c7f919c88cd775f15779538d958f1b07515f7c
+SHA256: c464590b4c915725468f30e574f36b4a5ecfd6a749e4f586ce792e7fbe848d10
+Section: web
+Priority: optional
+Description: Butyok Browser launcher and native desktop identity
+ Preserves the existing signed Chromium runtime and user profile.
