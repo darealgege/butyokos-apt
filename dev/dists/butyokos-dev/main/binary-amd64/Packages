@@ -14450,3 +14450,47 @@ Description: Bütyök Olvasó PDF-hez és dokumentumokhoz / Bütyök Reader for 
  .
  Keywords: reader, PDF, EPUB, documents, books, bookmarks
  Kulcsszavak: olvasó, PDF, EPUB, dokumentumok, könyvek, könyvjelző
+
+Package: butyokos-bfs-write-client
+Version: 0.1.0~dev11
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Depends: python3, python3-pyfuse3, python3-trio, fuse3, libnotify-bin
+Filename: pool/main/b/butyokos-bfs-write-client/butyokos-bfs-write-client_0.1.0~dev11_all.deb
+Size: 38628
+MD5sum: 00d984b4583fea47b273869679a58858
+SHA1: 96325455c27496d6f62aaf562c5f1558c290c15b
+SHA256: 7b601885cd6e4755bcd2482cc0db4d33bbfe2b33dab9faec01106854a84a0025
+Description: BütyökFS cloud folder on this machine / BütyökFS felhős mappa ezen a gépen
+ Shows the BütyökFS cloud workspace as a normal folder on this
+ machine. Writing is off by default and only turns on when the
+ owner allows it.
+ .
+ A BütyökFS felhős munkaterületet rendes mappaként mutatja ezen
+ a gépen. Az írás alapból ki van kapcsolva, csak a tulajdonos
+ engedélyével kapcsol be.
+ .
+ Keywords: BütyökFS, cloud storage, folder, files, sync
+ Kulcsszavak: BütyökFS, felhős tárhely, mappa, fájlok, szinkron
+
+Package: butyokos-teams
+Version: 0.13.0-1+butyok2
+Architecture: amd64
+Maintainer: BütyökOS <darealgege@users.noreply.github.com>
+Installed-Size: 260681
+Depends: libc6 (>= 2.43), libgcc-s1, libstdc++6, libglib2.0-0, libasound2, libfontconfig1, libfreetype6, libxcb1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libvulkan1 | libegl1, libpulse0
+Recommends: mesa-vulkan-drivers, libegl1, libwayland-egl1, libpipewire-0.3-0, libva2, libva-drm2, libdrm2, libgbm1, libxcomposite1, libxdamage1, libxext6, libxfixes3, libxrandr2, xdg-desktop-portal, libmpv2
+Suggests: chromium | google-chrome-stable | microsoft-edge-stable | firefox | firefox-esr
+Conflicts: teams, rusty-teams
+Filename: pool/main/b/butyokos-teams/butyokos-teams_0.13.0-1+butyok2_amd64.deb
+Size: 94077472
+MD5sum: e64146d646742433b3c7e390d2c38e5a
+SHA1: 9e8cbb1234b895b548f80182b2c8e26d56c87506
+SHA256: d7f9fb299427a363793d385f036d47ca44a9138c2bdb54079f4353fd8f9447a2
+Section: net
+Priority: optional
+Homepage: https://github.com/darealgege/butyok-teams
+Description: A fast, native Microsoft Teams chat client.
+ Chats, channels, meetings and calls with video and screen sharing, desktop
+ notifications and a tray icon. Signs in through a Teams web page in a
+ Chromium- or Firefox-based browser and never sees the password.
