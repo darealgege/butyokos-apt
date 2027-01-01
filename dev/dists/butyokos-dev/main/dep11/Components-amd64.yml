@@ -1717,18 +1717,20 @@ Provides:
   binaries:
   - butyok-reader
 Releases:
-- version: 0.1.0~dev63
-  unix-timestamp: 1798761600
+- version: 0.1.0~dev64
+  unix-timestamp: 1798848000
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev63_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev64_amd64.deb"
     checksum:
-      sha256: 83885c77b09f3a05443117c5e6df7c4fa2fe73942e6a798566f8b99c370ce2a3
+      sha256: 2502552f816461c28fea9a4c945bd48c280bf1bbe0cf75401b236b63d97b3061
     size:
-      download: 824402
-      installed: 3119104
+      download: 846448
+      installed: 3189760
+- version: 0.1.0~dev63
+  unix-timestamp: 1798761600
 - version: 0.1.0~dev62
   unix-timestamp: 1798761600
 - version: 0.1.0~dev61
@@ -2121,17 +2123,19 @@ Provides:
   binaries:
   - butyok-browser
 Releases:
-- version: 0.1.0~dev7+windows49+appstream1
+- version: 0.1.0~dev7+windows50+appstream1
   unix-timestamp: 1798761600
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows49+appstream1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows50+appstream1_all.deb"
     checksum:
-      sha256: d77d1b186e7c2940e356250923c1c5ac7c86c8331c868ae017e5b05cef7464bf
+      sha256: af1a5c0b5877d62609f81f0b304a7c31fd60d5adce10d5e5d5f94dbbdd2fed27
     size:
-      download: 489976
-      installed: 762880
+      download: 490312
+      installed: 764928
+- version: 0.1.0~dev7+windows49+appstream1
+  unix-timestamp: 1798761600
 - version: 0.1.0~dev7+windows48+appstream1
   unix-timestamp: 1798761600
 - version: 0.1.0~dev7+windows47+appstream1
@@ -2915,16 +2919,16 @@ Provides:
   binaries:
   - butyok-teams
 Releases:
-- version: 0.13.0-1+butyok2
+- version: 0.13.0-1+butyok3
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-teams/butyokos-teams_0.13.0-1+butyok2_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-teams/butyokos-teams_0.13.0-1+butyok3_amd64.deb"
     checksum:
-      sha256: d7f9fb299427a363793d385f036d47ca44a9138c2bdb54079f4353fd8f9447a2
+      sha256: d18f71767efdf1d3685f04268fab921b60cf13efa53d9562a4b8eb796d102fab
     size:
-      download: 94077472
-      installed: 266937344
+      download: 94080620
+      installed: 266945536
 - version: 0.13.0
-  unix-timestamp: 1798761600
+  unix-timestamp: 1798848000
