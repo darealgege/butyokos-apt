@@ -1717,18 +1717,20 @@ Provides:
   binaries:
   - butyok-reader
 Releases:
-- version: 0.1.0~dev62
+- version: 0.1.0~dev63
   unix-timestamp: 1798761600
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev62_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev63_amd64.deb"
     checksum:
-      sha256: e8159a94d86cdac9d6b9af2b9ea5742a434200de52cdac2abe0effd5e5169752
+      sha256: 83885c77b09f3a05443117c5e6df7c4fa2fe73942e6a798566f8b99c370ce2a3
     size:
-      download: 750936
-      installed: 2882560
+      download: 824402
+      installed: 3119104
+- version: 0.1.0~dev62
+  unix-timestamp: 1798761600
 - version: 0.1.0~dev61
   unix-timestamp: 1798761600
 - version: 0.1.0~dev60

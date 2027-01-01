@@ -14398,3 +14398,55 @@ Description: Bütyök Olvasó PDF-hez és dokumentumokhoz / Bütyök Reader for 
  .
  Keywords: reader, PDF, EPUB, documents, books, bookmarks
  Kulcsszavak: olvasó, PDF, EPUB, dokumentumok, könyvek, könyvjelző
+
+Package: butyokos-agent-surface
+Version: 0.1.0~dev27
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Depends: python3, python3-gi, gir1.2-glib-2.0, qdbus-qt6
+Recommends: gir1.2-atspi-2.0, at-spi2-core, bubblewrap, man-db, wireplumber, libglib2.0-bin
+Filename: pool/main/b/butyokos-agent-surface/butyokos-agent-surface_0.1.0~dev27_all.deb
+Size: 84168
+MD5sum: 4ffdaed44588dd747aabc258ec3b237c
+SHA1: 47a72172d1d5e531718b205eec62718a3c0102da
+SHA256: 1e0e13911356605f9a3f4a0cb4196dece951f3104a0e2d5072652798c446792d
+Description: One safe way for Bütyök to use every app / egységes, biztonságos felület
+ A shared, checked list of things Bütyök may do in each BütyökOS
+ app: reading is free, changing things needs approval, and
+ everything is written into a log.
+ .
+ Közös, ellenőrzött lista arról, mit tehet a Bütyök az egyes
+ BütyökOS alkalmazásokban: olvasni szabad, módosítani csak
+ jóváhagyással lehet, és minden naplóba kerül.
+ .
+ Keywords: agent, automation, approval, app control, safety
+ Kulcsszavak: ügynök, automatizálás, jóváhagyás, alkalmazásvezérlés, biztonság
+
+Package: butyokos-reader-dev
+Version: 0.1.0~dev63
+Architecture: amd64
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 3046
+Depends: libqt6core6t64, libqt6gui6, libqt6widgets6, libqt6dbus6, libqt6svg6, libkf6parts6, libkf6xmlgui6, libokular6core4, libpoppler-qt6-3t64, okular
+Recommends: butyokos-cli, libreoffice-writer, libreoffice-calc, libreoffice-impress
+Filename: pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev63_amd64.deb
+Size: 824402
+MD5sum: 970bae7859de03d289dab6cf8e38e987
+SHA1: 8624f99301a9fe4e65c55d55c08be1b035de9d54
+SHA256: 83885c77b09f3a05443117c5e6df7c4fa2fe73942e6a798566f8b99c370ce2a3
+Section: office
+Priority: optional
+Description: Bütyök Olvasó PDF-hez és dokumentumokhoz / Bütyök Reader for PDF and documents
+ HU: PDF és más dokumentumok olvasása, kereséssel és könyvjelzőkkel.
+ Kulcsszavak: olvasás;PDF;könyv;dokumentum.
+ EN: Reading PDF and other documents, with search and bookmarks. Keywords:
+ reading;PDF;book;document.
+ Qt6/KF6 natív olvasó az Okular KParts részre épülve: megnyitás,
+ lapozás, keresés, könyvjelzők, Éjkék téma sötétben és világosban,
+ D-Bus agent-felület (org.butyokai.Reader).
+ .
+ Read PDF, EPUB and office documents with bookmarks and
+ search, in the BütyökOS Éjkék look, dark and light.
+ .
+ Keywords: reader, PDF, EPUB, documents, books, bookmarks
+ Kulcsszavak: olvasó, PDF, EPUB, dokumentumok, könyvek, könyvjelző
