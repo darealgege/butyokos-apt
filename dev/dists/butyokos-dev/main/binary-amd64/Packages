@@ -14144,3 +14144,139 @@ Description: Bütyök Olvasó PDF-hez és dokumentumokhoz / Bütyök Reader for 
  .
  Keywords: reader, PDF, EPUB, documents, books, bookmarks
  Kulcsszavak: olvasó, PDF, EPUB, dokumentumok, könyvek, könyvjelző
+
+Package: butyokos-agent-surface
+Version: 0.1.0~dev26
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Depends: python3, python3-gi, gir1.2-glib-2.0, qdbus-qt6
+Recommends: gir1.2-atspi-2.0, at-spi2-core, bubblewrap, man-db, wireplumber, libglib2.0-bin
+Filename: pool/main/b/butyokos-agent-surface/butyokos-agent-surface_0.1.0~dev26_all.deb
+Size: 64986
+MD5sum: 8cb0427e54507030a77ab3fbb309a354
+SHA1: 7fc3b00e5e7b51555c4cfa5fa85156624109ee9a
+SHA256: 07a8f628d3d1046616109d8ebe4af4c25643756629eec4d3c873d93960478b73
+Description: One safe way for Bütyök to use every app / egységes, biztonságos felület
+ A shared, checked list of things Bütyök may do in each BütyökOS
+ app: reading is free, changing things needs approval, and
+ everything is written into a log.
+ .
+ Közös, ellenőrzött lista arról, mit tehet a Bütyök az egyes
+ BütyökOS alkalmazásokban: olvasni szabad, módosítani csak
+ jóváhagyással lehet, és minden naplóba kerül.
+ .
+ Keywords: agent, automation, approval, app control, safety
+ Kulcsszavak: ügynök, automatizálás, jóváhagyás, alkalmazásvezérlés, biztonság
+
+Package: butyokos-calendar-dev
+Version: 0.1.0~dev80
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 667
+Depends: butyokos-controls (>= 0.1.0~dev13), butyokos-device-key, python3, python3-pyside6.qtwidgets, python3-pyside6.qtdbus, python3-pyside6.qtprintsupport, python3-pyside6.qtsvg, python3-dbus
+Filename: pool/main/b/butyokos-calendar-dev/butyokos-calendar-dev_0.1.0~dev80_all.deb
+Size: 151396
+MD5sum: c6e38e109d8e9e65918e4b13f27f66b1
+SHA1: dfc36455f75c74d8780a57bbbc61e1a90ce6bc43
+SHA256: 44a05f05e2e4fa59ddd5fe252d74cbd9858579c6bae88ae3a69696ba84770bb3
+Section: office
+Priority: optional
+Description: Bütyök Naptár: események és emlékeztetők / Bütyök Calendar: events and reminders
+ HU: Naptár hónap, hét és nap nézettel, eseményekkel, emlékeztetőkkel és
+ kereséssel. Kulcsszavak: naptár;esemény;emlékeztető;időpont.
+ EN: Calendar with month, week and day views, events, reminders and search.
+ Keywords: calendar;event;reminder;appointment.
+ PySide6 alapú natív naptár: hónap/hét/nap/lista nézet, oldalsáv
+ mini-naptárral, kereséssel és szűrőkkel, eseményszerkesztés,
+ emlékeztetők, iCalendar tároló BütyökFS szinkronnal, CalDAV olvasás,
+ Éjkék felület sötét és világos témában, agent API jóváhagyási kapuval.
+ .
+ The BütyökOS calendar: month, week and day views, events,
+ reminders and search, synced with BütyökFS, in dark and
+ light themes.
+ .
+ Keywords: calendar, events, reminders, schedule, appointments, ICS
+ Kulcsszavak: naptár, események, emlékeztető, időpont, határidő, ICS
+
+Package: butyokos-notes-dev
+Version: 0.1.0~dev109
+Architecture: all
+Maintainer: Muse (BütyökOS dev)
+Installed-Size: 1038
+Depends: butyokos-controls (>= 0.1.0~dev13), butyokos-device-key, butyokos-postit-widget (>= 0.1.0~dev16), python3, python3-pyside6.qtwidgets, python3-pyside6.qtdbus, python3-pyside6.qtprintsupport
+Filename: pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev109_all.deb
+Size: 224926
+MD5sum: 68e17001c9a6954953055a70cc9ba527
+SHA1: 54e4b05aa100b46c5e20cf29948045b541e4e3a8
+SHA256: 5d79acc7c29c6ea74d93c051a17011f82fd2794eafb6901c93e6e1a7498f237a
+Description: Bütyök Notes — notes and notebooks / jegyzetek és füzetek
+ Notes, notebooks and sticky notes for BütyökOS: write, tag
+ and search your notes, keep them in notebooks, and sync
+ through BütyökFS.
+ .
+ Jegyzetek, füzetek és Post-it cetlik a BütyökOS-hez: írj,
+ címkézz és keress a jegyzeteidben, tartsd őket füzetekben,
+ és szinkronizálj BütyökFS-en keresztül.
+ .
+ Keywords: notes, notebook, sticky notes, writing, search, tags
+ Kulcsszavak: jegyzetek, füzet, cetli, írás, keresés, címkék
+
+Package: butyokos-player-dev
+Version: 0.1.0~dev74
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 1228
+Depends: butyokos-controls (>= 0.1.0~dev13), butyokos-device-key, python3, python3-pyside6.qtwidgets, python3-pyside6.qtdbus, python3-pyside6.qtnetwork, python3-mutagen, libglib2.0-bin, libxcb-cursor0, mpv, butyokos-yt-dlp | yt-dlp, nodejs, ffmpeg, pulseaudio-utils
+Recommends: butyokos-yt-dlp, python3-mpv, python3-secretstorage
+Filename: pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev74_all.deb
+Size: 384496
+MD5sum: 384791ff0c2da47fc810c54a256b541b
+SHA1: 58177839e7c75351644845f2be794ecac8fcbc8c
+SHA256: 7733b79b238abd0aff63f3ef36a59da528051b20298451ceab0b3ad383e5e29d
+Section: sound
+Priority: optional
+Description: Bütyök Lejátszó: zene, videó, rádió / Bütyök Player: music, video and radio
+ HU: Zene és videó lejátszása, világrádió és online tartalmak egy
+ lejátszóban. Kulcsszavak: zene;videó;rádió;lejátszás.
+ EN: Plays music and video, world radio and online content in one player.
+ Keywords: music;video;radio;playback.
+ PySide6 + libmpv/mpv alapú natív lejátszó: mini/kompakt/nagy mód,
+ Winamp mód .wsz felületcsomagokkal, skinek (Éjkék alap), világrádió,
+ YouTube, YouTube Music, Videa és más online tartalmak, Spotify
+ Connect vezérlés (alapból ki), MPRIS és agent API.
+ .
+ The BütyökOS media player for music and video: playlists,
+ world radio, online videos, skins and media keys, in dark
+ and light themes.
+ .
+ Keywords: music, video, player, radio, playlist, media
+ Kulcsszavak: zene, videó, lejátszó, rádió, lejátszási lista, média
+
+Package: butyokos-postit-widget
+Version: 0.1.0~dev58
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 363
+Depends: plasma-workspace (>= 6.0), butyokos-controls (>= 0.1.0~dev13), butyokos-device-key, qdbus-qt6, python3
+Filename: pool/main/b/butyokos-postit-widget/butyokos-postit-widget_0.1.0~dev58_all.deb
+Size: 84128
+MD5sum: 0b106ab0db6ebd3e4409a76002b51aae
+SHA1: ae9838e6da39721ab121e823fb49bc3b384b1177
+SHA256: e414cafc22b22ec8bc6ddb47a7609e0715edd91597a98aa21818d3be6f01252f
+Section: kde
+Priority: optional
+Description: Post-it cetlik az asztalon / Sticky notes on the desktop
+ HU: Színes cetlik az asztalon, amik a Jegyzetekkel együtt mozognak.
+ Kulcsszavak: cetli;emlékeztető;asztal;jegyzet.
+ EN: Colourful sticky notes on the desktop that stay in sync with Notes.
+ Keywords: sticky note;reminder;desktop;note.
+ Per-instance sticky notes on the Plasma desktop, synced with
+ Bütyök Notes through the shared local store and the BütyökAI
+ Post-it endpoint contract. Includes the sync service and the
+ butyok-postit-ctl control/agent interface.
+ .
+ Post-it cetlik a Plasma asztalon, a Bütyök Notes-szal
+ szinkronban: minden cetli külön példány, emlékeztetővel.
+ .
+ Keywords: sticky notes, post-it, desktop widget, reminders
+ Kulcsszavak: cetli, post-it, asztali widget, emlékeztető
