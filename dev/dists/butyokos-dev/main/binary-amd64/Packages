@@ -14347,3 +14347,54 @@ Description: A fast, native Microsoft Teams chat client.
  Chats, channels, meetings and calls with video and screen sharing, desktop
  notifications and a tray icon. Signs in through a Teams web page in a
  Chromium- or Firefox-based browser and never sees the password.
+
+Package: butyokos-bfs-write-client
+Version: 0.1.0~dev10
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Depends: python3, python3-pyfuse3, python3-trio, fuse3, libnotify-bin
+Filename: pool/main/b/butyokos-bfs-write-client/butyokos-bfs-write-client_0.1.0~dev10_all.deb
+Size: 36904
+MD5sum: 5732e98b236abbca95b410c0f31914c9
+SHA1: 8938ce6f3632cb3cc7152e533470fef800190c57
+SHA256: 4ba55d1944fbba8f3150b7e2de9e0910ac71952c78f1ed440a2bde2d4f660816
+Description: BütyökFS cloud folder on this machine / BütyökFS felhős mappa ezen a gépen
+ Shows the BütyökFS cloud workspace as a normal folder on this
+ machine. Writing is off by default and only turns on when the
+ owner allows it.
+ .
+ A BütyökFS felhős munkaterületet rendes mappaként mutatja ezen
+ a gépen. Az írás alapból ki van kapcsolva, csak a tulajdonos
+ engedélyével kapcsol be.
+ .
+ Keywords: BütyökFS, cloud storage, folder, files, sync
+ Kulcsszavak: BütyökFS, felhős tárhely, mappa, fájlok, szinkron
+
+Package: butyokos-reader-dev
+Version: 0.1.0~dev62
+Architecture: amd64
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 2815
+Depends: libqt6core6t64, libqt6gui6, libqt6widgets6, libqt6dbus6, libqt6svg6, libkf6parts6, libkf6xmlgui6, libokular6core4, libpoppler-qt6-3t64, okular
+Recommends: libreoffice-writer, libreoffice-calc, libreoffice-impress
+Filename: pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev62_amd64.deb
+Size: 750936
+MD5sum: c625d4fb9e5ae9c8c47b8e9b39eb8e9b
+SHA1: ff6d43a8fb66ce730339295307e8c91a6fe76fe5
+SHA256: e8159a94d86cdac9d6b9af2b9ea5742a434200de52cdac2abe0effd5e5169752
+Section: office
+Priority: optional
+Description: Bütyök Olvasó PDF-hez és dokumentumokhoz / Bütyök Reader for PDF and documents
+ HU: PDF és más dokumentumok olvasása, kereséssel és könyvjelzőkkel.
+ Kulcsszavak: olvasás;PDF;könyv;dokumentum.
+ EN: Reading PDF and other documents, with search and bookmarks. Keywords:
+ reading;PDF;book;document.
+ Qt6/KF6 natív olvasó az Okular KParts részre épülve: megnyitás,
+ lapozás, keresés, könyvjelzők, Éjkék téma sötétben és világosban,
+ D-Bus agent-felület (org.butyokai.Reader).
+ .
+ Read PDF, EPUB and office documents with bookmarks and
+ search, in the BütyökOS Éjkék look, dark and light.
+ .
+ Keywords: reader, PDF, EPUB, documents, books, bookmarks
+ Kulcsszavak: olvasó, PDF, EPUB, dokumentumok, könyvek, könyvjelző
