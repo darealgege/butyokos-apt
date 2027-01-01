@@ -14280,3 +14280,48 @@ Description: Post-it cetlik az asztalon / Sticky notes on the desktop
  .
  Keywords: sticky notes, post-it, desktop widget, reminders
  Kulcsszavak: cetli, post-it, asztali widget, emlékeztető
+
+Package: butyokos-chat-dev
+Version: 0.1.0~dev16
+Architecture: amd64
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Depends: butyokos-companion (>= 27~dev3.12)
+Filename: pool/main/b/butyokos-chat-dev/butyokos-chat-dev_0.1.0~dev16_amd64.deb
+Size: 4266
+MD5sum: 3decd9dd9f0730d20d6f7b1745ee5abc
+SHA1: 3174119c8cd039bff34451fc4c9d6846ccbeb315
+SHA256: 0d774e676993de209203d6cf5b8426719b0565de391110256f5a9732e4359cee
+Section: net
+Priority: optional
+Description: Bütyök Chat indítója / Launcher for Bütyök Chat
+ HU: A Bütyökkel való beszélgetés ablakát indítja el az asztalról.
+ Kulcsszavak: beszélgetés;csevegés;üzenet;Bütyök.
+ EN: Starts the window for talking with Bütyök from the desktop. Keywords:
+ chat;talk;message;Bütyök.
+ Starts the Chat window shipped with BütyökOS Companion. It shares its
+ message view, cards and actions with the corner panel.
+ .
+ A Bütyök csevegőablaka: beszélgetés Bütyökkel, üzenetek,
+ kártyák és műveletek, a sarokpanelével közös felülettel.
+ .
+ Keywords: chat, messages, conversation, BütyökAI
+ Kulcsszavak: csevegés, üzenetek, beszélgetés, BütyökAI, chat
+
+Package: butyokos-kreta-dev
+Version: 0.1.0~dev22
+Architecture: amd64
+Maintainer: BütyökOS DEV <dev@butyokai.hu>
+Installed-Size: 10481
+Depends: kwallet6, libc6 (>= 2.38), libkf6configcore6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6wallet6 (>= 6.0.0), libpoppler-qt6-3t64 (>= 0.24.5), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.9.1), libqt6network6 (>= 6.7.2), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 6), breeze-icon-theme
+Filename: pool/main/b/butyokos-kreta-dev/butyokos-kreta-dev_0.1.0~dev22_amd64.deb
+Size: 7062532
+MD5sum: 5e64ce8a90c3397bf2315dc2d0f059d7
+SHA1: 6f6d68fe8d5c6ecdbb37fe9d7557c232f5984df9
+SHA256: 77a293d79d96ffa78e39a28a565b5f609bbfffbbdf25765855ff723946187b52
+Section: kde
+Priority: optional
+Homepage: https://butyokai.hu
+Description: Bütyök Kréta — natív, csak olvasó iskolai napló nézet (DEV)
+ Órarend, jegyek, mulasztások, házi feladat és e-Ügyintézés füzetlapos,
+ a Plasma színsémáit követő felületen. A KRÉTA-kapcsolat a BütyökAI-fiókban
+ marad; az alkalmazás nem kér KRÉTA-jelszót. Fejlesztői előzetes.

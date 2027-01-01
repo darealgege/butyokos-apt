@@ -296,18 +296,36 @@ ProjectLicense: LicenseRef-Proprietary
 Name:
   C: Bütyök Chat
   en: Bütyök Chat
+  hu: Bütyök Chat
 Summary:
-  C: Native Linux client for BütyökAI chat
-  hu: BütyökAI csevegés natív Linux kliens
+  C: "Talk with Bütyök, attach files, keep every conversation"
+  hu: "Beszélj Bütyökkel, csatolj fájlt, minden beszélgetés egy helyen"
 Description:
   C: >-
-    <p>Native Bütyök chat window with attachments and an agent API with approval gating.</p>
+    <p>This is where you talk with Bütyök: ask a question, attach a file or a photo, send a voice message, or pin a Post-it note to the conversation. While an answer is being written you can add a clarification or stop it.</p>
+    <p>Your conversations stay in one list you can search, sort into folders and mark as favourites — the same conversations you see in the corner window and on the web. Slash commands open the other Bütyök apps, your files and your reminders without leaving the chat.</p>
   hu: >-
-    <p>Natív Bütyök csevegőablak csatolmányokkal és jóváhagyás-kapus agent API-val.</p>
+    <p>Itt beszélgetsz Bütyökkel: kérdezz, csatolj fájlt vagy képet, küldj hangüzenetet, vagy tűzz Post-it cetlit a beszélgetéshez. Amíg a válasz készül, pontosíthatsz vagy le is állíthatod.</p>
+    <p>A beszélgetéseid egy listában maradnak, kereshetsz bennük, mappákba rendezheted és kedvencnek jelölheted őket — ugyanazok, amelyeket a sarokablakban és a weben is látsz. A perjelparancsok a csevegés elhagyása nélkül nyitják a többi Bütyök-alkalmazást, a fájljaidat és az emlékeztetőidet.</p>
 Categories:
 - Network
 - Chat
 - InstantMessaging
+Keywords:
+  C:
+  - chat
+  - messages
+  - conversation
+  - attachments
+  - voice message
+  - search
+  hu:
+  - csevegés
+  - üzenetek
+  - beszélgetés
+  - csatolmány
+  - hangüzenet
+  - keresés
 Launchable:
   desktop-id:
   - hu.butyokai.Chat.desktop
@@ -333,16 +351,19 @@ Provides:
   binaries:
   - butyokos-chat
 Releases:
-- version: 0.1.0~dev15
+- version: 0.1.0~dev16
+  unix-timestamp: 1797984000
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-chat-dev/butyokos-chat-dev_0.1.0~dev15_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-chat-dev/butyokos-chat-dev_0.1.0~dev16_amd64.deb"
     checksum:
-      sha256: 19a3ede8eefca3de9144afda509d6a3e51a107249a14c1b16eecfe11dc9b3793
+      sha256: 0d774e676993de209203d6cf5b8426719b0565de391110256f5a9732e4359cee
     size:
-      download: 2884
+      download: 4266
+- version: 0.1.0~dev15
+  unix-timestamp: 1797984000
 ---
 Type: desktop-application
 ID: hu.butyokai.Clips
@@ -972,6 +993,7 @@ ProjectLicense: GPL-3.0-or-later
 Name:
   C: Bütyök Kréta
   en: Bütyök Kréta
+  hu: Bütyök Kréta
 Summary:
   C: Read-only school diary for your linked account
   hu: Csak olvasó iskolai napló az összekapcsolt fiókhoz
@@ -988,15 +1010,15 @@ Keywords:
   C:
   - school
   - diary
-  - timetable
   - grades
+  - timetable
+  - homework
   hu:
   - iskola
   - napló
+  - jegyek
   - órarend
-  - jegy
-  - hiányzás
-  - ellenőrző
+  - házi feladat
 Launchable:
   desktop-id:
   - hu.butyokai.Kreta.desktop
@@ -1022,17 +1044,24 @@ Provides:
   binaries:
   - butyok-kreta
 Releases:
-- version: 0.1.0~dev18
+- version: 0.1.0~dev22
+  unix-timestamp: 1798156800
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-kreta-dev/butyokos-kreta-dev_0.1.0~dev18_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-kreta-dev/butyokos-kreta-dev_0.1.0~dev22_amd64.deb"
     checksum:
-      sha256: fb11ed477ec6ccaa723f735503f31d1dbfdcc222923011e0acd1df6d49810837
+      sha256: 77a293d79d96ffa78e39a28a565b5f609bbfffbbdf25765855ff723946187b52
     size:
-      download: 6850766
-      installed: 9785344
+      download: 7062532
+      installed: 10732544
+- version: 0.1.0~dev21
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev20
+  unix-timestamp: 1798070400
+- version: 0.1.0~dev19
+  unix-timestamp: 1798070400
 - version: 0.1.0~dev4
   unix-timestamp: 1797897600
 - version: 0.1.0~dev3
