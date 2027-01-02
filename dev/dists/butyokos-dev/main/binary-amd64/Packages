@@ -15119,3 +15119,66 @@ Section: net
 Priority: optional
 Description: Bütyök Maps desktop launcher for the DEV service
  Opens the existing Bütyök Maps application in a dedicated Chromium app window.
+
+Package: butyokos-commander
+Version: 0.1.0~dev112
+Architecture: amd64
+Maintainer: BütyökAI <dev@butyokai.hu>
+Installed-Size: 5565
+Depends: kio6, kwallet6, libarchive13t64 (>= 3.2.1), libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libkf6archive6 (>= 6.13.0), libkf6baloo6 (>= 6.0.0), libkf6bookmarks6 (>= 6.0.0), libkf6colorscheme6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6configwidgets6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6filemetadata3 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6iconthemes6 (>= 6.0.0), libkf6jobwidgets6 (>= 6.0.0), libkf6kiocore6 (>= 6.0.0), libkf6kiofilewidgets6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.17.0), libkf6parts6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6texteditor-bin (>= 6.0.0), libkf6texteditor6 (>= 6.0.0), libkf6wallet6 (>= 6.0.0), libkf6widgetsaddons6 (>= 6.0.0), libkf6xmlgui6 (>= 6.0.0), libpoppler-qt6-3t64 (>= 0.24.5), libqpdf30 (>> 12.3.2~), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.9.1), libqt6multimedia6 (>= 6.6.1), libqt6multimediawidgets6 (>= 6.6.1), libqt6network6 (>= 6.7.2), libqt6webenginecore6 (>= 6.6.0), libqt6webenginecore6-bin (>= 6.6.0), libqt6webenginewidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libqt6xml6 (>= 6.1.2), libssl3t64 (>= 3.0.0), libstdc++6 (>= 13.1), kate, okular, konsole, kio-extras, udisks2
+Recommends: ffmpegthumbs, calligrawords, calligrasheets, calligrastage, gwenview, svgpart, markdownpart, kpart6-kompare, kuiviewer, kgraphviewer, libreoffice-writer, libreoffice-calc, libreoffice-impress
+Conflicts: butyokos-commander-dev, butyokos-commander-local-dev
+Replaces: butyokos-commander-dev, butyokos-commander-local-dev
+Filename: pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev112_amd64.deb
+Size: 1859668
+MD5sum: 0bf5b876f3e4ff02ba991a4ca7a66e49
+SHA1: 7860afe6948de244bbc93fe4b6bff76c9adfc0d1
+SHA256: 586cdca2b3edca44f3b945cc4f51ce8984d8ba004c42db0bb30aa5e5f065785a
+Section: kde
+Priority: optional
+Homepage: https://butyokai.hu
+Description: Bütyök Commander fájlkezelő / Bütyök Commander file manager
+ HU: Kétpaneles fájlkezelő: másolás, mozgatás, keresés és dokumentum-
+ előnézet egy ablakban. Kulcsszavak: fájl;mappa;másolás;keresés.
+ EN: Two-panel file manager: copy, move, search and document preview in one
+ window. Keywords: files;folders;copy;search.
+ A BütyökOS natív fájlkezelője: kétpaneles Commander és Explorer mód,
+ animált dokumentumpanel KParts partokkal (Kate, Okular, Calligra,
+ Konsole), BütyökFS és Google Drive források, lemezhasználat-nézet,
+ Baloo keresés.
+ .
+ The BütyökOS file manager with two panels: copy, move, rename
+ and delete files, look into documents and pictures in the
+ side panel, and see what fills the disk.
+ .
+ Keywords: file manager, files, folders, copy, move, rename, disk usage
+ Kulcsszavak: fájlkezelő, fájlok, mappák, másolás, áthelyezés, átnevezés, lemezhasználat
+
+Package: butyokos-reader-dev
+Version: 0.1.0~dev68
+Architecture: amd64
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 3164
+Depends: libqt6core6t64, libqt6gui6, libqt6widgets6, libqt6dbus6, libqt6svg6, libkf6parts6, libkf6xmlgui6, libokular6core4, libpoppler-qt6-3t64, okular
+Recommends: butyokos-cli, libreoffice-writer, libreoffice-calc, libreoffice-impress
+Filename: pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev68_amd64.deb
+Size: 862552
+MD5sum: 49cf2ea4c451dfc6eedbb987d2148424
+SHA1: 95a83b2bc2ac695c77a2f2d8e64d101479feb873
+SHA256: 5274154579e722bdd3eb9ba5df0fdc14c4a7e7500293f2ac212bf65a9605186b
+Section: office
+Priority: optional
+Description: Bütyök Olvasó PDF-hez és dokumentumokhoz / Bütyök Reader for PDF and documents
+ HU: PDF és más dokumentumok olvasása, kereséssel és könyvjelzőkkel.
+ Kulcsszavak: olvasás;PDF;könyv;dokumentum.
+ EN: Reading PDF and other documents, with search and bookmarks. Keywords:
+ reading;PDF;book;document.
+ Qt6/KF6 natív olvasó az Okular KParts részre épülve: megnyitás,
+ lapozás, keresés, könyvjelzők, Éjkék téma sötétben és világosban,
+ D-Bus agent-felület (org.butyokai.Reader).
+ .
+ Read PDF, EPUB and office documents with bookmarks and
+ search, in the BütyökOS Éjkék look, dark and light.
+ .
+ Keywords: reader, PDF, EPUB, documents, books, bookmarks
+ Kulcsszavak: olvasó, PDF, EPUB, dokumentumok, könyvek, könyvjelző
