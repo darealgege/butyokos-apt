@@ -622,6 +622,7 @@ Package: butyokos-commander
 ProjectLicense: GPL-3.0-or-later
 Name:
   C: Bütyök Commander
+  en: Bütyök Commander
   hu: Bütyök Commander
 Summary:
   C: "Manage your files in two panels, edit documents in place"
@@ -632,8 +633,10 @@ Description:
     classic two-panel commander with a Konqueror-style embedded document
     panel: open a text file, PDF or office document and edit it in place,
     without a separate application window.</p>
+    <p>Copy, move, rename and search in the two panels, peek into documents, spreadsheets and videos with the quick view, and reach your Bütyök workspace next to the folders on this computer. Deleted files go to the Trash first, so you can bring them back.</p>
   hu: >-
     <p>A Bütyök Commander a BütyökOS natív fájlkezelője: klasszikus kétpaneles commander beágyazott dokumentumpanellel, ahol szöveg, PDF vagy irodai dokumentum külön ablak nélkül, helyben szerkeszthető.</p>
+    <p>Másolj, helyezz át, nevezz át és keress a két panelben, nézz bele dokumentumba, táblázatba és videóba a gyorsnézettel, és a gép mappái mellett a Bütyök munkaterületedet is eléred. A törölt fájl előbb a Kukába kerül, onnan visszaállíthatod.</p>
 Categories:
 - System
 - FileTools
@@ -645,12 +648,18 @@ Keywords:
   - folders
   - copy
   - move
+  - quick view
+  - trash
+  - workspace
   hu:
   - fájlkezelő
   - fájlok
   - mappák
   - másolás
   - áthelyezés
+  - gyorsnézet
+  - kuka
+  - munkaterület
 Launchable:
   desktop-id:
   - hu.butyokai.CommanderCpp.desktop
@@ -676,18 +685,20 @@ Provides:
   binaries:
   - butyok-commander
 Releases:
-- version: 0.1.0~dev109
-  unix-timestamp: 1798416000
+- version: 0.1.0~dev110
+  unix-timestamp: 1798848000
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev109_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev110_amd64.deb"
     checksum:
-      sha256: fe196980744e73c4da9ef7bcf87d06925526c87f76165460bf512ef99f29afe5
+      sha256: 41aa903ae32f49695a969a7ae80d7037d7cf9ad7b73715977b1cc8c8832cce09
     size:
-      download: 1845620
-      installed: 5654528
+      download: 1854958
+      installed: 5681152
+- version: 0.1.0~dev109
+  unix-timestamp: 1798416000
 - version: 0.1.0~dev108
   unix-timestamp: 1798416000
 - version: 0.1.0~dev107
@@ -1433,17 +1444,19 @@ Provides:
   binaries:
   - butyokos-paint
 Releases:
-- version: 0.1.0~dev13+appstream2+tema1+agent1+sugo1
-  unix-timestamp: 1798156800
+- version: 0.1.0~dev14+appstream2+tema1+agent1+sugo1
+  unix-timestamp: 1798848000
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-paint-dev/butyokos-paint-dev_0.1.0~dev13+appstream2+tema1+agent1+sugo1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-paint-dev/butyokos-paint-dev_0.1.0~dev14+appstream2+tema1+agent1+sugo1_all.deb"
     checksum:
-      sha256: 3e87e7ed53793d0ca844b0f6276d2bc455463ce538d347e3aab0bd65e9cef6ea
+      sha256: 10bfcbd880113bfe504080798b43ce441adbd2a6775d8d8dcca5247e3657b7b7
     size:
-      download: 18410
-      installed: 61440
+      download: 18850
+      installed: 62464
+- version: 0.1.0~dev13+appstream2+tema1+agent1+sugo1
+  unix-timestamp: 1798156800
 - version: 0.1.0~dev12+appstream2+tema1+agent1+sugo1
   unix-timestamp: 1798156800
 - version: 0.1.0~dev11+appstream2+tema1+agent1
@@ -1717,18 +1730,20 @@ Provides:
   binaries:
   - butyok-reader
 Releases:
-- version: 0.1.0~dev64
+- version: 0.1.0~dev65
   unix-timestamp: 1798848000
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev64_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev65_amd64.deb"
     checksum:
-      sha256: 2502552f816461c28fea9a4c945bd48c280bf1bbe0cf75401b236b63d97b3061
+      sha256: 94d3cf9718b915c48619935cc8430068e9edc8f908daefeffb26513048f92c43
     size:
-      download: 846448
-      installed: 3189760
+      download: 848032
+      installed: 3195904
+- version: 0.1.0~dev64
+  unix-timestamp: 1798848000
 - version: 0.1.0~dev63
   unix-timestamp: 1798761600
 - version: 0.1.0~dev62
@@ -1999,6 +2014,7 @@ Package: butyokos-welcome
 ProjectLicense: GPL-2.0-only OR GPL-3.0-only
 Name:
   C: Bütyök Welcome Center
+  en: Bütyök Welcome Center
   hu: Bütyök Üdvözlő központ
 Summary:
   C: Tour and first-time setup of BütyökOS
@@ -2043,18 +2059,20 @@ Developer:
 ContentRating:
   oars-1.1: {}
 Releases:
-- version: 0.1.0~dev6
-  unix-timestamp: 1798329600
+- version: 0.1.0~dev7
+  unix-timestamp: 1798848000
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-welcome/butyokos-welcome_0.1.0~dev6_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-welcome/butyokos-welcome_0.1.0~dev7_amd64.deb"
     checksum:
-      sha256: d37a857dd7a82096483b6ae7b0a53aad259e469522d87a21c9d188682bf53a55
+      sha256: cdeba2c65d02411ad69faaa08da0ad04709abb252d958c0b11828a467dd6fba6
     size:
-      download: 2448710
-      installed: 3340288
+      download: 2479924
+      installed: 3473408
+- version: 0.1.0~dev6
+  unix-timestamp: 1798329600
 - version: 0.1.0~dev5
   unix-timestamp: 1798243200
 - version: 0.1.0~dev4
@@ -2264,16 +2282,17 @@ Screenshots:
     height: 720
     lang: C
 Releases:
-- version: 0.1.0~dev26.89
+- version: 0.1.0~dev26.90
+  unix-timestamp: 1798848000
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.89_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.90_all.deb"
     checksum:
-      sha256: 49d31c374624f6c83bc20d2ed825c6c2badb29e67678cebebdbddce4d7ee1a0b
+      sha256: 4599f79e7d127b714ebead683158e89c458d3b92d70e7c66c9a23dc776732777
     size:
-      download: 234342
-      installed: 901120
+      download: 234524
+      installed: 902144
 - version: 0.1.0~dev26.88
   unix-timestamp: 1798502400
 - version: 0.1.0~dev26.87
@@ -2473,17 +2492,22 @@ Developer:
 ContentRating:
   oars-1.1: {}
 Releases:
-- version: 27~dev3.85
+- version: 27~dev3.88
+  unix-timestamp: 1798848000
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.85_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.88_amd64.deb"
     checksum:
-      sha256: 8a08f6b63f0effa19c5d3024c1985e8a415ff12ed5fb289386dec1555b7551c3
+      sha256: 8c2550a34622f0fe14649291a70b97b5bdc951e839423e8d1dfbfcc5733955ce
     size:
-      download: 3131508
-      installed: 6393856
+      download: 3139596
+      installed: 10809344
+- version: 27~dev3.87
+  unix-timestamp: 1798848000
+- version: 27~dev3.86
+  unix-timestamp: 1798848000
 - version: 27~dev3.76
   unix-timestamp: 1798502400
 - version: 27~dev3.75
@@ -2919,16 +2943,16 @@ Provides:
   binaries:
   - butyok-teams
 Releases:
-- version: 0.13.0-1+butyok3
+- version: 0.13.0-1+butyok4
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-teams/butyokos-teams_0.13.0-1+butyok3_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-teams/butyokos-teams_0.13.0-1+butyok4_amd64.deb"
     checksum:
-      sha256: d18f71767efdf1d3685f04268fab921b60cf13efa53d9562a4b8eb796d102fab
+      sha256: fa7c1d72d9e14c474232b3028296913ff07655b14936ea56e21c5d7988dd04c6
     size:
-      download: 94080620
-      installed: 266945536
+      download: 94089082
+      installed: 266960896
 - version: 0.13.0
   unix-timestamp: 1798848000
