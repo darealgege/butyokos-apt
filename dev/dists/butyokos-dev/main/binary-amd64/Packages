@@ -16234,3 +16234,19 @@ Section: web
 Priority: optional
 Description: Butyok Browser launcher and native desktop identity
  Preserves the existing signed Chromium runtime and user profile.
+
+Package: butyokos-browser-launcher-dev
+Version: 0.1.0~dev7+windows56+appstream1
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Installed-Size: 898
+Depends: butyokos-controls (>= 0.1.0~dev13), python3, butyokos-window-placement-dev (>= 0.1.0~dev4+size1)
+Filename: pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows56+appstream1_all.deb
+Size: 550148
+MD5sum: 46ad8d22984b22557a029d2626d5ea0f
+SHA1: 8de161f15903e68c4966a6da7b0d9b78c2e0d214
+SHA256: bd6e703c7d5fb3b25accf1e69ce29c53cbdb639aa5a7e917abf08351187c7b8c
+Section: web
+Priority: optional
+Description: Butyok Browser launcher and native desktop identity
+ Preserves the existing signed Chromium runtime and user profile.
