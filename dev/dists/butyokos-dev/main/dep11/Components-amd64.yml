@@ -2552,18 +2552,20 @@ Developer:
 ContentRating:
   oars-1.1: {}
 Releases:
-- version: 27~dev3.92
+- version: 27~dev3.93
   unix-timestamp: 1798848000
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.92_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-companion/butyokos-companion_27~dev3.93_amd64.deb"
     checksum:
-      sha256: afb87c1c9435666eb63ba5054595a5665beee43185f0dd1d7fca80e9d5b7334b
+      sha256: 7287a42608e555e644f5cb3f58d42c204bd3f6f0c01a65d4626ccdf3c31f8b0c
     size:
-      download: 3163364
+      download: 3163808
       installed: 6393856
+- version: 27~dev3.92
+  unix-timestamp: 1798848000
 - version: 27~dev3.91
   unix-timestamp: 1798848000
 - version: 27~dev3.90
