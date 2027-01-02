@@ -14954,3 +14954,101 @@ Description: A fast, native Microsoft Teams chat client.
  Chats, channels, meetings and calls with video and screen sharing, desktop
  notifications and a tray icon. Signs in through a Teams web page in a
  Chromium- or Firefox-based browser and never sees the password.
+
+Package: butyokos-agent-surface
+Version: 0.1.0~dev29
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Depends: python3, python3-pil, python3-gi, gir1.2-glib-2.0, qdbus-qt6
+Recommends: gir1.2-atspi-2.0, at-spi2-core, bubblewrap, man-db, wireplumber, libglib2.0-bin
+Filename: pool/main/b/butyokos-agent-surface/butyokos-agent-surface_0.1.0~dev29_all.deb
+Size: 150530
+MD5sum: f56c13479334a6850cc88d9d3778f8eb
+SHA1: 046abb25453ff197efaf7702be45f8f196f6489a
+SHA256: 48b1f7cf14386626c7a2bfbff9253068439196ede9a8f43c0a24b4a67d484a17
+Description: One safe way for Bütyök to use every app / egységes, biztonságos felület
+ A shared, checked list of things Bütyök may do in each BütyökOS
+ app: reading is free, changing things needs approval, and
+ everything is written into a log.
+ .
+ Közös, ellenőrzött lista arról, mit tehet a Bütyök az egyes
+ BütyökOS alkalmazásokban: olvasni szabad, módosítani csak
+ jóváhagyással lehet, és minden naplóba kerül.
+ .
+ Keywords: agent, automation, approval, app control, safety
+ Kulcsszavak: ügynök, automatizálás, jóváhagyás, alkalmazásvezérlés, biztonság
+
+Package: butyokos-clips
+Version: 26.12.0~butyok32
+Architecture: amd64
+Maintainer: ButyokOS
+Installed-Size: 113064
+Depends: python3, python3-numpy, python3-opencv, python3-dbus, breeze, kf6-breeze-icon-theme, ffmpeg, gstreamer1.0-plugins-bad, kded6, kio6, qml6-module-org-kde-desktop, qml6-module-qtqml, qml6-module-qtqml-models, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-window, libkf6purpose-bin, xdg-utils, kio6, libavcodec62 (>= 7:8.0.1), libavdevice62 (>= 7:8.0.1), libavfilter11 (>= 7:8.0.1), libavformat62 (>= 7:8.0.1), libavutil60 (>= 7:8.0.1), libc6 (>= 2.43), libebur128-1 (>= 1.2.0), libepoxy0 (>= 1.0), libexif12 (>= 0.6.21-1~), libfftw3-double3 (>= 3.3.10), libfontconfig1 (>= 2.12.6), libgcc-s1 (>= 3.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.76.0), libglx0, libgomp1 (>= 4.9), libjack-jackd2-0 (>= 1.9.10+20150825) | libjack-0.125, libkddockwidgets-qt6-3 (>= 2.2.5), libkf6archive6 (>= 6.0.0), libkf6bookmarks6 (>= 6.0.0), libkf6codecs6 (>= 6.0.0), libkf6colorscheme6 (>= 6.19.0), libkf6completion6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6configgui6 (>= 6.0.0), libkf6configwidgets6 (>= 6.3.0), libkf6coreaddons6 (>= 6.0.0), libkf6crash6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6filemetadata3 (>= 6.0.0), libkf6guiaddons6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6i18nqml6 (>= 6.24.0), libkf6iconthemes6 (>= 6.3.0), libkf6itemviews6 (>= 6.0.0), libkf6kiocore6 (>= 6.8.0), libkf6kiofilewidgets6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.0.0), libkf6newstuffcore6 (>= 6.0.0), libkf6newstuffwidgets6 (>= 6.0.0), libkf6notifications6 (>= 6.0.0), libkf6notifyconfig6 (>= 6.0.0), libkf6purpose-bin, libkf6purpose6 (>= 6.0.0), libkf6purposewidgets6 (>= 6.0.0), libkf6solid6 (>= 6.0.0), libkf6textwidgets6 (>= 6.0.0), libkf6widgetsaddons6 (>= 6.3.0), libkf6xmlgui6 (>= 6.0.0), libmovit8, libopencv-contrib410 (>= 4.10.0+dfsg), libopencv-core410 (>= 4.10.0+dfsg), libopencv-imgproc410 (>= 4.10.0+dfsg), libopencv-video410 (>= 4.10.0+dfsg), libopengl0, libopentimelineio0 (>= 0.18.1), libpango-1.0-0 (>= 1.18.0), libpangoft2-1.0-0 (>= 1.14.0), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.9.1), libqt6multimedia6 (>= 6.9.2), libqt6multimediawidgets6 (>= 6.6.1), libqt6network6 (>= 6.7.2), libqt6networkauth6 (>= 6.9.1), libqt6opengl6 (>= 6.1.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6quickwidgets6 (>= 6.9.1), libqt6svg6 (>= 6.6.0), libqt6svgwidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.7.2), libqt6xml6 (>= 6.6.0), librtaudio7 (>= 6.0.1~ds), librubberband3 (>= 4.0.0+dfsg), libsamplerate0 (>= 0.1.7), libsdl2-2.0-0 (>= 2.0.12), libsox-ng3 (>= 14.7.0.3), libstdc++6 (>= 14), libswresample6 (>= 7:8.0.1), libswscale9 (>= 7:8.0.1), libvidstab1.1, libvorbisfile3 (>= 1.1.2), libx11-6, libxml2-16 (>= 2.14.1), qt6-base-private-abi (= 6.10.2), qt6-declarative-private-abi (= 6.10.2), zlib1g (>= 1:1.1.4), qt6-base-private-abi (= 6.10.2), qt6-declarative-private-abi (= 6.10.2)
+Recommends: frei0r-plugins, mediainfo, swh-plugins
+Filename: pool/main/b/butyokos-clips/butyokos-clips_26.12.0~butyok32_amd64.deb
+Size: 25353368
+MD5sum: ac0c6e911eb22c074e6814a0c0526f6a
+SHA1: fb3669a12db29df2080d20bd5de14cec27e401bd
+SHA256: 2b3916bcd9864f0b32f979f89d40c68183b387bde77f49ce9e63ec25bde8cad2
+Section: graphics
+Priority: optional
+Description: Bütyök Clips videóvágó / Bütyök Clips video editor
+ HU: A BütyökOS videoszerkesztője, a Kdenlive nyílt forráskódú
+ videóvágóra épülve. A gyári Kdenlive mellé telepíthető, külön
+ beállításokkal; a .kdenlive projekteket változatlan formátumban
+ kezeli.
+ .
+ EN: The video editor of BütyökOS, built on the open source Kdenlive
+ video editor. Installs next to stock Kdenlive with its own settings
+ and handles .kdenlive projects in their unchanged format.
+ .
+ Keywords: video;editor;editing;clips;export
+ Kulcsszavak: videó;vágás;szerkesztés;klip;exportálás
+
+Package: butyokos-kreta-dev
+Version: 0.1.0~dev24
+Architecture: amd64
+Maintainer: BütyökOS DEV <dev@butyokai.hu>
+Installed-Size: 10514
+Depends: kwallet6, libc6 (>= 2.38), libkf6configcore6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6wallet6 (>= 6.0.0), libpoppler-qt6-3t64 (>= 0.24.5), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.9.1), libqt6network6 (>= 6.7.2), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 6), breeze-icon-theme
+Filename: pool/main/b/butyokos-kreta-dev/butyokos-kreta-dev_0.1.0~dev24_amd64.deb
+Size: 7070306
+MD5sum: 643002f34bf1da1266b7e1ebddf52cf2
+SHA1: 3a474289fe3a556606eb9f3a6c123c3d890191e6
+SHA256: 75c3b7a8065386faf505f075d019a74e637dfb26913b1b15e992de129d6e2736
+Section: kde
+Priority: optional
+Homepage: https://butyokai.hu
+Description: Bütyök Kréta — natív, csak olvasó iskolai napló nézet (DEV)
+ Órarend, jegyek, mulasztások, házi feladat és e-Ügyintézés füzetlapos,
+ a Plasma színsémáit követő felületen. A KRÉTA-kapcsolat a BütyökAI-fiókban
+ marad; az alkalmazás nem kér KRÉTA-jelszót. Fejlesztői előzetes.
+
+Package: butyokos-reader-dev
+Version: 0.1.0~dev66
+Architecture: amd64
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 3164
+Depends: libqt6core6t64, libqt6gui6, libqt6widgets6, libqt6dbus6, libqt6svg6, libkf6parts6, libkf6xmlgui6, libokular6core4, libpoppler-qt6-3t64, okular
+Recommends: butyokos-cli, libreoffice-writer, libreoffice-calc, libreoffice-impress
+Filename: pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev66_amd64.deb
+Size: 862074
+MD5sum: 7467a9a79491bbbf319a97a82b689670
+SHA1: ea50ca546ec47cbf2094dfa91d657d6f1b02dee5
+SHA256: c296827ef9210ab9f853fb8d88ab0ffed9537de85f1a973d2c5e092e623d3d77
+Section: office
+Priority: optional
+Description: Bütyök Olvasó PDF-hez és dokumentumokhoz / Bütyök Reader for PDF and documents
+ HU: PDF és más dokumentumok olvasása, kereséssel és könyvjelzőkkel.
+ Kulcsszavak: olvasás;PDF;könyv;dokumentum.
+ EN: Reading PDF and other documents, with search and bookmarks. Keywords:
+ reading;PDF;book;document.
+ Qt6/KF6 natív olvasó az Okular KParts részre épülve: megnyitás,
+ lapozás, keresés, könyvjelzők, Éjkék téma sötétben és világosban,
+ D-Bus agent-felület (org.butyokai.Reader).
+ .
+ Read PDF, EPUB and office documents with bookmarks and
+ search, in the BütyökOS Éjkék look, dark and light.
+ .
+ Keywords: reader, PDF, EPUB, documents, books, bookmarks
+ Kulcsszavak: olvasó, PDF, EPUB, dokumentumok, könyvek, könyvjelző

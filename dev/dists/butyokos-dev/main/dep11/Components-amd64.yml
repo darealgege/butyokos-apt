@@ -482,17 +482,20 @@ Provides:
   binaries:
   - butyokos-clips
 Releases:
-- version: 26.12.0~butyok31
+- version: 26.12.0~butyok32
+  unix-timestamp: 1798848000
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-clips/butyokos-clips_26.12.0~butyok31_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-clips/butyokos-clips_26.12.0~butyok32_amd64.deb"
     checksum:
-      sha256: cc5a073af300131b3006658b5cf375fd4ff628bc1fe944ae39a5c39194f518f0
+      sha256: 2b3916bcd9864f0b32f979f89d40c68183b387bde77f49ce9e63ec25bde8cad2
     size:
-      download: 25322586
-      installed: 115705856
+      download: 25353368
+      installed: 115777536
+- version: 26.12.0~butyok31
+  unix-timestamp: 1798502400
 - version: 26.12.0~butyok30
   unix-timestamp: 1798502400
 - version: 26.12.0~butyok29
@@ -1057,18 +1060,20 @@ Provides:
   binaries:
   - butyok-kreta
 Releases:
-- version: 0.1.0~dev23
+- version: 0.1.0~dev24
   unix-timestamp: 1798848000
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-kreta-dev/butyokos-kreta-dev_0.1.0~dev23_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-kreta-dev/butyokos-kreta-dev_0.1.0~dev24_amd64.deb"
     checksum:
-      sha256: d3bd9825d45c52c5189f3ddc648fd75378b517741b00c4e30be4df86bae63eb9
+      sha256: 75c3b7a8065386faf505f075d019a74e637dfb26913b1b15e992de129d6e2736
     size:
-      download: 7062384
-      installed: 10732544
+      download: 7070306
+      installed: 10766336
+- version: 0.1.0~dev23
+  unix-timestamp: 1798848000
 - version: 0.1.0~dev22
   unix-timestamp: 1798156800
 - version: 0.1.0~dev21
@@ -1742,18 +1747,20 @@ Provides:
   binaries:
   - butyok-reader
 Releases:
-- version: 0.1.0~dev65
+- version: 0.1.0~dev66
   unix-timestamp: 1798848000
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev65_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev66_amd64.deb"
     checksum:
-      sha256: 94d3cf9718b915c48619935cc8430068e9edc8f908daefeffb26513048f92c43
+      sha256: c296827ef9210ab9f853fb8d88ab0ffed9537de85f1a973d2c5e092e623d3d77
     size:
-      download: 848032
-      installed: 3195904
+      download: 862074
+      installed: 3239936
+- version: 0.1.0~dev65
+  unix-timestamp: 1798848000
 - version: 0.1.0~dev64
   unix-timestamp: 1798848000
 - version: 0.1.0~dev63
