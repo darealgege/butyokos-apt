@@ -14796,3 +14796,139 @@ Description: Bütyök Welcome Center / Bütyök Üdvözlő központ
  .
  Keywords: welcome, tour, setup, onboarding
  Kulcsszavak: üdvözlő, bemutató, beállítás, varázsló
+
+Package: butyokos-commander
+Version: 0.1.0~dev111
+Architecture: amd64
+Maintainer: BütyökAI <dev@butyokai.hu>
+Installed-Size: 5549
+Depends: kio6, kwallet6, libarchive13t64 (>= 3.2.1), libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libkf6archive6 (>= 6.13.0), libkf6baloo6 (>= 6.0.0), libkf6bookmarks6 (>= 6.0.0), libkf6colorscheme6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6configwidgets6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6filemetadata3 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6iconthemes6 (>= 6.0.0), libkf6jobwidgets6 (>= 6.0.0), libkf6kiocore6 (>= 6.0.0), libkf6kiofilewidgets6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.17.0), libkf6parts6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6texteditor-bin (>= 6.0.0), libkf6texteditor6 (>= 6.0.0), libkf6wallet6 (>= 6.0.0), libkf6widgetsaddons6 (>= 6.0.0), libkf6xmlgui6 (>= 6.0.0), libpoppler-qt6-3t64 (>= 0.24.5), libqpdf30 (>> 12.3.2~), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.9.1), libqt6multimedia6 (>= 6.6.1), libqt6multimediawidgets6 (>= 6.6.1), libqt6network6 (>= 6.7.2), libqt6webenginecore6 (>= 6.6.0), libqt6webenginecore6-bin (>= 6.6.0), libqt6webenginewidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libqt6xml6 (>= 6.1.2), libssl3t64 (>= 3.0.0), libstdc++6 (>= 13.1), kate, okular, konsole, kio-extras, udisks2
+Recommends: ffmpegthumbs, calligrawords, calligrasheets, calligrastage, gwenview, svgpart, markdownpart, kpart6-kompare, kuiviewer, kgraphviewer, libreoffice-writer, libreoffice-calc, libreoffice-impress
+Conflicts: butyokos-commander-dev, butyokos-commander-local-dev
+Replaces: butyokos-commander-dev, butyokos-commander-local-dev
+Filename: pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev111_amd64.deb
+Size: 1855202
+MD5sum: 25d3c2f8391a079f79ae9890fca5dedb
+SHA1: f788c1d7f075a2147696c1c51e3c0cbbd73a1a77
+SHA256: 3509d0578ec909c67e5eea128a34be9105fe0ddbc96990459709e647495ded37
+Section: kde
+Priority: optional
+Homepage: https://butyokai.hu
+Description: Bütyök Commander fájlkezelő / Bütyök Commander file manager
+ HU: Kétpaneles fájlkezelő: másolás, mozgatás, keresés és dokumentum-
+ előnézet egy ablakban. Kulcsszavak: fájl;mappa;másolás;keresés.
+ EN: Two-panel file manager: copy, move, search and document preview in one
+ window. Keywords: files;folders;copy;search.
+ A BütyökOS natív fájlkezelője: kétpaneles Commander és Explorer mód,
+ animált dokumentumpanel KParts partokkal (Kate, Okular, Calligra,
+ Konsole), BütyökFS és Google Drive források, lemezhasználat-nézet,
+ Baloo keresés.
+ .
+ The BütyökOS file manager with two panels: copy, move, rename
+ and delete files, look into documents and pictures in the
+ side panel, and see what fills the disk.
+ .
+ Keywords: file manager, files, folders, copy, move, rename, disk usage
+ Kulcsszavak: fájlkezelő, fájlok, mappák, másolás, áthelyezés, átnevezés, lemezhasználat
+
+Package: butyokos-kreta-dev
+Version: 0.1.0~dev23
+Architecture: amd64
+Maintainer: BütyökOS DEV <dev@butyokai.hu>
+Installed-Size: 10481
+Depends: kwallet6, libc6 (>= 2.38), libkf6configcore6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6wallet6 (>= 6.0.0), libpoppler-qt6-3t64 (>= 0.24.5), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.9.1), libqt6network6 (>= 6.7.2), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 6), breeze-icon-theme
+Filename: pool/main/b/butyokos-kreta-dev/butyokos-kreta-dev_0.1.0~dev23_amd64.deb
+Size: 7062384
+MD5sum: fc0cf6c6203ea13024e3274cbeeaa54f
+SHA1: 25d21528c3eaeed313327d70b06c7d89711ac14f
+SHA256: d3bd9825d45c52c5189f3ddc648fd75378b517741b00c4e30be4df86bae63eb9
+Section: kde
+Priority: optional
+Homepage: https://butyokai.hu
+Description: Bütyök Kréta — natív, csak olvasó iskolai napló nézet (DEV)
+ Órarend, jegyek, mulasztások, házi feladat és e-Ügyintézés füzetlapos,
+ a Plasma színsémáit követő felületen. A KRÉTA-kapcsolat a BütyökAI-fiókban
+ marad; az alkalmazás nem kér KRÉTA-jelszót. Fejlesztői előzetes.
+
+Package: butyokos-notes-dev
+Version: 0.1.0~dev111
+Architecture: all
+Maintainer: Muse (BütyökOS dev)
+Installed-Size: 1041
+Depends: butyokos-controls (>= 0.1.0~dev13), butyokos-device-key, butyokos-postit-widget (>= 0.1.0~dev16), python3, python3-pyside6.qtwidgets, python3-pyside6.qtdbus, python3-pyside6.qtprintsupport
+Filename: pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev111_all.deb
+Size: 225774
+MD5sum: ff2874b3327fc91823a7ef63e2897ca1
+SHA1: 045f40606f6f9d7c62349c1bb27a10b7afe1e457
+SHA256: f4714b5600f4a1a51f714bcca72d33c559c0f3a6068c37dbc47d04a884d957a0
+Description: Bütyök Notes — notes and notebooks / jegyzetek és füzetek
+ Notes, notebooks and sticky notes for BütyökOS: write, tag
+ and search your notes, keep them in notebooks, and sync
+ through BütyökFS.
+ .
+ Jegyzetek, füzetek és Post-it cetlik a BütyökOS-hez: írj,
+ címkézz és keress a jegyzeteidben, tartsd őket füzetekben,
+ és szinkronizálj BütyökFS-en keresztül.
+ .
+ Keywords: notes, notebook, sticky notes, writing, search, tags
+ Kulcsszavak: jegyzetek, füzet, cetli, írás, keresés, címkék
+
+Package: butyokos-player-dev
+Version: 0.1.0~dev76
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 1230
+Depends: butyokos-controls (>= 0.1.0~dev13), butyokos-device-key, python3, python3-pyside6.qtwidgets, python3-pyside6.qtdbus, python3-pyside6.qtnetwork, python3-mutagen, libglib2.0-bin, libxcb-cursor0, mpv, butyokos-yt-dlp | yt-dlp, nodejs, ffmpeg, pulseaudio-utils
+Recommends: butyokos-yt-dlp, python3-mpv, python3-secretstorage
+Filename: pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev76_all.deb
+Size: 384686
+MD5sum: 9211ed9cad4eb5606046417f06b35874
+SHA1: 492b162f664b72966bd3f046f1b493c202329e58
+SHA256: b64bc88859c28d13a90842ac128d82104b9b4ad36a94fec623bae65954436f40
+Section: sound
+Priority: optional
+Description: Bütyök Lejátszó: zene, videó, rádió / Bütyök Player: music, video and radio
+ HU: Zene és videó lejátszása, világrádió és online tartalmak egy
+ lejátszóban. Kulcsszavak: zene;videó;rádió;lejátszás.
+ EN: Plays music and video, world radio and online content in one player.
+ Keywords: music;video;radio;playback.
+ PySide6 + libmpv/mpv alapú natív lejátszó: mini/kompakt/nagy mód,
+ Winamp mód .wsz felületcsomagokkal, skinek (Éjkék alap), világrádió,
+ YouTube, YouTube Music, Videa és más online tartalmak, Spotify
+ Connect vezérlés (alapból ki), MPRIS és agent API.
+ .
+ The BütyökOS media player for music and video: playlists,
+ world radio, online videos, skins and media keys, in dark
+ and light themes.
+ .
+ Keywords: music, video, player, radio, playlist, media
+ Kulcsszavak: zene, videó, lejátszó, rádió, lejátszási lista, média
+
+Package: butyokos-remote-dev
+Version: 0.1.0~dev54
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 606
+Depends: butyokos-controls (>= 0.1.0~dev13), butyokos-device-key, python3, python3-pyqt6
+Filename: pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev54_all.deb
+Size: 130118
+MD5sum: e8e4b31003e4bbea9bdb6242ebf2568d
+SHA1: a99c59f50da02d7d1c201bbde0a6559129833dc7
+SHA256: 37830c8532331db7348c59e93172d111232ef5d3c323984fd42d8bab34ae5c82
+Section: utils
+Priority: optional
+Description: Távoli segítség jóváhagyással / Remote help with approval
+ HU: Távoli munka ezen a gépen csak a felhasználó jóváhagyásával, naplózva.
+ Kulcsszavak: távoli;segítség;jóváhagyás;biztonság.
+ EN: Remote work on this machine only with the user approval, and logged.
+ Keywords: remote;help;approval;safety.
+ Device-side service for BütyökAI remote work: terminal channel and
+ structured app tools behind a local approval gate with saved rules
+ and a hash-chained audit log.
+ .
+ Ezen a gépen futó szolgáltatás a Bütyök távoli munkájához:
+ terminál és alkalmazásműveletek, mindig helyi jóváhagyással,
+ mentett szabályokkal és naplózva.
+ .
+ Keywords: remote, approval, help, terminal, audit log
+ Kulcsszavak: távoli, jóváhagyás, segítség, terminál, napló
