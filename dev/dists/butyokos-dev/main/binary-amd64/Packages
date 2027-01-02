@@ -15460,3 +15460,59 @@ Description: BütyökOS Companion — pairing and account / párosítás és fi�
  .
  Keywords: pairing, account, workspace, device, settings, cleanup
  Kulcsszavak: párosítás, fiók, munkaterület, eszköz, beállítások, takarítás
+
+Package: butyokos-companion
+Version: 27~dev3.92
+Architecture: amd64
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Installed-Size: 6244
+Depends: butyokos-controls (>= 0.1.0~dev13), butyokos-device-key, python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, python3-pyqt6.qtqml, qml6-module-qtmultimedia, python3-pyqt6.qtwebengine, ffmpeg, dbus-user-session, butyokos-kernel-channel (>= 0.1.0~dev4), butyokos-kernel-channel-dev-policy (>= 0.1.0~dev2), butyokos-dev-kernel-source (= 0.1.0~dev1), butyokos-unattended-ubuntu-security (= 0.1.0~dev1), butyokos-plasma-dark-theme (>= 0.1.0~dev1+pager1+size1+splash1+d01qa1), butyokos-icon-themes (>= 1.0~dev49), butyokos-plymouth-payload-dev (= 0.1.0~dev1), butyokos-ksplash-payload-dev (= 0.1.0~dev1), butyokos-plasma-splash-defaults (= 0.1.0~dev2), plasma-session-wayland (>= 4:6.6.7-0ubuntu0.1+butyokos3~tray1), kdialog, libglib2.0-bin, python3-cryptography, python3-pyfuse3, python3-trio, fuse3, findutils, butyokos-plasma-desktopthemes (>= 0.1.0~dev1), libjs-katex
+Recommends: butyokos-bfs-write-client (>= 0.1.0~dev7), butyokos-cleaner (>= 0.1.0~dev3), kde-spectacle, butyokos-welcome (>= 0.1.0~dev1)
+Filename: pool/main/b/butyokos-companion/butyokos-companion_27~dev3.92_amd64.deb
+Size: 3163364
+MD5sum: 19a99142eeaa663cd9c75ff8d9e3dbc5
+SHA1: e1bf04a109b642dc9ad73dd89bf7033f516cd569
+SHA256: afb87c1c9435666eb63ba5054595a5665beee43185f0dd1d7fca80e9d5b7334b
+Section: utils
+Priority: optional
+Description: BütyökOS Companion — pairing and account / párosítás és fiók
+ The graphical Companion provides device pairing, account settings and
+ workspace access for BütyökOS.
+ .
+ A Bütyök Companion: ezzel párosítod a gépet a BütyökAI
+ fiókoddal, itt vannak a fiókbeállítások és a munkaterület
+ elérése.
+ .
+ Keywords: pairing, account, workspace, device, settings, cleanup
+ Kulcsszavak: párosítás, fiók, munkaterület, eszköz, beállítások, takarítás
+
+Package: butyokos-player-dev
+Version: 0.1.0~dev77
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 1233
+Depends: butyokos-controls (>= 0.1.0~dev13), butyokos-device-key, python3, python3-pyside6.qtwidgets, python3-pyside6.qtdbus, python3-pyside6.qtnetwork, python3-mutagen, libglib2.0-bin, libxcb-cursor0, mpv, butyokos-yt-dlp | yt-dlp, nodejs, ffmpeg, pulseaudio-utils
+Recommends: butyokos-yt-dlp, python3-mpv, python3-secretstorage
+Filename: pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev77_all.deb
+Size: 385478
+MD5sum: 8cbd6c47ed5d377624efab476bbcad55
+SHA1: 04ecd0af4dfdf27e96a9332fa3052cc5e4ad050a
+SHA256: 5d8a51e8a3977489b6f09ffe5ed0bb36ec6098db2227c894a3c9d5f2d1904bbb
+Section: sound
+Priority: optional
+Description: Bütyök Lejátszó: zene, videó, rádió / Bütyök Player: music, video and radio
+ HU: Zene és videó lejátszása, világrádió és online tartalmak egy
+ lejátszóban. Kulcsszavak: zene;videó;rádió;lejátszás.
+ EN: Plays music and video, world radio and online content in one player.
+ Keywords: music;video;radio;playback.
+ PySide6 + libmpv/mpv alapú natív lejátszó: mini/kompakt/nagy mód,
+ Winamp mód .wsz felületcsomagokkal, skinek (Éjkék alap), világrádió,
+ YouTube, YouTube Music, Videa és más online tartalmak, Spotify
+ Connect vezérlés (alapból ki), MPRIS és agent API.
+ .
+ The BütyökOS media player for music and video: playlists,
+ world radio, online videos, skins and media keys, in dark
+ and light themes.
+ .
+ Keywords: music, video, player, radio, playlist, media
+ Kulcsszavak: zene, videó, lejátszó, rádió, lejátszási lista, média
