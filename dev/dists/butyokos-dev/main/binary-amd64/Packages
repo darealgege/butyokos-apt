@@ -14932,3 +14932,25 @@ Description: Távoli segítség jóváhagyással / Remote help with approval
  .
  Keywords: remote, approval, help, terminal, audit log
  Kulcsszavak: távoli, jóváhagyás, segítség, terminál, napló
+
+Package: butyokos-teams
+Version: 0.13.0-1+butyok6
+Architecture: amd64
+Maintainer: BütyökOS <darealgege@users.noreply.github.com>
+Installed-Size: 272391
+Depends: libc6 (>= 2.43), libgcc-s1, libstdc++6, libglib2.0-0, libasound2, libfontconfig1, libfreetype6, libxcb1, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libx11-6, libvulkan1 | libegl1, libpulse0
+Recommends: mesa-vulkan-drivers, libegl1, libwayland-egl1, libpipewire-0.3-0, libva2, libva-drm2, libdrm2, libgbm1, libxcomposite1, libxdamage1, libxext6, libxfixes3, libxrandr2, xdg-desktop-portal, libmpv2
+Suggests: chromium | google-chrome-stable | microsoft-edge-stable | firefox | firefox-esr
+Conflicts: teams, rusty-teams
+Filename: pool/main/b/butyokos-teams/butyokos-teams_0.13.0-1+butyok6_amd64.deb
+Size: 86010832
+MD5sum: 724ca7379e93ef282c51dd6fd82f9864
+SHA1: d3840ff7e5afe27cb5241442817bfd28400b92fc
+SHA256: c52bea69ea8aa676dc49c9acc113de0222e1b255de1eb6327da200ebd8d06589
+Section: net
+Priority: optional
+Homepage: https://github.com/darealgege/butyok-teams
+Description: A fast, native Microsoft Teams chat client.
+ Chats, channels, meetings and calls with video and screen sharing, desktop
+ notifications and a tray icon. Signs in through a Teams web page in a
+ Chromium- or Firefox-based browser and never sees the password.
