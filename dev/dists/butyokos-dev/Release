@@ -4,16 +4,16 @@ Suite: butyokos-dev
 Codename: butyokos-dev
 Architectures: amd64
 Components: main
-Date: Sat, 02 Jan 2027 18:45:56 UTC
-Valid-Until: Sat, 23 Jan 2027 18:45:56 UTC
+Date: Sat, 02 Jan 2027 18:53:10 UTC
+Valid-Until: Sat, 23 Jan 2027 18:53:10 UTC
 Acquire-By-Hash: yes
 NotAutomatic: yes
 ButAutomaticUpgrades: yes
 MD5Sum:
- da3eb6fc9e559a6c882423df383a4b6e           951154 main/binary-amd64/Packages
- b3976b2d6d598c58888d8c83887d1fde           191828 main/binary-amd64/Packages.gz
- b750a491512b53113256844db2aab9d3            96677 main/dep11/Components-amd64.yml
- 0f7ec46518bd1fe2e4cf0b238422bf5e            19526 main/dep11/Components-amd64.yml.gz
+ f159ab47a5b578dfa9c11f6894881fff           953972 main/binary-amd64/Packages
+ 957d3712006924664e3f69bad3531657           192071 main/binary-amd64/Packages.gz
+ 0f019c72c8c72d97cf33bfd46c779fce            96730 main/dep11/Components-amd64.yml
+ b2d3b397969bbdb89aed45b421e9fdd1            19529 main/dep11/Components-amd64.yml.gz
  d688274b0425df26e16a060ec0506032           235520 main/dep11/icons-128x128.tar
  392f5bc76b9dd21747620c6eaa69ae09           205834 main/dep11/icons-128x128.tar.gz
  55dd22fb97b3cd709cea57db91035a89            92160 main/dep11/icons-48x48.tar
@@ -21,10 +21,10 @@ MD5Sum:
  5f078a2b274a99e6002b54cd69621504           112640 main/dep11/icons-64x64.tar
  4d53a662c2e34d7eb02b752ac882a79f            81706 main/dep11/icons-64x64.tar.gz
 SHA1:
- b94c2e694ad34fb5e0e5ff951c54c6055d68187c           951154 main/binary-amd64/Packages
- 0cbefe18cd968a64b7c1e128733674b34543d41c           191828 main/binary-amd64/Packages.gz
- 81901010ee0e57cc3acbdb4e130568f9f527b883            96677 main/dep11/Components-amd64.yml
- c7b64f36350b198398720f660b3d2023d6326695            19526 main/dep11/Components-amd64.yml.gz
+ ed788d4b6c22991573533e646d86452c96ea5c4d           953972 main/binary-amd64/Packages
+ 9f73fb9cc546f7618a38f2ab7ac1b3bf15c6835c           192071 main/binary-amd64/Packages.gz
+ 3583f5df15a14879c1318864876de2f93215a430            96730 main/dep11/Components-amd64.yml
+ 154b0ad1af9dc873aa30544f31e8f00f06b485de            19529 main/dep11/Components-amd64.yml.gz
  bc8943e8b50bf157c5ffb30e00b1e195bf43e7ab           235520 main/dep11/icons-128x128.tar
  6a5db3b121fae917a2502921cd583a545a0e9254           205834 main/dep11/icons-128x128.tar.gz
  55a0cc234c2c672833bfd6cac4ed894ee9898dea            92160 main/dep11/icons-48x48.tar
@@ -32,10 +32,10 @@ SHA1:
  c2e28c54fa0d48c39c62b9c0688f2490885294b2           112640 main/dep11/icons-64x64.tar
  06c4efe0ab848db7df1fcbfa3d17dea8fc6cad65            81706 main/dep11/icons-64x64.tar.gz
 SHA256:
- 367b662837e6b4c99f81c2bf1a69dc0d15ab22de0a3e15b86854b1fa5b49b40a           951154 main/binary-amd64/Packages
- 7a9c1785d6412a4d0ace1f8298868bb8103b3658274c8fbabb4ee825b39826c8           191828 main/binary-amd64/Packages.gz
- 8cbd9867544efd7df512ad88a2871e34379717cd30c421c7f99430d871e466c7            96677 main/dep11/Components-amd64.yml
- cb0dbf92594242b97f6ebed8c1a58352897e2dee6aaeb55ed4fdf7fdb6fe95d6            19526 main/dep11/Components-amd64.yml.gz
+ f7fe40f7b2ac061b5759c830c1a7beb16d3628fa5070b18c7bd68077f0fe830d           953972 main/binary-amd64/Packages
+ 825859137e6d0bd70b2a3aafb63f3d263ed85ef9019c886f557152afdc5dac63           192071 main/binary-amd64/Packages.gz
+ b8a38f91056f929130369b826158bca1f12349eba6b4adac712b0fee2ec6b6f8            96730 main/dep11/Components-amd64.yml
+ 5956c94de56ca1d62ec2478e5e51cb51fb8f11bae45816bff09b6cf8335b4041            19529 main/dep11/Components-amd64.yml.gz
  d565e8445218bc229ec35b03faa42d385a3ff744297c24c1c802daacbe8e6d30           235520 main/dep11/icons-128x128.tar
  07390135ecb5474d6a4b000cb2a88e0424db7c505b0bc2296c4092953ef83d4f           205834 main/dep11/icons-128x128.tar.gz
  7e98fdcff3349bad5544efaf08235fe30c8769410f634779a17766594b15f1de            92160 main/dep11/icons-48x48.tar
