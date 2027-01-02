@@ -685,18 +685,20 @@ Provides:
   binaries:
   - butyok-commander
 Releases:
-- version: 0.1.0~dev110
+- version: 0.1.0~dev111
   unix-timestamp: 1798848000
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev110_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev111_amd64.deb"
     checksum:
-      sha256: 41aa903ae32f49695a969a7ae80d7037d7cf9ad7b73715977b1cc8c8832cce09
+      sha256: 3509d0578ec909c67e5eea128a34be9105fe0ddbc96990459709e647495ded37
     size:
-      download: 1854958
-      installed: 5681152
+      download: 1855202
+      installed: 5682176
+- version: 0.1.0~dev110
+  unix-timestamp: 1798848000
 - version: 0.1.0~dev109
   unix-timestamp: 1798416000
 - version: 0.1.0~dev108
@@ -1055,18 +1057,20 @@ Provides:
   binaries:
   - butyok-kreta
 Releases:
-- version: 0.1.0~dev22
-  unix-timestamp: 1798156800
+- version: 0.1.0~dev23
+  unix-timestamp: 1798848000
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-kreta-dev/butyokos-kreta-dev_0.1.0~dev22_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-kreta-dev/butyokos-kreta-dev_0.1.0~dev23_amd64.deb"
     checksum:
-      sha256: 77a293d79d96ffa78e39a28a565b5f609bbfffbbdf25765855ff723946187b52
+      sha256: d3bd9825d45c52c5189f3ddc648fd75378b517741b00c4e30be4df86bae63eb9
     size:
-      download: 7062532
+      download: 7062384
       installed: 10732544
+- version: 0.1.0~dev22
+  unix-timestamp: 1798156800
 - version: 0.1.0~dev21
   unix-timestamp: 1798070400
 - version: 0.1.0~dev20
@@ -1302,17 +1306,21 @@ Screenshots:
     height: 720
     lang: C
 Releases:
-- version: 0.1.0~dev109
-  unix-timestamp: 1798761600
+- version: 0.1.0~dev111
+  unix-timestamp: 1798848000
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev109_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-notes-dev/butyokos-notes-dev_0.1.0~dev111_all.deb"
     checksum:
-      sha256: 5d79acc7c29c6ea74d93c051a17011f82fd2794eafb6901c93e6e1a7498f237a
+      sha256: f4714b5600f4a1a51f714bcca72d33c559c0f3a6068c37dbc47d04a884d957a0
     size:
-      download: 224926
-      installed: 1062912
+      download: 225774
+      installed: 1065984
+- version: 0.1.0~dev110
+  unix-timestamp: 1798848000
+- version: 0.1.0~dev109
+  unix-timestamp: 1798761600
 - version: 0.1.0~dev108
   unix-timestamp: 1798502400
 - version: 0.1.0~dev107+tray2+book1+sugo1+appstream1+megbizh1
@@ -1568,17 +1576,21 @@ Screenshots:
     height: 900
     lang: C
 Releases:
-- version: 0.1.0~dev74
-  unix-timestamp: 1798761600
+- version: 0.1.0~dev76
+  unix-timestamp: 1798848000
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev74_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-player-dev/butyokos-player-dev_0.1.0~dev76_all.deb"
     checksum:
-      sha256: 7733b79b238abd0aff63f3ef36a59da528051b20298451ceab0b3ad383e5e29d
+      sha256: b64bc88859c28d13a90842ac128d82104b9b4ad36a94fec623bae65954436f40
     size:
-      download: 384496
-      installed: 1257472
+      download: 384686
+      installed: 1259520
+- version: 0.1.0~dev75
+  unix-timestamp: 1798848000
+- version: 0.1.0~dev74
+  unix-timestamp: 1798761600
 - version: 0.1.0~dev73
   unix-timestamp: 1798761600
 - version: 0.1.0~dev72
@@ -2743,13 +2755,15 @@ Name:
   C: Bütyök Remote Approval
   hu: Bütyök távoli jóváhagyás
 Summary:
-  C: Approval-gated remote desktop service for BütyökAI
-  hu: Jóváhagyási kapuval védett távoli munkaasztal szolgáltatás a BütyökAI-hoz
+  C: Bütyök works on your other machine only with your OK
+  hu: Bütyök csak a jóváhagyásoddal dolgozik a másik gépeden
 Description:
   C: >-
-    <p>Device-side service that lets BütyökAI work on this machine through a terminal channel and structured app tools, always behind a local approval gate with a tamper-evident audit log.</p>
+    <p>Bütyök Remote lets Bütyök work on your paired machine — run a terminal command or a Commander action — but only with your approval. Read-only actions run freely and are logged; anything that changes something or sends data out first shows an approval card, and you decide.</p>
+    <p>Every request, decision and result goes into an activity log without secrets or content, so you can always check who asked for what. Save approval rules for what you allow often, give or revoke full control, and rest assured: Remote never stores your password.</p>
   hu: >-
-    <p>Gépoldali szolgáltatás, amellyel a BütyökAI terminál-csatornán és strukturált eszközökön dolgozhat ezen a gépen, mindig helyi jóváhagyási kapu és hamisításbiztos auditnapló mögött.</p>
+    <p>A Bütyök Remote-tal Bütyök a párosított gépeden dolgozhat — terminálparancsot vagy Commander-műveletet végezhet —, de csak a jóváhagyásoddal. Az olvasó művelet szabadon, naplózva fut; ami módosít vagy kifelé küld, ahhoz előbb jóváhagyási kártya jelenik meg, és te döntesz.</p>
+    <p>Minden kérés, döntés és eredmény titokmentes műveletnaplóba kerül, így mindig ellenőrizheted, ki mit kért. Ments el jóváhagyási szabályt arra, amit gyakran engedélyezel, adj vagy vonj vissza teljes vezérlést — a Remote pedig jelszót nem tárol.</p>
 Categories:
 - System
 - Security
@@ -2759,11 +2773,17 @@ Keywords:
   - approval
   - pairing
   - audit
+  - devices
+  - security
+  - activity log
   hu:
   - távoli
   - jóváhagyás
   - párosítás
   - auditnapló
+  - eszközök
+  - biztonság
+  - műveletnapló
 Launchable:
   desktop-id:
   - hu.butyokai.remote.desktop
@@ -2827,17 +2847,19 @@ Screenshots:
     height: 900
     lang: C
 Releases:
-- version: 0.1.0~dev53
-  unix-timestamp: 1798329600
+- version: 0.1.0~dev54
+  unix-timestamp: 1798848000
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev53_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-remote-dev/butyokos-remote-dev_0.1.0~dev54_all.deb"
     checksum:
-      sha256: 1d8aeda3bacc06b083e72e99dd86dfa22125490f98a6b37019cfcdddcfca0213
+      sha256: 37830c8532331db7348c59e93172d111232ef5d3c323984fd42d8bab34ae5c82
     size:
-      download: 129700
-      installed: 618496
+      download: 130118
+      installed: 620544
+- version: 0.1.0~dev53
+  unix-timestamp: 1798329600
 - version: 0.1.0~dev52
   unix-timestamp: 1798156800
 - version: 0.1.0~dev51
