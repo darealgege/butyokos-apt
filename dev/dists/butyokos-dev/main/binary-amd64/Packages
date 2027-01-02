@@ -15080,3 +15080,42 @@ Description: Bütyök TV indítója / Launcher for Bütyök TV
  .
  Keywords: TV, television, channels, programme guide, recordings
  Kulcsszavak: TV, televízió, csatornák, műsorújság, felvételek
+
+Package: butyokos-agent-surface
+Version: 0.1.0~dev30
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Depends: python3, python3-pil, python3-gi, gir1.2-glib-2.0, qdbus-qt6
+Recommends: gir1.2-atspi-2.0, at-spi2-core, bubblewrap, man-db, wireplumber, libglib2.0-bin
+Filename: pool/main/b/butyokos-agent-surface/butyokos-agent-surface_0.1.0~dev30_all.deb
+Size: 150586
+MD5sum: 146ad9ce26539eda3e77eeb50a27d278
+SHA1: 0d1138417fccb93f81a17f09023e5de9d06f3080
+SHA256: 8e8ef55cdcd0795aa2f69d3b39eef88562a3b70ccfbb0eb80660e959e582416a
+Description: One safe way for Bütyök to use every app / egységes, biztonságos felület
+ A shared, checked list of things Bütyök may do in each BütyökOS
+ app: reading is free, changing things needs approval, and
+ everything is written into a log.
+ .
+ Közös, ellenőrzött lista arról, mit tehet a Bütyök az egyes
+ BütyökOS alkalmazásokban: olvasni szabad, módosítani csak
+ jóváhagyással lehet, és minden naplóba kerül.
+ .
+ Keywords: agent, automation, approval, app control, safety
+ Kulcsszavak: ügynök, automatizálás, jóváhagyás, alkalmazásvezérlés, biztonság
+
+Package: butyokos-maps-dev
+Version: 0.1.0~dev28
+Architecture: all
+Maintainer: ButyokOS
+Installed-Size: 358
+Depends: butyokos-controls (>= 0.1.0~dev13), xdg-utils
+Filename: pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev28_all.deb
+Size: 80736
+MD5sum: 2d16b58f82371cdd6d7f43aee33a247c
+SHA1: 3511fc2ecf5223ee711cefa4d263b82eeae1d8cc
+SHA256: a99a60676f54eb176be17baa6d1f9219ddc1653cb4f8cbc815bfa82cf72a0125
+Section: net
+Priority: optional
+Description: Bütyök Maps desktop launcher for the DEV service
+ Opens the existing Bütyök Maps application in a dedicated Chromium app window.
