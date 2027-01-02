@@ -16195,3 +16195,42 @@ Description: BütyökOS Companion — pairing and account / párosítás és fi�
  .
  Keywords: pairing, account, workspace, device, settings, cleanup
  Kulcsszavak: párosítás, fiók, munkaterület, eszköz, beállítások, takarítás
+
+Package: butyokos-agent-surface
+Version: 0.1.0~dev39
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Depends: python3, python3-pil, butyokos-window-picture, python3-gi, gir1.2-glib-2.0, qdbus-qt6
+Recommends: gir1.2-atspi-2.0, at-spi2-core, bubblewrap, man-db, wireplumber, libglib2.0-bin
+Filename: pool/main/b/butyokos-agent-surface/butyokos-agent-surface_0.1.0~dev39_all.deb
+Size: 167346
+MD5sum: 225071631d08d90a7ed0d89cd212ac0f
+SHA1: f0b5ac499f8c1328e3954531201cd87385cf6d4d
+SHA256: e27e3dcc4ac3938632181c384d10d6a9e777d7dd72549aa65c0188c47ade6eed
+Description: One safe way for Bütyök to use every app / egységes, biztonságos felület
+ A shared, checked list of things Bütyök may do in each BütyökOS
+ app: reading is free, changing things needs approval, and
+ everything is written into a log.
+ .
+ Közös, ellenőrzött lista arról, mit tehet a Bütyök az egyes
+ BütyökOS alkalmazásokban: olvasni szabad, módosítani csak
+ jóváhagyással lehet, és minden naplóba kerül.
+ .
+ Keywords: agent, automation, approval, app control, safety
+ Kulcsszavak: ügynök, automatizálás, jóváhagyás, alkalmazásvezérlés, biztonság
+
+Package: butyokos-browser-launcher-dev
+Version: 0.1.0~dev7+windows54+appstream1
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Installed-Size: 878
+Depends: butyokos-controls (>= 0.1.0~dev13), python3, butyokos-window-placement-dev (>= 0.1.0~dev4+size1)
+Filename: pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows54+appstream1_all.deb
+Size: 545172
+MD5sum: 672ae4e8985220f59618c15696f13dbf
+SHA1: f8de5a8281f0c614555d3ca4f0231dd181ad2b5d
+SHA256: ea46992e7e591a3c805ed9a2e6e10bc04fdb70e4b9344dba18d8fb38262b85d0
+Section: web
+Priority: optional
+Description: Butyok Browser launcher and native desktop identity
+ Preserves the existing signed Chromium runtime and user profile.
