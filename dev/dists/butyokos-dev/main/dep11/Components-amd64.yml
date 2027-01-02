@@ -2965,16 +2965,16 @@ Provides:
   binaries:
   - butyok-teams
 Releases:
-- version: 0.13.0-1+butyok4
+- version: 0.13.0-1+butyok6
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-teams/butyokos-teams_0.13.0-1+butyok4_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-teams/butyokos-teams_0.13.0-1+butyok6_amd64.deb"
     checksum:
-      sha256: fa7c1d72d9e14c474232b3028296913ff07655b14936ea56e21c5d7988dd04c6
+      sha256: c52bea69ea8aa676dc49c9acc113de0222e1b255de1eb6327da200ebd8d06589
     size:
-      download: 94089082
-      installed: 266960896
+      download: 86010832
+      installed: 278928384
 - version: 0.13.0
   unix-timestamp: 1798848000
