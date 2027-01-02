@@ -1100,13 +1100,15 @@ Name:
   en: Bütyök Maps
   hu: Bütyök Térkép
 Summary:
-  C: "Find places, plan routes and view live transport"
+  C: "Find places, plan routes, follow live transport"
   hu: "Helykeresés, útvonaltervezés és élő közlekedés"
 Description:
   C: >-
-    <p>Bütyök Maps helps find places, plan routes and follow live public transport information on BütyökOS.</p>
+    <p>Find a place, plan how to get there, and see live public transport information on the way. Bütyök Maps loads the map and search from the BütyökAI server in its own app window.</p>
+    <p>Save the places you return to, build a route from them, open and export GPX tracks, and measure distances even without a network. Your saved places, GPX handling and measuring stay on your own machine, without uploading, and you can print the map to PDF.</p>
   hu: >-
-    <p>A Bütyök Maps helykeresést, útvonaltervezést és élő közösségi közlekedési információkat kínál a BütyökOS-en.</p>
+    <p>Keress meg egy helyet, tervezd meg, hogyan jutsz oda, és útközben nézd az élő közösségi közlekedési adatokat. A Bütyök Térkép a térképet és a keresést a BütyökAI szerveréről tölti be, külön alkalmazásablakban.</p>
+    <p>Mentsd el a helyeket, ahová visszatérsz, építs belőlük útvonalat, nyiss meg és vigyél ki GPX-útvonalat, és mérj távolságot akár hálózat nélkül is. A mentett helyek, a GPX-feldolgozás és a mérés a saját gépeden történik, feltöltés nélkül, a térképet pedig PDF-be is nyomtathatod.</p>
 Categories:
 - Network
 - Geography
@@ -1116,11 +1118,19 @@ Keywords:
   - places
   - directions
   - transport
+  - GPX
+  - saved places
+  - measure distance
+  - public transport
   hu:
   - térkép
   - helyek
   - útvonal
   - közlekedés
+  - GPX
+  - mentett helyek
+  - távolságmérés
+  - menetrend
 Launchable:
   desktop-id:
   - hu.butyokai.Maps.desktop
@@ -1146,17 +1156,19 @@ Provides:
   binaries:
   - butyokos-maps
 Releases:
-- version: 0.1.0~dev27+size1+readability6+accuracy5+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4+tema2+route1+sugo1
-  unix-timestamp: 1798156800
+- version: 0.1.0~dev28
+  unix-timestamp: 1798848000
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev27+size1+readability6+accuracy5+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4+tema2+route1+sugo1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-maps-dev/butyokos-maps-dev_0.1.0~dev28_all.deb"
     checksum:
-      sha256: d15b1fb94eea72d654b4fecfa9d76ffbcd5668c535d2b4339700e16c0da63014
+      sha256: a99a60676f54eb176be17baa6d1f9219ddc1653cb4f8cbc815bfa82cf72a0125
     size:
-      download: 78908
-      installed: 359424
+      download: 80736
+      installed: 366592
+- version: 0.1.0~dev27+size1+readability6+accuracy5+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4+tema2+route1+sugo1
+  unix-timestamp: 1798156800
 - version: 0.1.0~dev26+size1+readability6+accuracy5+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4+tema2+route1+sugo1
   unix-timestamp: 1798156800
 - version: 0.1.0~dev25+size1+readability6+accuracy5+appstream3+menu1+postit1+tema1+agent2+sand1+offline1+resil1+gpx1+a11y2+idle1+places1+measure1+offline2+idle2+offline3+gpx2+places2+gpx3+coords1+offline4+tema2+route1
