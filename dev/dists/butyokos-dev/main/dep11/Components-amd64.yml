@@ -970,17 +970,18 @@ Provides:
   binaries:
   - butyokos-help
 Releases:
-- version: 0.1.0~dev12
+- version: 0.1.0~dev13
+  unix-timestamp: 1798848000
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-help-dev/butyokos-help-dev_0.1.0~dev12_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-help-dev/butyokos-help-dev_0.1.0~dev13_amd64.deb"
     checksum:
-      sha256: 391dcda35de0453e15b8eaf64aaf5a30e47b809fa560ca10981051dc6834f626
+      sha256: c6523c8719f357def7cab0bf895cadd54174ad2ec5ebceb970527643bf960560
     size:
-      download: 1324042
-      installed: 3168256
+      download: 1360532
+      installed: 3297280
 - version: 0.1.0~dev11
   unix-timestamp: 1798329600
 - version: 0.1.0~dev10
@@ -2106,18 +2107,20 @@ Developer:
 ContentRating:
   oars-1.1: {}
 Releases:
-- version: 0.1.0~dev7
+- version: 0.1.0~dev8
   unix-timestamp: 1798848000
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-welcome/butyokos-welcome_0.1.0~dev7_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-welcome/butyokos-welcome_0.1.0~dev8_amd64.deb"
     checksum:
-      sha256: cdeba2c65d02411ad69faaa08da0ad04709abb252d958c0b11828a467dd6fba6
+      sha256: 2db83e85778ef2c6e7beb41f007f51cbba115b2a364eefbcd83cb3cc723359b0
     size:
-      download: 2479924
-      installed: 3473408
+      download: 2484470
+      installed: 3485696
+- version: 0.1.0~dev7
+  unix-timestamp: 1798848000
 - version: 0.1.0~dev6
   unix-timestamp: 1798329600
 - version: 0.1.0~dev5
