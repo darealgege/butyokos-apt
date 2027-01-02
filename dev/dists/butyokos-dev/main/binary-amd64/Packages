@@ -15346,3 +15346,51 @@ Description: Bütyök Welcome Center / Bütyök Üdvözlő központ
  .
  Keywords: welcome, tour, setup, onboarding
  Kulcsszavak: üdvözlő, bemutató, beállítás, varázsló
+
+Package: butyokos-companion
+Version: 27~dev3.90
+Architecture: amd64
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Installed-Size: 6244
+Depends: butyokos-controls (>= 0.1.0~dev13), butyokos-device-key, python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, python3-pyqt6.qtqml, qml6-module-qtmultimedia, python3-pyqt6.qtwebengine, ffmpeg, dbus-user-session, butyokos-kernel-channel (>= 0.1.0~dev4), butyokos-kernel-channel-dev-policy (>= 0.1.0~dev2), butyokos-dev-kernel-source (= 0.1.0~dev1), butyokos-unattended-ubuntu-security (= 0.1.0~dev1), butyokos-plasma-dark-theme (>= 0.1.0~dev1+pager1+size1+splash1+d01qa1), butyokos-icon-themes (>= 1.0~dev49), butyokos-plymouth-payload-dev (= 0.1.0~dev1), butyokos-ksplash-payload-dev (= 0.1.0~dev1), butyokos-plasma-splash-defaults (= 0.1.0~dev2), plasma-session-wayland (>= 4:6.6.7-0ubuntu0.1+butyokos3~tray1), kdialog, libglib2.0-bin, python3-cryptography, python3-pyfuse3, python3-trio, fuse3, findutils, butyokos-plasma-desktopthemes (>= 0.1.0~dev1), libjs-katex
+Recommends: butyokos-bfs-write-client (>= 0.1.0~dev7), butyokos-cleaner (>= 0.1.0~dev3), kde-spectacle, butyokos-welcome (>= 0.1.0~dev1)
+Filename: pool/main/b/butyokos-companion/butyokos-companion_27~dev3.90_amd64.deb
+Size: 3147188
+MD5sum: 2f344e091227b243404d2b1bc96ff342
+SHA1: ab22dbc3bc266a05f1f0e0da728f9a7a701947f1
+SHA256: f8f74156dce5fec8740d34bc3f28168f52498411301a9888e5b7e59a2a6b3a7d
+Section: utils
+Priority: optional
+Description: BütyökOS Companion — pairing and account / párosítás és fiók
+ The graphical Companion provides device pairing, account settings and
+ workspace access for BütyökOS.
+ .
+ A Bütyök Companion: ezzel párosítod a gépet a BütyökAI
+ fiókoddal, itt vannak a fiókbeállítások és a munkaterület
+ elérése.
+ .
+ Keywords: pairing, account, workspace, device, settings, cleanup
+ Kulcsszavak: párosítás, fiók, munkaterület, eszköz, beállítások, takarítás
+
+Package: butyokos-agent-surface
+Version: 0.1.0~dev32
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Depends: python3, python3-pil, python3-gi, gir1.2-glib-2.0, qdbus-qt6
+Recommends: gir1.2-atspi-2.0, at-spi2-core, bubblewrap, man-db, wireplumber, libglib2.0-bin
+Filename: pool/main/b/butyokos-agent-surface/butyokos-agent-surface_0.1.0~dev32_all.deb
+Size: 151846
+MD5sum: 5721ecfcf817d37ebbf3dc7ed7d40219
+SHA1: 0e5026fbc094b7feaa2ca82ab5b3a02ba0d0c6b8
+SHA256: 78e8893bd2f5f7b8813b4186054f97c1fb4abfc8a401c66c87aa1f1341961deb
+Description: One safe way for Bütyök to use every app / egységes, biztonságos felület
+ A shared, checked list of things Bütyök may do in each BütyökOS
+ app: reading is free, changing things needs approval, and
+ everything is written into a log.
+ .
+ Közös, ellenőrzött lista arról, mit tehet a Bütyök az egyes
+ BütyökOS alkalmazásokban: olvasni szabad, módosítani csak
+ jóváhagyással lehet, és minden naplóba kerül.
+ .
+ Keywords: agent, automation, approval, app control, safety
+ Kulcsszavak: ügynök, automatizálás, jóváhagyás, alkalmazásvezérlés, biztonság
