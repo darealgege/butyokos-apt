@@ -15052,3 +15052,31 @@ Description: Bütyök Olvasó PDF-hez és dokumentumokhoz / Bütyök Reader for 
  .
  Keywords: reader, PDF, EPUB, documents, books, bookmarks
  Kulcsszavak: olvasó, PDF, EPUB, dokumentumok, könyvek, könyvjelző
+
+Package: butyokos-tv-dev
+Version: 0.1.0~dev14+appstream2+tema1+agent3+sugo1
+Architecture: all
+Maintainer: ButyokOS
+Installed-Size: 69
+Depends: xdg-utils, python3, butyokos-controls (>= 0.1.0~dev13)
+Filename: pool/main/b/butyokos-tv-dev/butyokos-tv-dev_0.1.0~dev14+appstream2+tema1+agent3+sugo1_all.deb
+Size: 20356
+MD5sum: 765ffd8eeed12f62c2cf0cf3fb18772a
+SHA1: 3a002e16ec29710b6d238fb535fbe88da2e88158
+SHA256: ccffcf11f4584853433caacb9aa0956f426b5645f4d5d5840a9175332e354307
+Section: video
+Priority: optional
+Description: Bütyök TV indítója / Launcher for Bütyök TV
+ HU: A Bütyök TV-t indítja el saját ablakban: élő csatornák és műsorújság.
+ Kulcsszavak: tévé;csatorna;műsor;élő.
+ EN: Starts Bütyök TV in its own window: live channels and programme guide.
+ Keywords: TV;channel;programme;live.
+ Opens the Bütyök TV player in a dedicated browser app window
+ when a supported Chromium browser is installed.
+ .
+ A Bütyök TV lejátszóját nyitja meg saját ablakban: élő
+ csatornák, műsorújság és felvételek, ha van támogatott
+ Chromium böngésző.
+ .
+ Keywords: TV, television, channels, programme guide, recordings
+ Kulcsszavak: TV, televízió, csatornák, műsorújság, felvételek

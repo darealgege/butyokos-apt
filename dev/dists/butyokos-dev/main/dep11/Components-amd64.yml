@@ -1906,9 +1906,11 @@ Summary:
   hu: "Élő csatornák, műsorújság és felvételek"
 Description:
   C: >-
-    <p>Bütyök TV plays live television channels with an electronic programme guide and recordings on BütyökOS.</p>
+    <p>Watch live television channels, see what is on now and next in the programme guide, and keep your favourite channels close. Record programmes with the recorder and find them again in your media library, or open a second channel in a small picture while you keep watching.</p>
+    <p>Your channels, programme guide, favourites and recordings use the same account and settings in the browser and in the BütyökOS app. Playback, sound and protected or region-bound broadcasts follow the usual terms of the browser and the provider.</p>
   hu: >-
-    <p>A Bütyök TV élő televíziós csatornákat játszik le elektronikus műsorújsággal és felvételekkel a BütyökOS-en.</p>
+    <p>Nézz élő televíziós csatornákat, a műsorújságban lásd, mi megy most és mi következik, a kedvenc csatornáid pedig legyenek kéznél. Vedd fel a műsorokat a felvevővel, és találd meg őket újra a médiatárban, vagy nyiss egy második csatornát kis képben, miközben tovább nézed az elsőt.</p>
+    <p>A csatornák, a műsorújság, a kedvencek és a felvételek ugyanazt a fiókot és beállításokat használják a böngészőben és a BütyökOS alkalmazásában is. A lejátszás, a hang és a védett vagy területfüggő adások elérése a böngésző és a szolgáltató szokásos feltételeihez kötött.</p>
 Categories:
 - AudioVideo
 - Video
@@ -1918,11 +1920,19 @@ Keywords:
   - television
   - channels
   - programme guide
+  - live TV
+  - recordings
+  - favourites
+  - radio
   hu:
   - TV
   - televízió
   - csatornák
   - műsorújság
+  - élő adás
+  - felvétel
+  - kedvencek
+  - rádió
 Launchable:
   desktop-id:
   - hu.butyokai.TV.desktop
@@ -1948,17 +1958,19 @@ Provides:
   binaries:
   - butyokos-tv
 Releases:
-- version: 0.1.0~dev13+appstream2+tema1+agent2+sugo1
-  unix-timestamp: 1798416000
+- version: 0.1.0~dev14+appstream2+tema1+agent3+sugo1
+  unix-timestamp: 1798848000
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-tv-dev/butyokos-tv-dev_0.1.0~dev13+appstream2+tema1+agent2+sugo1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-tv-dev/butyokos-tv-dev_0.1.0~dev14+appstream2+tema1+agent3+sugo1_all.deb"
     checksum:
-      sha256: 642bbab3b8d71e63116ad7aa6708906ceb9579a5a80a8a27467579be6e1a1b4d
+      sha256: ccffcf11f4584853433caacb9aa0956f426b5645f4d5d5840a9175332e354307
     size:
-      download: 17906
-      installed: 59392
+      download: 20356
+      installed: 70656
+- version: 0.1.0~dev13+appstream2+tema1+agent2+sugo1
+  unix-timestamp: 1798416000
 - version: 0.1.0~dev12+appstream2+tema1+agent1+sugo1
   unix-timestamp: 1798156800
 - version: 0.1.0~dev11+appstream2+tema1+agent1+sugo1
