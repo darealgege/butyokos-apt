@@ -2203,17 +2203,19 @@ Provides:
   binaries:
   - butyok-browser
 Releases:
-- version: 0.1.0~dev7+windows52+appstream1
+- version: 0.1.0~dev7+windows53+appstream1
   unix-timestamp: 1798848000
   artifacts:
   - type: binary
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows52+appstream1_all.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows53+appstream1_all.deb"
     checksum:
-      sha256: 68bf26fbe37aed32187b18a0ec83fbdfe9fb20f27219f94e86ba6bab2ea2de0c
+      sha256: 0064336aa91fbf5c2a98b6d84b11a102de79ccf061cd67aba21fe2d1f3ab1b05
     size:
-      download: 542132
-      installed: 870400
+      download: 542260
+      installed: 871424
+- version: 0.1.0~dev7+windows52+appstream1
+  unix-timestamp: 1798848000
 - version: 0.1.0~dev7+windows51+appstream1
   unix-timestamp: 1798848000
 - version: 0.1.0~dev7+windows50+appstream1

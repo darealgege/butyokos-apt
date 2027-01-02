@@ -16088,3 +16088,19 @@ Description: BütyökOS Companion — pairing and account / párosítás és fi�
  .
  Keywords: pairing, account, workspace, device, settings, cleanup
  Kulcsszavak: párosítás, fiók, munkaterület, eszköz, beállítások, takarítás
+
+Package: butyokos-browser-launcher-dev
+Version: 0.1.0~dev7+windows53+appstream1
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Installed-Size: 851
+Depends: butyokos-controls (>= 0.1.0~dev13), python3, butyokos-window-placement-dev (>= 0.1.0~dev4+size1)
+Filename: pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows53+appstream1_all.deb
+Size: 542260
+MD5sum: 9468c46a54e2f2cc141f440d2f472424
+SHA1: 5a43e865ddb3b252d86eff837a16f8b5dd181e2b
+SHA256: 0064336aa91fbf5c2a98b6d84b11a102de79ccf061cd67aba21fe2d1f3ab1b05
+Section: web
+Priority: optional
+Description: Butyok Browser launcher and native desktop identity
+ Preserves the existing signed Chromium runtime and user profile.
