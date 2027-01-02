@@ -16063,3 +16063,28 @@ Description: Bütyök Lejátszó: zene, videó, rádió / Bütyök Player: music
  .
  Keywords: music, video, player, radio, playlist, media
  Kulcsszavak: zene, videó, lejátszó, rádió, lejátszási lista, média
+
+Package: butyokos-companion
+Version: 27~dev3.95
+Architecture: amd64
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Installed-Size: 6244
+Depends: butyokos-controls (>= 0.1.0~dev13), butyokos-device-key, python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, python3-pyqt6.qtqml, qml6-module-qtmultimedia, python3-pyqt6.qtwebengine, ffmpeg, dbus-user-session, butyokos-kernel-channel (>= 0.1.0~dev4), butyokos-kernel-channel-dev-policy (>= 0.1.0~dev2), butyokos-dev-kernel-source (= 0.1.0~dev1), butyokos-unattended-ubuntu-security (= 0.1.0~dev1), butyokos-plasma-dark-theme (>= 0.1.0~dev1+pager1+size1+splash1+d01qa1), butyokos-icon-themes (>= 1.0~dev49), butyokos-plymouth-payload-dev (= 0.1.0~dev1), butyokos-ksplash-payload-dev (= 0.1.0~dev1), butyokos-plasma-splash-defaults (= 0.1.0~dev2), plasma-session-wayland (>= 4:6.6.7-0ubuntu0.1+butyokos3~tray1), kdialog, libglib2.0-bin, python3-cryptography, python3-pyfuse3, python3-trio, fuse3, findutils, butyokos-plasma-desktopthemes (>= 0.1.0~dev1), libjs-katex
+Recommends: butyokos-bfs-write-client (>= 0.1.0~dev7), butyokos-cleaner (>= 0.1.0~dev3), kde-spectacle, butyokos-welcome (>= 0.1.0~dev1)
+Filename: pool/main/b/butyokos-companion/butyokos-companion_27~dev3.95_amd64.deb
+Size: 3173516
+MD5sum: 446ac9721009bee7864f8bd6359af484
+SHA1: 3d1b966f2d4ae46c6654d45ed0cf65e72521a28d
+SHA256: 6dd2e7fd219c65b84079c80aa2c7717b10f2f1ae5b972ccd98fdf4c2c0074835
+Section: utils
+Priority: optional
+Description: BütyökOS Companion — pairing and account / párosítás és fiók
+ The graphical Companion provides device pairing, account settings and
+ workspace access for BütyökOS.
+ .
+ A Bütyök Companion: ezzel párosítod a gépet a BütyökAI
+ fiókoddal, itt vannak a fiókbeállítások és a munkaterület
+ elérése.
+ .
+ Keywords: pairing, account, workspace, device, settings, cleanup
+ Kulcsszavak: párosítás, fiók, munkaterület, eszköz, beállítások, takarítás
