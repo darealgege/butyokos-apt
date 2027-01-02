@@ -688,18 +688,20 @@ Provides:
   binaries:
   - butyok-commander
 Releases:
-- version: 0.1.0~dev112
+- version: 0.1.0~dev113
   unix-timestamp: 1798848000
   artifacts:
   - type: binary
     platform: x86_64-linux-gnu
     locations:
-    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev112_amd64.deb"
+    - "https://darealgege.github.io/butyokos-apt/dev/pool/main/b/butyokos-commander/butyokos-commander_0.1.0~dev113_amd64.deb"
     checksum:
-      sha256: 586cdca2b3edca44f3b945cc4f51ce8984d8ba004c42db0bb30aa5e5f065785a
+      sha256: 20933a7a83528f9c1a8dca02bb325a8982924faf4fa9738e79742c70c9fd5bf1
     size:
-      download: 1859668
-      installed: 5698560
+      download: 1946842
+      installed: 5961728
+- version: 0.1.0~dev112
+  unix-timestamp: 1798848000
 - version: 0.1.0~dev111
   unix-timestamp: 1798848000
 - version: 0.1.0~dev110
