@@ -15903,3 +15903,48 @@ Description: BütyökOS Companion — pairing and account / párosítás és fi�
  .
  Keywords: pairing, account, workspace, device, settings, cleanup
  Kulcsszavak: párosítás, fiók, munkaterület, eszköz, beállítások, takarítás
+
+Package: butyokos-cli
+Version: 0.1.0~dev26.93
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Installed-Size: 887
+Depends: butyokos-device-key, butyokos-cursors-holdko, butyokos-cursors-ejfel (>= 0.1.0~dev3), bash, python3, python3-cryptography, findutils, python3-dbus, butyokos-companion, butyokos-fastfetch, apt, sudo, procps, pulseaudio-utils, whisper.cpp, ydotool
+Recommends: bash-completion, butyokos-projects
+Suggests: konsole, whisper.cpp, ffmpeg, speech-dispatcher, python3-pil
+Filename: pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.93_all.deb
+Size: 235878
+MD5sum: fe01f3fd17ca690cc0efddbf5a2cf44b
+SHA1: 324b83f93249dd405c4ea0d2df617e20205cd1f7
+SHA256: 5a53470caf08eb27cd9a9d867b91b0263eae21e23aa9b056c5a6cf1a540f772a
+Section: utils
+Priority: optional
+Description: ButyokOS terminal and interactive Bash companion (DEV)
+ Terminal menu, local status and paired DEV chat for ButyokOS.
+
+Package: butyokos-fastfetch
+Version: 0.1.0~dev19+gold6.3+tema2
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Installed-Size: 497
+Depends: fastfetch (>= 2.57), chafa (>= 1.14), libmagickwand-7.q16-10, python3, python3-pil
+Filename: pool/main/b/butyokos-fastfetch/butyokos-fastfetch_0.1.0~dev19+gold6.3+tema2_all.deb
+Size: 344788
+MD5sum: 0986b9b7db3a39577e2941c1f0c56ddf
+SHA1: 91f74f2f5cade47f892f636e4257701f923307e3
+SHA256: 882e9469bd4420b3810c2d8b932144a347a4e6185622d41da0d8faa6c36631de
+Section: utils
+Priority: optional
+Description: Gépadatok a terminálban / Machine details in the terminal
+ HU: A számítógép fő adatait mutatja meg szépen a terminálban indításkor.
+ Kulcsszavak: gép;adat;terminál;rendszer.
+ EN: Shows the main details of the computer nicely in the terminal at start.
+ Keywords: machine;details;terminal;system.
+ Displays local system information and the verified system portrait when
+ available. Run fastfetch in Konsole. Includes a Linux VT login default.
+ .
+ A terminálban mutatja a gép adatait: rendszer, processzor,
+ memória, lemez és a BütyökOS verziója, egy képernyőn.
+ .
+ Keywords: system info, terminal, fastfetch, hardware, overview
+ Kulcsszavak: rendszerinformáció, terminál, fastfetch, hardver, áttekintés
