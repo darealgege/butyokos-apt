@@ -15838,3 +15838,68 @@ Description: Éjkék színváltozatok: ikon, háttér, kurzor / Éjkék colour v
  and a CatPaws cursor theme for every variant. The colour schemes,
  Plasma desktop themes and global themes come from
  butyokos-plasma-desktopthemes.
+
+Package: butyokos-window-picture
+Version: 0.1.0~dev1
+Architecture: amd64
+Maintainer: BütyökOS <dev@butyokai.hu>
+Depends: libc6, libglib2.0-0t64, kwin-wayland
+Filename: pool/main/b/butyokos-window-picture/butyokos-window-picture_0.1.0~dev1_amd64.deb
+Size: 4924
+MD5sum: 539ed3fee21fff856023e1f97ab6f267
+SHA1: 4bdb1e28f321c816936dcafc3f7a8c8a2ad7fab4
+SHA256: 03630644d35ca1b2e51e3880ff2df0ab37a8afb91a8e5a7eb04113c674bf6a94
+Section: utils
+Priority: optional
+Description: Picture of one window for Bütyök
+ When you ask Bütyök about the window in front of you and the program does not
+ hand over its text, this takes one picture of that window. It runs only for a
+ request, keeps nothing and writes nothing to the disk.
+
+Package: butyokos-agent-surface
+Version: 0.1.0~dev35
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Depends: python3, python3-pil, butyokos-window-picture, python3-gi, gir1.2-glib-2.0, qdbus-qt6
+Recommends: gir1.2-atspi-2.0, at-spi2-core, bubblewrap, man-db, wireplumber, libglib2.0-bin
+Filename: pool/main/b/butyokos-agent-surface/butyokos-agent-surface_0.1.0~dev35_all.deb
+Size: 160748
+MD5sum: 2a35ec4ba5188b3d652017a30060ef0f
+SHA1: cd93e52a21868b570569e91a9780d73208a106b6
+SHA256: 7ad8b5ad214efd647a4ff5e8b13b542e8f746e8f19b5129c31e3cb57ad2d360e
+Description: One safe way for Bütyök to use every app / egységes, biztonságos felület
+ A shared, checked list of things Bütyök may do in each BütyökOS
+ app: reading is free, changing things needs approval, and
+ everything is written into a log.
+ .
+ Közös, ellenőrzött lista arról, mit tehet a Bütyök az egyes
+ BütyökOS alkalmazásokban: olvasni szabad, módosítani csak
+ jóváhagyással lehet, és minden naplóba kerül.
+ .
+ Keywords: agent, automation, approval, app control, safety
+ Kulcsszavak: ügynök, automatizálás, jóváhagyás, alkalmazásvezérlés, biztonság
+
+Package: butyokos-companion
+Version: 27~dev3.94
+Architecture: amd64
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Installed-Size: 6244
+Depends: butyokos-controls (>= 0.1.0~dev13), butyokos-device-key, python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, python3-pyqt6.qtqml, qml6-module-qtmultimedia, python3-pyqt6.qtwebengine, ffmpeg, dbus-user-session, butyokos-kernel-channel (>= 0.1.0~dev4), butyokos-kernel-channel-dev-policy (>= 0.1.0~dev2), butyokos-dev-kernel-source (= 0.1.0~dev1), butyokos-unattended-ubuntu-security (= 0.1.0~dev1), butyokos-plasma-dark-theme (>= 0.1.0~dev1+pager1+size1+splash1+d01qa1), butyokos-icon-themes (>= 1.0~dev49), butyokos-plymouth-payload-dev (= 0.1.0~dev1), butyokos-ksplash-payload-dev (= 0.1.0~dev1), butyokos-plasma-splash-defaults (= 0.1.0~dev2), plasma-session-wayland (>= 4:6.6.7-0ubuntu0.1+butyokos3~tray1), kdialog, libglib2.0-bin, python3-cryptography, python3-pyfuse3, python3-trio, fuse3, findutils, butyokos-plasma-desktopthemes (>= 0.1.0~dev1), libjs-katex
+Recommends: butyokos-bfs-write-client (>= 0.1.0~dev7), butyokos-cleaner (>= 0.1.0~dev3), kde-spectacle, butyokos-welcome (>= 0.1.0~dev1)
+Filename: pool/main/b/butyokos-companion/butyokos-companion_27~dev3.94_amd64.deb
+Size: 3164560
+MD5sum: 27186f4ffc7b296dbbd72dc0ebc288d6
+SHA1: 4afd8f5cc25cea3257a1d706a34a48961dc45de2
+SHA256: 4097c472c7d19601317cf8eb5a3c9a298cd211a34b38874d4876fce178a678eb
+Section: utils
+Priority: optional
+Description: BütyökOS Companion — pairing and account / párosítás és fiók
+ The graphical Companion provides device pairing, account settings and
+ workspace access for BütyökOS.
+ .
+ A Bütyök Companion: ezzel párosítod a gépet a BütyökAI
+ fiókoddal, itt vannak a fiókbeállítások és a munkaterület
+ elérése.
+ .
+ Keywords: pairing, account, workspace, device, settings, cleanup
+ Kulcsszavak: párosítás, fiók, munkaterület, eszköz, beállítások, takarítás
