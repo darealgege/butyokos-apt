@@ -15231,3 +15231,118 @@ Description: Bütyök Welcome Center / Bütyök Üdvözlő központ
  .
  Keywords: welcome, tour, setup, onboarding
  Kulcsszavak: üdvözlő, bemutató, beállítás, varázsló
+
+Package: butyokos-agent-surface
+Version: 0.1.0~dev31
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Depends: python3, python3-pil, python3-gi, gir1.2-glib-2.0, qdbus-qt6
+Recommends: gir1.2-atspi-2.0, at-spi2-core, bubblewrap, man-db, wireplumber, libglib2.0-bin
+Filename: pool/main/b/butyokos-agent-surface/butyokos-agent-surface_0.1.0~dev31_all.deb
+Size: 151864
+MD5sum: 0663058c8165f73bc294ab0c005c1c2d
+SHA1: 7f575460aa607abb7f861c8351f60088ce2f9d2c
+SHA256: c51c70dcfecec2d5bf96898f6bd302fbcbf5fb28bc567307832af3a9f080c860
+Description: One safe way for Bütyök to use every app / egységes, biztonságos felület
+ A shared, checked list of things Bütyök may do in each BütyökOS
+ app: reading is free, changing things needs approval, and
+ everything is written into a log.
+ .
+ Közös, ellenőrzött lista arról, mit tehet a Bütyök az egyes
+ BütyökOS alkalmazásokban: olvasni szabad, módosítani csak
+ jóváhagyással lehet, és minden naplóba kerül.
+ .
+ Keywords: agent, automation, approval, app control, safety
+ Kulcsszavak: ügynök, automatizálás, jóváhagyás, alkalmazásvezérlés, biztonság
+
+Package: butyokos-cli
+Version: 0.1.0~dev26.91
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Installed-Size: 886
+Depends: butyokos-device-key, butyokos-cursors-holdko, butyokos-cursors-ejfel (>= 0.1.0~dev3), bash, python3, python3-cryptography, findutils, python3-dbus, butyokos-companion, butyokos-fastfetch, apt, sudo, procps, pulseaudio-utils, whisper.cpp, ydotool
+Recommends: bash-completion, butyokos-projects
+Suggests: konsole, whisper.cpp, ffmpeg, speech-dispatcher, python3-pil
+Filename: pool/main/b/butyokos-cli/butyokos-cli_0.1.0~dev26.91_all.deb
+Size: 235646
+MD5sum: 1875b31596badf24ee9dd6df56264aed
+SHA1: 62ac7475ddd26c824f54b6e2f83cad6baeca3a8f
+SHA256: 052bb38f8c05b8244888c1eae1b8e0745a91bd1d3c8054c64e0e408375f144f7
+Section: utils
+Priority: optional
+Description: ButyokOS terminal and interactive Bash companion (DEV)
+ Terminal menu, local status and paired DEV chat for ButyokOS.
+
+Package: butyokos-companion
+Version: 27~dev3.89
+Architecture: amd64
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Installed-Size: 10556
+Depends: butyokos-controls (>= 0.1.0~dev13), butyokos-device-key, python3 (>= 3.10), python3-dbus, python3-pyqt6, python3-pyqt6.qtsvg, python3-pyqt6.qtmultimedia, python3-pyqt6.qtqml, qml6-module-qtmultimedia, python3-pyqt6.qtwebengine, ffmpeg, dbus-user-session, butyokos-kernel-channel (>= 0.1.0~dev4), butyokos-kernel-channel-dev-policy (>= 0.1.0~dev2), butyokos-dev-kernel-source (= 0.1.0~dev1), butyokos-unattended-ubuntu-security (= 0.1.0~dev1), butyokos-plasma-dark-theme (>= 0.1.0~dev1+pager1+size1+splash1+d01qa1), butyokos-icon-themes (>= 1.0~dev49), butyokos-plymouth-payload-dev (= 0.1.0~dev1), butyokos-ksplash-payload-dev (= 0.1.0~dev1), butyokos-plasma-splash-defaults (= 0.1.0~dev2), plasma-session-wayland (>= 4:6.6.7-0ubuntu0.1+butyokos3~tray1), kdialog, libglib2.0-bin, python3-cryptography, python3-pyfuse3, python3-trio, fuse3, findutils, butyokos-plasma-desktopthemes (>= 0.1.0~dev1), libjs-katex
+Recommends: butyokos-bfs-write-client (>= 0.1.0~dev7), butyokos-cleaner (>= 0.1.0~dev3), kde-spectacle, butyokos-welcome (>= 0.1.0~dev1)
+Filename: pool/main/b/butyokos-companion/butyokos-companion_27~dev3.89_amd64.deb
+Size: 3402212
+MD5sum: b53f91224cfdd295e8ce526528e5d42d
+SHA1: 5fac9514018654bbaf35f02d6b32526a9b9e1133
+SHA256: c71f2b30a88c2b14a418a52850025f596a80955c57936048cfd639d18a80cfe8
+Section: utils
+Priority: optional
+Description: BütyökOS Companion — pairing and account / párosítás és fiók
+ The graphical Companion provides device pairing, account settings and
+ workspace access for BütyökOS.
+ .
+ A Bütyök Companion: ezzel párosítod a gépet a BütyökAI
+ fiókoddal, itt vannak a fiókbeállítások és a munkaterület
+ elérése.
+ .
+ Keywords: pairing, account, workspace, device, settings, cleanup
+ Kulcsszavak: párosítás, fiók, munkaterület, eszköz, beállítások, takarítás
+
+Package: butyokos-help-dev
+Version: 0.1.0~dev14
+Architecture: amd64
+Maintainer: BütyökOS DEV <dev@butyokai.hu>
+Installed-Size: 3228
+Depends: libc6 (>= 2.34), libkf6colorscheme6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.9.1), libqt6printsupport6 (>= 6.1.2), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 5), kf6-breeze-icon-theme, qt6-image-formats-plugins
+Recommends: butyokos-chat-dev, butyokos-companion
+Filename: pool/main/b/butyokos-help-dev/butyokos-help-dev_0.1.0~dev14_amd64.deb
+Size: 1362186
+MD5sum: 00d61fecc94c52dcad0262173a71a501
+SHA1: d38669d1f25cceba73ef98e64870ea7180b60c9f
+SHA256: 779e24cf43ea029dd6598dbab68d7698c1fac1be4bb291224010c4dfb89c9ef1
+Section: kde
+Priority: optional
+Homepage: https://butyokai.hu
+Description: Bütyök Súgó / Bütyök Help (DEV)
+ HU: Internet nélkül is működő, kereshető súgó a BütyökOS alkalmazásaihoz,
+ magyarul és angolul, az alkalmazások közvetlen megnyitásával.
+ Kulcsszavak: súgó;útmutató;kézikönyv;tudástár;Bütyök.
+ .
+ EN: Searchable offline help for the BütyökOS applications, in Hungarian and
+ English, with buttons that open the applications.
+ Keywords: help;guide;manual;documentation;Bütyök.
+
+Package: butyokos-welcome
+Version: 0.1.0~dev9
+Architecture: amd64
+Maintainer: BütyökOS development <dev@butyokai.hu>
+Installed-Size: 3409
+Depends: plasma-welcome (>= 100:6.6.7+butyok1), kded6, plasma-workspace, systemsettings, python3, qml6-module-org-kde-desktop, qml6-module-org-kde-kirigami, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6colorscheme6 (>= 6.6), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6i18nqml6 (>= 6.24.0), libkf6kiogui6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.1.2), libqt6network6 (>= 6.3.0), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 5), qt6-base-private-abi (= 6.10.2), qt6-declarative-private-abi (= 6.10.2)
+Recommends: butyokos-theme-variants
+Breaks: plasma-welcome (<< 100:6.6.7+butyok1~)
+Filename: pool/main/b/butyokos-welcome/butyokos-welcome_0.1.0~dev9_amd64.deb
+Size: 2486228
+MD5sum: 747dbe2a486397e18863d68e5673eba4
+SHA1: 437a1734421edc3fc26d1fa1853d1c3e0cddf701
+SHA256: 7bffb02a6f48ef0cb5b310a1e22c4c7a55fa3ac20bf681f9a938ef71377b03f9
+Section: kde
+Priority: optional
+Description: Bütyök Welcome Center / Bütyök Üdvözlő központ
+ Tour and first-time setup of BütyökOS. Based on KDE Plasma Welcome, which it
+ replaces.
+ .
+ BütyökOS bemutató és első beállítás. A KDE Plasma Welcome alapján készült, és
+ annak a helyére lép.
+ .
+ Keywords: welcome, tour, setup, onboarding
+ Kulcsszavak: üdvözlő, bemutató, beállítás, varázsló
