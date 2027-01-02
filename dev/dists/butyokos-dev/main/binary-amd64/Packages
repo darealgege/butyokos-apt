@@ -16003,3 +16003,32 @@ Section: web
 Priority: optional
 Description: Butyok Browser launcher and native desktop identity
  Preserves the existing signed Chromium runtime and user profile.
+
+Package: butyokos-reader-dev
+Version: 0.1.0~dev69
+Architecture: amd64
+Maintainer: BütyökOS <dev@butyokai.hu>
+Installed-Size: 3247
+Depends: libqt6core6t64, libqt6gui6, libqt6widgets6, libqt6dbus6, libqt6svg6, libkf6parts6, libkf6xmlgui6, libokular6core4, libpoppler-qt6-3t64, okular
+Recommends: butyokos-cli, libreoffice-writer, libreoffice-calc, libreoffice-impress
+Filename: pool/main/b/butyokos-reader-dev/butyokos-reader-dev_0.1.0~dev69_amd64.deb
+Size: 887638
+MD5sum: 2ed7358c3dd6a7ea48ac39319467dcae
+SHA1: fae7cd3897b0c5d9334aebcbdccb483725f7e82b
+SHA256: c3dfc39ed9f9a262ee1a22d779aa4cdab1836ee80db0f856baabd90698eac084
+Section: office
+Priority: optional
+Description: Bütyök Olvasó PDF-hez és dokumentumokhoz / Bütyök Reader for PDF and documents
+ HU: PDF és más dokumentumok olvasása, kereséssel és könyvjelzőkkel.
+ Kulcsszavak: olvasás;PDF;könyv;dokumentum.
+ EN: Reading PDF and other documents, with search and bookmarks. Keywords:
+ reading;PDF;book;document.
+ Qt6/KF6 natív olvasó az Okular KParts részre épülve: megnyitás,
+ lapozás, keresés, könyvjelzők, Éjkék téma sötétben és világosban,
+ D-Bus agent-felület (org.butyokai.Reader).
+ .
+ Read PDF, EPUB and office documents with bookmarks and
+ search, in the BütyökOS Éjkék look, dark and light.
+ .
+ Keywords: reader, PDF, EPUB, documents, books, bookmarks
+ Kulcsszavak: olvasó, PDF, EPUB, dokumentumok, könyvek, könyvjelző
