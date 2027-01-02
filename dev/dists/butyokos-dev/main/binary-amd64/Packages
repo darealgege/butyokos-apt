@@ -15948,3 +15948,42 @@ Description: Gépadatok a terminálban / Machine details in the terminal
  .
  Keywords: system info, terminal, fastfetch, hardware, overview
  Kulcsszavak: rendszerinformáció, terminál, fastfetch, hardver, áttekintés
+
+Package: butyokos-agent-surface
+Version: 0.1.0~dev36
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Depends: python3, python3-pil, butyokos-window-picture, python3-gi, gir1.2-glib-2.0, qdbus-qt6
+Recommends: gir1.2-atspi-2.0, at-spi2-core, bubblewrap, man-db, wireplumber, libglib2.0-bin
+Filename: pool/main/b/butyokos-agent-surface/butyokos-agent-surface_0.1.0~dev36_all.deb
+Size: 160756
+MD5sum: bf8c5da2f769a775e409080c1a628f51
+SHA1: 2709855aacb1016ee8a56f54ed328c42910e5b10
+SHA256: 90589999237e561e035140f67bfac303b47ec62a25cb13e26263c617d56bb6f1
+Description: One safe way for Bütyök to use every app / egységes, biztonságos felület
+ A shared, checked list of things Bütyök may do in each BütyökOS
+ app: reading is free, changing things needs approval, and
+ everything is written into a log.
+ .
+ Közös, ellenőrzött lista arról, mit tehet a Bütyök az egyes
+ BütyökOS alkalmazásokban: olvasni szabad, módosítani csak
+ jóváhagyással lehet, és minden naplóba kerül.
+ .
+ Keywords: agent, automation, approval, app control, safety
+ Kulcsszavak: ügynök, automatizálás, jóváhagyás, alkalmazásvezérlés, biztonság
+
+Package: butyokos-browser-launcher-dev
+Version: 0.1.0~dev7+windows51+appstream1
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Installed-Size: 748
+Depends: butyokos-controls (>= 0.1.0~dev13), python3, butyokos-window-placement-dev (>= 0.1.0~dev4+size1)
+Filename: pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows51+appstream1_all.deb
+Size: 490480
+MD5sum: 1e4b8e8c6ea0c8a69dac995430d71dfa
+SHA1: 887750b935e4752a2786005fb7dd89f488269394
+SHA256: 028f763da7f62efc0d412b923378f2f5472fbed32043254c89f48042ad6f9770
+Section: web
+Priority: optional
+Description: Butyok Browser launcher and native desktop identity
+ Preserves the existing signed Chromium runtime and user profile.
