@@ -16250,3 +16250,42 @@ Section: web
 Priority: optional
 Description: Butyok Browser launcher and native desktop identity
  Preserves the existing signed Chromium runtime and user profile.
+
+Package: butyokos-agent-surface
+Version: 0.1.0~dev40
+Architecture: all
+Maintainer: BütyökOS <dev@butyokai.hu>
+Depends: python3, python3-pil, butyokos-window-picture, python3-gi, gir1.2-glib-2.0, qdbus-qt6
+Recommends: gir1.2-atspi-2.0, at-spi2-core, bubblewrap, man-db, wireplumber, libglib2.0-bin
+Filename: pool/main/b/butyokos-agent-surface/butyokos-agent-surface_0.1.0~dev40_all.deb
+Size: 176408
+MD5sum: 5c4503345c3d431455e0cda9af74a201
+SHA1: 9bc247f80ef0b7ae7aa59d52b293eed4f5dde0b3
+SHA256: b1eb99cade1aac80c9ea42a3146d4769332c60b618c87a15c5bf35c4c17c4714
+Description: One safe way for Bütyök to use every app / egységes, biztonságos felület
+ A shared, checked list of things Bütyök may do in each BütyökOS
+ app: reading is free, changing things needs approval, and
+ everything is written into a log.
+ .
+ Közös, ellenőrzött lista arról, mit tehet a Bütyök az egyes
+ BütyökOS alkalmazásokban: olvasni szabad, módosítani csak
+ jóváhagyással lehet, és minden naplóba kerül.
+ .
+ Keywords: agent, automation, approval, app control, safety
+ Kulcsszavak: ügynök, automatizálás, jóváhagyás, alkalmazásvezérlés, biztonság
+
+Package: butyokos-browser-launcher-dev
+Version: 0.1.0~dev7+windows57+appstream1
+Architecture: all
+Maintainer: ButyokOS DEV <dev@butyokai.hu>
+Installed-Size: 915
+Depends: butyokos-controls (>= 0.1.0~dev13), python3, butyokos-window-placement-dev (>= 0.1.0~dev4+size1)
+Filename: pool/main/b/butyokos-browser-launcher-dev/butyokos-browser-launcher-dev_0.1.0~dev7+windows57+appstream1_all.deb
+Size: 555124
+MD5sum: c441703d5c3e983d6a5504cb31029cad
+SHA1: 1563daa1a7078b4f4fc9fec1f2ada68d5c66ba2b
+SHA256: 8addc199e161000181595e4ae53d42a9caf93a4db150671bd0df15aa3c35de7d
+Section: web
+Priority: optional
+Description: Butyok Browser launcher and native desktop identity
+ Preserves the existing signed Chromium runtime and user profile.
